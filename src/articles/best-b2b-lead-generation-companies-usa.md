@@ -147,6 +147,8 @@ Put CallTeam on your shortlist when you need a focused US calling campaign. With
 
 In our [SaaS appointment-setting case study](/case-studies/saas-demo-appointment-setting/), CallTeam booked 11 qualified demos in 90 days. Four became sales opportunities, and two customers signed within six months.
 
+A separate payments campaign booked **15 qualified demos in 90 days**. Three of those demos became closed deals. The [2027 B2B Cold Calling Report](/resources/b2b-cold-calling-report/#campaign-results) shows both campaigns, and its [counting method](/resources/b2b-cold-calling-report/#methodology) explains where the results come from.
+
 Our [campaign-ready program](/pricing/) starts at **US$4,000 per month**. It assumes an established offer, target accounts or contacts, CRM access and sales capacity. We scope new list research and extra capacity separately. Most programs start with three months.
 
 {% set contextToolCta = contextualTools.campaign %}{% include "components/contextual-tool-cta.njk" %}

@@ -159,6 +159,8 @@ Hire CallTeam when your sales team can take meetings and needs someone to do the
 
 For MaxSold, CallTeam approached estate professionals for referrals and invited auctioneers to join its platform. The [MaxSold case study](/case-studies/maxsold-partnership-outreach/) reports **5+ estate referral partnerships** and **17+ auctioneer sign-ups in six months**. See [CallTeam’s Canadian lead generation service](/b2b-lead-generation-canada/) for the starting scope and pricing.
 
+From November 2 to 24, 2026, our Canadian fleet repair campaign logged **880 outbound attempts** and booked **27 meetings**. We confirmed **nine meetings took place** by the cutoff. The campaign won **one new customer**. See the [2027 B2B Cold Calling Report](/resources/b2b-cold-calling-report/#campaign-results) and [how we counted calls and meetings](/resources/b2b-cold-calling-report/#fleet-source).
+
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 <div class="canada-comparison-video">
 {{ processVideoPreview("Watch how CallTeam works", "See what the caller checks before booking and what your seller gets in the CRM.", "canada-provider-comparison") }}
