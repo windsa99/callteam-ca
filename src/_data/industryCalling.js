@@ -100,6 +100,7 @@ module.exports = {
       script: { label: 'Warehouse staffing cold call script', url: '/resources/cold-call-scripts/warehouse-staffing-cold-call-script-logistics/' }
     },
     pricing: 'Your quote reflects your recruiting specialties, markets and the research and follow-up you need.',
+    comparison: { label: 'Compare staffing lead generation companies', url: '/resources/best-staffing-agency-lead-generation-companies/' },
     planner: 'Pick one desk, one territory and a hiring situation your recruiters can handle.',
     finalTitle: 'Which employer accounts do you want to win?',
     finalCopy: 'Bring one role family and the markets you can cover. We’ll discuss who hires for it and when an employer appointment is worth taking.',

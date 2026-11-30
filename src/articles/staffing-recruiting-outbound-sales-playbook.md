@@ -208,3 +208,5 @@ CallTeam can manage employer account selection, signal research, prospect prepar
 Explore [B2B appointment setting](/services/b2b-appointment-setting/) or [book a strategy call](https://calendly.com/hello-callteam/new-meeting) to create a staffing outbound program around roles your recruiting team can credibly fill.
 
 Need a team to call employers while your recruiters fill roles? Explore [lead generation for staffing agencies](/services/staffing-agency-lead-generation/).
+
+If you’re choosing an outside provider, [compare staffing lead generation companies](/resources/best-staffing-agency-lead-generation-companies/) by calling scope, billing and the notes your recruiters receive.

@@ -23,8 +23,15 @@
 }
 
 .agency-shortlist .shortlist-table th a,
-.agency-shortlist .shortlist-sources a {
+.agency-shortlist .shortlist-sources a,
+.agency-shortlist .shortlist-price-source {
   text-underline-offset: 3px;
+}
+
+.agency-shortlist .shortlist-price-source {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: .875rem;
 }
 
 .agency-shortlist .shortlist-callteam th,

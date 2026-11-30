@@ -231,7 +231,8 @@ pageScripts: ["/assets/js/calling-lessons.js", "/assets/js/cold-call-audio-examp
           <a href="{{ demo.sourceUrl }}">{{ demo.sourceLabel }}</a>
           <div class="cae-demo-resource">
             {% if demo.relatedText %}<p>{{ demo.relatedText }}</p>{% endif %}
-            <a href="{{ demo.relatedUrl }}">{{ demo.relatedLabel }}</a>
+            <a href="{{ demo.relatedUrl }}">{{ demo.relatedLabel }}</a>{% if demo.id == "it-staffing" %}
+            <a href="/resources/best-staffing-agency-lead-generation-companies/">Compare staffing lead generation companies</a>{% endif %}
           </div>
         </aside>
       </div>

@@ -87,7 +87,8 @@
       <div>
         <h2>What does a calling campaign cost?</h2>
         <p><strong>Managed outbound calling programs start at US$4,000 per month.</strong> {{ service.pricing }}</p>
-        <a class="mp-text-link" href="/pricing/">See the pricing and campaign scope</a>
+        <a class="mp-text-link" href="/pricing/">See the pricing and campaign scope</a>{% if service.comparison %}
+        <p><a href="{{ service.comparison.url }}">{{ service.comparison.label }}</a> by price, phone coverage and what qualifies an employer meeting.</p>{% endif %}
       </div>
       <aside class="mp-fit-note">
         <h3>Plan your first campaign</h3>

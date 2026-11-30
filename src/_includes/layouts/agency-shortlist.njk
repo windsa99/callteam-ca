@@ -39,7 +39,7 @@ layout: layouts/base.njk
   <section class="lp-section" id="compare"><div class="lp-wrap">
     <div class="lp-heading">
       <h2>{{ guide.tableHeading }}</h2>
-      <p>{{ guide.method }} CallTeam publishes this guide and sells managed calling. Provider sources checked <time datetime="{{ modified }}">November 23, 2026</time>.</p>
+      <p>{{ guide.method }} CallTeam publishes this guide and sells managed calling. Provider sources checked <time datetime="{{ modified }}">{{ modified | readableDate }}</time>.</p>
     </div>
     <div class="sg-table-wrap">
       <table class="lp-table sg-table shortlist-table" role="table">
@@ -49,7 +49,7 @@ layout: layouts/base.njk
           {% for provider in guide.providers %}
           <tr role="row"{% if provider.id == "callteam" %} class="shortlist-callteam"{% endif %}>
             <th scope="row" role="rowheader"><a href="#{{ provider.id }}">{{ provider.name }}</a></th>
-            {% for cell in provider.cells %}<td role="cell" data-label="{{ guide.columns[loop.index0] }}">{{ cell }}</td>{% endfor %}
+            {% for cell in provider.cells %}<td role="cell" data-label="{{ guide.columns[loop.index0] }}">{{ cell }}{% if guide.priceSources and guide.columns[loop.index0] == "Published price" %}<br><a class="shortlist-price-source" href="{{ provider.sources[0][1] }}">{{ provider.sources[0][0] }}</a>{% endif %}</td>{% endfor %}
           </tr>
           {% endfor %}
         </tbody>
