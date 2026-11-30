@@ -4,7 +4,7 @@ module.exports = {
   quickHeading: 'Which provider should you shortlist?',
   tableButton: 'Compare the seven companies',
   quickChoices: [
-    { label: 'Live calls to hiring managers', name: 'CallTeam', anchor: 'callteam', reason: 'checks the open role and who can approve an outside agency.' },
+    { label: 'Our pick for employer outreach by phone', name: 'CallTeam', anchor: 'callteam', reason: 'calls hiring managers, handles follow-up and books qualified meetings.' },
     { label: 'Pay per attended meeting', name: 'Vivin Sales', anchor: 'vivin', reason: 'bills for meetings that take place and meet your written criteria.' },
     { label: 'Multiple IT staffing markets', name: 'Callbox', anchor: 'callbox', reason: 'can assign separate teams by market.' }
   ],
@@ -20,19 +20,21 @@ module.exports = {
     {
       id: 'callteam',
       name: 'CallTeam',
-      headline: 'Best fit for managed calls and a clear handoff',
+      headline: 'Best for reaching hiring managers by phone',
       cells: [
         'Contract, temp or permanent staffing in a defined market',
-        'Notes from North America–based callers and the buyer’s agreed next step',
+        'North America–based human callers, qualified employer meetings and CRM notes',
         'From US$4,000/month when your campaign is ready to start',
-        'Get list research, data and extra coverage priced in your quote'
+        'We price new list research, data and extra coverage in your quote'
       ],
-      verdict: 'Hire CallTeam when your recruiter needs to know who owns the hire, when it starts and whether your agency can submit candidates.',
-      checkTitle: 'Buy managed coverage',
-      check: 'The monthly fee covers the campaign. Compare a pay-per-meeting offer if you want to pay only after the employer attends.',
+      verdict: 'Hire CallTeam to work your employer list or build one for you. Our North America–based human callers reach hiring managers, leave live voicemails, use approved prerecorded voicemail drops and make scheduled callbacks.',
+      checkTitle: 'What your recruiter gets',
+      check: 'We check the hiring need and whether your agency can submit candidates. Your CRM notes include who approves suppliers and what the buyer agreed to do next.',
       sources: [
         ['Managed calling pricing', '/pricing/'],
-        ['CallTeam staffing agency lead generation', '/services/staffing-agency-lead-generation/']
+        ['CallTeam staffing agency lead generation', '/services/staffing-agency-lead-generation/'],
+        ['Hear the staffing call demo', '#staffing-call-demo'],
+        ['See the sample CRM notes', '#staffing-handoff']
       ]
     },
     {
@@ -65,7 +67,7 @@ module.exports = {
       ],
       verdict: 'SalesHive fits agencies that want a dedicated strategist to run outreach. Its staffing service covers contract hiring and preferred supplier lists.',
       checkTitle: 'Get the caller location in writing',
-      check: 'SalesHive offers US-based and offshore reps. Get the caller location and call volume in writing. Billing continues through the next billing month after you give notice.',
+      check: 'SalesHive offers US-based and offshore reps. Get the caller location and call volume in writing. Monthly plans bill through the next billing month after notice. Annual plans commit you to 12 months.',
       sources: [
         ['Managed SDR pricing and cancellation', 'https://saleshive.com/pricing'],
         ['SalesHive staffing and recruiting service', 'https://saleshive.com/industries/staffing-recruiting']
@@ -101,7 +103,7 @@ module.exports = {
       ],
       verdict: 'Buy Belkins if your market needs several channels and your quote covers the phone work. Its recruitment page shows an IT staffing campaign.',
       checkTitle: 'Price the phone work',
-      check: 'Belkins offers standalone calling and combined campaigns. Get a staffing quote that names the callers, the accounts they cover and who handles callbacks.',
+      check: 'Belkins offers standalone calling and combined campaigns. Get the staffing quote before you budget. Ask where the callers are based, how many accounts they cover and who handles callbacks.',
       sources: [
         ['Belkins cold calling starter and scope', 'https://belkins.io/cold-calling-services'],
         ['Belkins recruitment and staffing service', 'https://belkins.io/industries/recruitment-staffing']
@@ -133,7 +135,7 @@ module.exports = {
       cells: [
         'Recruiting teams that can qualify interested replies',
         'Research and email outreach, with calling available as an add-on',
-        '$1,500/month equivalent on a $4,500 90-day email pilot. $2,500 month to month.',
+        '$4,500 upfront for a 90-day email pilot ($1,500/month equivalent). $2,500 month to month.',
         'Budget $2,000/month extra for calls'
       ],
       verdict: 'Use Sales.co to email employers showing signs they’re hiring. Your recruiters will need time to qualify replies.',
@@ -158,7 +160,7 @@ module.exports = {
   faqHeading: 'Staffing agency lead generation FAQs',
   faqs: [
     { question: 'What is lead generation for staffing agencies?', answer: 'It means finding employers who need temporary staff, contractors or permanent hires. A lead generation company can reach the hiring manager and check whether your firm can help.' },
-    { question: 'Which staffing lead generation company should I hire?', answer: 'Choose CallTeam for managed human calling and a written employer handoff. Choose Vivin to pay by attendance or Callbox to cover several IT staffing markets.' },
+    { question: 'Which staffing lead generation company should I hire?', answer: 'CallTeam is our pick when you want experienced callers to handle employer outreach. Your recruiters can spend their time on live hiring needs and supplier reviews with an agreed next step.' },
     { question: 'How much does staffing agency lead generation cost?', answer: 'CallTeam starts at US$4,000 a month for a campaign ready to start. Vivin charges US$100 to US$500 per attended staffing appointment. Include setup and data fees from your quote when you compare.' },
     { question: 'What makes a staffing sales appointment qualified?', answer: 'The opening or supplier review fits your desk. The buyer can help approve a supplier and agrees to a specific next step.' },
     { question: 'Does a staffing sales meeting count as a job order?', answer: 'You get a job order when the employer asks you to fill a role. Track job orders and meetings separately.' },
