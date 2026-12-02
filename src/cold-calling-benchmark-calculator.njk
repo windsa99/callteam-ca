@@ -1,0 +1,83 @@
+---
+layout: layouts/base.njk
+permalink: "/cold-calling-benchmark-calculator/"
+canonicalUrl: "https://www.callteam.ca/cold-calling-benchmark-calculator/"
+title: "Cold Calling Benchmark Calculator"
+seoTitle: "Cold Calling Benchmark Calculator for B2B Teams | CallTeam"
+description: "Calculate your cold call connect rate, bookings per 1,000 dials and dials per booking. Compare your results with 24,901 outbound dials logged by six CallTeam reps."
+date: "2026-12-02"
+contentLanguage: "en-CA"
+pageStyles: ["/assets/css/cold-calling-benchmark-calculator.css"]
+pageScripts: ["/assets/js/cold-calling-benchmark-calculator.js"]
+---
+{% set report = "/resources/b2b-cold-calling-report/" %}
+{% set url = site.url + page.url %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","@id":"{{ url }}#calculator","url":"{{ url }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"applicationCategory":"BusinessApplication","operatingSystem":"Web","browserRequirements":"Requires JavaScript for custom calculations","isAccessibleForFree":true,"inLanguage":"en-CA","publisher":{"@id":"{{ site.organizationId }}"},"citation":"{{ site.url }}{{ report }}"}
+</script>
+<main class="benchmark-tool">
+  <div class="benchmark-wrap">
+    <nav class="benchmark-crumb" aria-label="Breadcrumb"><a href="/resources/outbound-sales-library/">Outbound Sales Library</a> / Benchmarks</nav>
+    <header class="benchmark-heading">
+      <h1>Cold Calling <span>Benchmark Calculator</span></h1>
+      <p>For every 1,000 dials, six CallTeam reps averaged <strong>141 connects, 41 conversations and eight booking calls</strong>. How does your campaign compare? <a href="{{ report }}#benchmarks">See the 24,901-dial study</a>.</p>
+    </header>
+    <div class="benchmark-workspace">
+      <section aria-labelledby="campaign-heading" class="benchmark-entry">
+        <h2 id="campaign-heading">Your campaign</h2>
+        <p>Enter totals from the same list and date range.</p>
+        <form id="benchmark-form" action="#comparison-heading" method="get" novalidate hidden>
+          <div class="benchmark-fields">
+          {% for field in coldCallingBenchmark.fields %}<div>
+            <label for="count-{{ field.key }}">{{ field.label }}</label>
+            <input id="count-{{ field.key }}" data-count="{{ field.key }}" type="text" inputmode="numeric" autocomplete="off" required aria-describedby="hint-{{ field.key }}">
+            <small id="hint-{{ field.key }}">{{ field.hint }}</small>
+          </div>{% endfor %}
+          </div>
+          <p id="benchmark-error" class="benchmark-error" role="alert"></p>
+          <div class="benchmark-actions"><button type="submit">Compare my results</button><button type="button" class="benchmark-secondary" id="benchmark-example">Try an example</button></div>
+        </form>
+        <noscript><p>Enable JavaScript to enter your totals, or use the formulas beside the published results to compare by hand.</p></noscript>
+      </section>
+      <section aria-labelledby="comparison-heading" class="benchmark-results">
+        <h2 id="comparison-heading">Campaign comparison</h2>
+        <p id="benchmark-status" role="status">CallTeam’s results are shown below. Add your totals to compare.</p>
+        <table><thead><tr><th scope="col">Metric</th><th scope="col">Yours</th><th scope="col">CallTeam</th></tr></thead><tbody>
+        {% for metric in coldCallingBenchmark.metrics %}<tr data-numerator="{{ metric.numerator }}" data-denominator="{{ metric.denominator }}" data-scale="{{ metric.scale }}" data-suffix="{{ metric.suffix }}">
+          <th scope="row">{{ metric.label }}<small>{{ metric.formula }}</small></th><td data-result>—</td><td>{{ metric.reference }}</td>
+        </tr>{% endfor %}
+        </tbody></table>
+        <div class="benchmark-volume" id="benchmark-volume" data-baseline='{{ coldCallingBenchmark.counts | json | safe }}' hidden>
+          <h3>CallTeam’s rates at your dial volume</h3>
+          <p data-volume-summary></p>
+        </div>
+        <a href="#source-figures" class="benchmark-source-link">Where the benchmark comes from</a>
+      </section>
+    </div>
+    <section class="benchmark-source" id="source-figures" aria-labelledby="source-heading">
+      <h2 id="source-heading">What six CallTeam reps recorded</h2>
+      <p>CallTeam’s 2027 B2B Cold Calling Report covers calls made between October 23 and December 1, 2026.</p>
+      <dl>{% for field in coldCallingBenchmark.fields %}<div><dt>{{ field.label }}</dt><dd>{{ field.count }}</dd></div>{% endfor %}</dl>
+      <p>Each dial has its own call record. A connect means the dialer logged an answer. Reps recorded conversations and bookings separately. Attendance was outside the scope of the study. Use the same counting rules when comparing campaigns.</p>
+      <p><a href="{{ report }}#methodology">Read the study method</a> · <a href="/assets/downloads/2027-cold-calling-benchmark-data.csv" download>Download the aggregate data (CSV)</a></p>
+    </section>
+    <section class="benchmark-reading" aria-labelledby="reading-heading">
+      <h2 id="reading-heading">What to check in your next calling block</h2>
+      <dl>
+        <div><dt>Few calls connect</dt><dd>Check whether the numbers reach the intended buyers, then compare two calling windows in their local time.</dd></div>
+        <div><dt>People answer but rarely stay on the line</dt><dd>Listen to the first 20 seconds. Can the buyer tell why you called? <a href="/articles/b2b-cold-calling-strategy/#worked-cold-call">Hear a 42-second cold call demo</a>.</dd></div>
+        <div><dt>Conversations rarely lead to meetings</dt><dd>Read the notes from five conversations. Look for a problem the buyer wants to solve and a clear reason to meet. <a href="/articles/what-makes-b2b-appointment-qualified-practical-standard/">See what makes a B2B appointment qualified</a>.</dd></div>
+      </dl>
+    </section>
+    <section class="benchmark-about" id="about-callteam" aria-labelledby="about-heading">
+      <h2 id="about-heading">About CallTeam</h2>
+      <p>CallTeam is a Canadian <a href="/services/b2b-lead-generation/">B2B lead generation company</a> that runs human-led cold calling and appointment setting campaigns. Our <a href="/services/outsourced-sdr/">outsourced SDR teams</a> research prospects, call decision-makers and follow up on new or dormant leads. Your sales reps receive the buyer’s questions and the agreed next step with each booking.</p>
+      <p>Across Canada and international markets, CallTeam has made <a href="/b2b-lead-generation-canada/#canada-track-title">650,000+ outbound calls and served 150+ clients</a>. The figures in this calculator come from a separate, documented sample of 24,901 calls. <a href="{{ report }}#methodology">See how we counted them</a>.</p>
+    </section>
+    <section class="benchmark-booking">
+      <h2>Want a second look at your campaign?</h2>
+      <p>Bring your totals and tell us who you’re trying to reach. We’ll look at where calls drop off and how your team qualifies a buyer for a meeting. <a href="/services/b2b-appointment-setting/">See how we run appointment setting campaigns</a>.</p>
+      <a class="benchmark-button" href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="benchmark-calculator-review">Book a free campaign review</a>
+    </section>
+  </div>
+</main>

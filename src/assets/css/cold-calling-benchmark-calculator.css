@@ -1,0 +1,61 @@
+.benchmark-tool {
+  color: var(--black);
+  font: 1rem/1.6 Inter, sans-serif;
+}
+.benchmark-wrap { width: min(1120px, 92%); margin: auto; }
+.benchmark-tool h1, .benchmark-tool h2, .benchmark-tool dt { font-family: Archivo, sans-serif; }
+.benchmark-tool h1, .benchmark-tool h2 { margin: 0; line-height: 1.08; letter-spacing: -.035em; }
+.benchmark-tool h1 { max-width: 900px; font-size: clamp(2.5rem, 5.3vw, 4.6rem); font-weight: 900; }
+.benchmark-tool h1 span { color: var(--orange); }
+.benchmark-tool h2 { font-size: clamp(1.55rem, 3vw, 2.1rem); }
+.benchmark-tool a { color: inherit; text-underline-offset: .17em; }
+.benchmark-tool :is(a, button, input):focus-visible { outline: 3px solid var(--black); outline-offset: 3px; }
+.benchmark-crumb { margin: 24px 0; font-size: .875rem; }
+.benchmark-heading { margin: 0 0 28px; }
+.benchmark-heading p { max-width: 760px; margin: 12px 0; font-size: 1.1rem; }
+.benchmark-workspace { display: grid; grid-template-columns: 1fr 1.12fr; border: 1px solid #dad9d5; border-top: 4px solid var(--orange); }
+.benchmark-tool section { padding: clamp(20px, 3vw, 36px); }
+.benchmark-tool section p { margin: 10px 0 18px; max-width: 78ch; }
+.benchmark-results { min-width: 0; background: #f5f4f0; }
+.benchmark-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 16px; }
+.benchmark-tool label { display: block; margin-bottom: 5px; font-weight: 600; }
+.benchmark-tool input { box-sizing: border-box; width: 100%; min-height: 44px; border: 1px solid #787874; padding: 8px 10px; border-radius: 4px; font: inherit; }
+.benchmark-tool small { display: block; font-size: .875rem; line-height: 1.4; color: #50504e; }
+.benchmark-tool input + small { margin-top: 4px; }
+.benchmark-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; align-items: center; }
+.benchmark-actions button, .benchmark-tool .benchmark-button {
+  display: inline-block; background: var(--orange); color: var(--black); border: 1px solid transparent;
+  border-radius: 4px; padding: 10px 16px; font: 700 1rem/1.45 Archivo, sans-serif; text-decoration: none; cursor: pointer;
+}
+.benchmark-actions .benchmark-secondary { background: transparent; text-decoration: underline; text-underline-offset: 3px; }
+.benchmark-button:hover, .benchmark-actions button:hover { text-decoration: underline; }
+.benchmark-tool table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.benchmark-tool th, .benchmark-tool td { padding: 10px 4px; border-bottom: 1px solid #cecdc8; text-align: right; vertical-align: top; overflow-wrap: anywhere; }
+.benchmark-tool th:first-child { text-align: left; width: 54%; }
+.benchmark-tool tbody td { font-weight: 600; }
+.benchmark-tool tbody small { margin-top: 4px; font-weight: 400; }
+.benchmark-volume { border-left: 3px solid var(--orange); margin-top: 18px; padding-left: 12px; }
+.benchmark-volume h3 { font: 700 1.05rem/1.4 Archivo, sans-serif; margin: 0; }
+.benchmark-tool .benchmark-volume p { margin: 3px 0; }
+.benchmark-source-link { display: inline-block; margin-top: 18px; }
+.benchmark-tool .benchmark-error { font-weight: 600; }
+.benchmark-error:empty { display: none; }
+.benchmark-tool [aria-invalid=true] { border: 2px solid var(--black); }
+.benchmark-tool .benchmark-source, .benchmark-tool .benchmark-reading, .benchmark-tool .benchmark-about, .benchmark-tool .benchmark-booking { padding-inline: 0; border-bottom: 1px solid #dad9d5; }
+.benchmark-source { scroll-margin-top: 100px; }
+.benchmark-source dl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin: 20px 0; }
+.benchmark-source dl div { border-left: 3px solid var(--orange); padding-left: 12px; }
+.benchmark-source dd { margin: 0; font: 700 clamp(1.65rem, 3vw, 2.3rem)/1.2 Archivo, sans-serif; }
+.benchmark-reading dl { max-width: 78ch; margin-bottom: 0; }
+.benchmark-reading dt { font-size: 1.1rem; font-weight: 700; }
+.benchmark-reading dd { margin: 2px 0 16px; }
+@media (max-width: 780px) {
+  .benchmark-workspace { grid-template-columns: 1fr; }
+  .benchmark-source dl { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .benchmark-fields { grid-template-columns: 1fr; gap: 12px; }
+  .benchmark-tool section { padding: 18px 12px; }
+  .benchmark-tool tbody small { font-size: .81rem; }
+  .benchmark-tool th:first-child { width: 48%; }
+}

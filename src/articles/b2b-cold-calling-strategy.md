@@ -2,19 +2,29 @@
 authorKey: "harjSingh"
 layout: layouts/article.njk
 tags: ["articles"]
-title: "B2B Cold Calling Guide: What to Say, What to Skip and How to Follow Up"
-seoTitle: "B2B Cold Calling Strategy for Qualified Meetings | CallTeam"
-description: "Learn how to cold call in B2B. Find the right buyer, use direct opening lines, handle objections, leave a voicemail and book meetings worth taking."
+title: "How to Cold Call a Business: A B2B Guide With Scripts and Examples"
+seoTitle: "How to Cold Call a Business: B2B Scripts & Examples | CallTeam"
+description: "Make your first B2B cold call. Hear a 42-second example, choose from 110 free scripts and use CallTeam’s campaign data to see what happens after the dial."
 date: "2026-08-16"
-modified: "2026-11-26"
+modified: "2026-12-02"
+contentLanguage: "en-CA"
 category: "B2B Cold Calling Strategy"
 permalink: "/articles/b2b-cold-calling-strategy/"
 canonicalUrl: "https://www.callteam.ca/articles/b2b-cold-calling-strategy/"
 cluster: "Outbound Calling and Sales Development"
 articleType: "Operating guide"
 topics: ["B2B cold calling strategy","how to cold call","cold calling tips","cold calling opening lines","cold call objections","cold call follow-up","qualified meetings"]
-pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/b2b-cold-calling-guide.css"]
-quickAnswer: "B2B cold calling means phoning a business prospect who hasn’t asked you to call. Find the person who handles the work, give a clear business reason for calling, and ask a question they can answer. Use what they tell you to decide whether to book a meeting, agree on a callback or end the call."
+pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/section-jump-menu.css", "/assets/css/b2b-cold-calling-guide.css"]
+articleIntroInclude: "components/cold-calling-guide-intro.njk"
+articleJumpLinks:
+  - { href: "#before-you-dial", label: "Choose a buyer and script" }
+  - { href: "#first-20-seconds", label: "Open the call" }
+  - { href: "#worked-cold-call", label: "Hear the 42-second demo" }
+  - { href: "#objections", label: "Handle an objection" }
+  - { href: "#follow-up", label: "Follow up and track calls" }
+  - { href: "#calling-us-buyers", label: "Call US companies" }
+  - { href: "#measure-results", label: "Measure your results" }
+quickAnswer: "Call the person who handles the problem you solve. Give your name, your company and a reason for calling. If you sell fleet repairs, ask the depot manager, “When a van needs bodywork, who chooses the shop?” Their answer tells you whether to ask about an upcoming repair or speak with purchasing."
 relatedService:
   title: "B2B Cold Calling Services"
   url: "/services/b2b-cold-calling/"
@@ -68,13 +78,15 @@ faqs:
   - question: "What is the best time to make B2B cold calls?"
     answer: "Test two suitable windows in the buyer’s local time for the same type of role. Compare how often the right person actually speaks with you. Keep promised callbacks at the times you agreed on."
   - question: "How many cold calls does it take to book a meeting?"
-    answer: "Our fleet repair example took about 33 attempts per booking. For your own campaign, divide logged attempts by booked meetings and review held meetings separately. Keep the audience and counting rules consistent when you compare periods."
+    answer: "CallTeam’s six-rep study averaged 124 dials per call marked booked. An individual campaign can differ. Divide your own dials by booking calls for the same period and track meeting attendance separately."
   - question: "When should I leave a voicemail on a cold call?"
     answer: "Leave a short message when the mailbox belongs to the intended buyer and there is a reason for them to return the call. Give your name, the business reason and a clear callback number."
   - question: "What makes a cold call meeting qualified?"
     answer: "The account fits, the right person is involved, and the buyer has agreed to discuss a specific business issue at a set time. Send sales the context and any information you still need to confirm."
 sources:
-  - name: "CallTeam’s B2B Cold Calling Report and fleet campaign records"
+  - name: "CallTeam’s six-rep cold calling study and counting rules"
+    url: "https://www.callteam.ca/resources/b2b-cold-calling-report/#methodology"
+  - name: "CallTeam’s fleet campaign records"
     url: "https://www.callteam.ca/resources/b2b-cold-calling-report/#fleet-source"
   - name: "Gong Labs research on cold call opening lines"
     url: "https://www.gong.io/blog/the-best-and-worst-cold-call-openers-backed-by-data-from-300m-calls"
@@ -92,17 +104,19 @@ readNext:
 callTeamTakeHeading: "Use the buyer’s answer to decide what happens next"
 callTeamTakeA: "When I review a call, I look for the moment the buyer told us something useful. Did the caller hear it, ask a sensible follow-up and write down the decision? That’s the part I want a rep to practise."
 callTeamTakeB: "CallTeam builds or reviews the buyer list, prepares the questions, makes the calls and keeps the agreed follow-ups. We pass the buyer’s reason for talking to the salesperson who takes the meeting."
-aboutHeading: "B2B calling and appointment setting with CallTeam"
-aboutCopyA: "CallTeam helps businesses find and reach decision-makers through human-led campaigns. Services include lead generation, appointment setting, outsourced SDR support and training for sales teams."
-aboutCopyB: "We run campaigns in the US and Canada and help companies in other markets reach North American buyers. We agree on the audience, calling scope and meeting standard before the campaign starts."
+aboutHeading: "The B2B sales team behind this guide"
+aboutParagraphSpacing: true
+aboutCopyA: "CallTeam is a Canadian B2B lead generation and appointment setting company. Our outsourced sales development representatives (SDRs) run human-led cold calling campaigns for businesses selling in Canada, the United States and international markets."
+aboutCopyB: "We build prospect lists or work from yours. Our callers reach decision-makers, qualify interest and follow up. When a buyer agrees to meet, your sales team gets the call notes and the reason for the appointment."
+aboutCopyC: "For MaxWell Realty Canada, our callers spoke with prospects about the properties they wanted and their interest in private listings. The campaign booked 36 appointments in six months."
 aboutLinks:
+  - title: "Read the MaxWell Realty Canada case study"
+    url: "/case-studies/maxwell-realty-canada-appointment-setting/"
   - title: "Explore B2B cold calling services"
     url: "/services/b2b-cold-calling/"
-  - title: "Explore B2B appointment setting"
-    url: "/services/b2b-appointment-setting/"
-  - title: "See SDR training"
-    url: "/services/sdr-training/"
-  - title: "Learn about CallTeam"
+  - title: "See how outsourced SDR support works"
+    url: "/services/outsourced-sdr/"
+  - title: "Meet CallTeam"
     url: "/about/"
 ctaHeading: "Need a team to run the calls?"
 ctaText: "Bring your offer and the market you want to reach. We’ll talk through how to find the right people and what would make a meeting worth taking."
@@ -110,17 +124,6 @@ ctaUrl: "https://calendly.com/hello-callteam/new-meeting"
 ---
 
 {% from "components/inline-video.njk" import videoPlayer %}
-
-Before I dial, I decide what I want to learn. A fleet buyer can tell me who approves repair shops. A security lead can tell me when their controls were last tested. That’s what I ask about first.
-
-<nav class="calling-guide-jumps" aria-label="On this page">
-  <a href="#before-you-dial">Who to call</a>
-  <a href="#first-20-seconds">What to say first</a>
-  <a href="#worked-cold-call">Hear the call demo</a>
-  <a href="#objections">Objections</a>
-  <a href="#follow-up">Voicemail and callbacks</a>
-  <a href="#measure-results">Results</a>
-</nav>
 
 ## What is B2B cold calling?
 
@@ -143,6 +146,8 @@ Put five things in the record before calling:
 3. **Business reason.** What job, change or problem makes the call relevant?
 4. **Number and source.** Is it a direct work line, a mobile or a company line? Can you say where it came from?
 5. **First question.** What can this person tell you that changes your next step?
+
+Pick an opener from the [110 free B2B cold calling scripts](/resources/cold-call-scripts/) by buyer or industry. To keep it beside your dialer, use the [free Cold Call Script Picker for Chrome](/cold-call-script-chrome-extension/).
 
 Use a current direct line or mobile when it reaches the named buyer and is appropriate for business outreach. If someone tells you it’s the wrong number, fix the record before the next attempt.
 
@@ -224,6 +229,8 @@ For a callback, write down **who, when and what they agreed to discuss**. Set th
 
 > Hi [Name], it’s [Rep] with [Shop]. You asked me to check our bay clearance. We can fit the vans you described. When do you expect the next one in?
 
+Log the outcome while the call is fresh. Download the [free cold call tracker from the starter kit](/b2b-cold-calling-starter-kit/#sk-inside) to record each attempt, the buyer’s answer and your next action.
+
 ## Book a meeting the buyer has a reason to take
 
 Ask for time when the prospect has a business question someone on your team can help answer. For the fleet manager, it could be which vans the shop can take and how soon it can give an estimate. Set the subject, check who should join, and agree on the date and time.
@@ -242,6 +249,12 @@ Start with one buyer role and accounts that share a reason to care. Set aside a 
 
 Test suitable windows in the buyer’s local time. An operations manager and a finance lead may have different working patterns. Compare your own conversations with the right people across similar accounts. If you change the list and the opener at the same time, you’ll have a harder time seeing what changed the results.
 
+<div class="calling-guide-anchor" id="calling-us-buyers"></div>
+
+### How do I cold call US companies from Canada?
+
+Choose a US buyer you can serve. For example, a Canadian IT staffing firm calling a Chicago hiring manager can open with the role the company posted and ask when the contractor needs to start. If the manager asks for a callback at ten on Thursday, confirm ten o’clock Chicago time and send the invitation in that time zone. The [US B2B campaign walkthrough](/us-b2b-lead-generation-campaign-example/) shows how to turn a buyer’s reply into notes for sales.
+
 Check outreach rules for the market, number type and calling method before launch. For US and Canadian calling, start with the [FTC telemarketing guidance](https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule) and the [CRTC’s business-to-business calling guidance](https://crtc.gc.ca/eng/phone/telemarketing/biz.htm). For other markets, see how to [adapt a B2B cold call for a new country](/articles/adapt-b2b-cold-call-global-markets/). Record stop requests so the next caller sees them.
 
 To take a specific offer and buyer into your first block, [see how CallTeam would plan the campaign](/b2b-outbound-campaign-planner/).
@@ -250,7 +263,9 @@ To take a specific offer and buyer into your first block, [see how CallTeam woul
 
 ## How to measure cold calling results
 
-Count call attempts, conversations with the intended buyer, booked meetings and held meetings separately. For bookings per 100 attempts, divide bookings by logged attempts and multiply by 100. Read the call notes to see where people drop out.
+A **dialer** is software that places calls. Its **connect rate** is the share of dials it records as answered. In CallTeam’s six-rep study, 3,523 of 24,901 dials connected (14.15%). Reps logged 1,023 conversations and marked 201 calls as booked.
+
+Use the [free Cold Calling Benchmark Calculator](/cold-calling-benchmark-calculator/) to compare your figures. Count bookings when the rep records the meeting. Track attendance separately after the scheduled date.
 
 - **Many wrong numbers or wrong roles.** Review the contacts before your next calling block.
 - **The right buyers answer and end the call quickly.** Listen to the opening. Put the business reason earlier and check that the question fits the role.

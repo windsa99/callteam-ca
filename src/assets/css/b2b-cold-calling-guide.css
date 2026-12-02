@@ -1,18 +1,19 @@
-.calling-guide-jumps {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 18px;
-  margin-bottom: 24px;
+.calling-guide-proof {
+  padding: 16px 20px;
+  border-left: 4px solid var(--orange);
+  background: #f5f4f0;
 }
-
-.calling-guide-jumps a {
-  display: block;
-  padding-block: 3px;
-  font-weight: 600;
-  text-decoration: underline;
+.calling-guide-proof strong {
+  font: 700 1.25rem/1.3 Archivo, sans-serif;
+}
+.calling-guide-proof p {
+  margin: 5px 0 0;
+  line-height: 1.6;
+}
+.calling-guide-proof a {
+  color: inherit;
   text-underline-offset: 3px;
 }
-
 .calling-guide-anchor {
-  scroll-margin-top: calc(var(--lp-header-offset, 94px) + 16px);
+  scroll-margin-top: 110px;
 }
