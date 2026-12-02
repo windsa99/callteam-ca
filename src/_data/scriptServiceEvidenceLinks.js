@@ -1,5 +1,8 @@
 // Small, explicit editorial placements for the priority internal-link audit.
 module.exports = {
+  "custom-software-development-cold-call-script": [
+    { before: "Need someone to find project owners and run these calls? See ", label: "lead generation for software development companies", url: "/services/lead-generation-for-software-development-companies/", after: "." }
+  ],
   "b2b-saas-cold-call-script": [
     { before: "Need a team to run the software campaign? Explore ", label: "SaaS appointment setting services", url: "/services/saas-appointment-setting/", after: "." },
     { before: " See the targeting and conversation behind our ", label: "SaaS demo appointment-setting case study", url: "/case-studies/saas-demo-appointment-setting/", after: "." }

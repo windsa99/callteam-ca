@@ -1,0 +1,20 @@
+.software-projects .qual-hero { position: static; top: auto; }
+.project-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(290px, .85fr);
+  grid-template-areas: "intro proof" "actions proof";
+  align-items: start;
+  align-content: start;
+  gap: 18px clamp(30px, 5vw, 76px);
+}
+.project-intro { grid-area: intro; }
+.project-intro h1 span { color: var(--orange); }
+.project-hero-grid .qual-proof { grid-area: proof; }
+.project-hero-grid .project-actions { grid-area: actions; align-self: start; margin: 0; }
+.software-projects .qual-section .project-route { margin-top: 16px; }
+.software-projects .qual-table thead th:first-child { width: 22%; }
+.software-projects .qual-table thead th:nth-child(3) { width: 25%; }
+.project-quote { margin: 16px 0; padding: 12px 18px; max-width: 70ch; border-left: 3px solid var(--orange); background: var(--grey-bg); font-size: 18px; }
+@media (max-width: 740px) {
+  .project-hero-grid { grid-template-columns: minmax(0,1fr); grid-template-areas: "intro" "proof" "actions"; }
+}
