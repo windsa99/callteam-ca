@@ -1,0 +1,10 @@
+{% macro sectionJumpMenu(links) %}
+<nav class="section-jump-menu" aria-label="On this page">
+  <p>On this page</p>
+  <ul>
+    {% for link in links %}
+    <li><a href="{{ link.href }}">{{ link.label }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
+{% endmacro %}

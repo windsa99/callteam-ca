@@ -2,14 +2,23 @@
 layout: layouts/base.njk
 pageStyles:
   - /assets/css/contextual-tools.css
+  - /assets/css/section-jump-menu.css
 permalink: "/services/lead-reactivation/"
 title: "B2B Lead Reactivation Services"
 seoTitle: "B2B Lead Reactivation Services | CallTeam"
-description: "Reactivate old CRM leads, inbound inquiries, event contacts and dormant opportunities through human calling, follow up, qualification and appointment booking."
+description: "Reopen conversations with old B2B leads. CallTeam works your CRM list, follows up, qualifies buyers and books meetings. See campaign results."
 canonicalUrl: "https://www.callteam.ca/services/lead-reactivation/"
-modified: "2026-11-05"
+contentLanguage: "en-CA"
+modified: "2026-12-01"
 socialTitle: "B2B Lead Reactivation Services | CallTeam"
-socialDescription: "CallTeam cleans, prioritizes, calls and follows up with neglected B2B leads so useful opportunities can return to active pipeline."
+socialDescription: "Put your old CRM leads back to work with live calls, follow-up and qualified meetings from CallTeam."
+reactivationJumpLinks:
+  - { label: "Campaign results", href: "#reactivation-case-studies" }
+  - { label: "Your CRM list", href: "#reactivation-list" }
+  - { label: "How it works", href: "#recovery-engine" }
+  - { label: "CRM handoff", href: "#reactivation-handoff" }
+  - { label: "Pricing", href: "#reactivation-pricing" }
+  - { label: "FAQs", href: "#faq" }
 faqSchema: |
   {
     "@context": "https://schema.org",
@@ -19,7 +28,9 @@ faqSchema: |
         "@id": "https://www.callteam.ca/services/lead-reactivation/#webpage",
         "url": "https://www.callteam.ca/services/lead-reactivation/",
         "name": "B2B Lead Reactivation Services | CallTeam",
-        "description": "Reactivate old CRM leads, inbound inquiries, event contacts and dormant opportunities through human calling, follow up, qualification and appointment booking.",
+        "description": "Reopen conversations with old B2B leads. CallTeam works your CRM list, follows up, qualifies buyers and books meetings. See campaign results.",
+        "inLanguage": "en-CA",
+        "dateModified": "2026-12-01",
         "isPartOf": { "@id": "https://www.callteam.ca/#website" },
         "about": { "@id": "https://www.callteam.ca/services/lead-reactivation/#service" }
       },
@@ -56,18 +67,23 @@ faqSchema: |
           },
           {
             "@type": "Question",
-            "name": "Does CallTeam use human callers for lead reactivation?",
+            "name": "Does CallTeam use human callers?",
             "acceptedAnswer": { "@type": "Answer", "text": "Yes. Experienced people handle live calls, listening, objections, referrals, qualification and next step decisions. AI and sales technology can support data organization, enrichment, segmentation, research, priorities and reporting." }
           },
           {
             "@type": "Question",
-            "name": "Can CallTeam build a lead list if we do not have one?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. CallTeam can clarify the ideal customer profile and build a targeted B2B prospect list using access to a global business contact universe with more than 300 million records. Records are selected, checked and prepared for the agreed campaign rather than treated as automatically qualified leads." }
+            "name": "Can CallTeam build a list if we do not have enough leads?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. CallTeam can clarify the ideal customer profile and build a targeted B2B prospect list using access to a global business contact universe with more than 300 million records. Records are selected, checked and prepared for the campaign rather than treated as automatically qualified leads." }
           },
           {
             "@type": "Question",
-            "name": "Can lead reactivation include appointment setting?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. When a reactivated lead meets the agreed qualification standard and accepts a relevant next conversation, CallTeam can schedule the appointment and provide the sales team with the account, contact, reason, context, timing, objections and agreed purpose." }
+            "name": "Can CallTeam book appointments from old leads?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. When a reactivated lead meets the qualification standard and accepts a relevant next conversation, CallTeam can schedule the appointment and provide the sales team with the account, contact, reason, context, timing, objections and agreed purpose." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can CallTeam work inside our CRM?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. We agree on access, record ownership and what to record before calling. We can also send outcomes in an agreed format for your team to enter." }
           },
           {
             "@type": "Question",
@@ -79,6 +95,7 @@ faqSchema: |
     ]
   }
 ---
+{% from "components/section-jump-menu.njk" import sectionJumpMenu %}
 
 <style>
 /* Lead reactivation service page */
@@ -87,13 +104,14 @@ faqSchema: |
   --reactivation-panel: #131f29;
   --reactivation-panel-soft: #192833;
   --reactivation-line: rgba(255, 255, 255, 0.12);
-  overflow: hidden;
+  overflow-x: clip;
 }
 
 .reactivation-hero {
   align-items: center;
-  gap: 70px;
-  min-height: 760px;
+  gap: 52px;
+  min-height: 0;
+  padding-top: 46px;
 }
 
 .reactivation-eyebrow {
@@ -120,25 +138,56 @@ faqSchema: |
   margin-top: 30px;
 }
 
-.reactivation-hero-note {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin-top: 19px;
-  color: var(--grey-text);
-  font-size: 11px;
-  font-weight: 700;
+.reactivation-quick-answer {
+  margin-top: 24px;
+  padding-left: 16px;
+  border-left: 3px solid var(--orange);
 }
 
-.reactivation-hero-note span {
-  width: 8px;
-  height: 8px;
-  background: var(--orange);
-  border-radius: 50%;
-  box-shadow: 0 0 0 5px rgba(255, 90, 31, 0.13);
+.reactivation-quick-answer .reactivation-eyebrow {
+  margin: 0 0 7px;
 }
 
-.reactivation-console,
+.reactivation-results {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 30px);
+  border: 1px solid #deded8;
+  border-top: 4px solid var(--orange);
+  background: var(--white);
+}
+
+.reactivation-results h2 {
+  margin: 0 0 12px;
+  font: 900 27px/1.15 Archivo, sans-serif;
+}
+
+.reactivation-results article {
+  border-top: 1px solid #deded8;
+  padding: 14px 0 2px;
+}
+
+.reactivation-results article + article {
+  margin-top: 12px;
+}
+
+.reactivation-results h3 {
+  margin: 0 0 5px;
+  font: 700 18px/1.3 Archivo, sans-serif;
+}
+
+.reactivation-results p {
+  margin: 0 0 5px;
+  color: var(--black);
+  font: 400 14px/1.55 Inter, sans-serif;
+}
+
+.reactivation-results a {
+  color: var(--black);
+  font-size: 13px;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
 .reactivation-engine-panel,
 .reactivation-segmentation-board,
 .reactivation-outcome-board {
@@ -149,12 +198,6 @@ faqSchema: |
   box-shadow: 0 24px 60px rgba(13, 21, 29, 0.2);
 }
 
-.reactivation-console {
-  min-width: 0;
-  padding: 22px;
-}
-
-.reactivation-console-head,
 .reactivation-engine-head,
 .reactivation-outcome-head {
   display: flex;
@@ -169,14 +212,12 @@ faqSchema: |
   letter-spacing: 0.08em;
 }
 
-.reactivation-console-head span,
 .reactivation-engine-head span {
   display: flex;
   align-items: center;
   gap: 8px;
 }
 
-.reactivation-console-head i,
 .reactivation-engine-head i {
   width: 7px;
   height: 7px;
@@ -185,112 +226,11 @@ faqSchema: |
   box-shadow: 0 0 0 4px rgba(57, 217, 138, 0.12);
 }
 
-.reactivation-console-head strong,
 .reactivation-engine-head strong,
 .reactivation-outcome-head strong {
   color: var(--orange);
   font-size: 8px;
   letter-spacing: 0.11em;
-}
-
-.reactivation-console-inputs {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 7px;
-  margin-top: 18px;
-}
-
-.reactivation-console-inputs span {
-  padding: 10px 5px;
-  color: #c2ccd3;
-  background: var(--reactivation-panel-soft);
-  border: 1px solid #2d3d49;
-  border-radius: 5px;
-  font-size: 9px;
-  font-weight: 750;
-  text-align: center;
-}
-
-.reactivation-console-arrow {
-  height: 24px;
-  color: var(--orange);
-  font-size: 15px;
-  line-height: 24px;
-  text-align: center;
-}
-
-.reactivation-console-core {
-  padding: 18px;
-  background: linear-gradient(135deg, rgba(255, 90, 31, 0.18), rgba(255, 90, 31, 0.055));
-  border: 1px solid var(--orange);
-  border-radius: 7px;
-}
-
-.reactivation-console-core small,
-.reactivation-console-core strong {
-  display: block;
-}
-
-.reactivation-console-core small {
-  margin-bottom: 7px;
-  color: var(--orange);
-  font-size: 8px;
-  font-weight: 850;
-  letter-spacing: 0.1em;
-}
-
-.reactivation-console-core strong {
-  font-family: 'Archivo', sans-serif;
-  font-size: 16px;
-  line-height: 1.3;
-}
-
-.reactivation-console-progress {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 5px;
-  margin-top: 14px;
-}
-
-.reactivation-console-progress i {
-  height: 4px;
-  background: var(--orange);
-  border-radius: 6px;
-}
-
-.reactivation-console-progress i:nth-child(4),
-.reactivation-console-progress i:nth-child(5) {
-  opacity: 0.3;
-}
-
-.reactivation-console-outcomes {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 8px;
-}
-
-.reactivation-console-outcomes article {
-  padding: 12px;
-  background: var(--reactivation-panel-soft);
-  border: 1px solid #2d3d49;
-  border-radius: 6px;
-}
-
-.reactivation-console-outcomes small,
-.reactivation-console-outcomes strong {
-  display: block;
-}
-
-.reactivation-console-outcomes small {
-  margin-bottom: 4px;
-  color: var(--orange);
-  font-size: 7px;
-  font-weight: 900;
-  letter-spacing: 0.1em;
-}
-
-.reactivation-console-outcomes strong {
-  font-size: 10px;
 }
 
 .reactivation-proof-strip {
@@ -374,7 +314,6 @@ faqSchema: |
   color: var(--white);
 }
 
-.reactivation-truth-line,
 .reactivation-not-fit-line,
 .reactivation-pricing-note,
 .reactivation-followup-note,
@@ -1226,20 +1165,10 @@ faqSchema: |
     text-align: center;
   }
 
-  .reactivation-console {
-    padding: 17px;
-  }
-
-  .reactivation-console-head,
   .reactivation-engine-head,
   .reactivation-outcome-head {
     align-items: flex-start;
     flex-direction: column;
-  }
-
-  .reactivation-console-inputs,
-  .reactivation-console-outcomes {
-    grid-template-columns: repeat(2, 1fr);
   }
 
   .reactivation-proof-strip {
@@ -1323,7 +1252,6 @@ faqSchema: |
     margin-bottom: 28px;
   }
 
-  .reactivation-truth-line,
   .reactivation-not-fit-line,
   .reactivation-pricing-note,
   .reactivation-followup-note,
@@ -1349,36 +1277,30 @@ faqSchema: |
 
   <section class="hero reactivation-hero">
     <div>
-      <div class="reactivation-eyebrow">B2B lead reactivation services</div>
-      <h1>Turn old B2B leads into <span class="highlight">qualified sales conversations.</span></h1>
-      <p class="reactivation-hero-lead">Your CRM may already contain your next customer. The problem is that nobody is calling, following up or finding out what changed.</p>
-      <p>CallTeam cleans the lead pool, prioritizes the right records, makes the calls, follows up, qualifies the response and books the next conversation.</p>
-      <div class="reactivation-cta-row">
-        <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener">Reactivate My Lead List</a>
-        <a href="#recovery-engine" class="btn-secondary">See the Recovery Engine</a>
+      <h1>B2B lead reactivation <span class="highlight">services</span></h1>
+      <div class="reactivation-quick-answer">
+        <p class="reactivation-eyebrow">Quick answer</p>
+        <p class="reactivation-hero-lead">Yes, we can work from the old leads in your CRM. CallTeam checks which contacts still fit, makes live calls and follows up. We book qualified meetings and record what happened with each lead we reach.</p>
       </div>
-      <div class="reactivation-hero-note"><span></span>You bring the leads. We bring the follow through.</div>
+      <div class="reactivation-cta-row">
+        <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="hero">Book a Free 30-Minute Strategy Call</a>
+        <a href="#recovery-engine" class="btn-secondary">See How We Work Your List</a>
+      </div>
     </div>
 
-    <div class="reactivation-console" role="img" aria-label="CallTeam Lead Recovery Console turns old CRM leads, inbound inquiries, event contacts and dormant opportunities into qualified meetings and clear next actions">
-      <div class="reactivation-console-head"><span><i></i> LEAD RECOVERY CONSOLE</span><strong>CAMPAIGN ACTIVE</strong></div>
-      <div class="reactivation-console-inputs">
-        <span>CRM leads</span><span>Inbound</span><span>Events</span><span>Old deals</span>
-      </div>
-      <div class="reactivation-console-arrow">↓</div>
-      <div class="reactivation-console-core">
-        <small>CALLTEAM RECOVERY SYSTEM</small>
-        <strong>Audit · Clean · Prioritize · Call · Follow up</strong>
-        <div class="reactivation-console-progress"><i></i><i></i><i></i><i></i><i></i></div>
-      </div>
-      <div class="reactivation-console-arrow">↓</div>
-      <div class="reactivation-console-outcomes">
-        <article><small>NOW</small><strong>Qualified meeting</strong></article>
-        <article><small>LATER</small><strong>Future follow up</strong></article>
-        <article><small>CORRECT</small><strong>Referral or new role</strong></article>
-        <article><small>CLOSE</small><strong>Clear disposition</strong></article>
-      </div>
-    </div>
+    <aside class="reactivation-results" id="reactivation-case-studies" aria-labelledby="reactivation-results-title">
+      <h2 id="reactivation-results-title">Results from existing lead lists</h2>
+      <article>
+        <h3>HomeLife Realty</h3>
+        <p>Calls to past leads produced <strong>18 follow-up appointments</strong> and 36 webinar registrations in six months.</p>
+        <a href="/case-studies/homelife-realty-lead-reactivation/">Read the HomeLife case study</a>
+      </article>
+      <article>
+        <h3>Anytime Fitness</h3>
+        <p>Calls to former members led to <strong>27 membership sign-ups</strong> in six months.</p>
+        <a href="/case-studies/anytime-fitness-membership-reactivation/">Read the Anytime Fitness case study</a>
+      </article>
+    </aside>
   </section>
 
   <section class="reactivation-proof-strip" aria-label="CallTeam track record">
@@ -1390,14 +1312,14 @@ faqSchema: |
     </div>
   </section>
 
-  <section class="reactivation-definition-section">
+  <div class="reading-layout">
+    {{ sectionJumpMenu(reactivationJumpLinks) }}
+    <div class="reading-main">
+  <section class="reactivation-definition-section" id="reactivation-list">
     <div class="container">
-      <div class="section-label">The direct answer</div>
-      <h2>What are B2B lead reactivation services?</h2>
-      <p><strong>B2B lead reactivation services reconnect with business leads that already exist but are old, dormant, unresponsive, neglected or no longer owned by anyone.</strong></p>
-      <p>The work can include auditing the data, cleaning and enriching records, segmenting the lead pool, preparing the reason to call, human cold calling, structured follow up, qualification, appointment booking and recording a useful next action.</p>
-      <p>A lead may have filled out a form, attended an event, requested information, received a proposal, spoken with a seller or appeared in an earlier campaign. Interest may have faded because the timing was wrong, the follow up stopped or the record simply disappeared into the CRM.</p>
-      <div class="reactivation-truth-line">The lead was not always lost. Sometimes the follow up stopped.</div>
+      <h2>What we need from your CRM</h2>
+      <p>Bring a list or CRM view with the account, contact, lead source, last conversation and any open follow-up. A past quote or an old meeting note gives the caller a specific reason to reconnect.</p>
+      <p>We check for duplicates, roles that changed and accounts to exclude. We agree on permissions, who owns each record and what your team should get back before we call.</p>
     </div>
   </section>
 
@@ -1440,8 +1362,8 @@ faqSchema: |
   <section id="recovery-engine" class="reactivation-engine-section">
     <div class="container-wide">
       <div class="section-label">The CallTeam Lead Recovery Engine</div>
-      <h2>A structured system for finding what is still commercially useful.</h2>
-      <p class="reactivation-section-intro">We do not dump every old record into a dialer. The history, fit, data condition and reason to reconnect shape what happens next.</p>
+      <h2>How we work your existing leads</h2>
+      <p class="reactivation-section-intro">We start with the leads that fit your offer and have a clear reason to hear from you again.</p>
       <div class="reactivation-engine-panel">
         <div class="reactivation-engine-head"><span><i></i> RECOVERY WORKFLOW</span><strong>SEVEN CONTROLLED STAGES</strong></div>
         <div class="reactivation-engine-grid">
@@ -1561,10 +1483,10 @@ faqSchema: |
     </div>
   </section>
 
-  <section class="reactivation-outcomes-section">
+  <section class="reactivation-outcomes-section" id="reactivation-handoff">
     <div class="container-wide">
       <div class="section-label">The Lead Disposition Board</div>
-      <h2>Every worked record should end with a useful business decision.</h2>
+      <h2>What goes back into your CRM</h2>
       <div class="reactivation-outcome-board">
         <div class="reactivation-outcome-head"><span>LEAD OUTCOME CONTROL</span><strong>One pool · clear routes</strong></div>
         <div class="reactivation-outcome-grid">
@@ -1576,7 +1498,7 @@ faqSchema: |
           <article><small>CLOSE</small><strong>No current opportunity</strong><p>The answer is clear and the team can stop wasting effort on the record.</p></article>
         </div>
       </div>
-      <p class="reactivation-related-line" id="reactivation-case-studies">See how we <a href="/case-studies/anytime-fitness-membership-reactivation/">won back former Anytime Fitness members</a> and <a href="/case-studies/homelife-realty-lead-reactivation/">reconnected HomeLife Realty with past leads</a>.</p>
+      <p class="reactivation-related-line"><strong>Example CRM note.</strong> The buyer wants to revisit their quote before their current contract renews. The account owner has a callback date and the topic to discuss.</p>
     </div>
   </section>
 
@@ -1641,10 +1563,10 @@ faqSchema: |
     </div>
   </section>
 
-  <section class="reactivation-pricing-section">
+  <section class="reactivation-pricing-section" id="reactivation-pricing">
     <div class="container-wide">
       <div class="section-label">Lead reactivation pricing</div>
-      <h2>The scope depends on the condition of the lead pool and the work required to recover it.</h2>
+      <h2>What affects lead reactivation pricing?</h2>
       <div class="reactivation-pricing-grid">
         <article><span>01</span><h3>Lead volume</h3><p>Number of records, account groups, sources, regions and buyer roles in the campaign.</p></article>
         <article><span>02</span><h3>Data condition</h3><p>Age, missing fields, duplicate records, role accuracy, contact confidence and cleanup needs.</p></article>
@@ -1702,7 +1624,7 @@ faqSchema: |
         <details><summary>Which outreach channels are used?</summary><p>CallTeam is built around human calling. Approved email or other appropriate supporting follow up can be included depending on the lead source, available permissions, client process, market and engagement scope.</p></details>
         <details><summary>How does CallTeam qualify a reactivated lead?</summary><p>The standard is agreed before launch and can include account fit, role relevance, what changed, current business reason, interest, timing, decision path and a clear next step. Not every response should become a meeting.</p></details>
         <details><summary>Can CallTeam book appointments from old leads?</summary><p>Yes. When a reactivated lead meets the qualification standard and accepts a relevant next conversation, CallTeam can schedule the appointment and provide the sales team with the account, contact, reason, context, timing, objections and agreed purpose.</p></details>
-        <details><summary>Can CallTeam work inside our CRM?</summary><p>CallTeam can work with an agreed CRM or structured campaign workflow when access, permissions, fields, ownership and operating rules are clear. Another reporting and handoff method can be used when direct access is not appropriate.</p></details>
+        <details><summary>Can CallTeam work inside our CRM?</summary><p>Yes. We agree on access, record ownership and what to record before calling. We can also send outcomes in an agreed format for your team to enter.</p></details>
         <details><summary>What happens when somebody is interested but not ready?</summary><p>The lead should receive a specific future action rather than being forced onto the calendar. That can include a follow up date, nurture route, additional information, another stakeholder or a condition that needs to change first.</p></details>
         <details><summary>What reporting will we receive?</summary><p>Reporting can include records worked, calls, connection outcomes, dispositions, objections, referrals, wrong contacts, data corrections, follow up dates, qualified leads, appointments and market patterns. The exact scorecard is agreed before launch.</p></details>
         <details><summary>How long does a lead reactivation campaign take?</summary><p>The timeline depends on record volume, data quality, lead age, number of segments, buyer seniority, calling workload, follow up depth, response rates and the amount of evidence required. CallTeam reviews the pool before defining the campaign.</p></details>
@@ -1712,11 +1634,13 @@ faqSchema: |
       </div>
     </div>
   </section>
+    </div>
+  </div>
 
   <section class="cta-band reactivation-final-cta">
     <div class="section-label">Recover the pipeline you already earned</div>
     <h2>Stop letting useful leads disappear after the <span class="highlight">first missed follow up.</span></h2>
     <p>Tell us where the leads came from, how many records you have and what a qualified next conversation should mean.</p>
-    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book a Lead Reactivation Strategy Call</a>
+    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener" data-booking-placement="closing">Book a Lead Reactivation Strategy Call</a>
   </section>
 </main>

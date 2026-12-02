@@ -30,7 +30,7 @@ module.exports = {
     ]
   },
   memory: {
-    reviewed: '29 October 2026',
+    reviewed: '1 December 2026',
     faq: [
       { q: 'What are alternatives to memoryBlue for outsourced SDR services?', a: 'CallTeam, SalesHive, SalesRoads and Belkins offer different managed outbound models worth assessing against your brief. Compare assigned people, channels, qualification, handoff and complete cost. The shortlist groups providers by service model. CallTeam publishes the comparison and is one of the providers.' },
       { q: 'How does CallTeam compare with memoryBlue?', a: 'CallTeam offers calling-led campaigns with preparation, follow-up, qualification and sales handoff. memoryBlue offers outsourced SDR execution within a broader sales, marketing, training and recruitment portfolio. Both use people supported by technology. Compare the tasks, people and terms in each proposal.' },

@@ -1,0 +1,23 @@
+<section class="buying-guide-overview" id="{{ buyingOverview.id }}" aria-labelledby="{{ buyingOverview.id }}-title">
+  <h2 id="{{ buyingOverview.id }}-title">{{ buyingOverview.heading }}</h2>
+  {% if buyingOverview.note %}<p class="buying-guide-note">{{ buyingOverview.note }}</p>{% endif %}
+  <aside class="buying-guide-proof" aria-label="CallTeam campaign result">
+    <p>{{ buyingOverview.proof.text }}</p>
+    <a href="{{ buyingOverview.proof.href }}">{{ buyingOverview.proof.label }}</a>
+  </aside>
+  <div class="buying-guide-table" role="region" aria-labelledby="{{ buyingOverview.id }}-title" tabindex="0">
+    <table>
+      <thead>
+        <tr>{% for column in buyingOverview.columns %}<th scope="col">{{ column }}</th>{% endfor %}</tr>
+      </thead>
+      <tbody>
+        {% for row in buyingOverview.rows %}
+        <tr{% if row.featured %} class="buying-guide-featured"{% endif %}>
+          <th scope="row">{% if row.href %}<a href="{{ row.href }}">{{ row.label }}</a>{% else %}{{ row.label }}{% endif %}</th>
+          {% for detail in row.details %}<td>{{ detail }}</td>{% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>

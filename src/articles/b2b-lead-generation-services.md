@@ -1,7 +1,38 @@
 ---
 authorKey: "harjSingh"
 layout: layouts/article.njk
-pageStyles: ["/assets/css/contextual-tools.css"]
+pageStyles: ["/assets/css/contextual-tools.css", "/assets/css/section-jump-menu.css"]
+articleIntroInclude: "components/buying-guide-overview.njk"
+articleJumpLinks:
+  - { label: "Service models", href: "#buying-models" }
+  - { label: "Qualification", href: "#buyer-qualification" }
+  - { label: "Pricing", href: "#buyer-pricing" }
+  - { label: "Campaign proof", href: "#buyer-proof" }
+  - { label: "Pilot", href: "#buyer-pilot" }
+buyingOverview:
+  id: "buying-models"
+  heading: "Which lead generation service should you buy?"
+  columns: ["Service", "Choose it when", "Ask to see"]
+  rows:
+    - label: "Prospect data"
+      href: "/articles/b2b-prospect-list-building-services/"
+      details: ["Your team can run outreach and needs usable contacts.", "A sample list with sources, roles and verification rules."]
+    - label: "Managed outreach"
+      href: "/services/b2b-lead-generation/"
+      details: ["You need someone to research accounts, make calls and follow up.", "Who does the work and how you see calls, replies and actions."]
+    - label: "Appointment setting"
+      href: "/services/b2b-appointment-setting/"
+      details: ["Your sellers need qualified conversations on their calendars.", "A meeting brief, acceptance rules and how no-shows are handled."]
+    - label: "Outsourced SDR team"
+      href: "/services/outsourced-sdr/"
+      details: ["You need day-to-day sales development across accounts or territories.", "Named responsibilities, coaching and a weekly CRM review."]
+    - label: "Lead reactivation"
+      href: "/services/lead-reactivation/"
+      details: ["Older leads or stalled opportunities already sit in your CRM.", "How the team reviews the list and records what happens next."]
+  proof:
+    text: "CallTeam booked 15 qualified demos in 90 days for a payments platform. The published case study records three closed deals."
+    href: "/case-studies/fintech-payment-platform-appointment-setting/"
+    label: "Read the payments campaign case study"
 contextToolCta:
   id: "cta-buying-guide-proposals"
   accessibleName: "Compare shortlisted agency proposals"
@@ -10,17 +41,17 @@ contextToolCta:
   label: "Compare Your Agency Proposals"
 tags: ["articles"]
 title: "How to Choose a B2B Lead Generation Service"
-seoTitle: "How to Choose a B2B Lead Generation Service | CallTeam"
-description: "Compare B2B lead generation services by operating model, qualification, reporting, pricing factors, proof, and fit before choosing a provider."
+seoTitle: "How to Choose B2B Lead Generation Services | CallTeam"
+description: "Compare B2B lead generation services, from prospect data to managed calling and outsourced SDRs. Check pricing, qualification and what sales receives."
 date: "2026-07-07"
-modified: "2026-10-09"
+modified: "2026-12-01"
 category: "B2B Lead Generation Services"
 permalink: "/articles/b2b-lead-generation-services/"
 canonicalUrl: "https://www.callteam.ca/articles/b2b-lead-generation-services/"
 cluster: "B2B Lead Generation"
 articleType: "Buyer guide"
 topics: ["B2B lead generation services", "lead generation company", "appointment setting", "outsourced sales development", "lead qualification"]
-quickAnswer: "Choose a B2B lead generation service by matching its operating model to your bottleneck, then checking how it builds lists, reaches prospects, qualifies meetings, reports outcomes, and learns from market feedback. A credible provider defines what it controls, what your team owns, and what a successful handoff looks like."
+quickAnswer: "Buy prospect data if your team already makes the calls. Hire managed outreach if you need someone to run the campaign, appointment setting if you need qualified meetings, or an outsourced SDR team if you need daily prospecting and CRM follow-up."
 relatedService:
   title: "B2B Sales and Lead Generation Services"
   url: "/services/"
@@ -76,28 +107,7 @@ ctaText: "Book a free call and let's compare your target market, internal capaci
 ctaUrl: "https://calendly.com/hello-callteam/new-meeting"
 ---
 
-The best B2B lead generation provider is not the one with the largest database or the boldest meeting promise. It is the one whose operating model solves the constraint inside your sales process.
-
-One company may need verified target accounts. Another already has a strong CRM but no follow-up capacity. A third needs an outsourced SDR motion with calling, qualification, and reporting. Buying the wrong model creates activity around the wrong problem.
-
-Use this guide as a procurement framework. If you first need the system-level definition, begin with [what B2B lead generation is](/articles/what-is-b2b-lead-generation/).
-
-## Start with the bottleneck, not the provider category
-
-Document what is failing before asking for proposals.
-
-| Observable problem | Likely need |
-| --- | --- |
-| Reps cannot find enough suitable accounts | Research, data, and list building |
-| Leads enter the CRM but wait for contact | Response and follow-up capacity |
-| Outreach starts and stops | Managed campaign execution |
-| Sales calendars contain poor-fit meetings | Tighter qualification and quality control |
-| Internal SDR hiring is too slow or difficult | Outsourced SDR capacity |
-| Tools and people exist, but the process is chaotic | Revenue operations and system design |
-
-The diagnosis affects scope, price, and expected results. A provider hired only to supply contact data should not be judged as if it owns the calls. A team that owns the full appointment-setting process should be accountable for more than list volume.
-
-If the central decision is whether to buy software or transfer execution, use the [tools versus done-for-you services comparison](/articles/lead-generation-tools-vs-done-for-you-services/).
+Start with the work your team needs help with. If you want an overview of the full process, read [what B2B lead generation is](/articles/what-is-b2b-lead-generation/). If you’re deciding whether to run the work yourself, use the [tools versus done-for-you services comparison](/articles/lead-generation-tools-vs-done-for-you-services/).
 
 ## Understand the main service models
 
@@ -133,7 +143,9 @@ This model offers more capacity and continuity than a narrow campaign. It also r
 
 Sometimes the provider is not the missing piece. The company may need to clarify its ICP, redesign CRM stages, train its own team, or establish management rhythm. A responsible vendor should identify that mismatch instead of forcing every problem into an outreach package.
 
-## Define the deliverable precisely
+<span id="buyer-qualification"></span>
+
+## What should a qualified meeting include?
 
 “Lead,” “appointment,” and “qualified meeting” are not interchangeable. Put the definitions in the statement of work.
 
@@ -199,7 +211,9 @@ Useful reporting includes:
 
 Ask who owns CRM entry and how often records are updated. Weekly slides cannot compensate for missing account history.
 
-## Understand pricing without comparing false equivalents
+<span id="buyer-pricing"></span>
+
+## How to compare lead generation pricing
 
 B2B lead generation services may use monthly retainers, project fees, dedicated headcount, hourly capacity, per-meeting fees, or a blended performance model.
 
@@ -225,7 +239,9 @@ Avoid guaranteed revenue claims. A provider can control research quality, activi
 </aside>
 <!-- /Contextual tools CTA: cta-services-roi -->
 
-## Ask for proof that resembles your problem
+<span id="buyer-proof"></span>
+
+## Ask for campaign proof you can verify
 
 A case study is more useful when it explains the market, constraint, approach, and outcome. Industry similarity can help, but operating similarity is often more important. A campaign aimed at a small group of technical executives differs from high-volume outreach to local businesses even if both sell software.
 
@@ -238,9 +254,11 @@ Ask these questions:
 - What changed during the campaign?
 - Which result can be attributed directly to the work?
 
-For example, CallTeam's [FinTech appointment-setting case study](/case-studies/fintech-payment-platform-appointment-setting/) connects the targeting and calling work to qualified demos and the client's downstream result. The point is not to assume identical performance. It is to inspect how the work produced the outcome.
+Use the payments campaign above as an example. The case study explains the target buyer, what counted as a qualified demo and how the client reported closed deals.
 
-## Run a controlled pilot
+<span id="buyer-pilot"></span>
+
+## What to test in a pilot
 
 A useful pilot tests an operating hypothesis, not merely whether the provider can stay busy.
 
