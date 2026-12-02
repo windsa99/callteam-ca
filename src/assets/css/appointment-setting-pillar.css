@@ -1,0 +1,232 @@
+#appointment-setting-pillar .appointment-answer {
+  max-width: 630px;
+  margin-top: 26px;
+  border-left: 3px solid var(--mp-orange);
+  padding-left: 17px;
+}
+
+#appointment-setting-pillar .appointment-answer .mp-label {
+  margin-bottom: 6px;
+  color: #a32e04;
+}
+
+#appointment-setting-pillar .appointment-answer p:last-child {
+  margin-bottom: 0;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+#appointment-setting-pillar .appointment-proof {
+  border: 1px solid var(--mp-line);
+  border-top: 4px solid var(--mp-orange);
+  padding: clamp(23px, 3vw, 32px);
+  background: #fff;
+  scroll-margin-top: 112px;
+}
+
+#appointment-setting-pillar .appointment-proof h2 {
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+#appointment-setting-pillar .appointment-proof-result {
+  border-top: 1px solid var(--mp-line);
+  padding: 16px 0;
+  scroll-margin-top: 112px;
+}
+
+#appointment-setting-pillar .appointment-proof-result:last-child {
+  padding-bottom: 0;
+}
+
+#appointment-setting-pillar .appointment-proof-result h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+#appointment-setting-pillar .appointment-proof-result p {
+  margin-bottom: 7px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#appointment-setting-pillar .appointment-proof-result a {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+#appointment-setting-pillar .appointment-layout {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 75px);
+  padding: 40px 0 56px;
+  align-items: start;
+}
+
+#appointment-setting-pillar .appointment-rail {
+  display: block;
+  position: sticky;
+  top: 112px;
+  padding: 17px 14px;
+  border: 1px solid var(--mp-line);
+  background: #fff;
+}
+
+#appointment-setting-pillar .appointment-rail p {
+  margin: 0 8px 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--mp-muted);
+}
+
+#appointment-setting-pillar .appointment-rail ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#appointment-setting-pillar .appointment-rail a {
+  display: block;
+  border-radius: 4px;
+  padding: 7px 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#appointment-setting-pillar .appointment-rail a:hover {
+  background: var(--mp-paper);
+  text-decoration: underline;
+}
+
+#appointment-setting-pillar .appointment-content .mp-section {
+  padding: 39px 0;
+  border-bottom: 1px solid var(--mp-line);
+}
+
+#appointment-setting-pillar .appointment-content .mp-section:first-child {
+  padding-top: 6px;
+}
+
+#appointment-setting-pillar .appointment-content .mp-section:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+#appointment-setting-pillar .appointment-content .mp-heading {
+  margin-bottom: 22px;
+}
+
+#appointment-setting-pillar .appointment-content .mp-heading h2 {
+  margin: 0 0 13px;
+}
+
+#appointment-setting-pillar .appointment-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+#appointment-setting-pillar .appointment-handoff-note {
+  padding: 22px;
+}
+
+#appointment-setting-pillar .appointment-handoff-note h3 {
+  margin-bottom: 17px;
+  font-size: 24px;
+}
+
+#appointment-setting-pillar .appointment-handoff-note dl {
+  margin: 0;
+}
+
+#appointment-setting-pillar .appointment-handoff-note dl > div {
+  grid-template-columns: 76px 1fr;
+  gap: 12px;
+  padding: 9px 0;
+}
+
+#appointment-setting-pillar .appointment-attendance {
+  padding: 14px 5px 0;
+}
+
+#appointment-setting-pillar .appointment-attendance h3,
+#appointment-setting-pillar .appointment-choice h3 {
+  margin-bottom: 12px;
+  font-size: 23px;
+}
+
+#appointment-setting-pillar .appointment-choice {
+  border: 1px solid var(--mp-line);
+  padding: 23px;
+  background: #fafaf7;
+}
+
+#appointment-setting-pillar .appointment-choice p:last-child {
+  margin-bottom: 0;
+}
+
+#appointment-setting-pillar .appointment-canada {
+  margin: 21px 0 0;
+  max-width: 740px;
+}
+
+#appointment-setting-pillar .appointment-pricing {
+  border-left: 4px solid var(--mp-orange);
+}
+
+#appointment-setting-pillar .appointment-pricing .mp-price {
+  margin: 0 0 10px;
+}
+
+#appointment-setting-pillar .appointment-resources ul {
+  padding-left: 20px;
+  margin: 0 0 18px;
+}
+
+#appointment-setting-pillar .appointment-resources li {
+  margin-bottom: 7px;
+}
+
+#appointment-setting-pillar .appointment-resources details ul {
+  margin: 12px 0 0;
+}
+
+@media (max-width: 900px) {
+  #appointment-setting-pillar .appointment-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+    padding-top: 25px;
+  }
+
+  #appointment-setting-pillar .appointment-rail {
+    position: static;
+    padding: 12px;
+  }
+
+  #appointment-setting-pillar .appointment-rail ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  #appointment-setting-pillar .appointment-rail a {
+    min-height: 40px;
+    background: var(--mp-paper);
+  }
+}
+
+@media (max-width: 600px) {
+  #appointment-setting-pillar .appointment-answer p:last-child {
+    font-size: 16px;
+  }
+
+  #appointment-setting-pillar .appointment-content .mp-section {
+    padding: 31px 0;
+  }
+
+  #appointment-setting-pillar .appointment-pair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+}
