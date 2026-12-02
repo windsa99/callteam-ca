@@ -1,0 +1,46 @@
+Section,Metric,Value,Unit,Numerator,Denominator,Counting note
+Call funnel,Dials,24901,records,,,Completed dials in the export
+Call funnel,Connects,3523,records,,,Calls logged with an answered outcome; conversations are counted separately
+Call funnel,Conversations,1023,records,,,Dashboard conversation count
+Call funnel,Meetings,201,records,,,Calls with a Meeting disposition
+Rates,Dialer connect rate,14.15%,percent,3523,24901,
+Rates,Conversation to booked,19.65%,percent,201,1023,
+Rates,Booking calls per 100 dials,0.81%,percent,201,24901,
+Rates,Later observed attempt,25.87%,percent,52,201,"Later attempts require matching prospect identifier, number and sequence"
+Rates,Earlier no-answer in same sequence,20.90%,percent,42,201,"Later attempts require matching prospect identifier, number and sequence"
+Efficiency,Dials per booking record,123.89,dials,24901,201,
+Timing,Booking-call duration median,196,seconds,,,Elapsed call duration
+Timing,Booking-call duration 25th percentile,137,seconds,,,
+Timing,Booking-call duration 75th percentile,260,seconds,,,
+Prospect funnel,Prospect Dialed,14691,report identifiers,,,Name-based identifiers can group different people
+Prospect funnel,Connected,3200,report identifiers,,,Name-based identifiers can group different people
+Prospect funnel,Conversation,971,report identifiers,,,Name-based identifiers can group different people
+Prospect funnel,Meeting Booked,194,report identifiers,,,Name-based identifiers can group different people
+Week starting 2026-10-19,Dials,94,records,,,
+Week starting 2026-10-19,Connects,16,records,,,
+Week starting 2026-10-19,Conversations,3,records,,,
+Week starting 2026-10-19,Meetings,0,records,,,
+Week starting 2026-10-26,Dials,1590,records,,,
+Week starting 2026-10-26,Connects,246,records,,,
+Week starting 2026-10-26,Conversations,79,records,,,
+Week starting 2026-10-26,Meetings,11,records,,,
+Week starting 2026-11-02,Dials,1206,records,,,
+Week starting 2026-11-02,Connects,186,records,,,
+Week starting 2026-11-02,Conversations,61,records,,,
+Week starting 2026-11-02,Meetings,16,records,,,
+Week starting 2026-11-09,Dials,3634,records,,,
+Week starting 2026-11-09,Connects,526,records,,,
+Week starting 2026-11-09,Conversations,176,records,,,
+Week starting 2026-11-09,Meetings,36,records,,,
+Week starting 2026-11-16,Dials,7066,records,,,
+Week starting 2026-11-16,Connects,1001,records,,,
+Week starting 2026-11-16,Conversations,273,records,,,
+Week starting 2026-11-16,Meetings,53,records,,,
+Week starting 2026-11-23,Dials,7016,records,,,
+Week starting 2026-11-23,Connects,964,records,,,
+Week starting 2026-11-23,Conversations,258,records,,,
+Week starting 2026-11-23,Meetings,57,records,,,
+Week starting 2026-11-30,Dials,4295,records,,,
+Week starting 2026-11-30,Connects,584,records,,,
+Week starting 2026-11-30,Conversations,173,records,,,
+Week starting 2026-11-30,Meetings,28,records,,,

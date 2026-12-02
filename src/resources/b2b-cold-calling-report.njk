@@ -2,109 +2,31 @@
 layout: layouts/base.njk
 permalink: "/resources/b2b-cold-calling-report/"
 title: "2027 B2B Cold Calling Report"
-seoTitle: "2027 B2B Cold Calling Report: Benchmarks & Results | CallTeam"
-description: "Compare B2B cold calling benchmarks and six campaign results. See calls per booked meeting, live conversation rates, attendance and sales outcomes."
+seoTitle: "2027 B2B Cold Calling Benchmarks | 24,901 Dials | CallTeam"
+description: "How many cold calls does it take to book a meeting? CallTeam averaged 124 dials per booking. See the conversation rate, follow-up results and data from six reps."
 canonicalUrl: "https://www.callteam.ca/resources/b2b-cold-calling-report/"
 date: "2026-11-25"
-modified: "2026-11-25"
+modified: "2026-12-02"
 contentLanguage: "en-CA"
 ogType: "article"
+socialImage: "https://www.callteam.ca/assets/images/2027-cold-calling-benchmark.png"
+socialImageWidth: 1200
+socialImageHeight: 630
+socialImageAlt: "CallTeam’s 2027 B2B Cold Calling Report. One booking per 124 dials across 24,901 calls."
 pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-preview.css", "/assets/css/b2b-cold-calling-report.css"]
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set dataPath = "/assets/downloads/2027-cold-calling-benchmark-data.csv" %}
+{% set pdfPath = "/assets/downloads/2027-cold-calling-benchmark-summary.pdf" %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "{{ canonicalUrl }}#webpage",
-      "url": "{{ canonicalUrl }}",
-      "name": {{ title | json | safe }},
-      "description": {{ description | json | safe }},
-      "inLanguage": "en-CA",
-      "breadcrumb": {
-        "@id": "{{ canonicalUrl }}#breadcrumb"
-      },
-      "mainEntity": {
-        "@id": "{{ canonicalUrl }}#report"
-      }
-    },
-    {
-      "@type": "Article",
-      "@id": "{{ canonicalUrl }}#report",
-      "headline": {{ title | json | safe }},
-      "description": {{ description | json | safe }},
-      "datePublished": "{{ date | sitemapDate }}",
-      "dateModified": "{{ modified }}",
-      "mainEntityOfPage": {
-        "@id": "{{ canonicalUrl }}#webpage"
-      },
-      "hasPart": {
-        "@id": "{{ canonicalUrl }}#dataset"
-      },
-      "author": {
-        "@id": "{{ site.organizationId }}"
-      },
-      "publisher": {
-        "@id": "{{ site.organizationId }}"
-      }
-    },
-    {
-      "@type": "Dataset",
-      "@id": "{{ canonicalUrl }}#dataset",
-      "name": "CallTeam B2B cold calling campaign results",
-      "description": "Outcomes for six outbound campaigns, including weekly calling activity, meeting show rates, the MaxWell Realty Canada case study and a September 2026 IT disaster recovery snapshot.",
-      "url": "{{ canonicalUrl }}#campaign-results",
-      "dateModified": "2026-11-24",
-      "creator": {
-        "@id": "{{ site.organizationId }}"
-      },
-      "measurementTechnique": "Campaign call log, meeting register, campaign team confirmations and linked case studies.",
-      "variableMeasured": [
-        "Logged outbound attempts",
-        "Confirmed conversations",
-        "Bookings",
-        "Confirmed held meetings",
-        "Downstream result",
-        "Calls per active week",
-        "Connection rate low (%)",
-        "Connection rate high (%)",
-        "Weekly bookings low",
-        "Weekly bookings high",
-        "Show rate low (%)",
-        "Show rate high (%)"
-      ],
-      "distribution": {
-        "@type": "DataDownload",
-        "encodingFormat": "text/csv",
-        "contentUrl": "{{ site.url }}/assets/downloads/2027-b2b-cold-calling-report.csv"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "{{ canonicalUrl }}#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "{{ site.url }}/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Outbound Sales Library",
-          "item": "{{ site.url }}/resources/outbound-sales-library/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": {{ title | json | safe }},
-          "item": "{{ canonicalUrl }}"
-        }
-      ]
-    }
+    {"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"inLanguage":"en-CA","breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"},"mainEntity":{"@id":"{{ canonicalUrl }}#report"}},
+    {"@type":"Article","@id":"{{ canonicalUrl }}#report","headline":{{ title | json | safe }},"description":{{ description | json | safe }},"image":{{ socialImage | json | safe }},"inLanguage":"en-CA","author":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"datePublished":"{{ date | sitemapDate }}","dateModified":"{{ modified }}","mainEntityOfPage":{"@id":"{{ canonicalUrl }}#webpage"},"hasPart":[{"@id":"{{ canonicalUrl }}#six-rep-dataset"},{"@id":"{{ canonicalUrl }}#dataset"}]},
+    {"@type":"Dataset","@id":"{{ canonicalUrl }}#six-rep-dataset","name":"CallTeam B2B outbound calling benchmarks, October–December 2026","description":"Six reps logged 24,901 dials, 3,523 connects, 1,023 conversations and 201 booking outcomes. Aggregates include repeat attempts, bookings after no answer, booking-call duration and weekly totals.","url":"{{ canonicalUrl }}#six-rep-dataset","creator":{"@id":"{{ site.organizationId }}"},"temporalCoverage":"2026-10-23/2026-12-01","dateModified":"{{ modified }}","measurementTechnique":"Anonymized call log checked against rep, weekly and funnel reports. Earlier calls matched by prospect identifier, dialled number and outreach sequence.","variableMeasured":["Dials","Dialer connects","Conversations","Booking outcomes","Dials per booking","Later-attempt bookings","Bookings after no answer","Booking-call duration"],"distribution":{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"{{ site.url }}{{ dataPath }}"}},
+    {"@type":"Dataset","@id":"{{ canonicalUrl }}#dataset","name":"CallTeam campaign case studies, November 2026 edition","description":"Historical results from six campaigns and a September IT calling snapshot.","url":"{{ canonicalUrl }}#campaign-results","creator":{"@id":"{{ site.organizationId }}"},"distribution":{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"{{ site.url }}/assets/downloads/2027-b2b-cold-calling-report.csv"}},
+    {"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Outbound Sales Library","item":"{{ site.url }}/resources/outbound-sales-library/"},{"@type":"ListItem","position":3,"name":{{ title | json | safe }},"item":"{{ canonicalUrl }}"}]}
   ]
 }
 </script>
@@ -112,290 +34,118 @@ pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-previe
 <main class="lp-page cc-report" id="cold-calling-report">
   <div class="lp-hero-shell">
     <div class="lp-wrap">
-      <nav class="lp-breadcrumb" aria-label="Breadcrumb">
-        <a href="/">Home</a><span aria-hidden="true">/</span>
-        <a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span aria-hidden="true">/</span>
-        <span aria-current="page">Cold Calling Report</span>
-      </nav>
-      <div class="lp-hero cc-report-hero">
-        <div class="cc-report-intro">
+      <nav class="lp-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span aria-hidden="true">/</span><span aria-current="page">Cold calling report</span></nav>
+      <div class="lp-hero report-hero">
+        <div>
           <h1>2027 B2B Cold <span>Calling Report</span></h1>
-          <p class="lp-intro">CallTeam’s fleet repair campaign averaged <strong>33 logged attempts per booked meeting</strong>. See results from six B2B campaigns and compare the fleet booking rate with published benchmarks.</p>
-          <p class="cc-report-date">Published <time datetime="{{ date | sitemapDate }}">November 25, 2026</time></p>
-          <div class="lp-actions">
-            <a class="lp-button" href="#benchmarks">Compare the benchmarks</a>
-            <a class="lp-text-link" href="#campaign-results">See campaign results</a>
+          <div class="report-answer"><strong>Quick answer</strong>
+            <p>CallTeam averaged <b>124 dials per booked meeting</b>. Six reps recorded 201 bookings across 24,901 outbound calls. About one in five logged conversations led to a booking.</p>
           </div>
+          <p class="report-byline">Research by <a href="/about/">CallTeam</a> · Updated <time datetime="{{ modified }}">December 2, 2026</time></p>
+          <div class="lp-actions"><a class="lp-button" href="#follow-up">See the follow-up results</a><a class="lp-text-link" href="{{ dataPath }}" download>Download the data</a></div>
         </div>
-        <aside class="lp-brief cc-report-ledger" aria-labelledby="fleet-results-title">
-          <header>
-            <h2 id="fleet-results-title">Fleet repair results</h2>
-            <p>November 2–24, 2026</p>
-          </header>
+        <aside class="report-score" aria-labelledby="score-title">
+          <h2 id="score-title">The six-rep study</h2>
+          <p>October 23 – December 1, 2026</p>
           <dl>
-            <div><dt>Logged attempts</dt><dd>880</dd></div>
-            <div><dt>Live conversations</dt><dd>158</dd></div>
-            <div><dt>Meetings booked</dt><dd>27</dd></div>
-            <div><dt>Meetings attended</dt><dd>9</dd></div>
+            <div><dt>Outbound dials</dt><dd>24,901</dd></div>
+            <div><dt>Dialer connects</dt><dd>3,523</dd></div>
+            <div><dt>Logged conversations</dt><dd>1,023</dd></div>
+            <div><dt>Calls marked booked</dt><dd>201</dd></div>
           </dl>
-          <div class="cc-report-ledger-result"><strong>1 new customer</strong><a href="#fleet-source">Source and counting rules</a></div>
         </aside>
       </div>
     </div>
   </div>
 
-  <nav class="lp-jump" aria-label="On this page"><div class="lp-wrap">
-    <a href="#benchmarks">Benchmarks</a><a href="#campaign-results">Campaigns</a><a href="#methodology">Method</a><a href="#callteam-outreach">Demo</a>
-  </div></nav>
+  <div class="lp-wrap report-layout">
+    <nav class="report-nav" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#benchmarks">Booking benchmarks</a></li>
+        <li><a href="#follow-up">Follow-up calls</a></li>
+        <li><a href="#call-duration">Call duration</a></li>
+        <li><a href="#campaign-results">Campaign examples</a></li>
+        <li><a href="#methodology">How we counted</a></li>
+        <li><a href="#cite">Cite the report</a></li>
+      </ul>
+    </nav>
+    <div class="report-body">
+      <section id="benchmarks">
+        <h2>What do 1,000 outbound calls produce?</h2>
+        <p id="compare-your-campaign">At the rate observed in this study, <strong>1,000 dials worked out to about 141 connects, 41 conversations and eight bookings</strong>. Use the last figure to estimate calling capacity. Use the conversation rate to see what happens once a rep gets someone talking.</p>
+        <table class="report-table" aria-label="CallTeam outbound calling benchmarks">
+          <thead><tr><th scope="col">Metric</th><th scope="col">CallTeam result</th><th scope="col">How it was calculated</th></tr></thead>
+          <tbody>
+            <tr id="connection-benchmarks"><th scope="row">Dialer connect rate</th><td data-label="Result"><div>14.15%</div></td><td data-label="Calculation"><div>3,523 connects ÷ 24,901 dials</div></td></tr>
+            <tr><th scope="row">Conversations that booked</th><td data-label="Result"><div>19.65%</div></td><td data-label="Calculation"><div>201 bookings ÷ 1,023 conversations</div></td></tr>
+            <tr><th scope="row">Bookings per 100 dials</th><td data-label="Result"><div>0.81</div></td><td data-label="Calculation"><div>201 bookings ÷ 24,901 dials × 100</div></td></tr>
+          </tbody>
+        </table>
+        <p class="report-note">For industry context, Abstrakt reports 125 dials per qualified appointment across 3.14 million calls in 15 US commercial service industries. Its team reviews bookings against its own qualification criteria. <a href="https://www.abstraktmg.com/our-process/">Abstrakt’s figures and method</a>.</p>
+      </section>
 
-  <section class="lp-section" id="benchmarks"><div class="lp-wrap">
-    <div class="lp-heading">
-      <h2>B2B cold calling benchmarks</h2>
-    </div>
-    <div class="cc-report-table-wrap">
-      <table class="lp-table cc-report-table cc-report-benchmarks" aria-describedby="benchmark-note" role="table">
-        <caption>How many calls does it take to book a meeting?</caption>
-        <thead><tr role="row"><th scope="col" role="columnheader">Source</th><th scope="col" role="columnheader">Attempts and bookings</th><th scope="col" role="columnheader">Bookings per 100 attempts</th><th scope="col" role="columnheader">Attempts per booking</th></tr></thead>
-        <tbody>
+      <section id="follow-up">
+        <h2>How many bookings followed an unanswered call?</h2>
+        <p><strong>42 of 201 booking calls (20.9%)</strong> came after an earlier unanswered dial to the same prospect and number in the same outreach sequence.</p>
+        <figure class="report-chart" id="follow-up-chart">
+          <figcaption>When the booking was logged</figcaption>
+          <div class="report-split" aria-hidden="true"><span></span></div>
+          <dl><div><dt>First observed attempt</dt><dd>149 <small>(74.1%)</small></dd></div><div><dt>Second or later attempt</dt><dd>52 <small>(25.9%)</small></dd></div></dl>
+          <p class="report-chart-note">Of the 52 later-attempt bookings, 42 followed an unanswered call. That’s 20.9% of all 201 booking calls.</p>
+        </figure>
+        <p>For a sales manager, that’s a reason to keep unanswered prospects on the callback list and track what later attempts produce.</p>
+      </section>
 
-          <tr role="row" class="cc-report-featured-row">
-            <th scope="row" role="rowheader"><a href="#fleet-source">CallTeam fleet repair</a></th>
-            <td role="cell" data-label="Attempts and bookings"><div>27 bookings across 880 logged attempts<br>November 2–24, 2026</div></td>
-            <td role="cell" data-label="Bookings per 100 attempts"><strong>3.07</strong></td>
-            <td role="cell" data-label="Attempts per booking"><strong>33</strong></td>
-          </tr>
+      <section id="call-duration">
+        <h2>How long did a booking call last?</h2>
+        <p>The median was <strong>3 minutes 16 seconds</strong> across 201 booking calls. The middle half lasted from <strong>2:17 to 4:20</strong>. These figures measure elapsed call duration. Use the middle range to select typical booking calls for coaching.</p>
+      </section>
 
-          <tr role="row">
-            <th scope="row" role="rowheader"><a href="https://www.abstraktmg.com/our-process/">Abstrakt</a></th>
-            <td role="cell" data-label="Attempts and bookings"><div>25,151 bookings across 3,140,107 dials<br>15 US commercial service industries through October 2026</div></td>
-            <td role="cell" data-label="Bookings per 100 attempts"><strong>0.80</strong></td>
-            <td role="cell" data-label="Attempts per booking"><strong>125</strong></td>
-          </tr>
+      <section id="campaign-results">
+        <h2>How did individual campaigns perform?</h2>
+        <p id="campaign-notes">These six examples appeared in the November edition. Each has its own dates and booking criteria. They are shown separately from the six-rep totals.</p>
+        <table class="report-table report-cases" aria-label="Previously published case studies">
+          <thead><tr><th scope="col">Campaign</th><th scope="col">Booked</th><th scope="col">Campaign outcome</th></tr></thead>
+          <tbody>
+            <tr id="fleet-source"><th id="fleet-repair" scope="row">Canadian fleet repair</th><td data-label="Booked"><div>27 meetings from 880 attempts</div></td><td data-label="Campaign outcome"><div><span id="meeting-show-rates">Nine confirmed held and one new customer by November 24.</span> <a href="/articles/b2b-cold-calling-strategy/#worked-cold-call">Hear the fleet opener</a>.</div></td></tr>
+            <tr id="payments-technology"><th scope="row">FinTech payments</th><td data-label="Booked"><div>15 demos in 90 days</div></td><td data-label="Campaign outcome"><div>Three closed deals. <a href="/case-studies/fintech-payment-platform-appointment-setting/">Payments case study</a>.</div></td></tr>
+            <tr id="saas-results"><th id="b2b-saas" scope="row">Location-intelligence SaaS</th><td data-label="Booked"><div>11 demos in 90 days</div></td><td data-label="Campaign outcome"><div>Four opportunities and two customers within six months. <a href="/case-studies/saas-demo-appointment-setting/">SaaS case study</a>.</div></td></tr>
+            <tr id="disaster-recovery"><th scope="row">IT disaster recovery</th><td data-label="Booked"><div>22 meetings in six months</div></td><td data-label="Campaign outcome"><div>60–70% show rate. In September, 250 calls a week produced 3–5 bookings. <a href="/case-studies/it-disaster-recovery-appointment-setting/">IT case study</a>.</div></td></tr>
+            <tr id="professional-services"><th scope="row">Professional services</th><td data-label="Booked"><div>Six meetings in 90 days</div></td><td data-label="Campaign outcome"><div>Three opportunities and one signed client. <a href="/case-studies/professional-services-appointment-setting/">Professional services case study</a>.</div></td></tr>
+            <tr id="maxwell-realty"><th scope="row">Canadian real estate</th><td data-label="Booked"><div>36 appointments in six months</div></td><td data-label="Campaign outcome"><div>22–25% connection rate. <a href="/case-studies/maxwell-realty-canada-appointment-setting/">Real estate case study</a>.</div></td></tr>
+          </tbody>
+        </table>
+        <p class="report-note" id="dataset">The fleet campaign’s 33 attempts per booking came from 880 logged attempts and 158 live conversations, November 2–24. The fleet log included failed and cancelled attempts. <a href="/assets/downloads/2027-b2b-cold-calling-report.csv" download>Download the November campaign figures</a>.</p>
+      </section>
 
-          <tr role="row">
-            <th scope="row" role="rowheader"><a href="https://www.cognism.com/hubfs/2025-Cold-Calling-Report-PDFs.pdf">WHAM in Cognism’s 2025 report</a></th>
-            <td role="cell" data-label="Attempts and bookings"><div>617 bookings across 204,698 dials<br>Worldwide sample</div></td>
-            <td role="cell" data-label="Bookings per 100 attempts"><strong>0.30</strong></td>
-            <td role="cell" data-label="Attempts per booking"><strong>332</strong></td>
-          </tr>
-
-        </tbody>
-      </table>
-    </div>
-    <p class="cc-report-table-note" id="benchmark-note">Bookings per 100 attempts = bookings ÷ attempts × 100. Attempts per booking = attempts ÷ bookings, rounded to a whole number. Fleet totals include failed and cancelled attempts. Abstrakt counts qualified appointments booked.</p>
-    <div class="lp-field-note" id="connection-benchmarks">
-      <h3>What Gong and Cognism measure</h3>
-      <p><a href="https://www.gong.io/blog/the-hidden-power-of-cold-calling-insights-from-300m-calls">Gong analysed more than 300 million calls</a>. Average reps connected on 5.4% of dials and turned 4.6% of conversations into bookings. Top-quartile reps connected on 13.3% of dials and booked meetings from 16.7% of conversations. At 800 dials, Gong’s example works out to 2 bookings for average reps and 18 for the top quartile.</p>
-      <p>WHAM’s 2025 dataset includes 41,936 connected calls and 27,513 conversations. <a href="https://www.cognism.com/reports/state-of-outbound-2026">Cognism’s 2026 outbound study</a> shows a 13.3% cold-call answer rate for its SDRs using verified contact data.</p>
-    </div>
-  </div></section>
-
-  <section class="lp-section lp-paper" id="campaign-results"><div class="lp-wrap">
-    <div class="lp-heading">
-      <h2>Results from six B2B campaigns</h2>
-      <p>At 200 calls a week, four to five active weeks total 800–1,000 calls.</p>
-    </div>
-    <div class="cc-report-table-wrap">
-      <table class="lp-table cc-report-table cc-report-results" role="table">
-        <caption>Booked meetings, demos and sales outcomes</caption>
-        <thead><tr role="row"><th scope="col" role="columnheader">Campaign</th><th scope="col" role="columnheader">Period and call activity</th><th scope="col" role="columnheader">Booked</th><th scope="col" role="columnheader">After booking</th><th scope="col" role="columnheader">Source</th></tr></thead>
-        <tbody>
-
-          <tr role="row" class="cc-report-featured-row">
-            <th scope="row" role="rowheader"><a href="#fleet-repair">Canadian fleet repair</a></th>
-            <td role="cell" data-label="Period and calls"><div>November 2–24, 2026<br>
-              880 logged attempts
-            </div></td>
-            <td role="cell" data-label="Booked"><strong>27 meetings</strong></td>
-            <td role="cell" data-label="After booking"><div>
-              9 confirmed held,
-              1 new customer
-
-            </div></td>
-            <td role="cell" data-label="Source"><a href="#fleet-source">Campaign records</a></td>
-          </tr>
-
-          <tr role="row">
-            <th scope="row" role="rowheader"><a href="#disaster-recovery">IT disaster recovery</a></th>
-            <td role="cell" data-label="Period and calls"><div>First 6 months<br>
-              200 calls per active week
-
-            </div></td>
-            <td role="cell" data-label="Booked"><strong>22 meetings</strong></td>
-            <td role="cell" data-label="After booking"><div>
-
-              60–70% show rate
-
-            </div></td>
-            <td role="cell" data-label="Source"><a href="/case-studies/it-disaster-recovery-appointment-setting/">IT disaster recovery case study</a></td>
-          </tr>
-
-          <tr role="row">
-            <th scope="row" role="rowheader"><a href="#payments-technology">FinTech payments</a></th>
-            <td role="cell" data-label="Period and calls"><div>90 days<br>
-              200 calls per active week
-
-            </div></td>
-            <td role="cell" data-label="Booked"><strong>15 qualified demos</strong></td>
-            <td role="cell" data-label="After booking"><div>
-
-              3 closed deals
-
-            </div></td>
-            <td role="cell" data-label="Source"><a href="/case-studies/fintech-payment-platform-appointment-setting/">FinTech payments case study</a></td>
-          </tr>
-
-          <tr role="row" id="saas-results">
-            <th scope="row" role="rowheader"><a href="#b2b-saas">Location-intelligence SaaS</a></th>
-            <td role="cell" data-label="Period and calls"><div>First 90 days<br>
-              200 calls per active week
-
-            </div></td>
-            <td role="cell" data-label="Booked"><strong>11 qualified demos</strong></td>
-            <td role="cell" data-label="After booking"><div>
-
-              4 opportunities, 2 customers within 6 months
-              <br>60–70% show rate
-
-            </div></td>
-            <td role="cell" data-label="Source"><a href="/case-studies/saas-demo-appointment-setting/">B2B SaaS case study</a></td>
-          </tr>
-
-          <tr role="row">
-            <th scope="row" role="rowheader"><a href="#professional-services">Professional services</a></th>
-            <td role="cell" data-label="Period and calls"><div>90 days<br>
-              200 calls per active week
-
-            </div></td>
-            <td role="cell" data-label="Booked"><strong>6 qualified meetings</strong></td>
-            <td role="cell" data-label="After booking"><div>
-
-              3 opportunities, 1 signed client
-
-            </div></td>
-            <td role="cell" data-label="Source"><a href="/case-studies/professional-services-appointment-setting/">Professional services case study</a></td>
-          </tr>
-
-          <tr role="row">
-            <th scope="row" role="rowheader"><a href="#maxwell-realty">MaxWell Realty Canada</a></th>
-            <td role="cell" data-label="Period and calls"><div>6 months<br>
-              22–25% connection rate
-
-            </div></td>
-            <td role="cell" data-label="Booked"><strong>36 appointments</strong></td>
-            <td role="cell" data-label="After booking"><div>
-
-              —
-            </div></td>
-            <td role="cell" data-label="Source"><a href="/case-studies/maxwell-realty-canada-appointment-setting/">MaxWell Realty Canada case study</a></td>
-          </tr>
-
-        </tbody>
-      </table>
-    </div>
-    <div class="cc-report-data-note" id="dataset">
-      <p>Includes campaign results and the September IT calling snapshot.</p>
-      <a class="lp-text-link" href="/assets/downloads/2027-b2b-cold-calling-report.csv" download="CallTeam-2027-B2B-Cold-Calling-Report.csv">Download the results CSV</a>
-    </div>
-
-    <div class="lp-field-note cc-report-show-rates" id="meeting-show-rates">
-      <h3>How many booked meetings took place?</h3>
-      <p>The fleet register confirms 9 meetings held by November 24. Use the meetings due by that cutoff to calculate the show rate.</p>
-      <p>In <a href="https://www.growthcab.com/b2b-meeting-show-rate-study">Growth Cab’s study</a>, 69.6% of 1,380 cold-call bookings took place, mainly in European markets. <a href="https://www.cognism.com/reports/state-of-outbound-2026">Cognism’s outbound team</a> averaged 85.94% held across phone, email and LinkedIn outreach.</p>
-    </div>
-
-    <article class="cc-report-pace" id="disaster-recovery" aria-labelledby="recovery-title">
-      <div>
-        <p class="cc-report-period">September 2026 · Weekly pace</p>
-        <h3 id="recovery-title">IT disaster recovery calling</h3>
-        <p>These weekly figures cover September. The linked case study covers six months and 22 bookings.</p>
-        <a href="/case-studies/it-disaster-recovery-appointment-setting/">Read the IT disaster recovery case study</a>
-      </div>
-      <div>
-        <dl>
-          <div><dt>Calls a week</dt><dd>250</dd></div>
-          <div><dt>Connection rate</dt><dd>16–21%</dd></div>
-          <div><dt>Bookings a week</dt><dd>3–5</dd></div>
+      <section id="methodology">
+        <h2>How we counted calls and bookings</h2>
+        <dl class="report-method" id="six-rep-dataset">
+          <div><dt>Study period</dt><dd>The export covered October 4 to December 2, 2026. It contains calls on 29 dates from October 23 to December 1. Each of the 24,901 calls has a distinct call ID.</dd></div>
+          <div><dt>Call outcomes</dt><dd>A connect means the dialer logged an answered outcome. A conversation is the narrower category in the team report. A booking means the rep marked the call as a meeting. Call, rep and weekly booking totals matched.</dd></div>
+          <div><dt>People and appointments</dt><dd>The prospect report shows 194 name-based identifiers with a booking. The 201 booking calls count rep activity. The files do not establish unique calendar appointments or attendance.</dd></div>
+          <div><dt>Follow-up attempts</dt><dd>We ordered calls by time and matched the prospect identifier, dialled number and outreach sequence. “First” means the earliest matching call visible during the study.</dd></div>
         </dl>
-        <p>The connection range converts to 40–53 live conversations a week. The booking range works out to 1.2–2.0 bookings per 100 calls and 50–83 calls per booking.</p>
-      </div>
-    </article>
-  </div></section>
+      </section>
 
-  <section class="lp-section" id="campaign-notes"><div class="lp-wrap">
-    <div class="lp-heading"><h2>What the callers qualified</h2></div>
-    <div class="cc-report-campaigns">
-
-        <article class="cc-report-card" id="fleet-repair" aria-labelledby="fleet-repair-title">
-          <h3 id="fleet-repair-title">Canadian fleet repair</h3>
-          <p>Callers asked fleet and maintenance buyers which vehicles needed repair coverage and where those vehicles operated.</p>
-          <a href="#fleet-source">Fleet campaign records</a>
-        </article>
-
-        <article class="cc-report-card" id="payments-technology" aria-labelledby="payments-technology-title">
-          <h3 id="payments-technology-title">FinTech payments</h3>
-          <p>The callers asked merchants how they processed payments and checked whether the platform fit.</p>
-          <a href="/case-studies/fintech-payment-platform-appointment-setting/">FinTech payments case study</a>
-        </article>
-
-        <article class="cc-report-card" id="b2b-saas" aria-labelledby="b2b-saas-title">
-          <h3 id="b2b-saas-title">Location-intelligence SaaS</h3>
-          <p>Callers asked property and location professionals which decisions the software would help them make.</p>
-          <a href="/case-studies/saas-demo-appointment-setting/">B2B SaaS case study</a>
-        </article>
-
-        <article class="cc-report-card" id="professional-services" aria-labelledby="professional-services-title">
-          <h3 id="professional-services-title">Professional services</h3>
-          <p>Callers opened on changes in the buyer’s operations and asked where outside delivery support would help.</p>
-          <a href="/case-studies/professional-services-appointment-setting/">Professional services case study</a>
-        </article>
-
-        <article class="cc-report-card" id="maxwell-realty" aria-labelledby="maxwell-realty-title">
-          <h3 id="maxwell-realty-title">MaxWell Realty Canada</h3>
-          <p>The callers asked what properties prospects were looking for. Private listings and commercial property needs gave brokers a reason to continue the conversation.</p>
-          <a href="/case-studies/maxwell-realty-canada-appointment-setting/">MaxWell Realty Canada case study</a>
-        </article>
-
+      <section class="report-cite" id="cite">
+        <h2>Cite this report</h2>
+        <blockquote class="report-quote">
+          <p>In CallTeam’s study of 24,901 outbound dials, <a href="#follow-up-chart">42 of 201 booking calls (20.9%)</a> followed an earlier unanswered call to the same prospect and number in the same outreach sequence.</p>
+        </blockquote>
+        <p>CallTeam. <cite>2027 B2B Cold Calling Report</cite>. First published November 25, 2026. Updated December 2, 2026. <a href="{{ canonicalUrl }}">Permanent report link</a>.</p>
+        <div class="report-downloads"><a href="{{ pdfPath }}" download>Download the research summary (PDF)</a><a href="{{ dataPath }}" download>Download the aggregate data (CSV)</a></div>
+      </section>
     </div>
-  </div></section>
+  </div>
 
-  <section class="lp-section lp-paper" id="methodology"><div class="lp-wrap">
-    <div class="lp-heading"><h2>How we counted calls and meetings</h2></div>
-    <div class="cc-report-method">
-      <div id="fleet-source">
-        <h3>Fleet repair records</h3>
-        <p>CallTeam used its anonymized call log and meeting register for November 2–24, 2026. The campaign owner confirmed the new customer.</p>
-        <p>The log counts each outbound call activity once. The 158 live conversations across 880 attempts give a 17.95% live conversation rate.</p>
-      </div>
-      <div>
-        <h3>Other campaign results</h3>
-        <p>The case studies document bookings and sales outcomes for the stated periods.</p>
-        <p>The campaign team confirmed weekly call volumes, the SaaS and IT show rates, and the connection rates for September IT and MaxWell Realty Canada.</p>
-        <p>For more on regions and call timing, see <a href="https://www.cognism.com/reports/cold-calling-report-2026">Cognism and WHAM’s 2026 cold calling report</a>.</p>
-      </div>
+  <section class="report-close" id="callteam-outreach"><div class="lp-wrap report-process">
+    <div><h2>Plan your next calling campaign</h2>
+      <p>Tell us who you need to reach and how many meetings your sales team can take. CallTeam can work your existing list or build one, qualify buyers and hand your team the reason each prospect agreed to meet.</p>
+      <div class="lp-actions"><a class="lp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="cold-calling-report">Book a free 30-minute call</a><a class="lp-text-link" href="/services/b2b-appointment-setting/">Appointment setting services</a></div>
+      <p class="report-related">Planning your own outreach? <a href="/articles/how-many-cold-calls-book-b2b-meeting/">Estimate how many calls you need</a>.</p>
     </div>
-    <div class="lp-field-note cc-report-measurement" id="compare-your-campaign">
-      <h3>How to compare your cold calling results</h3>
-      <p>Use the same buyer group and dates for calls, conversations and bookings. For show rate, divide attended meetings by bookings due in that group. Count each rescheduled booking once.</p>
-      <p>If few prospects answer, compare <a href="/resources/how-to-buy-cold-calling-leads/">direct and company numbers</a> for similar buyers. If people answer and seldom book, review your opener and qualifying question with the <a href="/cold-call-script-checker/">cold call script checker</a>.</p>
-      <p>Hear the fleet opener in the <a href="/articles/b2b-cold-calling-strategy/#worked-cold-call">B2B cold calling guide</a> and see what the caller asks after the buyer answers.</p>
-      <p>Check how many held meetings became opportunities with the <a href="/b2b-meeting-quality-check/">meeting quality check</a>. Use the <a href="/lead-generation-proposal-comparison/">proposal comparison tool</a> to see which agencies charge for booked, held or qualified meetings.</p>
-      <a href="/articles/how-many-cold-calls-book-b2b-meeting/">Calculate how many calls you need per meeting</a>
-    </div>
-  </div></section>
-
-  <section class="lp-section" id="callteam-outreach"><div class="lp-wrap cc-report-process">
-    <div>
-      <h2>Put CallTeam on your next calling campaign</h2>
-      <p>CallTeam builds your list or works from yours. Our North America–based callers qualify interest, leave live voicemails or approved voicemail drops, and follow up.</p>
-      <p>Sales gets the buyer’s reason for meeting, the call notes and the agreed next step.</p>
-      <div class="lp-actions">
-        <a class="lp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="cold-calling-report">Book a free 30-minute call</a>
-        <a class="lp-text-link" href="/services/b2b-cold-calling/">Explore B2B cold calling services</a>
-      </div>
-    </div>
-
-{{ processVideoPreview('Watch the 78-second CallTeam demo', 'See how we select accounts, qualify interest and hand off a meeting.', 'cold-calling-report') }}
-
+    {{ processVideoPreview('See how CallTeam runs a campaign', 'Watch how our callers select accounts, qualify interest and hand off a meeting.', 'cold-calling-report') }}
   </div></section>
 </main>
