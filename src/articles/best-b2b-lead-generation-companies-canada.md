@@ -189,7 +189,7 @@ Send the same brief to the two providers you would actually hire. Include the co
 
 Ask what happens to an interested buyer who needs to wait until next quarter. A useful plan names the person who owns the callback, where the date is recorded and whether follow-up continues if your contract ends. Also ask who updates the CRM if the buyer moves companies during the campaign. These details affect how much work your sellers inherit.
 
-If you already have a list, ask what the agency will check before using it. Have the provider explain how existing customers, active deals and stop requests will be excluded. Then ask to see the first progress report your team would receive and which numbers you can export.
+If you already have a list, [compare B2B lead qualification companies](/resources/best-b2b-lead-qualification-companies/) and ask what each will check before calling. Have the provider explain how existing customers, active deals and stop requests will be excluded. Then ask to see the first progress report your team would receive and which numbers you can export.
 
 <!-- EG3:eg3-canada-rfp -->
 <aside class="context-tool-cta" id="eg3-canada-rfp" aria-label="Prepare Your Agency Brief"><p>Use the free template to put your audience, delivery requirements and meeting criteria in one place.</p><div class="context-tool-actions"><a class="btn-primary" href="/b2b-lead-generation-rfp-template/">Prepare Your Agency Brief</a></div></aside>

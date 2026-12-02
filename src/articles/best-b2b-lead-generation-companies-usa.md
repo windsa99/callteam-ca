@@ -194,7 +194,7 @@ A company entering the market should also decide what it wants to learn. The fir
 
 ## Require a useful sales handoff
 
-Check how quickly meeting notes reach the seller. If the booking lands on the same day, ask who alerts the seller and how they see any last-minute changes.
+If you have a US prospect list ready to call, [compare companies that qualify existing leads](/resources/best-b2b-lead-qualification-companies/). Check how quickly meeting notes reach the seller. If the booking lands on the same day, ask who alerts the seller and how they see any last-minute changes.
 
 An agreed handoff should identify the person, account fit, business reason, meeting purpose, timing and unresolved issues. Let sales distinguish a confirmed need from the caller's hypothesis, and give it a consistent way to accept or query a booking.
 

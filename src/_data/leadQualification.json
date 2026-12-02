@@ -1,0 +1,81 @@
+{
+  "menu": [
+    {"href":"#compare","label":"Compare 10 companies"},
+    {"href":"#list-type","label":"Choose by list type"},
+    {"href":"#calling","label":"How CallTeam works"},
+    {"href":"#handoff","label":"Sample CRM handoff"},
+    {"href":"#price","label":"Pricing"},
+    {"href":"#questions","label":"Buyer questions"},
+    {"href":"#about-callteam","label":"About CallTeam"}
+  ],
+  "providers": [
+    {
+      "name":"CallTeam","id":"callteam","fit":"A team with a target list that needs human callers, callbacks and qualified meetings in Canada or the US.",
+      "handoff":"Sales gets the buyer’s reason for meeting, open questions and the next step in its CRM. CallTeam keeps ownership of scheduled callbacks.",
+      "fee":"From US$4,000/month for a campaign-ready list. Additional research and enrichment are scoped separately.",
+      "sources":[["Scope and pricing","/pricing/"],["See a handoff","#handoff"]]
+    },
+    {
+      "name":"AnswerNet","id":"answernet","fit":"A batch of event leads, inbound inquiries or dormant records that needs a consistent qualification score.",
+      "handoff":"Agents ask your agreed questions, score the answers and update contact records. A typical pilot works one lead source.",
+      "fee":"A typical pilot covers 160 hours. The price is by quote.",
+      "sources":[["Qualification and pilot","https://www.telemarketing.com/services/b2b-lead-qualification-services/"]]
+    },
+    {
+      "name":"Vivin Sales","id":"vivin-sales","fit":"A team with fresh inbound inquiries that wants to pay for meetings buyers attend.",
+      "handoff":"Callers follow written qualification rules, book the buyer and provide a meeting brief. Send leads through the agreed form, inbox or CRM export.",
+      "fee":"US$100–$500 per attended inbound appointment. The written agreement sets the rate.",
+      "sources":[["Inbound qualification terms","https://vivinsales.ca/inbound-lead-qualification/"]]
+    },
+    {
+      "name":"Superhuman Prospecting","id":"superhuman-prospecting","fit":"A business with a cold prospect list ready for a US-based calling team.",
+      "handoff":"Its air-filter supplier case used a client-prepared list. The Calls Only Flex offer includes calling to confirm and reschedule appointments.",
+      "fee":"Calls Only Flex starts at US$1,998/month. Check the call volume in your subscription.",
+      "sources":[["Flex pricing","https://superhumanprospecting.com/pricing/"],["Client-list campaign","https://superhumanprospecting.com/cold-call-case-study-appointment-setting-in-the-manufacturing-industry/"]]
+    },
+    {
+      "name":"Smith.ai","id":"smith-ai","fit":"A smaller warm list of past customers or new inquiries where cost per contact matters.",
+      "handoff":"Its outreach plan includes five calls per contact and a dashboard. Ask which CRM events your team will receive.",
+      "fee":"Warm outreach starts at US$600/month for 50 contacts, plus US$750 setup. Cold prospecting has a separate 1,000-contact minimum.",
+      "sources":[["Outreach plans","https://smith.ai/pricing/outreach-campaigns"]]
+    },
+    {
+      "name":"Intelemark","id":"intelemark","fit":"A mixed database of website, webinar and trade-show prospects with specific buying criteria.",
+      "handoff":"Callers check business need and readiness against your criteria. A sample record will show which answers your sellers can expect.",
+      "fee":"Request a campaign quote for your list size and qualification criteria.",
+      "sources":[["Qualification service","https://www.intelemark.com/services/b2b-sales-lead-qualification/"],["List sources it works","https://www.intelemark.com/blog/b2b-call-centers/"]]
+    },
+    {
+      "name":"EBQ","id":"ebq","fit":"An ongoing mix of marketing leads and outbound prospecting that justifies assigned SDR capacity.",
+      "handoff":"An assigned sales development specialist handles inbound and outbound leads. Set the time split between the two queues up front.",
+      "fee":"US$5,000/month half-time or US$10,000/month full-time. Both published rates require an annual commitment.",
+      "sources":[["SDR coverage","https://ebq.com/outsourced-sales-development/"],["Staffing prices","https://ebq.com/ebq-pricing/"]]
+    },
+    {
+      "name":"Callbox","id":"callbox","fit":"An event organizer or exhibitor that needs attendee outreach before the event and follow-up afterwards.",
+      "handoff":"The team handles invitations and post-event calls. Specify how you want badge scans, demo requests and no-shows reported.",
+      "fee":"Request an event-specific quote. Its general campaign calculator prices a dedicated team.",
+      "sources":[["Event services","https://www.callboxinc.com/event-marketing-services/"],["Pricing model","https://www.callboxinc.com/lead-generation-pricing/"]]
+    },
+    {
+      "name":"SalesPro Leads","id":"salespro-leads","fit":"A sales team with more inbound inquiries than it can qualify.",
+      "handoff":"SalesPro scores incoming leads and offers appointment setting for qualified buyers. Set the threshold for booking or returning a lead to marketing.",
+      "fee":"Request a quote for inbound qualification and scheduling.",
+      "sources":[["Inbound qualification services","https://salesproleads.com/services/"]]
+    },
+    {
+      "name":"Televerde","id":"televerde","fit":"An enterprise that needs to route demand across business units, partners and regions.",
+      "handoff":"Its Broadcom case documents a common qualification process and global lead routing. Ask how a lead gets assigned when both a partner and a direct seller cover it.",
+      "fee":"Pricing by quote. Specify the regions and teams involved.",
+      "sources":[["Broadcom qualification case","https://televerde.com/insights/resource-center/how-broadcom-turned-post-acquisition-complexity-into-a-scalable-revenue-engine/"]]
+    }
+  ],
+  "faqs":[
+    {"q":"Can I hire someone to call a list I already own?","a":"Yes. Share the list source, approximate size, target market and last contact date when you request a quote. Agree which records to exclude, which ones need enrichment and what a caller must learn before booking a meeting."},
+    {"q":"What makes a B2B lead qualified enough for a meeting?","a":"Agree on the minimum with your sellers. A practical starting point is an account that fits, a person involved in the decision, a specific reason to talk and agreement on the next conversation. If budget or authority is still unknown, put that in the notes."},
+    {"q":"Can the same team call Canadian and US leads?","a":"Yes. CallTeam works both markets. Give each record a country, time zone and sales owner so callers can reach buyers during local business hours and route meetings to the right seller. Confirm language coverage before launch."},
+    {"q":"Can CallTeam enrich a list with missing names or phone numbers?","a":"Yes. We review which records already have a usable contact, identify missing decision-makers or business contact details, and scope the research with you. Fresh data, validation and the volume of research can change the fee."},
+    {"q":"What happens when a prospect does not answer or asks for a callback?","a":"The caller records the attempt. A requested callback gets a date, a reason and an owner. If someone asks for no more calls, the record is marked so the team can honour that request."},
+    {"q":"What is the difference between a booked and a held appointment?","a":"A meeting is booked when the buyer agrees to a time and held when the buyer attends. Track sales acceptance separately so you know how many conversations met your qualification criteria."}
+  ]
+}
