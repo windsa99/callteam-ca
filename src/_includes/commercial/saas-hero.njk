@@ -1,0 +1,22 @@
+{% set result = service.cases[0] %}
+<div class="saas-hero">
+  <div class="saas-opening">
+    <p class="mp-kicker">{{ service.kicker }}</p>
+    <h1>{{ service.headline | safe }}</h1>
+    <p class="mp-lead">{{ service.lead }}</p>
+    <p><strong>Quick answer</strong> &nbsp;{{ service.intro }}</p>
+  </div>
+  <aside class="saas-result" aria-labelledby="saas-result-title">
+    <p class="mp-kicker">From a CallTeam campaign</p>
+    <h2 id="saas-result-title">{{ result.sector }}</h2>
+    <p class="saas-number">{{ result.number }}</p>
+    <p><strong>{{ result.label }}</strong></p>
+    <p>{{ result.result }}</p>
+    <p>{{ result.detail }}</p>
+    <a href="{{ result.href }}">Read the campaign case study →</a>
+  </aside>
+  <div class="saas-booking">
+    <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="hero">{{ service.book }} ↗</a>
+    <p class="mp-small">Free 30-minute call about your product, buyers and demo capacity.</p>
+  </div>
+</div>

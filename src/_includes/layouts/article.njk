@@ -116,7 +116,7 @@ ogType: article
 </nav>{% endif %}
 
 <article class="article-page">
-{% if awardAnnouncement %}{% include "awards/announcement-hero.njk" %}{% else %}  <header class="hero article-hero{% if articleIntroInclude %} article-hero-compact{% endif %}">
+{% if awardAnnouncement %}{% include "awards/announcement-hero.njk" %}{% else %}  <header class="hero article-hero{% if articleIntroInclude or articleHeroEvidence %} article-hero-compact{% endif %}">
     <div>
       {% if category and not articleJumpLinks %}<div class="eyebrow">{{ category }}</div>{% endif %}
       <h1>{{ title }}</h1>
@@ -131,6 +131,8 @@ ogType: article
       <div class="quick-answer">
         <strong>Quick answer:</strong> {{ quickAnswer }}
       </div>
+      {% endif %}{% if articleHeroEvidence %}
+      <aside class="buying-guide-proof" aria-label="CallTeam campaign result"><p>{{ articleHeroEvidence.text }}</p><a href="{{ articleHeroEvidence.href }}">{{ articleHeroEvidence.label }} →</a></aside>
       {% endif %}
     </div>
   </header>{% endif %}

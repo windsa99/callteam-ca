@@ -1,0 +1,30 @@
+.saas-demo-service { --mp-orange: var(--orange); }
+.saas-hero { display:grid; grid-template-columns:1.45fr 1fr; grid-template-areas:"opening result" "booking result"; column-gap:clamp(32px,5vw,76px); padding:28px 0 40px; align-items:start; }
+.saas-opening { grid-area:opening; }
+.saas-opening h1 { font-size:clamp(38px,4.45vw,65px); }
+.saas-opening .mp-lead { margin:18px 0 10px; }
+.saas-booking { grid-area:booking; }
+.saas-booking .mp-small { margin:8px 0 0; }
+.saas-result { grid-area:result; background:white; border:1px solid var(--mp-line); border-top:4px solid var(--orange); padding:clamp(20px,2.6vw,34px); }
+.saas-result .mp-kicker { margin:0 0 5px; }
+.saas-result h2 { font-size:clamp(22px,2.3vw,32px); }
+.saas-result .saas-number { font:900 62px/1 Archivo,sans-serif; margin:14px 0 2px; }
+.saas-result p { margin-bottom:9px; }
+.saas-result a { font-weight:600; }
+.saas-demo-service .reading-main .mp-section { padding:46px 0; }
+.saas-demo-service .reading-main .mp-wrap { width:calc(100% - 48px); }
+.saas-demo-service .mp-proof-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.saas-demo-service .mp-split,.saas-demo-service .mp-faq-layout,.saas-demo-service .mp-fit-grid { gap:30px; }
+.saas-demo-service .mp-step,.saas-demo-service .mp-case-number { color:var(--orange); }
+.saas-demo-service .section-jump-menu p { margin:0 7px 5px; }
+.saas-demo-service #about-callteam h2 { margin-bottom:18px; }
+@media (max-width:900px) {
+  .saas-demo-service .reading-main .mp-wrap { width:calc(100% - 28px); }
+}
+@media (max-width:720px) {
+  .saas-hero { grid-template-columns:1fr; grid-template-areas:"opening" "result" "booking"; padding-top:14px; row-gap:14px; }
+  .saas-opening p:last-child { margin-bottom:0; }
+  .saas-result .saas-number { font-size:48px; }
+  .saas-demo-service .mp-proof-grid,.saas-demo-service .mp-scope-grid,.saas-demo-service .mp-fit-grid,.saas-demo-service .mp-split,.saas-demo-service .mp-faq-layout { grid-template-columns:minmax(0,1fr); }
+  .saas-demo-service .mp-tool-band { display:block; }
+}

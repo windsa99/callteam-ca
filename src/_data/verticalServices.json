@@ -1,15 +1,15 @@
 {
   "saas": {
     "slug": "saas-appointment-setting",
-    "name": "SaaS Appointment Setting Services",
-    "seo": "SaaS Appointment Setting Services & Demo Booking | CallTeam",
-    "description": "SaaS appointment setting with account research, human calling, demo qualification and sales handoff. See campaign evidence, responsibilities and pricing.",
-    "summary": "CallTeam helps B2B software companies research suitable accounts, reach relevant buyers, qualify the reason to meet and book product demos or discovery calls with sales context.",
-    "kicker": "B2B software / Human-led appointment setting",
-    "headline": "SaaS appointment setting.<br><span>Give every demo a purpose.</span>",
-    "lead": "Reach buyers with a workflow your software can improve.",
-    "intro": "Build a prospecting campaign around the use case, the people involved and the questions your seller needs answered before showing the product.",
-    "book": "Plan Your SaaS Campaign",
+    "name": "B2B SaaS Lead Generation and Appointment Setting",
+    "seo": "B2B SaaS Lead Generation & Appointment Setting | CallTeam",
+    "description": "Reach software buyers before they request a demo. See how CallTeam uses B2B cold calling to book qualified SaaS demos, with campaign results and pricing.",
+    "summary": "CallTeam runs outbound lead generation for B2B software companies. Our callers find the person who owns the work your product improves, qualify the use case and book a demo with an agreed agenda.",
+    "kicker": "Managed outbound for B2B software companies",
+    "headline": "B2B SaaS lead generation <span>and appointment setting</span>",
+    "lead": "Reach software buyers before they request a demo.",
+    "intro": "We call the people who do the work your product improves. We ask what they use today, where it slows them down and what they want your seller to show them.",
+    "book": "Plan my SaaS demo campaign",
     "panel": "From software fit<br>to a useful demo.",
     "stages": [
       [
@@ -29,52 +29,50 @@
         "Deliver context, open questions and an agreed next step."
       ]
     ],
-    "scopeTitle": "Sell the workflow.<br>Earn the product conversation.",
-    "scopeIntro": "A feature list rarely tells a buyer why a meeting deserves their time. We prepare the campaign around a specific job your software helps them do.",
+    "scopeTitle": "What our callers do with your target accounts",
+    "scopeIntro": "Bring a list of prospects or ask us to research one. We agree on the audience, the product claims we can make and which accounts to leave out before calling.",
     "scope": [
       [
-        "Accounts with a plausible use case",
-        "Agree industries, company profiles, territories and exclusions. Use verified technology or operating signals where available; treat missing information as something to establish.",
-        "A target account brief tied to the product."
+        "Select accounts",
+        "We check industry, territory and the work your product supports. An expansion or a new team can give us a timely reason to call.",
+        "A calling list with the reason each group fits."
       ],
       [
-        "Users, owners and evaluators",
-        "Choose the function that owns the workflow. A user, department leader, IT evaluator and budget owner can play different roles in the same purchase.",
-        "Buyer roles and a route to wider discovery."
+        "Find the workflow owner",
+        "We identify who uses the current system and who is responsible for the result. We can research missing roles and contact details within the agreed scope.",
+        "A named contact or a role to verify by phone."
       ],
       [
-        "Product-specific messaging",
-        "Translate approved capabilities into the buyer’s task. Prepare questions about the existing process, integration concerns and the cost of leaving it unchanged.",
-        "A call approach your product team can stand behind."
+        "Make the first call",
+        "Our SDRs open with a question about the buyer’s work. They listen for a problem your software can actually solve.",
+        "The current process in the buyer’s words."
       ],
       [
-        "Human calls and follow-up",
-        "People ask questions, handle initial resistance and work agreed callbacks. AI can assist research and preparation; your team approves claims and proof.",
-        "Buyer responses and a recorded next action."
+        "Work the follow-up",
+        "We schedule requested callbacks and send agreed material. At voicemail, callers can leave a personal message live or use an approved prerecorded drop.",
+        "The reason to call again, a date and an owner."
       ],
       [
-        "Demo or discovery qualification",
-        "Confirm account fit, role relevance, a real use case and interest in the next conversation. Agree when discovery should come before a product demonstration.",
-        "A meeting type matched to what is known."
+        "Choose the meeting",
+        "When the buyer names a task they want to see, we offer a demo. When a technical question needs answering first, we arrange discovery with the right person.",
+        "An agreed agenda and the people who need to attend."
       ],
       [
-        "Calendar and sales handoff",
-        "Pass the current workflow, buyer language, existing tools, timing and open questions through the agreed CRM or reporting process.",
-        "A prepared seller with a clear meeting objective."
+        "Brief your seller",
+        "We book the time, confirm the time zone and pass the conversation notes into your CRM or agreed reporting system.",
+        "A calendar invite, the buyer’s question and the next action."
       ]
     ],
     "qualificationTitle": "What makes a software demo<br>worth booking?",
-    "qualificationText": "Write the acceptance standard together before outreach. A suitable company and a polite yes are only the start. The buyer should understand what the session will cover.",
+    "qualificationText": "Before a demo goes on your calendar, we check the following points together.",
     "checks": [
-      "Account fits the agreed product use case and commercial profile.",
-      "Contact owns, uses, influences or evaluates the workflow.",
-      "Current process and a specific reason to explore are recorded.",
-      "Known timing, constraints and other stakeholders are captured.",
-      "Buyer agrees to the meeting purpose and relevant attendees.",
-      "Unknown budget or authority stays marked as unknown."
+      "The company fits your market and can use the product.",
+      "The contact owns the work or can bring in the person who does.",
+      "The buyer has described the current process and a question the demo should answer.",
+      "The seller can see who will attend and which details still need checking."
     ],
-    "exampleLabel": "Illustrative SaaS handoff / not a client record",
-    "exampleTitle": "Show the approval workflow.",
+    "exampleLabel": "Example CRM record · fictional",
+    "exampleTitle": "A field approvals demo",
     "example": [
       [
         "Account",
@@ -97,7 +95,7 @@
         "Integration ownership, security review and budget approval."
       ]
     ],
-    "objectionsTitle": "Work with the objection.<br>Keep the next step relevant.",
+    "objectionsTitle": "How we handle common replies",
     "objections": [
       [
         "“We already have software.”",
@@ -105,31 +103,31 @@
       ],
       [
         "“Integration would be difficult.”",
-        "Capture the system and the concern. Your technical seller assesses feasibility; the caller does not promise an integration."
+        "We record the system and the integration question. Your technical seller confirms what the product supports."
       ],
       [
         "“Send me information.”",
         "Identify the use case the buyer wants to review, send agreed material and ask whether a specific follow-up would help."
       ]
     ],
-    "followTitle": "The work continues<br>after a calendar invitation.",
-    "follow": "Agree confirmation and rescheduling ownership before launch. Your account executive leads discovery and demos, answers product questions and owns proposals and closing. Feed back why meetings were accepted, declined or deferred so the next conversations improve.",
-    "metrics": "Review booked, attended, sales-accepted and opportunity stages separately. A booking is not proof of attendance, and a demo is not automatically an opportunity.",
-    "fitTitle": "For software teams<br>ready to develop the sale.",
+    "followTitle": "Who owns the next step?",
+    "follow": "We agree who confirms attendance and handles changes. If a buyer moves the meeting, the existing invitation and CRM record are updated. Your account executive runs the demo and owns the proposal and sale.",
+    "metrics": "Track bookings, meetings held, meetings accepted by sales and opportunities separately. Ask sellers why they accepted or returned a meeting.",
+    "fitTitle": "When is outsourced SaaS prospecting a good fit?",
     "fit": [
       "A defined B2B product and a credible use case.",
       "An audience you can identify and commercially serve.",
       "Customer value and margin that support human outreach.",
       "Available sellers who can run discovery and product demos."
     ],
-    "fitNote": "Bring approved product claims, case evidence, integrations and exclusions. If the immediate need is to recover dormant trials or old demo requests, explore lead reactivation instead.",
+    "fitNote": "Bring one customer example, the product requirements that rule an account out and an estimate of how many demos your sellers can handle.",
     "cases": [
       {
         "sector": "Location-intelligence SaaS",
         "number": "11",
-        "label": "qualified demos in 90 days",
-        "result": "Four opportunities; two customers within six months.",
-        "detail": "Property-market buyers were approached around their research workflow.",
+        "label": "qualified demos booked in 90 days",
+        "result": "Four sales opportunities. Two customers signed within six months.",
+        "detail": "Our callers asked commercial real estate teams how they compared locations before offering to show the platform.",
         "href": "/case-studies/saas-demo-appointment-setting/",
         "link": "Read the SaaS case"
       },
@@ -147,44 +145,44 @@
         "number": "15",
         "label": "qualified demos in 90 days",
         "result": "Three closed deals from the campaign.",
-        "detail": "An adjacent software example with payment-specific targeting and qualification.",
+        "detail": "Callers asked merchants how they handled payments across locations or sales channels.",
         "href": "/case-studies/fintech-payment-platform-appointment-setting/",
         "link": "Read the payment platform case"
       }
     ],
-    "proofIntro": "Published software campaigns with their own audiences and timeframes. These are past outcomes, not a forecast for your product.",
-    "resources": "<a href=\"/articles/qualify-software-demo-before-booking/\">Software demo qualification guide</a> · <a href=\"/articles/b2b-appointment-setting-saas-companies/\">SaaS appointment-setting guide</a> · <a href=\"/articles/b2b-lead-generation-software-companies/\">Software lead generation guide</a> · <a href=\"/services/hr-tech-lead-generation/\">HR tech lead generation and appointment setting</a>",
+    "proofIntro": "Two other software campaigns show how the buyer and the meeting change with the product.",
+    "resources": "<a href=\"/articles/b2b-appointment-setting-saas-companies/\">How to book qualified SaaS demos with cold calling</a> · <a href=\"/articles/qualify-software-demo-before-booking/\">Software demo qualification checklist</a> · <a href=\"/services/hr-tech-lead-generation/\">HR tech lead generation</a>",
     "faq": [
       {
-        "q": "Do you book product demos or discovery calls?",
-        "a": "We agree the meeting type around your sales process. A defined use case may justify a focused demo; an unclear environment may need discovery first. The buyer knows the purpose and your seller receives the context."
+        "q": "Do you call prospects who have never asked for a demo?",
+        "a": "Yes. We agree on the target market, research suitable accounts and call a person who owns the relevant workflow. Their answers tell us whether to offer a demo, arrange a callback or close the record."
       },
       {
-        "q": "Can you target specific software buyers?",
-        "a": "We agree account profiles, buyer roles, territories and exclusions. Relevant existing tools or operating signals can inform research when verified. We do not treat an assumed technology stack as a confirmed fact."
+        "q": "Can you work from our existing SaaS prospect list?",
+        "a": "Yes. We can use a list you supply, exclude customers and open deals, and scope any contact research before calling. If you need a new list, we agree on the cost and criteria first."
       },
       {
-        "q": "What happens when budget or buying authority is unknown?",
-        "a": "We record the gap and follow your acceptance rules. Early interest does not establish purchasing authority or approved budget. Your seller develops the decision path during discovery."
+        "q": "What if the person we reach cannot approve a purchase?",
+        "a": "A user can still explain the problem or introduce the person responsible. We record their role and check your booking criteria before reserving time with a seller."
       },
       {
-        "q": "Can you follow up old demo enquiries?",
-        "a": "Yes, when the records and outreach are suitable for the agreed campaign. A dormant trial, event list or old enquiry needs a relevant new reason for contact. Lead reactivation may be the better service for that scope."
+        "q": "Can you follow up on old trials or demo requests?",
+        "a": "Yes. For an old inquiry, we start with the original request and check whether the buyer is still evaluating. Trial follow-up can be scoped as a lead reactivation campaign."
       },
       {
-        "q": "What does SaaS appointment setting cost?",
-        "a": "Campaign-ready managed programs start at US$4,000 per month, with usable accounts or contacts, a defined offer and market, CRM and calendar access, and available sellers. Research, licensed data and extra resources affect scope. Most programs begin with an initial three-month engagement; confirm your proposal."
+        "q": "What does a managed SaaS campaign cost?",
+        "a": "Programs start at US$4,000 per month for a campaign-ready team. Extra research, data or calling capacity is quoted separately. Your proposal sets the scope and terms."
       },
       {
-        "q": "Do you guarantee demos or new customers?",
-        "a": "No fixed demo volume or customer outcome is promised here. Results depend on product relevance, audience, data, access to buyers and sales follow-through. Published results describe individual past campaigns."
+        "q": "How many demos can we expect?",
+        "a": "List quality, the size of the market, the offer and access to buyers all affect bookings. We review those inputs with you when scoping a campaign and report the actual results."
       },
       {
-        "q": "Who handles the demo and the follow-up sale?",
-        "a": "Your team runs discovery and product demonstrations, technical evaluation, proposals and closing. We agree prospecting, confirmation, rescheduling, handoff and feedback responsibilities before launch."
+        "q": "Who runs the software demonstration?",
+        "a": "Your product specialist or account executive leads the demo. CallTeam passes on the use case, attendees, questions and any technical details that still need checking."
       }
     ],
-    "serviceType": "SaaS Appointment Setting Services"
+    "serviceType": "B2B SaaS Lead Generation and Appointment Setting"
   },
   "msp": {
     "slug": "msp-lead-generation",
