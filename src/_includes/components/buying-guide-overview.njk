@@ -5,7 +5,7 @@
     <p>{{ buyingOverview.proof.text }}</p>
     <a href="{{ buyingOverview.proof.href }}">{{ buyingOverview.proof.label }}</a>
   </aside>
-  <div class="buying-guide-table" role="region" aria-labelledby="{{ buyingOverview.id }}-title" tabindex="0">
+  <div class="buying-guide-table{% if buyingOverview.mobileCards %} buying-guide-cards{% endif %}" role="region" aria-labelledby="{{ buyingOverview.id }}-title" tabindex="0">
     <table>
       <thead>
         <tr>{% for column in buyingOverview.columns %}<th scope="col">{{ column }}</th>{% endfor %}</tr>
@@ -14,7 +14,7 @@
         {% for row in buyingOverview.rows %}
         <tr{% if row.featured %} class="buying-guide-featured"{% endif %}>
           <th scope="row">{% if row.href %}<a href="{{ row.href }}">{{ row.label }}</a>{% else %}{{ row.label }}{% endif %}</th>
-          {% for detail in row.details %}<td>{{ detail }}</td>{% endfor %}
+          {% for detail in row.details %}<td>{% if buyingOverview.mobileCards %}<span class="buying-guide-mobile-label" aria-hidden="true">{{ buyingOverview.columns[loop.index] }}</span>{% endif %}{{ detail }}</td>{% endfor %}
         </tr>
         {% endfor %}
       </tbody>

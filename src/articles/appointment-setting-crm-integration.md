@@ -1,20 +1,49 @@
 ---
 authorKey: "harjSingh"
 layout: layouts/article.njk
-pageStyles: ["/assets/css/contextual-tools.css"]
+pageStyles: ["/assets/css/contextual-tools.css", "/assets/css/section-jump-menu.css"]
 tags: ["articles"]
-title: "Appointment Setting With CRM Integration: What Your Provider Should Deliver"
-seoTitle: "Appointment Setting With CRM Integration | CallTeam"
-description: "Compare appointment setting services with CRM integration. Check data ownership, duplicate handling, meeting updates and reporting before hiring a provider."
+title: "Appointment Setting With CRM Integration: See a Sample Handoff"
+seoTitle: "Appointment Setting With CRM Integration | Sample Handoff"
+description: "See a sample CRM record for a booked B2B meeting. Compare direct CRM access, connectors and imports, then check who updates a reschedule or a no-show."
 date: "2026-10-09"
-modified: "2026-10-09"
+modified: "2026-12-02"
+contentLanguage: "en-CA"
 category: "CRM and Appointment Setting"
 permalink: "/articles/appointment-setting-crm-integration/"
 canonicalUrl: "https://www.callteam.ca/articles/appointment-setting-crm-integration/"
 cluster: "B2B Appointment Setting"
 articleType: "Buyer guide"
 topics: ["appointment setting with CRM integration", "sales appointment setting services", "CRM appointment tracking", "outsourced SDR CRM workflow", "appointment setting reporting"]
-quickAnswer: "Appointment setting services with CRM integration connect prospecting, calls, qualification and meeting outcomes to your customer records. Before hiring a provider, agree on the CRM access method, record matching, required fields, account ownership, update timing and reporting. Ask to test a new contact, an existing contact and a rescheduled meeting so you can see how the workflow behaves."
+articleIntroInclude: "components/buying-guide-overview.njk"
+articleJumpLinks:
+  - { href: "#crm-handoff", label: "Sample CRM handoff" }
+  - { href: "#crm-access", label: "Access or import" }
+  - { href: "#crm-fields", label: "Fields to capture" }
+  - { href: "#crm-meeting", label: "Meeting changes" }
+  - { href: "#crm-test", label: "Test the workflow" }
+buyingOverview:
+  mobileCards: true
+  id: "crm-handoff"
+  heading: "What sales should see when a meeting is booked"
+  note: "Illustrative CRM record for a fleet repair campaign. The account and appointment below are fictional."
+  proof:
+    text: "In a separate SaaS campaign, CallTeam booked 11 qualified demos in 90 days. Four became sales opportunities."
+    href: "/case-studies/saas-demo-appointment-setting/"
+    label: "Read the SaaS campaign results"
+  columns: ["CRM field", "Example entry"]
+  rows:
+    - label: "Account and contact"
+      details: ["West Depot · fleet manager · existing account record"]
+    - label: "Reason for meeting"
+      details: ["Regular shop has a three-week wait. Needs a backup for high-roof vans."]
+    - label: "Appointment and owner"
+      details: ["Thursday, 10 a.m. Central · assigned to the commercial sales rep"]
+    - label: "Next action"
+      details: ["Sales will confirm bay clearance and estimate turnaround before the call."]
+    - label: "If the buyer reschedules"
+      details: ["Move this appointment on the same record. Keep one booking and update the owner’s task."]
+quickAnswer: "Yes, an appointment setting provider can work with your existing CRM. Agree on direct access, a supported connector or an import before the first call. Ask to see one booked meeting with the buyer’s reason, sales owner and next action. Then move the meeting and check that the same record updates."
 relatedService:
   title: "B2B Appointment Setting Services"
   url: "/services/b2b-appointment-setting/"
@@ -75,7 +104,7 @@ ctaUrl: "https://calendly.com/hello-callteam/new-meeting"
 
 An appointment-setting company says it booked a meeting. Your salesperson opens the CRM and finds two copies of the contact, no clear account owner and a note that says only “interested.” The calendar is fuller, but someone still has to reconstruct the conversation.
 
-For a buyer comparing sales appointment setting services with CRM integration, the useful question is what reaches the sales team and how reliably it stays current. A provider should be able to explain that workflow before you pay for a campaign. Use the checks below to compare the scope, spot missing responsibilities and request a practical demonstration.
+Ask the provider to move a test meeting while your salesperson watches. Can sales still see the buyer’s reason for meeting, the new time and who owns the next step?
 
 Choosing the CRM itself? Compare our [seven CRMs for outbound sales and cold calling](/resources/best-crm-for-outbound-sales/), with subscription costs and a free workflow checklist.
 
@@ -86,6 +115,8 @@ CRM means customer relationship management: the system your team uses to keep tr
 The agreed workflow should cover account and contact records, calling outcomes, qualification details, meeting status and follow-up responsibility. Some providers update those records directly. Others use a connection between systems or a controlled import. The method matters because it changes how quickly information appears and who must correct it.
 
 A calendar invitation alone cannot answer all those questions. For the broader campaign scope, see CallTeam's [B2B appointment setting services](/services/b2b-appointment-setting/); this guide focuses on the records and operating controls behind the booking.
+
+<span id="crm-access" class="library-anchor-target"></span>
 
 ## Choose how the provider will work with your CRM
 
@@ -99,6 +130,8 @@ Ask for a simple explanation of how information enters and leaves your system. T
 | Custom connection | Technical work connects a specific workflow | Build scope, testing, maintenance and support costs |
 
 The right choice depends on campaign volume, reporting needs and the systems already in place. Direct access can suit a straightforward process, while a multi-system workflow may need more configuration. The important point is to agree on what the client and provider will each operate.
+
+<span id="crm-fields" class="library-anchor-target"></span>
 
 ## Agree on the fields before the first prospect is called
 
@@ -128,6 +161,8 @@ Matching rules depend on the platform and how records are created. HubSpot docum
 
 Write down who may create, update or merge records and which fields the provider must preserve. Include account ownership, existing opportunity status and contact restrictions. A disagreement about ownership should be resolved before two people contact the same buyer with different messages.
 
+<span id="crm-meeting" class="library-anchor-target"></span>
+
 ## Keep meeting changes connected to the original booking
 
 A prospect moves the meeting, asks for a colleague to attend or decides the timing is wrong. The person managing the calendar must know how that change reaches the CRM and the salesperson.
@@ -135,6 +170,8 @@ A prospect moves the meeting, asks for a colleague to attend or decides the timi
 Use distinct outcomes for booked, rescheduled, cancelled, held and no-show. Agree whether a reschedule updates the original meeting or creates a linked replacement, then make sure reporting does not count that change as another new prospect. Sales acceptance belongs in its own field because a held meeting can still fail the agreed qualification standard.
 
 This is also where responsibility often becomes unclear. Name who confirms attendance, updates cancellations and records the next action. For the conversation context passed to the account executive, use the separate [SDR-to-sales handoff guide](/articles/how-to-hand-off-qualified-appointment-from-sdr-to-sales/).
+
+<span id="crm-test" class="library-anchor-target"></span>
 
 ## Test the workflow with ordinary problems
 

@@ -195,3 +195,56 @@
     gap: 6px;
   }
 }
+
+.buying-guide-mobile-label {
+  display: none;
+}
+
+@media (max-width: 680px) {
+  .buying-guide-cards {
+    border: 0;
+    background: transparent;
+  }
+
+  .buying-guide-cards table {
+    min-width: 0;
+    display: block;
+  }
+
+  .buying-guide-cards thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .buying-guide-cards tbody,
+  .buying-guide-cards tbody tr > * {
+    display: block;
+  }
+
+  .buying-guide-cards tbody tr {
+    display: block;
+    margin-bottom: 10px;
+    border: 1px solid #deded8;
+    background: #fff;
+  }
+
+  .buying-guide-cards th[scope="row"] {
+    background: #f5f4f0;
+    font-size: 15px;
+  }
+
+  .buying-guide-cards tbody td {
+    padding: 7px 12px;
+    border: 0;
+  }
+
+  .buying-guide-mobile-label {
+    display: block;
+    font-weight: 600;
+    font-size: 12px;
+    color: #555;
+  }
+}

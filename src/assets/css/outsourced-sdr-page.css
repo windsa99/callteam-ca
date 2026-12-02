@@ -212,3 +212,9 @@
   .sdr-page .sdr-faq-list summary { font-size: 16px; }
   .sdr-page .sdr-faq-list details p { font-size: 15px; }
 }
+
+.sdr-page .sdr-reading-layout { padding-bottom: 36px; }
+.sdr-reading-layout .reading-main > section:not(.sdr-proof-strip) { padding: clamp(30px, 4vw, 60px) clamp(14px, 2.5vw, 32px); }
+.sdr-reading-layout .section-jump-menu p { color: #555; }
+.sdr-reading-layout .section-jump-menu ul { margin: 0; }
+.sdr-page .sdr-hero p a { color: inherit; text-underline-offset: 3px; }

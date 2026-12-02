@@ -3,13 +3,21 @@ layout: layouts/base.njk
 pageStyles:
   - /assets/css/contextual-tools.css
   - /assets/css/outsourced-sdr-page.css
+  - /assets/css/section-jump-menu.css
+sdrJumpLinks:
+  - { href: "#sdr-results", label: "Campaign results" }
+  - { href: "#sdr-process", label: "Who does what" }
+  - { href: "#sdr-handoff", label: "What sales receives" }
+  - { href: "#sdr-pricing", label: "Price and scope" }
+  - { href: "#faq", label: "Hiring questions" }
 permalink: "/services/outsourced-sdr/"
 title: "Outsourced SDR & BDR Services"
-seoTitle: "Outsourced SDR & BDR Services for B2B Companies | CallTeam"
-description: "Outsource SDR and BDR work to CallTeam: prospect research, human calling, follow-up, qualified meetings and CRM handoff. Managed programs from US$4,000/month."
+seoTitle: "Outsourced SDR Services: Pricing, Scope and Results | CallTeam"
+description: "See what an outsourced SDR team handles, what your sellers own and what reaches your CRM. Managed B2B calling starts at US$4,000/month with a campaign-ready list."
 canonicalUrl: "https://www.callteam.ca/services/outsourced-sdr/"
-modified: "2026-10-29"
-socialTitle: "Outsourced SDR & BDR Services for B2B Companies | CallTeam"
+modified: "2026-12-02"
+contentLanguage: "en-CA"
+socialTitle: "Outsourced SDR Services: Pricing, Scope and Results | CallTeam"
 socialDescription: "Your outsourced SDR and BDR team. See the process, real campaign results, scope, and tools to plan your next move."
 contextualTools:
   campaign:
@@ -32,9 +40,9 @@ faqSchema: |
         "@type": "WebPage",
         "@id": "https://www.callteam.ca/services/outsourced-sdr/#webpage",
         "url": "https://www.callteam.ca/services/outsourced-sdr/",
-        "name": "Outsourced SDR & BDR Services for B2B Companies | CallTeam",
-        "description": "Outsource SDR and BDR work to CallTeam: prospect research, human calling, follow-up, qualified meetings and CRM handoff. Managed programs from US$4,000/month.",
-        "dateModified": "2026-10-29",
+        "name": "Outsourced SDR Services: Pricing, Scope and Results | CallTeam",
+        "description": "See what an outsourced SDR team handles, what your sellers own and what reaches your CRM. Managed B2B calling starts at US$4,000/month with a campaign-ready list.",
+        "dateModified": "2026-12-02",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://www.callteam.ca/#website"
@@ -259,12 +267,12 @@ awardPlacements: true
   <section class="hero sdr-hero">
     <div>
       <div class="sdr-eyebrow">Managed B2B sales development</div>
-      <h1>Your outsourced SDR and BDR team. <span class="highlight">More qualified sales conversations.</span></h1>
-      <p class="sdr-hero-lead">CallTeam researches your target accounts, reaches decision-makers, follows up, qualifies interest, and books meetings with useful context.</p>
-      <p>Your salespeople focus on the conversations and deals they can close. We manage the prospecting work that gets them there.</p>
+      <h1>Outsourced SDR services <span class="highlight">for B2B sales teams.</span></h1>
+      <p class="sdr-hero-lead">We research accounts or work from your list, make the calls, handle callbacks and qualify buyers. Your sales team gets the appointment and CRM notes, then owns discovery, proposals and closing.</p>
+      <p><a href="/case-studies/saas-demo-appointment-setting/">11 qualified demos in 90 days</a> for a location intelligence company. Four became opportunities and two became customers within six months.</p>
       <div class="sdr-cta-row">
         <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener">Book a Free Strategy Call</a>
-        <a href="#sdr-process" class="btn-secondary">See How We Work</a>
+        <a href="#sdr-pricing" class="btn-secondary">See pricing and scope</a>
       </div>
       <div class="sdr-hero-note"><span aria-hidden="true"></span>Canada · United States · International B2B markets</div>
     </div>
@@ -281,6 +289,10 @@ awardPlacements: true
     </div>
   </section>
 
+  {% from "components/section-jump-menu.njk" import sectionJumpMenu %}
+  <div class="reading-layout sdr-reading-layout">
+    {{ sectionJumpMenu(sdrJumpLinks) }}
+    <div class="reading-main">
   <section class="sdr-proof-strip" aria-label="CallTeam track record">
     <div class="container-wide">
       <div><strong>650,000+</strong><span>outbound calls made</span></div>
@@ -294,7 +306,7 @@ awardPlacements: true
   <section id="sdr-results" class="sdr-results-section">
     <div class="container-wide">
       <div class="section-label">Real results from past CallTeam campaigns</div>
-      <h2>Relevant conversations. Measurable progress.</h2>
+      <h2>What two outsourced SDR campaigns produced</h2>
       <p class="sdr-section-intro">Each campaign starts with a specific offer and buyer. Here is what that work produced in two different markets.</p>
       <div class="sdr-evidence-grid">
         <article class="sdr-evidence-card">
@@ -354,7 +366,7 @@ awardPlacements: true
   <section id="sdr-process" class="sdr-launch-section">
     <div class="container-wide">
       <div class="section-label">How SDR and BDR outsourcing works</div>
-      <h2>One connected process, from your offer to the handoff.</h2>
+      <h2>Who owns the list, calls and CRM updates?</h2>
       <p class="sdr-section-intro">You should know what happens before, during, and after the calls. We agree the audience, message, systems, and qualification standard before execution.</p>
       <div class="sdr-launch-panel">
         <div class="sdr-launch-head"><span>YOUR CAMPAIGN WORKFLOW</span><strong>PREPARE · EXECUTE · IMPROVE</strong></div>
@@ -374,7 +386,7 @@ awardPlacements: true
     </div>
   </section>
 
-  <section class="sdr-handoff-section">
+  <section class="sdr-handoff-section" id="sdr-handoff">
     <div class="container-wide sdr-two-column">
       <div>
         <div class="section-label">The meeting is only useful with context</div>
@@ -504,6 +516,8 @@ awardPlacements: true
   </section>
 
 
+    </div>
+  </div>
 <section class="cta-band sdr-final-cta">
     <div class="section-label">Build your next campaign with CallTeam</div>
     <h2>Give your salespeople more time to <span class="highlight">sell.</span></h2>

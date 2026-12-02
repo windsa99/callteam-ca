@@ -1,0 +1,5 @@
+.objection-replies { margin: 14px 0; }
+.objection-replies > div { border-bottom: 1px solid #deded8; padding: 12px 0; }
+.objection-replies dt { font: 700 1.13rem/1.4 Archivo, sans-serif; }
+.objection-replies dd { margin: 4px 0 0; line-height: 1.6; }
+.objection-replies a { color: inherit; text-underline-offset: 3px; }
