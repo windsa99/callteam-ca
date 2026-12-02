@@ -16,17 +16,29 @@ module.exports = {
   },
   canada: {
     name: 'B2B Lead Generation Services in Canada',
-    serviceType: 'Managed B2B lead generation for Canadian and Canada-to-US campaigns',
-    summary: 'Calgary-based CallTeam researches accounts, calls buyers, follows up and books qualified B2B meetings across Canada and the United States.',
-    countries: ['Canada', 'United States'],
+    serviceType: 'B2B lead generation, cold calling and appointment setting in Canada',
+    summary: 'Calgary-based CallTeam runs human cold calling, follow-up, qualification and appointment setting for Canadian businesses. We use your prospect list or build one for your market.',
+    countries: ['Canada'],
+    markets: [
+      {region: 'British Columbia', cities: 'Vancouver, Surrey, Burnaby, Richmond, Victoria, Kelowna, Abbotsford and Nanaimo.'},
+      {region: 'Alberta', cities: 'Calgary, Edmonton, Red Deer, Lethbridge, Medicine Hat and Grande Prairie.'},
+      {region: 'Saskatchewan', cities: 'Saskatoon, Regina and Prince Albert.'},
+      {region: 'Manitoba', cities: 'Winnipeg and Brandon.'},
+      {region: 'Ontario', cities: 'Toronto and the GTA, including Mississauga, Brampton, Markham and Vaughan. Also Ottawa, Hamilton, Kitchener-Waterloo, London, Windsor, Oshawa, Barrie, St. Catharines, Kingston, Greater Sudbury and Thunder Bay.'},
+      {region: 'Quebec', cities: 'Montréal, Laval, Longueuil, Quebec City, Gatineau, Sherbrooke and Trois-Rivières.'},
+      {region: 'New Brunswick', cities: 'Moncton, Saint John and Fredericton.'},
+      {region: 'Nova Scotia', cities: 'Halifax, Dartmouth and Sydney.'},
+      {region: 'Prince Edward Island', cities: 'Charlottetown and Summerside.'},
+      {region: 'Newfoundland and Labrador', cities: 'St. John’s and Corner Brook.'},
+      {region: 'Northern Canada', cities: 'Whitehorse, Yellowknife and Iqaluit by request.'}
+    ],
     faq: [
-      {q: 'Is CallTeam a Canadian B2B lead generation company?', a: 'Yes. CallTeam is based in Calgary. Your proposal names the hours and delivery arrangements for your campaign, including any caller location requirements.'},
-      {q: 'Which Canadian markets can a campaign target?', a: 'We can scope one province, several provinces or a national campaign. Tell us where you can deliver and which industries and roles your team wants to reach.'},
-      {q: 'Can CallTeam help a Canadian company sell into the US?', a: 'Yes. We can run US outreach alongside a Canadian campaign. Your sales team can see which territory each conversation or appointment came from.'},
-      {q: 'Do you provide French-language lead generation?', a: 'We offer English-language outreach. If you need French, ask us to confirm the assigned caller and the language of the follow-ups and meeting notes in your proposal.'},
-      {q: 'Are your Canadian campaign prices in CAD or USD?', a: 'The published starting price is US$4,000 per month. The written proposal confirms billing currency and any additional costs for your campaign.'},
-      {q: 'Can you use our Canadian prospect list?', a: 'Yes. We review account fit, contact fields, duplicates and exclusions before calling. If data is missing or out of date, we can quote additional research.'},
-      {q: 'How will we know whether the leads are useful?', a: 'Agree on what a useful meeting looks like before we dial. Review bookings, attendance and sales acceptance separately so you can see which conversations were worth your sellers’ time.'}
+      {q: 'Is CallTeam a Canadian B2B lead generation company?', a: 'Yes. CallTeam is based in Calgary, Alberta. We run campaigns for Canadian companies across Canada and in international markets.'},
+      {q: 'Can a campaign focus on just one city or province?', a: 'Yes. We can start with specific cities, one province or a national list. Tell us where your business can deliver and who you need to reach.'},
+      {q: 'Can you follow up with existing or older leads?', a: 'Yes. Tell us how the lead came in, when you last spoke and what was discussed. That gives the caller a starting point for the conversation.'},
+      {q: 'Can you make French-language cold calls?', a: 'English is our standard. If you need French, we confirm caller availability and the language of follow-up and meeting notes before launch.'},
+      {q: 'Are Canadian campaigns quoted in CAD or USD?', a: 'We publish the starting rate in US dollars. Your proposal confirms the billing currency, taxes and any extras.'},
+      {q: 'What counts as a qualified appointment?', a: 'We agree on the right role, account fit and reason for meeting before calling. Reporting tracks bookings, attendance and which conversations your sales team accepts.'}
     ]
   }
 };

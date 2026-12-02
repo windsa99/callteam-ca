@@ -3,16 +3,16 @@ layout: layouts/base.njk
 permalink: "/b2b-lead-generation-canada/"
 title: "B2B Lead Generation Services in Canada"
 seoTitle: "B2B Lead Generation Services in Canada | CallTeam"
-description: "Hire CallTeam for B2B lead generation in Canada. Get prospect research, human calling, follow-up and qualified meetings. From US$4,000 per month."
+description: "Calgary-based CallTeam runs B2B lead generation across Canada. Get live cold calls, follow-up and qualified meetings from your prospect list or one we build."
 canonicalUrl: "https://www.callteam.ca/b2b-lead-generation-canada/"
 contentLanguage: "en-CA"
-modified: "2026-11-13"
+modified: "2026-12-01"
 pageStyles: ["/assets/css/commercial-services.css", "/assets/css/market-services.css", "/assets/css/process-video-preview.css", "/assets/css/canada-lead-generation.css"]
 awardPlacements: true
 ---
-{% from "components/award-recognition.njk" import awardPanel, bookingRecognition with context %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set service = marketServices.canada %}
+{% set nomination = canadianChoiceAward2027 %}
 {% include "commercial/market-schema.njk" %}
 <main class="mp-page mp-market-page" id="canada-lead-generation">
   <div class="mp-hero-shell">
@@ -24,156 +24,216 @@ awardPlacements: true
       </nav>
       <div class="mp-hero">
         <div>
-          <p class="mp-kicker">Calgary-based team serving Canada and the US</p>
           <h1>B2B lead generation <span>services in Canada</span></h1>
-          <p class="mp-lead">Hire one team to research accounts, make the calls and follow up. Your sales team gets qualified meetings with the buyer’s reason for talking and the agreed next step in your CRM.</p>
-          <p class="canada-start"><a href="#canada-pricing">From US$4,000 per month</a> for campaign-ready firms.</p>
+          <div class="canada-quick-answer">
+            <strong>Quick answer</strong>
+            <p>CallTeam is a Canadian B2B lead generation company based in Calgary, Alberta. Our team makes live cold calls, follows up, qualifies buyers and books sales meetings. We can work your prospect list or build one around the businesses you want to reach.</p>
+          </div>
           <div class="mp-actions">
             <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="hero">Plan Your Canadian Campaign</a>
-            <a class="mp-text-link" href="#canada-proof">See Canadian client results ↓</a>
+            <a class="mp-text-link" href="#your-prospect-list">Already have leads?</a>
           </div>
         </div>
-        {{ processVideoPreview("Watch how CallTeam works", "Follow one account from the first call to the notes your salesperson receives.", "canada-lead-generation-hero") }}
+        <aside class="canada-track" aria-labelledby="canada-track-title">
+          <h2 id="canada-track-title">CallTeam’s track record</h2>
+          <dl>
+            <div><dt>Outbound calls made</dt><dd>650,000+</dd></div>
+            <div><dt>Clients served</dt><dd>150+</dd></div>
+          </dl>
+          <p>Across our work in Canada and internationally.</p>
+          <a href="#canada-proof">See Canadian campaign results</a>
+        </aside>
       </div>
     </div>
   </div>
 
-  <nav class="mp-jump" aria-label="On this page">
-    <div class="mp-wrap">
-      <a href="#canada-proof">Client results</a><a href="#canadian-targeting">What we handle</a><a href="#coverage-language">Coverage and language</a><a href="#cross-border">Canada to US</a><a href="#canada-pricing">Pricing</a><a href="#questions">FAQs</a>
-    </div>
-  </nav>
+  <div class="mp-wrap canada-layout">
+    <nav class="canada-rail" aria-label="On this page">
+      <p>On this page</p>
+      <ul>
+        <li><a href="#canada-proof">Campaign results</a></li>
+        <li><a href="#canadian-targeting">Services</a></li>
+        <li><a href="#your-prospect-list">Already have leads?</a></li>
+        <li><a href="#coverage-language">Provinces and cities</a></li>
+        <li><a href="#canada-pricing">Pricing</a></li>
+        <li><a href="#questions">FAQs</a></li>
+      </ul>
+    </nav>
 
-  <section class="mp-section mp-proof" id="canada-proof">
-    <div class="mp-wrap">
-      <div class="mp-heading"><h2>Campaign results for Canadian clients</h2></div>
-      <div class="mp-proof-grid canada-proof-grid">
-        <article class="mp-case">
-          <p class="mp-label">MaxSold</p>
-          <h3>5+ estate referral partnerships</h3>
-          <p>CallTeam approached estate law firms and trust companies for referrals. A separate calling campaign brought in 17+ auctioneer sign-ups in six months.</p>
-          <a href="/case-studies/maxsold-partnership-outreach/">Read the MaxSold case study →</a>
-        </article>
-        <article class="mp-case">
-          <p class="mp-label">MaxWell Realty Canada</p>
-          <h3>36 appointments booked in six months</h3>
-          <p>CallTeam booked calls for brokerage teams, including appointments with prospects who had commercial property needs.</p>
-          <a href="/case-studies/maxwell-realty-canada-appointment-setting/">Read the MaxWell Realty Canada case study →</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="mp-section" id="canadian-targeting">
-    <div class="mp-wrap">
-      <div class="mp-heading"><h2>What CallTeam handles for you</h2></div>
-      <div class="mp-scope-grid">
-        <article>
-          <h3>Pick the accounts</h3>
-          <p>Tell us what you sell and which businesses you want to reach. We can use your existing list or quote the work to build one.</p>
-        </article>
-        <article>
-          <h3>Make the calls</h3>
-          <p>Our callers use an opening you approve. They ask about the buyer’s work and keep track of who requested a callback and when.</p>
-        </article>
-        <article>
-          <h3>Book and brief sales</h3>
-          <p>We agree on your meeting criteria before launch. If sales turns down a booking, we review the reason and use it to improve the next calls.</p>
-        </article>
-      </div>
-      <div class="mp-tool-band">
-        <div>
-          <h3>Build a first-pass calling plan</h3>
-          <p>Choose your offer and buyer to get a suggested opening and qualification questions.</p>
+    <div class="canada-content">
+      <section class="mp-section mp-proof" id="canada-proof">
+        <div class="mp-wrap">
+          <div class="mp-heading">
+            <h2>Canadian campaign results</h2>
+          </div>
+          <div class="mp-proof-grid canada-proof-grid">
+            <article class="mp-case canada-result-feature">
+              <p class="mp-label">Canadian fleet repair</p>
+              <h3>27 meetings booked from 880 call attempts</h3>
+              <p>From November 2 to 24, 2026, nine meetings were confirmed held and one prospect became a customer.</p>
+              <a href="/resources/b2b-cold-calling-report/#fleet-source">See the fleet campaign records</a>
+            </article>
+            <article class="mp-case">
+              <p class="mp-label">Mainstreet Research</p>
+              <h3>4+ new research deals in 90 days</h3>
+              <p>We called organizations that commission research. One project was a national survey for Food Banks Canada.</p>
+              <a href="/case-studies/mainstreet-research-lead-generation/">See how Mainstreet won research work</a>
+            </article>
+            <article class="mp-case">
+              <p class="mp-label">Bellwether Technologies</p>
+              <h3>27+ new clients in 12 months</h3>
+              <p>For the Toronto communications company, we reached buyers for telephone town halls, mass texting and phone polling.</p>
+              <a href="/case-studies/bellwether-technologies-outbound-client-acquisition/">Read the Bellwether case study</a>
+            </article>
+            <article class="mp-case">
+              <p class="mp-label">MaxSold</p>
+              <h3>17+ auctioneer sign-ups in six months</h3>
+              <p>A separate campaign developed 5+ referral partnerships with estate law firms and trust companies.</p>
+              <a href="/case-studies/maxsold-partnership-outreach/">See both MaxSold campaigns</a>
+            </article>
+            <article class="mp-case">
+              <p class="mp-label">MaxWell Realty Canada</p>
+              <h3>36 appointments booked in six months</h3>
+              <p>Our callers arranged conversations for brokerage teams, including with prospects looking for commercial property.</p>
+              <a href="/case-studies/maxwell-realty-canada-appointment-setting/">Read the MaxWell Realty Canada case study</a>
+            </article>
+            <article class="mp-case">
+              <p class="mp-label">HomeLife Realty</p>
+              <h3>36 webinar registrations and 18 follow-up appointments</h3>
+              <p>We called older residential and commercial leads over six months.</p>
+              <a href="/case-studies/homelife-realty-lead-reactivation/">See the HomeLife follow-up campaign</a>
+            </article>
+            <article class="mp-case">
+              <p class="mp-label">Anytime Fitness</p>
+              <h3>27 membership sign-ups in six months</h3>
+              <p>We called former gym members in Canada with an offer to rejoin.</p>
+              <a href="/case-studies/anytime-fitness-membership-reactivation/">Read the Anytime Fitness case study</a>
+            </article>
+          </div>
+          <div class="canada-award">
+            <img src="{{ nomination.image }}" width="{{ nomination.imageWidth }}" height="{{ nomination.imageHeight }}" alt="" loading="lazy" decoding="async">
+            <div>
+              <a href="{{ nomination.url }}">{{ nomination.year }} {{ nomination.programme }} {{ nomination.status }}</a>
+              <p>{{ nomination.category }} · {{ nomination.location }}</p>
+            </div>
+          </div>
         </div>
-        <a class="mp-button" href="/b2b-outbound-campaign-planner/">See How We’d Run Your Campaign →</a>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <section class="mp-section mp-paper" id="coverage-language">
-    <div class="mp-wrap">
-      <div class="mp-heading"><h2>Canadian coverage and language</h2></div>
-      <div class="mp-territory-grid">
-        <article>
-          <h3>Provinces and time zones</h3>
-          <p>Pick the provinces you can serve. We schedule calls and callbacks in each buyer’s local time.</p>
-        </article>
-        <article>
-          <h3>English and French requirements</h3>
-          <p>CallTeam offers English-language campaigns. For Quebec or other French-speaking buyers, ask us to confirm who can call, follow up and take the sales handoff in French before you sign.</p>
-        </article>
-      </div>
-      <p>Before launch, we agree on account exclusions, who records opt-outs and who can access the CRM. See how we set up <a href="/services/b2b-telemarketing/#contact-controls">contact controls for B2B calling</a>.</p>
-    </div>
-  </section>
+      <section class="mp-section" id="canadian-targeting">
+        <div class="mp-wrap">
+          <div class="mp-heading"><h2>What CallTeam runs for you</h2></div>
+          <div class="mp-scope-grid">
+            <article>
+              <h3><a href="/services/b2b-cold-calling/">B2B cold calling</a></h3>
+              <p>Our callers reach decision-makers, leave live voicemails or use approved prerecorded drops, and follow up when buyers ask us to call back.</p>
+            </article>
+            <article>
+              <h3><a href="/services/b2b-appointment-setting/">Appointment setting</a></h3>
+              <p>We agree on what qualifies a meeting, confirm the booking and send your salesperson the buyer’s reason for taking it.</p>
+            </article>
+            <article>
+              <h3><a href="/services/outsourced-sdr/">Outsourced SDR services</a></h3>
+              <p>Give one team responsibility for prospect research, outreach, follow-up and CRM updates. We review the campaign with you and adjust targeting when needed.</p>
+            </article>
+          </div>
+          <div class="canada-process">
+            {{ processVideoPreview("Watch how CallTeam works", "See how an account moves from the first call to the meeting notes your salesperson receives.", "canada-lead-generation-process") }}
+            <aside class="mp-note" aria-labelledby="canada-handoff-title">
+              <p class="mp-label">Example CRM handoff</p>
+              <h3 id="canada-handoff-title">An Alberta fleet repair meeting</h3>
+              <dl>
+                <div><dt>Buyer</dt><dd>Operations manager responsible for a fleet of 22 vehicles.</dd></div>
+                <div><dt>Need</dt><dd>Backup repair coverage when the primary shop is full.</dd></div>
+                <div><dt>Next step</dt><dd>Review turnaround times with the service manager.</dd></div>
+                <div><dt>Still open</dt><dd>Who approves new vendors and which locations need coverage.</dd></div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </section>
 
-  <section class="mp-section" id="cross-border">
-    <div class="mp-wrap mp-split">
-      <div>
-        <h2>Running a campaign in Canada and the US?</h2>
-        <p>We track Canadian and US results separately so you can see where appointments come from. Before outreach starts, we agree which seller takes each territory.</p>
-        <p>For a first test in a new American market, see our <a href="/services/us-market-entry-sales/">US market entry sales service</a>.</p>
-      </div>
-      <aside class="mp-note">
-        <p class="mp-label">Example CRM handoff</p>
-        <h3>A fleet repair conversation in Alberta</h3>
-        <dl>
-          <div><dt>Buyer</dt><dd>Operations manager responsible for a 22-vehicle fleet.</dd></div>
-          <div><dt>Reason</dt><dd>Needs a backup repair shop when its main vendor is full.</dd></div>
-          <div><dt>Next step</dt><dd>Review turnaround times with the service manager.</dd></div>
-          <div><dt>Still open</dt><dd>Who approves a new vendor and which locations are in scope.</dd></div>
-        </dl>
-      </aside>
-    </div>
-  </section>
+      <section class="mp-section mp-paper" id="your-prospect-list">
+        <div class="mp-wrap">
+          <div class="mp-heading"><h2>Already have a prospect list?</h2></div>
+          <div class="mp-territory-grid">
+            <article>
+              <h3>Put your existing list to work</h3>
+              <p>Bring a spreadsheet or CRM list. We check the account fit and contact fields, agree on exclusions and decide which accounts to call first.</p>
+            </article>
+            <article>
+              <h3>Build a list around your buyers</h3>
+              <p>Give us the industries, company sizes and job titles you want to reach. We can quote the research and data needed to fill the list.</p>
+            </article>
+          </div>
+          <div class="mp-tool-band">
+            <div>
+              <h3>Preview your calling plan</h3>
+              <p>Use your offer and target buyer to get a suggested opener and qualification questions.</p>
+            </div>
+            <a class="mp-button" href="/b2b-outbound-campaign-planner/">See How We’d Run Your Campaign</a>
+          </div>
+        </div>
+      </section>
 
-  <section class="mp-section mp-paper" id="canada-pricing">
-    <div class="mp-wrap mp-split">
-      <div>
-        <h2>Canadian lead generation pricing</h2>
-        <p>The starting rate assumes an established offer, a defined market, usable account data, CRM and calendar access, and a team ready to take meetings.</p>
-        <p>Most programs begin with three months. At the starting monthly rate, that’s US$12,000 before tax. New research, licensed data or extra markets can change the quote. Your proposal confirms the billing currency, applicable taxes and payment terms.</p>
-        <p><a href="/pricing/">See pricing, scope and what affects the quote →</a></p>
-      </div>
-      <aside class="mp-tool">
-        <h3>Work out what the campaign needs to return</h3>
-        <p>Use your own deal value, conversion assumptions and budget to see how many customers would cover the cost.</p>
-        <a class="mp-button" href="/b2b-lead-generation-roi-calculator/">Calculate Your Campaign ROI →</a>
-      </aside>
-    </div>
-  </section>
+      <section class="mp-section" id="coverage-language">
+        <div class="mp-wrap">
+          <div class="mp-heading">
+            <h2>Canadian cities and provinces we cover</h2>
+            <p>Choose a city, province or national list. We call in the buyer’s local time and assign follow-ups by territory.</p>
+          </div>
+          <dl class="canada-markets">
+            {% for market in service.markets %}
+            <div><dt>{{ market.region }}</dt><dd>{{ market.cities }}</dd></div>
+            {% endfor %}
+          </dl>
+          <div class="canada-cross-border" id="cross-border">
+            <h3>Selling outside Canada?</h3>
+            <p>We can run outreach into the United States and other international markets. For a combined campaign, we track results by territory so each seller knows which meetings to take. See our <a href="/services/us-market-entry-sales/">US market entry service</a>.</p>
+          </div>
+        </div>
+      </section>
 
-  <section class="mp-section" id="choose-canada-service">
-    <div class="mp-wrap">
-      <div class="mp-heading"><h2>Compare providers or prepare your first call</h2></div>
-      <div class="mp-scope-grid">
-        <article>
-          <h3><a href="/articles/best-b2b-lead-generation-companies-canada/">Compare six Canadian providers</a></h3>
-          <p>See each provider’s fit, language coverage and pricing before asking for quotes.</p>
-        </article>
-        <article>
-          <h3><a href="/cold-call-script-checker/">Check a cold call opener</a></h3>
-          <p>Run your opening through the free checker before using it with buyers.</p>
-        </article>
-        <article>
-          <h3><a href="/b2b-meeting-quality-check/">Check meeting quality</a></h3>
-          <p>Track the share of bookings that take place and meet your sales criteria.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+      <section class="mp-section mp-paper" id="canada-pricing">
+        <div class="mp-wrap mp-split">
+          <div>
+            <h2>Canadian lead generation pricing</h2>
+            <p class="mp-price">US$4,000 <span>per month to start</span></p>
+            <p>The starting rate assumes an established offer, a defined market, usable account data and a sales team ready to take meetings. Most campaigns begin with three months.</p>
+            <p>New research, licensed data or extra markets can change the cost. Your proposal confirms the billing currency, applicable taxes and payment terms.</p>
+            <p><a href="/pricing/">See pricing and scope</a></p>
+          </div>
+          <aside class="mp-tool">
+            <h3>Check what the campaign needs to earn</h3>
+            <p>Enter your deal value and conversion assumptions to see how many new customers would cover the cost.</p>
+            <a class="mp-button" href="/b2b-lead-generation-roi-calculator/">Calculate Your Campaign ROI</a>
+          </aside>
+        </div>
+      </section>
 
-  {{ awardPanel("recognition-canada-lead", "compact", "CallTeam’s outbound sales awards", "CallTeam’s Canadian outbound and appointment setting work earned recognition from International Elite 100 and Global 100.") }}
-  {% set faqHeading = "Canadian lead generation FAQs" %}
-  {% include "commercial/faq.njk" %}
+      {% set faqHeading = "Canadian lead generation FAQs" %}
+      {% include "commercial/faq.njk" %}
+
+      <section class="mp-section canada-resources" id="choose-canada-service">
+        <div class="mp-wrap">
+          <h2>Compare providers and prepare for your first call</h2>
+          <ul>
+            <li><a href="/articles/best-b2b-lead-generation-companies-canada/">Compare Canadian B2B lead generation companies</a></li>
+            <li><a href="/articles/best-b2b-cold-calling-companies-canada/">Compare Canadian cold calling companies</a></li>
+            <li><a href="/cold-call-script-checker/">Check your cold call opener</a></li>
+            <li><a href="/b2b-meeting-quality-check/">Check the quality of your booked meetings</a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </div>
+
   <section class="mp-final">
     <div class="mp-wrap">
       <h2>Talk through your Canadian campaign</h2>
-      <p>Bring your offer and one account you’d like to win. We’ll talk through who we’d call and what we’d need to launch.</p>
-      {{ bookingRecognition("recognition-canada-lead-booking") }}
+      <p>Bring your offer and one account you’d like to win. We’ll plan who to call and what to ask.</p>
       <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="closing">Book a Free 30-Minute Strategy Call</a>
-      <a class="mp-final-text" href="#contact">Send us your campaign requirements →</a>
+      <a class="mp-final-text" href="#contact">Send us your campaign requirements</a>
     </div>
   </section>
 </main>
