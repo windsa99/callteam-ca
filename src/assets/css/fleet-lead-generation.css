@@ -1,0 +1,24 @@
+.fleet-page h1 {
+  max-width: 18ch;
+  font-size: clamp(3.15rem, 4.45vw, 4.35rem);
+}
+.fleet-page .cp-proof-primary { margin-bottom: 8px; }
+.fleet-page .fleet-proof-credit { margin: 0 0 18px; font-size: .9rem; line-height: 1.5; color: #e3eae7; }
+.fleet-page .fleet-proof-credit a { color: white; }
+.fleet-page .cp-proof dl { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 12px; }
+.fleet-page .cp-proof dd { font-size: clamp(1.35rem, 2.3vw, 1.85rem); }
+.fleet-page .fleet-targets td { font-weight: 400; }
+.fleet-page .fleet-targets th:first-child { width: 32%; }
+.fleet-page .fleet-player { margin-block: 18px; max-width: 39rem; }
+.fleet-page .fleet-player details { border-block: 1px solid var(--cp-line); }
+.fleet-page .fleet-player summary,
+.fleet-page .fleet-faq summary { padding-block: 14px; cursor: pointer; font-weight: 650; }
+.fleet-page .fleet-player video { display: block; width: 100%; height: auto; }
+.fleet-page .fleet-faq { margin-block: 18px; }
+.fleet-page .fleet-faq details { border-block-start: 1px solid var(--cp-line); }
+.fleet-page .fleet-faq details:last-child { border-block-end: 1px solid var(--cp-line); }
+.fleet-page .fleet-faq p { margin: 0 0 16px; line-height: 1.6; }
+.fleet-page .cp-close-actions .cp-button { font-size: .96rem; }
+@media (max-width: 720px) {
+  .fleet-page h1 { font-size: clamp(2.2rem, 10vw, 3.55rem); }
+}

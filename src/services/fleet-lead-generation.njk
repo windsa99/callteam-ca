@@ -1,0 +1,131 @@
+---
+layout: layouts/base.njk
+permalink: "/services/fleet-lead-generation/"
+title: "Fleet lead generation for auto repair and collision shops"
+seoTitle: "Fleet Lead Generation for Auto Repair & Collision Shops | CallTeam"
+description: "CallTeam books meetings with commercial fleet buyers for repair shops. See Canadian campaign results, hear a fleet call and plan outreach in your service area."
+canonicalUrl: "https://www.callteam.ca/services/fleet-lead-generation/"
+contentLanguage: "en-CA"
+date: "2026-12-03"
+modified: "2026-12-03"
+authorKey: "harjSingh"
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/fleet-lead-generation.css"
+fleetQuestions:
+  - q: "Do we need our own fleet prospect list?"
+    a: "No. If you have a list, bring it. We’ll flag existing customers and fill in the depots or contacts you still need."
+  - q: "Can you book meetings for a mechanical repair shop?"
+    a: "Yes. Tell us which vehicles you service and which jobs you want, such as brake work on vans. We use that to qualify each fleet."
+  - q: "What happens if the fleet uses a national repair network?"
+    a: "We check whether the depot can use a backup shop. If the network chooses suppliers, we find its purchasing contact or application process. We stop outreach if the list is closed."
+  - q: "Can we target fleets outside Canada?"
+    a: "Yes. Share the country, depot locations and working language. We confirm coverage and local calling hours before launch."
+  - q: "What does a fleet outreach campaign cost?"
+    a: "Managed outbound starts at US$4,000 per month. We confirm the currency, territory and any list research costs up front."
+---
+{% from "components/inline-video.njk" import inlineWatch %}
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% set proof = "/resources/how-to-book-b2b-appointments-canada/#measurement" %}
+{% set report = "/resources/canadian-b2b-cold-calling-report/" %}
+{% set network = "https://www.fleetresponse.com/body-shops/" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set scriptSlug = "fleet-account-cold-calling-script-auto-body-shops" %}
+{% set script = scriptSlug | scriptBySlug(callScripts) %}
+{% set scriptUrl = "/resources/cold-call-scripts/" + scriptSlug + "/" %}
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"inLanguage":"en-CA","datePublished":"{{ date | sitemapDate }}","dateModified":"{{ modified }}","isPartOf":{"@id":"{{ site.websiteId }}"},"mainEntity":{"@id":"{{ canonicalUrl }}#service"},"publisher":{"@id":"{{ site.organizationId }}"},"author":{"@id":"{{ authors.harjSingh.id }}"},"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumbs"},"citation":["{{ site.url }}{{ report }}#results","{{ site.url }}{{ proof }}","{{ site.url }}{{ scriptUrl }}","{{ network }}"]},
+    {"@type":"Service","@id":"{{ canonicalUrl }}#service","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"serviceType":"B2B lead generation and appointment setting for fleet repair accounts","provider":{"@id":"{{ site.organizationId }}"},"audience":{"@type":"BusinessAudience","audienceType":"Auto repair and collision shops seeking commercial fleet accounts"}},
+    {"@type":"Person","@id":"{{ authors.harjSingh.id }}","name":{{ authors.harjSingh.name | json | safe }},"url":"{{ site.url }}{{ authors.harjSingh.url }}"},
+    {"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Services","item":"{{ site.url }}/services/"},{"@type":"ListItem","position":3,"name":"Fleet lead generation","item":"{{ canonicalUrl }}"}]},
+    {"@type":"FAQPage","@id":"{{ canonicalUrl }}#questions","isPartOf":{"@id":"{{ canonicalUrl }}#webpage"},"mainEntity":[{% for item in fleetQuestions %}{"@type":"Question","name":{{ item.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+  ]
+}
+</script>
+<main class="cp fleet-page">
+  <header class="cp-hero"><div class="cp-wrap">
+    <nav class="cp-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/services/">Services</a><span>/</span><span aria-current="page">Fleet lead generation</span></nav>
+    <div class="cp-hero-grid">
+      <div>
+        <p class="cp-eyebrow">B2B appointment setting</p>
+        <h1>Fleet lead generation <em>for auto repair and collision shops</em></h1>
+        <p class="cp-lead">CallTeam finds fleets near your shop, calls the people who approve repairs and books meetings for your estimator or service manager.</p>
+        <div class="cp-actions"><a class="cp-button" href="{{ booking }}" data-booking-placement="fleet-hero">Plan my fleet outreach</a><a class="cp-button cp-quiet" href="#fleet-script">Hear the fleet call</a></div>
+        <p class="cp-credit">By <a href="{{ authors.harjSingh.url }}">{{ authors.harjSingh.name }}</a> · <time datetime="{{ modified }}">December 3, 2026</time></p>
+      </div>
+      <aside class="cp-proof" aria-labelledby="fleet-proof">
+        <p class="cp-proof-title" id="fleet-proof">Campaign results · Alberta, Canada</p>
+        <div class="cp-proof-primary"><strong>2</strong><span>new customers won</span></div>
+        <p class="fleet-proof-credit">Confirmed by the Alberta campaign lead. <a href="{{ report }}#results">Read the customer results</a>.</p>
+        <dl><div><dt>Meetings booked</dt><dd>35</dd></div><div><dt>Marked held</dt><dd>14</dd></div><div><dt>Outbound attempts</dt><dd>1,400</dd></div></dl>
+        <p class="cp-proof-source">Activity through December 3, 2026. Bookings include inbound responses. <a href="{{ proof }}">See how we counted</a>.</p>
+      </aside>
+    </div>
+  </div></header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page"><p>On this page</p>
+      <a href="#fleet-territory">Choose the fleets</a><a href="#fleet-script">Hear the call</a><a href="#fleet-handoff">See what gets booked</a><a href="#fleet-results">Follow the results</a><a href="#fleet-questions">Campaign questions</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="fleet-territory">
+        <div class="cp-copy"><h2>How to get fleet accounts for your repair shop in 2027</h2>
+          <p>Start where the vehicles park. A plumber whose vans return to a nearby yard is worth a call. A carrier with a local office may keep its trucks two hours away.</p></div>
+        <dl class="cp-rows">
+          <div><dt>Map the service area</dt><dd>Set a service radius around your shop. We shortlist depots and yards inside it.</dd></div>
+          <div><dt>Match the vehicles</dt><dd>Check bay clearance for high-roof vans. Skip heavy trucks if you only service light vehicles.</dd></div>
+          <div><dt>Find who approves work</dt><dd>Ask the fleet manager who can request a second estimate and who approves new shops.</dd></div>
+        </dl>
+        <div class="cp-ledger fleet-targets"><table>
+          <caption>Three local fleets to consider</caption>
+          <thead><tr><th scope="col">Fleet</th><th scope="col">First question for the depot</th></tr></thead>
+          <tbody><tr><th scope="row">Trades and utilities</th><td>Which yard do the service vans return to at night?</td></tr>
+          <tr><th scope="row">Courier and delivery</th><td>Does the depot arrange repairs, or does each delivery contractor choose a shop?</td></tr>
+          <tr><th scope="row">Landscaping and building services</th><td>Which pickups go out for repairs, and who approves the work?</td></tr></tbody>
+        </table></div>
+        <p class="cp-fine">Some fleets use approved networks. <a href="{{ network }}">Fleet Response</a> shows how repair shops can apply.</p>
+        <p class="cp-links"><a href="/b2b-outbound-campaign-planner/">See how we’d run your campaign</a></p>
+      </section>
+      <section class="cp-section" id="fleet-script">
+        <div class="cp-copy"><h2>What do you say when the fleet already has a shop?</h2>
+          <p>Give your name, shop and town. Then ask who chooses the repair shop.</p></div>
+        <div class="cp-call"><p class="cp-label">Fleet call opener</p><blockquote>“{{ script.opening }}”</blockquote></div>
+        <dl class="cp-rows">
+          <div><dt>“We already have a shop.”</dt><dd>“When they’re booked up, can you use a second shop?” If they can, ask which vehicles they would send.</dd></div>
+          <div><dt>“Head office decides.”</dt><dd>“Who looks after approved body shops for this depot?” Record the contact or application route they give you.</dd></div>
+        </dl>
+        <div class="fleet-player">{{ inlineWatch("Play the fleet practice call", "callteam-fleet-repair-cold-call-demo", 1920, 1080, true, "fleet-service-practice") }}</div>
+        <p class="cp-links"><a href="{{ scriptUrl }}">Read the full fleet script</a><a href="/resources/cold-call-audio-examples/#cae-fleet-words">Read the practice transcript</a><a href="/cold-call-script-checker/">Check your own opener</a></p>
+      </section>
+      <section class="cp-section" id="fleet-handoff">
+        <div class="cp-copy"><h2>What makes a fleet meeting worth your estimator’s time?</h2>
+          <p>Book when the buyer can request an estimate and has a job your shop can handle. Put the reason for the meeting in the invite.</p></div>
+        <div class="cp-note"><p class="cp-label">Example booking note</p><h3>A backup shop for the west depot</h3>
+          <dl><div><dt>Buyer</dt><dd>The depot supervisor can request a quote. Purchasing approves new vendors.</dd></div>
+          <div><dt>Reason to meet</dt><dd>The regular shop has a backlog. The supervisor wants another option for high-roof vans.</dd></div>
+          <div><dt>Estimator’s job</dt><dd>Confirm clearance for the van model, then walk the supervisor through the first estimate request.</dd></div></dl>
+        </div>
+        <p class="cp-fine">We handle callbacks and invitations. Your shop handles quotes and vendor paperwork. A request for your number counts as follow-up.</p>
+        <div class="fleet-player">{{ processVideoWatch("Watch CallTeam’s 78-second campaign walkthrough", "fleet-service-handoff") }}</div>
+      </section>
+      <section class="cp-section" id="fleet-results">
+        <div class="cp-copy"><h2>What happens after the first fleet meeting?</h2>
+          <p>Have your estimator record the next step. Did the fleet request a quote, approve your shop as a vendor or send its first vehicle? Mark the account won when the fleet becomes a customer.</p>
+        </div>
+        <p class="cp-links"><a href="{{ proof }}">Read the Canadian campaign figures</a><a href="{{ report }}#methodology">View the November report methodology</a></p>
+      </section>
+      <section class="cp-section" id="fleet-questions">
+        <div class="cp-copy"><h2>Before you book a fleet campaign</h2></div>
+        <div class="fleet-faq">{% for item in fleetQuestions %}<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>{% endfor %}</div>
+        <p class="cp-links"><a href="/pricing/">Review pricing and scope</a><a href="/b2b-lead-generation-canada/">B2B lead generation in Canada</a><a href="/services/b2b-appointment-setting/">B2B appointment setting services</a></p>
+      </section>
+    </div>
+  </div>
+  <div class="cp-close"><div class="cp-wrap cp-close-inner">
+    <div><h2>Which fleets should your shop call first?</h2><p>Bring your shop location, the vehicles you repair and the work you want more of. We’ll map out whom to approach first.</p></div>
+    <div class="cp-close-actions"><a class="cp-button" href="{{ booking }}" data-booking-placement="fleet-closing">Plan my fleet outreach</a></div>
+  </div></div>
+</main>

@@ -507,6 +507,11 @@
     ],
     "relevantServices": [
       {
+        "title": "Fleet lead generation for repair shops",
+        "href": "/services/fleet-lead-generation/",
+        "description": "Have CallTeam contact nearby depots and arrange introductions for your estimator."
+      },
+      {
         "title": "B2B appointment setting",
         "href": "/services/b2b-appointment-setting/",
         "description": "Book introductions with fleet buyers who can consider a backup shop."
