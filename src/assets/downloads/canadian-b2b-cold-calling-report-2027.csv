@@ -1,0 +1,13 @@
+campaign_scope,call_period_start,call_period_end,measure,value,unit,numerator,denominator,definition
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,Outbound attempts,1013,attempts,,,"November outbound call activity IDs, including repeat attempts and failed or cancelled calls."
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,Confirmed outbound conversations,158,calls,,,Outbound attempts with a confirmed live conversation.
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,Minimum outbound conversation rate,15.6,percent,158,1013,Rounded to one decimal place. Unverified connection outcomes make this a lower bound.
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,Distinct interested outbound contacts,53,people,,,"Each person counted once across interest, an information request or a booking."
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,Distinct outbound contacts requesting information,19,people,,,Subset of the 53 contacts who showed interest.
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,Outbound calls marked booked,26,calls,,,Calls with a booking recorded as the outbound call outcome.
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,Outbound attempts per booking call,39,attempts per booking call,1013,26,Rounded to the nearest whole attempt.
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,Outbound calls marked booked as a share of attempts,2.57,percent,26,1013,Rounded to two decimal places.
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,Campaign meetings booked,30,appointments,,,"Unique meeting records across the campaign, including inbound responses."
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,Meetings confirmed held,14,appointments,,,"Of the 30 bookings, attendance confirmed through November 30."
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,Minimum confirmed attendance share,46.7,percent,14,30,Some appointments were scheduled for December. This is a cutoff-based minimum.
+One Alberta B2B commercial services campaign,2026-11-02,2026-11-30,New customers reported,2,customers,,,"Subsequent campaign lead update, separate from the November attendance cutoff. Individual wins are not matched to meeting records."

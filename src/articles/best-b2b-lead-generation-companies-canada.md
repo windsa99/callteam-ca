@@ -14,7 +14,7 @@ title: "6 B2B Lead Generation Companies in Canada Compared"
 seoTitle: "6 B2B Lead Generation Companies in Canada Compared"
 description: "Compare six Canadian B2B lead generation companies by service, English and French coverage, and pricing. See when to hire CallTeam."
 date: "2026-08-27"
-modified: "2026-11-13"
+modified: "2026-12-02"
 reviewedBy: "CallTeam Editorial Review"
 category: "Agency comparison"
 permalink: "/articles/best-b2b-lead-generation-companies-canada/"
@@ -159,7 +159,7 @@ Hire CallTeam when your sales team can take meetings and needs someone to do the
 
 For MaxSold, CallTeam approached estate professionals for referrals and invited auctioneers to join its platform. The [MaxSold case study](/case-studies/maxsold-partnership-outreach/) reports **5+ estate referral partnerships** and **17+ auctioneer sign-ups in six months**. See [CallTeam’s Canadian lead generation service](/b2b-lead-generation-canada/) for the starting scope and pricing.
 
-From November 2 to 24, 2026, our Canadian fleet repair campaign logged **880 outbound attempts** and booked **27 meetings**. We confirmed **nine meetings took place** by the cutoff. The campaign won **one new customer**. See the [2027 B2B Cold Calling Report](/resources/b2b-cold-calling-report/#campaign-results) and [how we counted calls and meetings](/resources/b2b-cold-calling-report/#fleet-source).
+In November 2026, CallTeam booked **30 meetings** for an Alberta commercial services company. The tracker confirmed **14 meetings took place** by month-end. Read the [Canadian cold calling report](/resources/canadian-b2b-cold-calling-report/#meetings) for the results or [compare booking rates across six reps](/resources/b2b-cold-calling-report/#benchmarks).
 
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 <div class="canada-comparison-video">
