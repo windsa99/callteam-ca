@@ -51,6 +51,23 @@
   text-underline-offset: 3px;
 }
 
+.canadian-agency-shortlist a:any-link {
+  color: var(--black);
+  text-decoration-line: underline;
+  text-underline-offset: 3px;
+}
+
+.canadian-agency-shortlist a:hover,
+.canadian-agency-shortlist a:focus-visible {
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+}
+
+.canadian-agency-shortlist a:focus-visible {
+  outline: 2px solid var(--black);
+  outline-offset: 3px;
+}
+
 .canada-comparison-note {
   margin: 12px 0 0;
   font-size: 13px;
