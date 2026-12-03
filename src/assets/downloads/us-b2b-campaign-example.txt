@@ -1,70 +1,48 @@
-US B2B LEAD GENERATION CAMPAIGN EXAMPLE
-From cold call to a qualified sales meeting
-CallTeam | https://www.callteam.ca/us-b2b-lead-generation-campaign-example/
+US B2B lead generation campaign example
+From cold call to meeting | CallTeam
+https://www.callteam.ca/us-b2b-lead-generation-campaign-example/
 
-ILLUSTRATIVE CAMPAIGN
-This completed brief is an example for planning. The offer, company profile, buyer responses and dates are fictional. It contains no client transcript or claimed campaign results.
+Adapt this example for your kickoff. Fill in your own offer, target accounts, buyer, and meeting criteria.
 
-1. THE OFFER
-Accounts-payable workflow software that helps a finance team route invoice approvals, see the current approver and track outstanding actions. In this illustration, the software is intended to work alongside the buyer's ERP. Actual integration and fit must be checked during discovery.
+Offer
+Accounts payable software that routes invoices for approval alongside an existing ERP. Check compatibility during discovery.
 
-2. THE TARGET
-US industrial distributors with multiple locations and a finance team responsible for supplier invoices. Start with Eastern and Central time-zone territories. Verify each contact's local time zone before calling or scheduling.
+Target accounts
+Start with industrial supplies merchant wholesalers in Eastern and Central territories. The 2022 US Census NAICS code is 423840. Check each company’s branch directory and identify the finance contact. Screen out customers, open opportunities, and opt-outs.
+Industry definition: https://data.census.gov/profile/423840_-_Industrial_Supplies_Merchant_Wholesalers?codeset=naics~423840&g=010XX00US
 
-Primary contact: Controller who owns the invoice-approval workflow.
-Other possible contact: Accounts Payable Manager who can explain the current process and identify the person responsible for evaluating a change.
+Buyer and fit
+Call the controller at a distributor with multiple US branches. Skip single-location trade counters. Ask who oversees invoice approvals and who can approve a purchase.
 
-Illustrative account: An industrial distributor with three US locations. The controller works in Chicago.
+Opening
+“Hi [first name], it’s [your name] at [company]. We help distributors route invoices for approval. When a branch gets a supplier invoice, who signs off on it?”
 
-3. WHO TO EXCLUDE
-Consumer-only retailers, businesses outside the agreed territories and records that do not establish the basic account fit. Check existing customer, active-opportunity and contact-suppression records before adding an account to outreach. An appropriate company can still leave the sequence when the buyer reports no relevant need.
+Three replies and what to record
+1. Existing software: Ask whether finance can see who has an unpaid invoice. If approvals are visible and the process works, close the sequence.
+2. Send information: Agree on what to send and when to call back. The controller chooses Wednesday, October 21, 2026, at 10:00 a.m. Chicago time.
+3. Approval delay: Ask where approvals leave the ERP and who chases sign-offs. Offer a 20-minute review of one invoice.
 
-4. WHAT TO PREPARE
-Confirm company activity, locations, contact role and local time zone. Record the source of each fact. Agree record ownership, access permissions, contact preferences, campaign exclusions and the handoff format before calling. Do not treat a job title as proof of purchasing authority.
+Meeting standard
+The buyer owns the problem, agrees on what to discuss, and picks a time. Record an invitation, attendance, sales acceptance, and an opportunity as separate events.
 
-5. THE OPENING
-"Hi [First name], it's [Your name] with [Company]. We help finance teams manage invoice approvals across locations. How do approvals work between your branches and the finance team today?"
+Sample CRM handoff
+Buyer: Controller at a distributor with three US branches.
+Reason: Approvals return by email. Finance calls branches to find the current approver.
+Agreed meeting: Tuesday, October 20, 2026, 10:30–10:50 a.m. Chicago (CDT), 11:30–11:50 a.m. New York (EDT).
+Open questions: ERP product, integration, invoice volume, budget, purchasing authority, and buying timetable.
+Next owner: The SDR sends the invitation. The account executive asks the controller to trace one invoice, then records the agreed follow-up.
 
-Replace the placeholders with the real caller and company identity in an actual campaign, and describe only capabilities the product can support.
+Weekly review
+Count outbound booking calls against outbound dials. For show rate, use meetings due by the cutoff and count reschedules once. Ask the seller why they accepted or declined each meeting.
 
-6. THE CONVERSATION DECISIONS
-Already handled in the ERP: Ask whether any approval work still happens outside it. If the buyer reports that the process works and there is no current need, close the conversation without a meeting.
+Bring to kickoff
+Your offer:
+Which accounts belong on the list:
+Which accounts to exclude:
+Buyer and time zone:
+Opening question:
+What qualifies a meeting:
+Who receives the handoff:
 
-Requests information: Agree which information would be useful. Ask whether the buyer wants a follow-up and confirm its timing. A request for information alone does not qualify a sales meeting.
-
-Describes a relevant problem: Confirm their responsibility for the workflow, interest in discussing it and a useful purpose for the meeting. Ask for explicit agreement to a time.
-
-7. THE FIRST-MEETING STANDARD
-The account is a suitable industrial distributor.
-The contact owns the invoice-approval workflow or brings that person into the discussion.
-The buyer identifies a relevant problem.
-The buyer wants to explore whether a change could help.
-The buyer agrees to a defined discussion and time.
-
-For this example, budget and final purchasing authority can remain unknown at the first meeting. Record them as unknown. A real campaign should use the qualification criteria agreed with its sales team.
-
-8. THE COMPLETED HANDOFF EXAMPLE
-Status: Qualified to book; buyer agreed to the discussion. Invitation acceptance and attendance remain to be tracked.
-Account: Illustrative US industrial distributor with three locations.
-Contact: Controller responsible for the finance workflow across all three locations.
-Current process: ERP in use; invoice approvals return by email.
-Stated problem: The finance team chases approvers manually.
-Interest: The controller wants to explore a better way to handle the approval workflow.
-Meeting purpose: Review where approvals leave the ERP, how follow-up works and whether the proposed software could fit.
-Agreed illustrative time: Tuesday, October 20, 2026, 10:30-10:50 a.m. America/Chicago (CDT), equivalent to 11:30-11:50 a.m. America/New_York (EDT).
-Unknowns: ERP product, integration requirements, invoice volume, approval rules, budget, final decision-maker and implementation timetable.
-Caller action: Confirm the address, send the agreed invitation and pass these notes to the salesperson.
-Salesperson action: Review the notes, run the workflow discussion and agree any further step with the buyer.
-Opportunity status: No opportunity recorded yet.
-
-9. WHAT TO REVIEW AFTER THE MEETING
-Record whether the meeting happened, whether it met the agreed qualification standard and whether a next sales step was established. Capture the reason when a meeting is rejected or postponed. Review outcomes from the same group of bookings. Keep future meetings and unknown outcomes separate from completed results.
-
-10. CAMPAIGN ECONOMICS
-CallTeam managed B2B outbound calling and appointment-setting programs start at US$4,000 per month for a campaign-ready company. Fresh prospect data and expanded requirements are priced into the final scope. This example sets no monthly meeting target and predicts no campaign result.
-Pricing and scope: https://www.callteam.ca/pricing/
-
-USE THIS BRIEF FOR YOUR MARKET
-Replace the illustrative offer, audience, workflow problem, question and qualification criteria with your own. Keep unknown information visible. Agree the actual territory, coverage, data requirements and sales handoff before launch.
-
-Discuss your US calling campaign: https://calendly.com/hello-callteam/new-meeting
+Free scripts: https://www.callteam.ca/resources/cold-call-scripts/
+Script checker: https://www.callteam.ca/cold-call-script-checker/
