@@ -183,6 +183,8 @@ If the prospect can answer none of these and has no reason to review the model, 
 >
 > If useful, the next step would be a focused scoping call around [environment], [validation question], and [decision], not a broad replacement discussion. Would [time] work?
 
+<div data-team-excerpt="copy-this-cybersecurity-assessment-call-script" data-team-label="script"></div>
+
 Copy the approach and keep every trigger and claim inside the available evidence. The full [cybersecurity risk assessment cold call script](/resources/cold-call-scripts/cybersecurity-risk-assessment-cold-call-script/) provides objection handling, alternate openings, personalization guidance, and a campaign plan.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the ICP, security buyers, approved message, assessment scope, MSP response, qualification standard, and specialist handoff.

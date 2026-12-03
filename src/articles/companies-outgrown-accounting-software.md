@@ -159,6 +159,8 @@ Use the [buying committee guide](/articles/map-b2b-buying-committee/) to connect
 >
 > If there is a real constraint, would a short process-mapping conversation help determine whether the issue is configuration, integration, or broader ERP readiness?
 
+<div data-team-excerpt="copy-this-accounting-software-to-erp-call-script" data-team-label="script"></div>
+
 Use only a signal you can substantiate. The full [accounting software to ERP cold call script](/resources/cold-call-scripts/accounting-software-to-erp-cold-call-script/) includes buyer-specific openings, discovery prompts, objections, and qualification guidance.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the ERP market, Buyer Signal Radar inputs, account scoring, CFO and Operations message, and meeting handoff.

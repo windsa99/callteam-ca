@@ -169,6 +169,8 @@ Use one verified condition and a workflow the buyer can answer.
 
 > Hi [First Name], this is [Name] with [Company]. I saw the team added two healthcare projects in the region. We work with contractors around how inspection exceptions move from the field to the project team. I do not know whether the new work changes that process, but is it staying inside the current tools or being reviewed?
 
+<div data-team-excerpt="open-with-a-project-specific-question" data-team-label="opener"></div>
+
 If the contact says the process works, ask what makes it reliable and whether the same approach holds across projects, subcontractors, or peak workload. If it does, close the premise.
 
 Avoid claiming that spreadsheets, paper, email, or the existing construction platform are automatically obsolete. Those tools may support the job well.

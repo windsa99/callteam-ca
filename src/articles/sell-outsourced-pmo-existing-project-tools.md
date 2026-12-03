@@ -134,6 +134,8 @@ Keep the opening connected to a condition the buyer can recognize.
 
 > Hi [First Name], [Your Name] with [Company]. Quick question. Even with your project tools in place, are there important programs where scope, budget or deadlines move before leadership gets a clear warning?
 
+<div data-team-excerpt="copy-this-outsourced-pmo-opener" data-team-label="opener"></div>
+
 If the answer is no, ask whether the issue is capacity rather than visibility. If both are controlled, leave the buyer alone or schedule a follow-up around a known future initiative.
 
 The [outsourced PMO services cold call script](/resources/cold-call-scripts/outsourced-pmo-services-cold-call-script/) includes the short version, voicemail, executive variation and practical objection handling.

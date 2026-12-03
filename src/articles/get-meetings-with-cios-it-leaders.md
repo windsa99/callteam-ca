@@ -179,6 +179,8 @@ A productive cold call makes a precise hypothesis and invites correction. It doe
 
 > We work with IT leaders evaluating which applications should move and which should stay because dependencies or operating ownership make migration harder than expected. I saw the company is consolidating two business units and wanted to ask whether application rationalization is part of that work, or whether the current estate is already settled.
 
+<div data-team-excerpt="use-a-cio-cold-call-opener-that-can-be-corrected" data-team-label="opener"></div>
+
 The wording identifies a domain, a potential constraint, and a reason for the timing. A “not my area” response can lead to the correct owner, while a “not relevant” response safely disqualifies the premise.
 
 When the buyer asks for information, clarify whether architecture, security, workload assessment, operating model, proof, or commercial context would be useful. The [send me information response guide](/articles/send-me-information-sales-objection/) helps turn a vague request into focused follow-up.

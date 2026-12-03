@@ -223,6 +223,8 @@ If the named buyer’s voicemail answers, leave a reason they might call back. S
 
 > Hi [Name], it’s [Rep] with [Shop]. I’m calling about backup bodywork for your service vans when your regular shop is booked. You can reach me at [number].
 
+<div data-team-excerpt="leave-a-clear-voicemail-and-keep-your-callbacks" data-team-label="voicemail"></div>
+
 A caller leaves a live voicemail when they speak after reaching the mailbox. A voicemail drop plays an approved recording after the mailbox answers. Agree on which approach you’ll use and check the rules for the market and type of call. Find more [cold call voicemail scripts](/articles/b2b-cold-call-voicemail-scripts-that-create-a-reason-to-call-back/).
 
 For a callback, write down **who, when and what they agreed to discuss**. Set the time in the buyer’s time zone. Start with what you found out for them:

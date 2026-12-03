@@ -134,6 +134,8 @@ Use the live program and workflow, not a feature list.
 
 > Hi [First Name], [Your Name] with [Company]. Quick question about your event program. After someone registers or attends, how cleanly does that activity reach sales and show up in pipeline reporting?
 
+<div data-team-excerpt="copy-this-event-software-opener" data-team-label="opener"></div>
+
 If the buyer says the process works, ask what event platform or workflow decision is next on the calendar. If the handoff is messy, stay with the broken stage instead of jumping into a full demonstration pitch.
 
 The complete [event marketing software cold call script](/resources/cold-call-scripts/event-marketing-software-cold-call-script/) includes the short version, voicemail, event-leader opener and common objections.

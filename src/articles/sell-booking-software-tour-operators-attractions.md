@@ -180,6 +180,8 @@ The point is not to prove that the old platform is bad. It is to determine wheth
 >
 > A useful next step may be a demonstration built around [current process] and [desired outcome], not a broad product tour. Would [time] work with [relevant role] involved?
 
+<div data-team-excerpt="copy-this-tourism-booking-software-call-script" data-team-label="script"></div>
+
 Copy the structure and replace the brackets with operator-specific information. The complete [tourism booking software cold call script](/resources/cold-call-scripts/tourism-booking-software-cold-call-script/) includes objections, alternate openings, personalization, qualification rules, and a campaign handoff.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to build the tourism account list, operator segments, workflow-led script, demo criteria, seasonal cadence, and follow-up process.

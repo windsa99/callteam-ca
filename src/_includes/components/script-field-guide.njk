@@ -36,7 +36,8 @@
     </nav>
     <div class="script-resource-main">
       <section id="complete-script" class="script-content-section">
-        <div class="script-section-heading"><div><span>Say it out loud</span><h2>{{ guide.sectionTitle }}</h2></div><button type="button" class="script-copy-button" data-copy-target="full-script">Copy script</button></div>
+        <div class="script-section-heading"><div><span>Say it out loud</span><h2>{{ guide.sectionTitle }}</h2></div></div>
+        {% include "components/script-copy-actions.njk" %}
         <p>{{ guide.sectionLead }}</p>
         {{ scriptInstall("script-copy") }}
         <div class="script-copy-block"><pre id="full-script">{{ resource.fullScript }}</pre></div>

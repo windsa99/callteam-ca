@@ -134,6 +134,8 @@ Keep it direct and easy to answer.
 
 > Hi [First Name], [Your Name] with [Company]. Quick question. Where is manual recruiting work creating the most pressure right now: screening, scheduling, candidate follow-up or something else?
 
+<div data-team-excerpt="copy-this-ai-recruiting-opener" data-team-label="opener"></div>
+
 If the buyer names a stage, stay there. If the answer is "nowhere," ask whether the current process can handle the next hiring increase without adding the same amount of administrative work.
 
 The complete [AI recruiting software cold call script](/resources/cold-call-scripts/ai-recruiting-software-cold-call-script/) includes a short version, voicemail, HR technology opener and practical objection responses.

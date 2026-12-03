@@ -159,6 +159,8 @@ Use buyer language without splitting the account into disconnected pitches. Each
 >
 > Rather than discuss the whole network, would it be useful to review one lane or contingency scenario and determine whether we fit?
 
+<div data-team-excerpt="copy-this-logistics-incumbent-carrier-script" data-team-label="script"></div>
+
 Copy the structure and replace the freight examples with services the provider can actually deliver. The complete [logistics overflow and drayage cold call script](/resources/cold-call-scripts/logistics-overflow-drayage-cold-call-script/) includes objection responses, alternate versions, personalization, qualification fields, and a campaign plan.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the shipper list, buyer roles, freight wedge, script, qualification rules, follow-up, and sales handoff.

@@ -8,7 +8,7 @@ canonicalUrl: "https://www.callteam.ca/resources/cold-call-audio-examples/"
 date: "2026-11-25"
 modified: "2026-11-25"
 pageStyles: ["/assets/css/lead-providers.css", "/assets/css/calling-lessons.css", "/assets/css/process-video-preview.css", "/assets/css/cold-call-audio-examples.css"]
-pageScripts: ["/assets/js/calling-lessons.js", "/assets/js/cold-call-audio-examples.js"]
+pageScripts: ["/assets/js/share-script-excerpt.js", "/assets/js/calling-lessons.js", "/assets/js/cold-call-audio-examples.js"]
 ---
 {% from "components/inline-video.njk" import videoPlayer %}
 {% from "components/calling-lesson.njk" import copy, transcript %}
@@ -183,6 +183,7 @@ pageScripts: ["/assets/js/calling-lessons.js", "/assets/js/cold-call-audio-examp
           </dl>
           <div class="cae-script-actions">
             {{ copy("cae-fleet-words", "Copy the practice script") }}
+            <div id="share-fleet-practice" data-team-target="#cae-fleet-words" data-team-label="practice script" data-team-buyer="Fleet manager"></div>
             <a href="/resources/cold-call-scripts/{{ fleet.slug }}/">{{ fleet.sourceLabel }}</a>
           </div>
         </article>
@@ -223,6 +224,7 @@ pageScripts: ["/assets/js/calling-lessons.js", "/assets/js/cold-call-audio-examp
               {% for turn in demo.turns %}<div><dt>{{ turn.speaker }}</dt><dd>{{ turn.line }}</dd></div>{% endfor %}
             </dl>
             {{ copy(demo.id + "-transcript", "Copy the practice script") }}
+            <div id="share-{{ demo.id }}-practice" data-team-target="#{{ demo.id }}-transcript" data-team-label="practice script" data-team-buyer="{{ demo.title | escape }}"></div>
           </details>
         </article>
         <aside class="cae-proof" aria-labelledby="{{ demo.id }}-note">

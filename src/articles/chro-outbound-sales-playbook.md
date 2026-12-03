@@ -170,6 +170,8 @@ Name the business change and workforce question without pretending to know the p
 
 > Hi [First Name], this is [Name] with [Company]. I saw the company is expanding into two new regions. We work with people teams when growth changes manager capacity and onboarding consistency. I do not know whether that is an issue for your organization, but is the workforce model being reviewed or is the current approach scaling well?
 
+<div data-team-excerpt="open-the-chro-cold-call-at-the-right-altitude" data-team-label="opener"></div>
+
 For a specialist HR leader, move closer to the process. For the CHRO, keep the workforce and business consequence visible. The story should remain consistent across both levels.
 
 Do not use flattery about strategic HR or launch into a product pitch before the buyer understands the decision being tested.

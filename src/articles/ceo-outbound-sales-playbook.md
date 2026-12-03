@@ -159,6 +159,8 @@ The opening needs a reason, a consequence, and room for correction. It does not 
 
 > Hi [First Name], this is [Name] with [Company]. I saw the expansion into two new markets. We work with teams when growth creates a gap between the operating plan and the systems carrying it. I may be off, but is that something you are actively examining, or is the current model handling the change well?
 
+<div data-team-excerpt="write-an-executive-opening-in-plain-language" data-team-label="opener"></div>
+
 The question is specific enough to answer and respectful enough to reject. If the CEO says another executive owns it, ask for the correct route and what context would make the referral useful. Never turn a referral into a false executive endorsement.
 
 ## Use credibility language and remove credibility killers

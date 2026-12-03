@@ -124,6 +124,8 @@ Research helps identify a plausible event. The call still needs to test whether 
 
 > Hi [Name], this is [Caller] with [Company]. I am calling because [verified event or common pressure] often forces teams to decide whether to keep adapting the current platform or plan a change. How is that affecting your environment?
 
+<div data-team-excerpt="find-the-event-that-makes-change-worth-examining" data-team-label="opener"></div>
+
 The [accounting software-to-ERP call script](/resources/cold-call-scripts/accounting-software-to-erp-cold-call-script/) uses operational complexity to test whether basic accounting tools still fit. The [ERP replacement script](/resources/cold-call-scripts/erp-competitive-replacement-cold-call-script/) focuses on the commercial and operating burden of a platform already in place.
 
 ## Separate the value question from the transition question

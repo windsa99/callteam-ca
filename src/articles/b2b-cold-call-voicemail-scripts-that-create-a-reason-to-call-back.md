@@ -140,6 +140,8 @@ Use this when the buyer has no prior context:
 
 > Hi [First Name], [Name] with [Company]. We help [buyer type] improve [one workflow], and I am calling because [account reason] may put pressure on that area at [Account]. I will send a brief email so you can judge whether the question is relevant. My number is [number]. Again, [number].
 
+<div data-team-excerpt="first-touch-b2b-voicemail-script" data-team-label="voicemail"></div>
+
 Notice what is missing: a feature list, a fake emergency and the phrase "leading-edge solution." Everybody survived.
 
 ## Buyer-signal voicemail script
@@ -147,6 +149,8 @@ Notice what is missing: a feature list, a fake emergency and the phrase "leading
 A signal explains why the account was selected. It does not prove the buyer has pain.
 
 > Hi [First Name], [Name] at [Company]. I saw that [verified event]. When that happens, [buyer role] sometimes has to revisit [workflow or risk]. I wanted to ask how you are handling it, if it is relevant. I will send the question by email and try you Friday. My number is [number].
+
+<div data-team-excerpt="buyer-signal-voicemail-script" data-team-label="voicemail"></div>
 
 Good signals include a public expansion, new locations, active hiring, leadership change, renewal window or visible project. "You looked like a perfect fit in our database" is not a signal. It is a confession.
 
@@ -156,6 +160,8 @@ The phone call should make the email easier to notice, not repeat it word for wo
 
 > Hi [First Name], [Name] with [Company]. I sent a note about [specific issue] because of [account context]. The only question is whether [short qualification question]. If that belongs with somebody else, a redirect would help. I am at [number].
 
+<div data-team-excerpt="voicemail-after-an-email" data-team-label="voicemail"></div>
+
 The email can carry proof or detail. The voicemail should give the buyer a reason to find it.
 
 ## Voicemail for an old lead
@@ -164,6 +170,8 @@ The email can carry proof or detail. The voicemail should give the buyer a reaso
 
 > Hi [First Name], [Name] with [Company]. We spoke last [period] about [problem], and the timing was not right. I am calling because [new event, changed offer or agreed follow-up date] may change the question. If the issue is still parked, that is useful to know too. I am at [number].
 
+<div data-team-excerpt="voicemail-for-an-old-lead" data-team-label="voicemail"></div>
+
 The related guide on [reactivating old B2B leads](/articles/reactivate-old-b2b-leads-problem-led-call/) shows how to qualify the reason before offering another meeting.
 
 ## Final-attempt voicemail
@@ -171,6 +179,8 @@ The related guide on [reactivating old B2B leads](/articles/reactivate-old-b2b-l
 Do not use fake scarcity or emotional guilt. Close the sequence cleanly.
 
 > Hi [First Name], [Name] with [Company]. I have tried to reach you about [specific issue]. I do not know whether it is relevant, so I will close the loop after today. If [condition] is on the agenda, my number is [number], and the email has the context. Thanks.
+
+<div data-team-excerpt="final-attempt-voicemail" data-team-label="voicemail"></div>
 
 This gives the buyer control and leaves a useful reason to respond later. It also stops the seller from pretending silence is hidden excitement.
 

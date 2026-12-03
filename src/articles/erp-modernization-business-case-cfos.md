@@ -139,6 +139,8 @@ Use a finance condition rather than product language.
 
 > Hi [First Name], [Your Name] with [Company]. Quick question. As the business has grown, is the current ERP still giving Finance the reporting and control it needs, or are spreadsheets and manual reconciliation carrying more of the load?
 
+<div data-team-excerpt="copy-this-cfo-erp-opener" data-team-label="opener"></div>
+
 If the CFO says the environment works, ask what would have to change before modernization became worth reviewing. Respect a clear no. A future acquisition, renewal, support event or transformation program may create a better time.
 
 The complete [ERP modernization cold call script for CFOs](/resources/cold-call-scripts/erp-modernization-cold-call-script-for-cfos/) includes the short version, optional questions, voicemail and practical responses.

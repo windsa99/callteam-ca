@@ -167,6 +167,8 @@ The opener should be specific enough to answer without a discovery workshop.
 
 > Hi [First Name], this is [Name] with [Company]. I saw [verified company change]. We support teams with [specific IT responsibility]. I do not know whether that change affects your current model, but how are you handling [bounded workflow] today?
 
+<div data-team-excerpt="open-the-it-services-cold-call-with-one-responsibility" data-team-label="opener"></div>
+
 Pause and listen. If the buyer says the current team or provider handles it well, ask at most one useful clarifying question. The [existing-vendor guide](/articles/cold-call-prospects-existing-vendor/) explains how to test fit without attacking a relationship that may be working.
 
 ## Qualify the environment before booking a meeting

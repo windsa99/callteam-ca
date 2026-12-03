@@ -134,6 +134,8 @@ The opening should connect learning to a recognizable work decision.
 
 > Hi [First Name], [Your Name] with [Company]. Quick question. When managers are expected to make stronger commercial decisions, is financial acumen already taught in a consistent way, or does each team mostly learn it through experience?
 
+<div data-team-excerpt="copy-this-outcome-led-training-opener" data-team-label="opener"></div>
+
 Change the capability and work example for the offer. Avoid leading with a course catalogue or claiming that the company has a skills gap because it is growing.
 
 The complete [corporate training cold call script for financial acumen](/resources/cold-call-scripts/corporate-training-cold-call-script-financial-acumen/) includes a short version, voicemail, buyer variations and objection responses.

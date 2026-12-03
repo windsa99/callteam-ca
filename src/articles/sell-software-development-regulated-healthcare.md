@@ -157,6 +157,8 @@ This responsibility map also helps the seller book the right first meeting. A te
 >
 > Would a focused working session with [relevant specialist] be useful, or is the current team already covering it?
 
+<div data-team-excerpt="copy-this-healthcare-software-development-call-script" data-team-label="script"></div>
+
 Copy the structure and replace every bracket with verified account context. The complete [healthcare software modernization cold call script](/resources/cold-call-scripts/healthcare-software-modernization-cold-call-script/) adds alternate openings, objections, discovery questions, and a campaign plan.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the healthcare accounts, buyer roles, approved language, Buyer Signal Radar inputs, qualification standard, and technical handoff.

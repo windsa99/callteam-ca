@@ -134,6 +134,8 @@ Keep the opening on capacity and consistency.
 
 > Hi [First Name], [Your Name] with [Company]. Quick question. Is the close, reporting or day-to-day accounting workload growing faster than the internal team can comfortably handle right now?
 
+<div data-team-excerpt="copy-this-outsourced-accounting-opener" data-team-label="opener"></div>
+
 If the answer is no, ask whether a finance vacancy, project or growth event is likely to change that. If the buyer names the pressure, move into the work and deadline instead of presenting a rate card.
 
 The complete [outsourced accounting services cold call script](/resources/cold-call-scripts/outsourced-accounting-services-cold-call-script/) includes the short version, voicemail, finance questions and practical objection handling.

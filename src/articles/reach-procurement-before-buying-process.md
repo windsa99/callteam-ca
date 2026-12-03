@@ -199,6 +199,8 @@ The opener should explain the category or decision context, the signal that prom
 
 > We support enterprises preparing for large software renewals when application use, contract terms, and market benchmarks need review before negotiation starts. I saw the consolidation program and wanted to ask whether major software categories are part of that work, and if so, how your team prefers potential suppliers or advisors to engage.
 
+<div data-team-excerpt="use-a-procurement-cold-call-opener-with-a-process-safe-ask" data-team-label="opener"></div>
+
 The question respects procurement ownership. If another function leads the initiative, ask for the correct route rather than trying to secure an informal side meeting.
 
 ## Make total value and implementation visible

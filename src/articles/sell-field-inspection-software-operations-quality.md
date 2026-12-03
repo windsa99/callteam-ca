@@ -143,6 +143,8 @@ OSHA's safety-management guidance highlights workplace inspections, tracking cor
 >
 > If it is worth examining, would a demonstration built around one real inspection be useful?
 
+<div data-team-excerpt="copy-this-field-inspection-software-call-script" data-team-label="script"></div>
+
 The complete [field inspection software cold call script](/resources/cold-call-scripts/field-inspection-software-cold-call-script/) adds role-specific openings, discovery, objections, qualification, and meeting language.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the segment, Buyer Signal Radar inputs, inspection workflow, approved message, qualification standard, and handoff.

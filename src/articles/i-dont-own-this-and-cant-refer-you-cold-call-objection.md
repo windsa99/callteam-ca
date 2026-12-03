@@ -168,6 +168,8 @@ When independent research identifies another plausible contact, explain your own
 
 > Hi [Name], [Your Name] from [Company]. I’m reaching out about [specific responsibility] because [verified business reason]. Does your team handle that?
 
+<div data-team-excerpt="start-the-next-call-without-claiming-an-introduction" data-team-label="opener"></div>
+
 If the new contact asks how you found them, answer accurately. You can describe a public source you actually used. Do not say a colleague recommended the conversation when the colleague declined to refer you.
 
 A direction, permission to mention a name and an active introduction are different things. In this scenario none was given. The next call must earn its own relevance rather than inherit authority from a conversation that closed.

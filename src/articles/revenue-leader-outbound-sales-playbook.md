@@ -147,6 +147,8 @@ Keep the introduction short and make uncertainty explicit.
 
 > Hi [First Name], this is [Name] with [Company]. I saw [verified commercial event]. We help [relevant teams] with [specific revenue workflow]. I may be wrong about the timing, but how are you handling [bounded question] as that change rolls out?
 
+<div data-team-excerpt="open-the-cro-cold-call-with-a-testable-hypothesis" data-team-label="opener"></div>
+
 Do not lead with a generic claim that the company needs more leads or that your service will fill the pipeline. Revenue executives are responsible for the definitions and economics behind those words.
 
 ## Qualify the current process and consequence

@@ -191,6 +191,8 @@ This approach respects the earlier decision while testing the condition that mig
 >
 > It sounds like the useful next step would be [specific meeting purpose], not a repeat of the old discussion. Would [time] work?
 
+<div data-team-excerpt="copy-this-dormant-lead-reactivation-script" data-team-label="script"></div>
+
 If the person says the topic is closed, ask only what is necessary to classify the outcome. Do not turn a clear no into an objection contest.
 
 Copy the framework and adapt it to the original source, current signal, and segment. The [software procurement advisory script](/resources/cold-call-scripts/software-procurement-advisory-cold-call-script/) shows how a renewal or investment window can create a legitimate reason to reconnect.

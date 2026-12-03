@@ -178,8 +178,8 @@ eleventyComputed:
         <section id="complete-script" class="script-content-section">
           <div class="script-section-heading">
             <div><span>Copy, customize and call</span><h2>The complete {{ resource.title }}</h2></div>
-            <button type="button" class="script-copy-button" data-copy-target="full-script">{{ resource.copyLabel or 'Copy Script' }}</button>
           </div>
+          {% include "components/script-copy-actions.njk" %}
           {{ scriptInstall("script-copy") }}
           <div class="script-copy-block"><pre id="full-script">{{ resource.fullScript }}</pre></div>
           <div class="script-inline-conversion">
@@ -405,12 +405,20 @@ eleventyComputed:
 (function () {
   function copyText(text, button) {
     function done() {
-      var original = button.textContent;
+      if (button.dataset.copyTarget === 'team-message') {
+        var status = button.parentElement.querySelector('[role="status"]');
+        status.textContent = 'Copied. Paste into Slack or Teams.';
+        clearTimeout(status.resetTimer);
+        status.resetTimer = setTimeout(function () { status.textContent = ''; }, 3500);
+        return;
+      }
+      var original = button.dataset.originalLabel || button.textContent;
+      button.dataset.originalLabel = original;
       button.textContent = 'Copied';
       button.classList.add('is-copied');
-      window.setTimeout(function () { button.textContent = original; button.classList.remove('is-copied'); }, 1800);
+      clearTimeout(button.resetTimer);
+      button.resetTimer = setTimeout(function () { button.textContent = original; button.classList.remove('is-copied'); }, 1800);
     }
-    {% if resource.number >= 91 and resource.number <= 100 or resource.fieldGuide %}
     function manualCopy() {
       var existing = document.getElementById('manual-script-copy');
       if (existing) existing.remove();
@@ -423,7 +431,7 @@ eleventyComputed:
       area.value = text;
       area.readOnly = true;
       area.rows = 8;
-      area.setAttribute('aria-label', 'Script text for manual copying');
+      area.setAttribute('aria-label', button.dataset.copyTarget === 'team-message' ? 'Team message to copy' : 'Script text for manual copying');
       area.style.cssText = 'box-sizing:border-box;width:100%;font:16px/1.5 monospace;';
       var close = document.createElement('button');
       close.type = 'button';
@@ -431,34 +439,20 @@ eleventyComputed:
       close.onclick = function () { panel.remove(); button.focus(); };
       panel.append(label, area, close);
       button.parentElement.insertAdjacentElement('afterend', panel);
+      area.focus();
+      area.select();
     }
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(done).catch(manualCopy);
     } else {
       manualCopy();
     }
-    return;
-    {% endif %}
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(text).then(done);
-      return;
-    }
-    var area = document.createElement('textarea');
-    area.value = text;
-    area.setAttribute('readonly', '');
-    area.style.position = 'fixed';
-    area.style.opacity = '0';
-    document.body.appendChild(area);
-    area.select();
-    document.execCommand('copy');
-    document.body.removeChild(area);
-    done();
   }
   document.addEventListener('click', function (event) {
     var button = event.target.closest('[data-copy-target]');
     if (!button) return;
     var target = document.getElementById(button.getAttribute('data-copy-target'));
-    if (target) copyText(target.textContent.trim(), button);
+    if (target) copyText((target.content || target).textContent.trim(), button);
   });
 })();
 </script>

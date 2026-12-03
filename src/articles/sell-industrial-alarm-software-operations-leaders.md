@@ -159,6 +159,8 @@ Keep OT security as a connected but distinct conversation. The [OT security cold
 >
 > If it is relevant, would a focused workflow session with Operations and the controls owner help map the current path and decide whether a notification layer deserves review?
 
+<div data-team-excerpt="copy-this-industrial-alarm-software-call-script" data-team-label="script"></div>
+
 Adapt every bracket to verified plant context. The full [industrial alarm notification cold call script](/resources/cold-call-scripts/industrial-alarm-notification-cold-call-script/) provides openings, discovery questions, objection responses, and campaign guidance.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the facilities, Buyer Signal Radar inputs, plant roles, approved message, qualification standard, and specialist handoff.

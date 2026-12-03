@@ -159,6 +159,8 @@ Service becomes differentiated when the merchant can evaluate how a real issue w
 >
 > If there is a useful comparison to make, would a focused statement or workflow review be worthwhile, with assumptions shown clearly?
 
+<div data-team-excerpt="copy-this-payment-processing-call-script" data-team-label="script"></div>
+
 Use only verified personalization. The complete [payment processing cold call script](/resources/cold-call-scripts/payment-processing-cold-call-script/) adds segment openings, discovery questions, objection responses, and campaign structure.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the merchant segment, Buyer Signal Radar inputs, approved message, qualification standard, and statement-review handoff.

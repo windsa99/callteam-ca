@@ -178,6 +178,8 @@ Outbound messaging should name the business condition and acknowledge the progra
 
 > We speak with finance and technology teams moving beyond accounting software when multi-entity reporting, controls, and operating workflows have outgrown the current setup. The decision usually depends as much on migration and internal capacity as features. I noticed your recent expansion and wanted to ask whether platform modernization is being evaluated, or whether the current environment remains the plan.
 
+<div data-team-excerpt="use-a-call-opener-that-respects-the-work" data-team-label="opener"></div>
+
 If the buyer says the implementation would be too large, explore the source:
 
 > Understood. Is the main concern data and integrations, the amount of process change, the resources your team would need, or the risk around cutover? I am not suggesting it is a small project. A useful next step would be to define which part creates the greatest exposure and whether a staged path is realistic.

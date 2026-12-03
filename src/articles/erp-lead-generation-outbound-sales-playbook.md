@@ -149,6 +149,8 @@ Use a relevant fact and leave room for correction. Here is an illustrative opene
 
 > “Hi [Name], [Caller] with [Company]. I saw the announcement about [entity]. Does bringing its reporting into the group create extra work for Finance, or is that already handled in the current setup?”
 
+<div data-team-excerpt="open-an-erp-cold-call-with-one-testable-question" data-team-label="opener"></div>
+
 If reporting is handled, accept the answer. If it creates work, ask where that work happens and who owns it. Do not jump from “we use spreadsheets” to “you need a new ERP.” Spreadsheets can support a sensible process as well as conceal an expensive one.
 
 For a complete call flow, use the [ERP modernization script for CFOs](/resources/cold-call-scripts/erp-modernization-cold-call-script-for-cfos/). Keep the opener short enough that the buyer has time to explain the real situation.

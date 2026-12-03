@@ -172,6 +172,8 @@ The opening should name the verified context, explain the narrow question, and m
 
 > Hi [First Name], this is [Name] with [Company]. I saw the company is expanding its partner ecosystem. We help security teams examine third-party assurance when the number of suppliers and customer requirements grows. I do not know whether that has changed your workload, but is supplier risk something the team is actively reviewing, or is the current process covering it well?
 
+<div data-team-excerpt="use-a-bounded-ciso-cold-call-opening" data-team-label="opener"></div>
+
 The buyer can confirm, correct, redirect, or reject the premise. That is productive. Do not trap the CISO inside a claim that only your product can solve the problem.
 
 ### Short CISO opening

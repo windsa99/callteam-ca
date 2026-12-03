@@ -141,6 +141,8 @@ A useful opener names the likelihood of an incumbent and gives the buyer a more 
 
 > Hi [Name], this is [Caller] with [Company]. I expect you already have [category] covered. I am calling because [specific change or edge case] is causing some teams to review [coverage, cost, capacity, control, or risk]. How are you handling that today?
 
+<div data-team-excerpt="use-an-opener-that-respects-the-current-provider" data-team-label="opener"></div>
+
 The sentence does three jobs. It shows category awareness, avoids the false assumption that the buyer has no solution, and moves the conversation toward a condition that might create value.
 
 Change the premise by market. An ERP call might focus on an approaching renewal, reporting burden, or customization backlog. A security services call may explore a new location, after-hours coverage, or service-level issues. A fulfillment conversation can ask about overflow, exceptions, new channels, or seasonal capacity.

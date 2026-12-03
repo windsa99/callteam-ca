@@ -176,6 +176,8 @@ Outbound should earn an economic conversation without claiming a guaranteed retu
 
 > We work with finance leaders modernizing ERP when reporting, close, controls, and multi-entity operations create more manual work than the current environment can absorb. I noticed the acquisition program and wanted to ask whether systems and reporting capacity are part of the integration plan, or whether the existing setup remains the standard.
 
+<div data-team-excerpt="use-a-business-case-call-opener" data-team-label="opener"></div>
+
 If the buyer asks for ROI, qualify the baseline:
 
 > We can share the value model, but I would not want to apply another company's percentage to your environment. The useful first step is to identify which measure matters, what the current baseline is, and which delivery assumptions Finance and Operations would need to validate.

@@ -1,0 +1,13 @@
+<div class="script-copy-actions">
+  <button type="button" class="script-copy-button" data-copy-target="full-script">{% if resource.fieldGuide %}Copy script{% else %}{{ resource.copyLabel or 'Copy Script' }}{% endif %}</button>
+  <button type="button" class="script-copy-button script-share-button" data-copy-target="team-message">Share this script with your team</button>
+  <span class="script-share-status" role="status"></span>
+</div>
+<template id="team-message">For anyone making calls this week:
+
+Buyer: {{ resource.buyers[0] | escape }}
+Opener: “{{ resource.opening | escape }}”
+
+Full script: {{ canonicalUrl }}?utm_source=team_share&amp;utm_medium=referral&amp;utm_campaign=script_library
+
+Check your own opener: https://www.callteam.ca/cold-call-script-checker/?utm_source=team_share&amp;utm_medium=referral&amp;utm_campaign=script_library</template>

@@ -194,6 +194,8 @@ A qualified handoff should include:
 >
 > Based on that, a focused session around [workflow] makes more sense than a broad demo. Would [time] work if we include [relevant role] and build the agenda around [decision question]?
 
+<div data-team-excerpt="copy-this-software-demo-qualification-script" data-team-label="script"></div>
+
 Copy the wording, then replace the brackets with the buyer's actual workflow and decision. The free [ITSM software cold call script](/resources/cold-call-scripts/itsm-software-cold-call-script/) shows this approach in a specific enterprise software conversation.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to build the audience, problem-led script, qualification rules, confirmation process, and demo handoff.

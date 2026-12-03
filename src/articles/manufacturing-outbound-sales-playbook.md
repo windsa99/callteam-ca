@@ -156,6 +156,8 @@ Keep the call grounded in the plant.
 
 > Hi [First Name], this is [Name] with [Company]. I saw the added production line at the Ohio site. We work with plants when expansion puts more pressure on maintenance planning and asset history. I may be early, but is that workflow changing for your team or staying inside the current system?
 
+<div data-team-excerpt="open-with-an-operating-question" data-team-label="opener"></div>
+
 The buyer can reject the assumption, identify the correct owner, or confirm a review. Each response is more useful than a generic agreement to receive a brochure.
 
 ## Qualify the production environment

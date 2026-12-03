@@ -184,6 +184,8 @@ The [buying-committee mapping guide](/articles/map-b2b-buying-committee/) helps 
 >
 > Based on that, the next step would be a [meeting type] with [relevant specialist] focused on [decision question]. Would [time stated with time zone] work?
 
+<div data-team-excerpt="copy-this-international-b2b-cold-call-script" data-team-label="script"></div>
+
 Replace every bracket with verified account and market context. The [cloud migration cold call script for CIOs](/resources/cold-call-scripts/cloud-migration-cold-call-script-for-cios/) gives the framework a global enterprise technology use case.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to build the market plan, buyer map, local call path, qualification rules, and sales handoff.

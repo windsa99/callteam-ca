@@ -155,6 +155,8 @@ The broader [cold call discovery questions guide](/articles/cold-call-discovery-
 
 > Based on what you have described, the credible range is [X to Y]. The number changes with [variable one], [variable two] and [variable three]. I do not want to pretend I can quote the final amount without those details. If the range is workable, we can spend fifteen minutes narrowing the scope and decide whether a formal estimate is worth preparing.
 
+<div data-team-excerpt="use-a-script-for-complex-b2b-pricing" data-team-label="script"></div>
+
 That response answers the buyer, protects the seller and gives the next conversation one job.
 
 ## Handle “that sounds expensive”

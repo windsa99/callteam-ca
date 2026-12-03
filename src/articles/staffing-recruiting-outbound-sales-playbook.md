@@ -163,6 +163,8 @@ Reference a fact the buyer can recognize and correct.
 
 > Hi [First Name], this is [Name] with [Agency]. I saw [verified hiring, site, or project signal]. We recruit [specific role group] in [market]. I do not know whether outside support is part of the plan, but how are you covering [bounded workforce need]?
 
+<div data-team-excerpt="build-a-staffing-opener-around-one-hiring-situation" data-team-label="opener"></div>
+
 Do not open with a database claim about thousands of available candidates unless the delivery team can substantiate current, relevant availability. A responsible opener creates a workforce conversation without pretending the requisition belongs to the caller.
 
 ## Qualify the role, process, and delivery reality

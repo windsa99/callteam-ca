@@ -148,6 +148,8 @@ An illustrative opener for customer support coverage is:
 
 > “Hi [Name], [Caller] with [Company]. We help with [specific support process]. When your internal team finishes for the day, how are [defined requests] handled?”
 
+<div data-team-excerpt="open-with-a-process-question-rather-than-a-labor-rate-claim" data-team-label="opener"></div>
+
 Use this only when it matches the provider's offer and the contact's role. A fully covered operation may have no need. If a gap exists, ask which requests are affected and what the current team has tried.
 
 Avoid promising instant savings or unlimited capacity. The [BPO cold call script](/resources/cold-call-scripts/bpo-services-cold-call-script/) supplies a full conversation. Finance and specialist-support campaigns should use their separate scripts because their approval and control questions differ.

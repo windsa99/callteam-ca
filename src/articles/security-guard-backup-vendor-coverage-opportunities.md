@@ -134,6 +134,8 @@ Keep the first question short and easy to answer.
 
 > Hi [First Name], [Your Name] with [Company]. Quick question. When you have a call-off, temporary post or new coverage requirement, do you already have a second guard provider you can use, or does the team go back to the market each time?
 
+<div data-team-excerpt="copy-this-security-services-opener" data-team-label="opener"></div>
+
 If the buyer has a backup, do not fight the answer. Ask whether that coverage reaches every required location and type of post. If there is no current need, ask when vendors are normally reviewed and whether there is a qualification process worth understanding.
 
 The corresponding [security guard services cold call script](/resources/cold-call-scripts/security-guard-services-cold-call-script/) includes the short version, voicemail, optional questions and practical objection responses.

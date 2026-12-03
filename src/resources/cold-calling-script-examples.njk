@@ -7,7 +7,7 @@ description: "Compare three B2B cold calling script examples. See what to say wh
 canonicalUrl: "https://www.callteam.ca/resources/cold-calling-script-examples/"
 modified: "2026-11-04"
 pageStyles: ["/assets/css/cold-call-examples.css"]
-pageScripts: ["/assets/js/cold-call-examples.js"]
+pageScripts: ["/assets/js/share-script-excerpt.js", "/assets/js/cold-call-examples.js"]
 ---
 {% set featured = coldCallExamples[0] %}
 {% macro actions(sourceId, context, href, linkText, event) %}
@@ -81,6 +81,7 @@ pageScripts: ["/assets/js/cold-call-examples.js"]
           <p class="ce-dialogue-answer"><strong>{{ item.caller }}</strong><span>“<span id="reply-{{ item.id }}">{{ item.response }}</span>”</span></p>
         </div>
         {{ actions("reply-" + item.id, "Copy response for " + item.label, "/resources/cold-call-scripts/" + item.slug + "/", item.sourceLabel, "script_examples_full_script") }}
+        <div id="share-{{ item.id }}" data-team-target="#{{ item.id }} .ce-dialogue p:first-child span" data-team-label="example" data-team-buyer="{{ item.buyer }}"></div>
         <div class="ce-branches">
           <div><h3>{{ item.yesLabel }}</h3><p class="ce-say">“{{ item.yesWords }}”</p><p>{{ item.yesNote }}</p></div>
           <div><h3>{{ item.otherLabel }}</h3><p class="ce-say">“{{ item.otherWords }}”</p><p>{{ item.otherNote }}</p></div>

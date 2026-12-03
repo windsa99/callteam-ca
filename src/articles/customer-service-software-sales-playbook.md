@@ -151,6 +151,8 @@ An illustrative opening for a case-management or integration offer is:
 
 > “Hi [Name], [Caller] with [Company]. When a customer question needs information from another team, can your agents get the answer in their current workspace, or does someone have to chase it?”
 
+<div data-team-excerpt="open-the-call-around-one-handoff" data-team-label="opener"></div>
+
 The buyer may say the process works well. Accept that answer. If a handoff creates difficulty, ask which request type is involved and what happens next. Avoid leading with a long list of AI features.
 
 For an automation offer, use the [AI customer support script](/resources/cold-call-scripts/ai-customer-support-software-cold-call-script/). A voice interaction has its own discovery needs; use the [AI voice agent script](/resources/cold-call-scripts/ai-voice-agent-cold-call-script/) when that is the actual product.

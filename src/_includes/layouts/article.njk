@@ -193,7 +193,8 @@ ogType: article
 
   <section id="article-body">
     <div class="container article-content">
-      {{ content | safe }}
+      {{ content | safe }}{% if 'data-team-excerpt=' in content %}
+      <script defer src="/assets/js/share-script-excerpt.js"></script>{% endif %}
     </div>
   </section>
 

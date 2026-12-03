@@ -137,6 +137,8 @@ The CallTeam Buyer Signal Radar combines observable company events with buyer ac
 >
 > If there is a gap worth examining, would a joint working session with Security and Operations be useful?
 
+<div data-team-excerpt="copy-this-ot-security-call-script" data-team-label="script"></div>
+
 Use the complete [OT security cold call script for manufacturers](/resources/cold-call-scripts/ot-security-cold-call-script-for-manufacturers/) for role-specific openings, discovery questions, production objections, qualification, and handoff guidance.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the industrial accounts, plant signals, buyer group, approved language, meeting standard, and reporting loop.

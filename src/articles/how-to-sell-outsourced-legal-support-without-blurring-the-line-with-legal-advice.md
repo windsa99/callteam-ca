@@ -136,6 +136,8 @@ Keep the question on workload and ownership.
 
 > Hi [First Name], [Your Name] with [Company]. Quick question. Is repeat contract, document or matter-support work pulling internal counsel into steps that a controlled support team could handle?
 
+<div data-team-excerpt="copy-this-legal-support-opener" data-team-label="opener"></div>
+
 If the buyer says no, respect the answer. If a workstream is named, ask what must stay with counsel and which controls would decide whether external support is even eligible.
 
 The complete [outsourced legal support services cold call script](/resources/cold-call-scripts/outsourced-legal-support-services-cold-call-script/) includes the short version, voicemail, legal-operations opener and risk-aware objection responses.

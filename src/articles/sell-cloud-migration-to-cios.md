@@ -176,6 +176,8 @@ Use the [B2B buying committee guide](/articles/map-b2b-buying-committee/) to sep
 >
 > It sounds as though the useful next step would be a working session around [decision], [workload scope], and [risk], not a broad cloud presentation. Would [time] be reasonable if we build the agenda around that question?
 
+<div data-team-excerpt="copy-this-cloud-migration-cio-call-script" data-team-label="script"></div>
+
 Copy the structure, then replace every bracket with verified account context or the buyer's own language. The complete [cloud migration cold call script for CIOs](/resources/cold-call-scripts/cloud-migration-cold-call-script-for-cios/) includes objection responses, alternatives, personalization guidance, and a campaign plan.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the market, executive trigger, buyer roles, call path, qualification rules, meeting confirmation, and sales handoff.

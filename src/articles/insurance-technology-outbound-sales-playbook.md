@@ -169,6 +169,8 @@ Use one workflow and admit what remains unknown.
 
 > Hi [First Name], this is [Name] with [Company]. I know a carrier cannot casually change the systems and controls behind [policy, claims, or another workflow], so I am not calling with a broad transformation pitch. I wanted to ask about one thing: where does [specific workflow] create the most avoidable work around the current environment today?
 
+<div data-team-excerpt="open-the-insurance-technology-cold-call-narrowly" data-team-label="opener"></div>
+
 When a verified signal exists, add it as context:
 
 > I saw the carrier introduced [product or program]. I do not know whether that affects [workflow], but is the current process handling the change well, or is that something the team is reviewing?

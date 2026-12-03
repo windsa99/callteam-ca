@@ -203,6 +203,8 @@ Give the champion visibility into the agenda, messages, and outcome. Multi-threa
 >
 > Based on that, the next step should include [roles] and focus on [decision question]. Does that match how you see it?
 
+<div data-team-excerpt="copy-this-buying-committee-discovery-script" data-team-label="script"></div>
+
 Use only the questions needed for the current stage. The [ERP modernization cold call script for CFOs](/resources/cold-call-scripts/erp-modernization-cold-call-script-for-cfos/) shows how an executive financial entry point can open a broader Finance, IT, and Operations map.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to map the accounts, buying roles, scripts, qualification, meeting routes, and handoff.

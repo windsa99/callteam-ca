@@ -159,6 +159,8 @@ A qualified meeting usually needs both operating relevance and a credible route 
 >
 > If the workflow is worth reviewing, would a short session with Operations and the system owner help map the gap, integration boundary, and measure?
 
+<div data-team-excerpt="copy-this-frontline-workforce-software-call-script" data-team-label="script"></div>
+
 Use the structure with verified account context. The full [frontline workforce software cold call script](/resources/cold-call-scripts/frontline-workforce-software-cold-call-script/) includes role-specific openings, discovery questions, objections, and campaign guidance.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the operational ICP, Buyer Signal Radar inputs, workflow language, ERP response, meeting standard, and handoff.

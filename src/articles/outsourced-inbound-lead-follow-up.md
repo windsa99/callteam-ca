@@ -87,6 +87,8 @@ An operations director requests a demo. She needs a better way to approve purcha
 
 > “Hi, Maya. You asked for a demo and mentioned purchase approvals across three locations. What do you need the software to handle?”
 
+<div data-team-excerpt="what-callteam-says-on-the-first-call" data-team-label="opener"></div>
+
 Maya says each site has a different approver. We ask where requests get stuck. If she needs an integration, we record which system she uses and what data needs to move. Your specialist can prepare an answer before speaking with her.
 
 We bring the same phone skills we use in [B2B cold calling](/services/b2b-cold-calling/). We lead with the buyer’s own request and listen for what they need next.

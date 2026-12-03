@@ -152,6 +152,8 @@ Use language the buyer can evaluate without decoding marketing terms.
 
 > Hi [First Name], this is [Name] with [Company]. I noticed the new outpatient location. We work with healthcare teams when expansion creates questions around patient access, staff workflow, and system consistency. I may be early, but is that operating model under review or already settled?
 
+<div data-team-excerpt="open-the-call-around-a-real-operating-question" data-team-label="opener"></div>
+
 If the buyer routes the call, ask what that person owns and what context should travel with the referral. If the issue is not active, record the reason and stop chasing a meeting.
 
 ## Qualify the healthcare use case

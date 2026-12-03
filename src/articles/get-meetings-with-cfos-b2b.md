@@ -185,6 +185,8 @@ A useful opener is concise enough to understand and specific enough to evaluate.
 
 > We help growing companies when reporting and operating workflows begin stretching the finance system. I saw the expansion into two new markets and wanted to ask whether close visibility and consolidation are changing for your team, or whether the current process is still holding up well.
 
+<div data-team-excerpt="write-a-cold-call-opener-that-earns-the-next-thirty-seconds" data-team-label="opener"></div>
+
 The caller should be ready for “not me,” “already handled,” and “send something.” Those are opportunities to clarify ownership, current state, and relevance. The [send me information guide](/articles/send-me-information-sales-objection/) shows how to narrow the material and agree on a useful follow-up instead of sending a generic deck.
 
 ## Make the meeting about a decision, not a demo

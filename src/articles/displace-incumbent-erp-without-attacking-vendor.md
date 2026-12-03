@@ -137,6 +137,8 @@ The CallTeam Buyer Signal Radar combines verifiable account events, buyer activi
 >
 > Would a short assessment be worthwhile if it documents both the case for staying and the case for change?
 
+<div data-team-excerpt="copy-this-competitive-erp-call-script" data-team-label="script"></div>
+
 The full [ERP competitive replacement cold call script](/resources/cold-call-scripts/erp-competitive-replacement-cold-call-script/) includes CFO, IT, and Operations openings, discovery, incumbent objections, qualification, and assessment language.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to create the account segments, renewal signals, buyer map, competitive boundaries, assessment criteria, and sales handoff.

@@ -167,6 +167,8 @@ Use a verified event and a workflow the contact can recognize.
 
 > Hi [First Name], this is [Name] with [Company]. I noticed [verified retail change]. We work with retail teams on [specific workflow]. I do not know whether the change affects your current process, but how are you handling [bounded question] today?
 
+<div data-team-excerpt="open-the-retail-cold-call-with-a-precise-question" data-team-label="opener"></div>
+
 Avoid declaring that stores lose revenue, customers are frustrated, or a named system is outdated. Even true industry patterns do not establish an account-level problem.
 
 ## Qualify the operating and technology environment

@@ -150,6 +150,8 @@ For a commercial cleaning campaign, an illustrative opening could be:
 
 > “Hi [Name], [Caller] with [Company]. We provide commercial cleaning in [service area]. Do you manage the cleaning agreement for [site], or is that handled by the property group?”
 
+<div data-team-excerpt="use-a-short-facilities-cold-call-opener" data-team-label="opener"></div>
+
 Once ownership is clear, ask how supplier reviews work and whether there is a current requirement. Avoid pushing for a site visit before knowing whether the provider fits.
 
 The [commercial cleaning script](/resources/cold-call-scripts/commercial-cleaning-cold-call-script-property-owners/) contains a complete call flow. The [security services script](/resources/cold-call-scripts/security-guard-services-cold-call-script/) uses a different coverage conversation. Do not mix the two offers into a generic building-services pitch.

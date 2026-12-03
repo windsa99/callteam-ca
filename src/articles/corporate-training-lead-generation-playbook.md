@@ -149,6 +149,8 @@ Use a short opener tied to the subject you can teach. For example:
 
 > “Hi [Name], [Caller] with [Company]. We work on financial decision skills for non-finance managers. When your managers review their numbers, is the challenge understanding the figures or deciding what to do with them?”
 
+<div data-team-excerpt="make-the-first-call-easy-to-answer" data-team-label="opener"></div>
+
 This is an illustrative opener. Adapt it to approved positioning and the buyer's role. If it does not match their responsibilities, ask which function handles that work and accept a refusal to refer.
 
 Listen before listing modules. One concrete example from the buyer tells the trainer more than a generic claim that the company values learning. Use the [financial acumen cold call script](/resources/cold-call-scripts/corporate-training-cold-call-script-financial-acumen/) for a fuller conversation.

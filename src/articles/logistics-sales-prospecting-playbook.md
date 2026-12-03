@@ -152,6 +152,8 @@ The call should show why the account belongs on the list without pretending to k
 
 > Hi [First Name], this is [Name] with [Company]. I saw the new Midwest distribution site. We support brands when a network change creates new overflow and regional freight questions. I do not know whether that is relevant here, but are those lanes already covered or still being evaluated?
 
+<div data-team-excerpt="open-with-a-specific-operating-premise" data-team-label="opener"></div>
+
 The buyer can confirm coverage, identify a gap, route the question, or reject the premise. Use the [logistics overflow and drayage script](/resources/cold-call-scripts/logistics-overflow-drayage-cold-call-script/) when the provider’s network fits that exact motion.
 
 ## Qualify the logistics opportunity

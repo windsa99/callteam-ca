@@ -161,6 +161,8 @@ Use one public event and one question.
 
 > Hi [First Name], this is [Name] with [Agency]. I saw [verified company change]. We help [relevant company type] with [specific mandate]. I do not know whether outside support is part of the plan, but how is the team approaching [bounded work]?
 
+<div data-team-excerpt="open-the-agency-cold-call-without-conducting-an-ambush-audit" data-team-label="opener"></div>
+
 Do not tell a marketing leader that the website is bad, the ads are wasting money, or the company is invisible. Public observations lack budget, attribution, audience, conversion, brand, and strategic context. Curiosity earns more truth than a surprise diagnosis.
 
 ## Qualify the mandate and operating environment

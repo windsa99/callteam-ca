@@ -150,6 +150,8 @@ The opening should acknowledge the likely current program and identify the uncov
 
 > Hi [First Name], this is [Name] with [Company]. You probably already have security tools or a partner in place, so I am not calling to assume you are uncovered. I noticed the cloud expansion and wanted to ask how independent control validation is being handled as that environment changes.
 
+<div data-team-excerpt="write-a-respectful-cybersecurity-cold-call-opener" data-team-label="opener"></div>
+
 That question gives the buyer several legitimate answers. The work may be complete, owned elsewhere, mistimed, or relevant. Each answer improves the campaign record. Use the [cybersecurity risk assessment script](/resources/cold-call-scripts/cybersecurity-risk-assessment-cold-call-script/) when independent validation is the exact offer.
 
 ## Qualify the security decision

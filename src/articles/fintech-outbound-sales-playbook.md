@@ -159,6 +159,8 @@ Use the buyer’s workflow and the reason for timing in plain language.
 
 > Hi [First Name], this is [Name] with [Company]. I noticed the team is expanding the digital lending program. We work with lenders when added volume creates questions around verification time, data coverage, and manual exceptions. I may be early, but is that workflow under review or already performing where you need it?
 
+<div data-team-excerpt="open-the-call-around-a-financial-decision" data-team-label="opener"></div>
+
 The buyer can confirm a project, correct the premise, route the call, or explain that the current approach is strong. All four responses are useful. The [payment processing script](/resources/cold-call-scripts/payment-processing-cold-call-script/) shows the same principle for merchant payments.
 
 ## Qualify value without manufacturing ROI

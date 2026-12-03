@@ -167,6 +167,8 @@ Make the question easy to answer and acknowledge uncertainty.
 
 > Hi [First Name], this is [Name] with [Company]. I saw [verified property or portfolio event]. We work with hospitality teams on [specific workflow]. I do not know whether the event changes your current process, but how is the team handling [bounded operating question]?
 
+<div data-team-excerpt="open-the-hospitality-cold-call-with-operating-respect" data-team-label="opener"></div>
+
 Call during appropriate local hours and be prepared to reschedule around guest operations. A well-researched message does not excuse poor timing or an unwillingness to listen.
 
 ## Qualify the property, system, and decision route

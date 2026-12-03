@@ -154,6 +154,8 @@ The first call should explain why a bounded situation may be worth discussing.
 
 > Hi [First Name], this is [Name] with [Firm]. I noticed the company is integrating two operating teams after the acquisition. We support leaders when project ownership and reporting need to be stabilized during that kind of change. I wanted to ask how the integration work is being governed today.
 
+<div data-team-excerpt="open-with-the-work-not-the-firm-biography" data-team-label="opener"></div>
+
 The caller has not accused the organization of poor execution. The buyer can explain that the work is covered, assigned elsewhere, delayed, or worth examining. Credentials become useful after the assignment has a shape.
 
 ## Qualify the assignment and buying path

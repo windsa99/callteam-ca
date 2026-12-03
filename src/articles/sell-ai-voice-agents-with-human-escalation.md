@@ -137,6 +137,8 @@ Ask how context moves with the transfer, which queues are available, what happen
 >
 > Would a scenario review be useful if it includes approved responses, monitoring, and explicit human escalation?
 
+<div data-team-excerpt="copy-this-ai-voice-agent-call-script" data-team-label="script"></div>
+
 The complete [AI voice-agent cold call script](/resources/cold-call-scripts/ai-voice-agent-cold-call-script/) includes use-case openings, discovery, objections, qualification, and a controlled pilot path.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the buyer group, Buyer Signal Radar inputs, approved claims, suitable call flow, qualification standard, and handoff.

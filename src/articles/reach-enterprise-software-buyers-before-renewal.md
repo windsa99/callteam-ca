@@ -145,6 +145,8 @@ Ask what evidence exists, who trusts it, and what remains unresolved. The adviso
 >
 > If there is a material decision ahead, would a short renewal-readiness review help clarify the evidence and work required?
 
+<div data-team-excerpt="copy-this-enterprise-software-renewal-call-script" data-team-label="script"></div>
+
 The complete [software procurement advisory cold call script](/resources/cold-call-scripts/software-procurement-advisory-cold-call-script/) includes role-specific openings, discovery, objections, qualification, and meeting structure.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the account universe, Buyer Signal Radar inputs, decision roles, approved outreach, qualification rules, and handoff.

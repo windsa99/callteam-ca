@@ -137,6 +137,8 @@ The CallTeam Buyer Signal Radar connects public account changes with buyer activ
 >
 > Would a short demonstration using a generic device example be useful if it keeps human review and Quality controls explicit?
 
+<div data-team-excerpt="copy-this-medical-device-engineering-software-script" data-team-label="script"></div>
+
 The complete [medical device engineering software cold call script](/resources/cold-call-scripts/medical-device-engineering-software-cold-call-script/) provides buyer-specific openings, discovery, regulated-work objections, qualification, and demonstration criteria.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to build the target account model, signal priorities, buyer map, approved language, workflow questions, and decision-ready handoff.

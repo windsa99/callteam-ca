@@ -159,6 +159,8 @@ On the agreed callback, identify yourself and give the context accurately. Keep 
 
 > Hi [Name], [Your Name] from [Company]. You suggested this time when I called yesterday. I was reaching out about [specific responsibility]. Is now still workable?
 
+<div data-team-excerpt="open-the-callback-with-the-reason-for-contact" data-team-label="opener"></div>
+
 If the answer is yes, continue with your relevant question. If circumstances have changed, follow their lead. An agreed time does not create an obligation to hear a full presentation.
 
 Do not say “our meeting” when all you arranged was a return call. Small differences in wording matter because they set expectations for how much time and attention the buyer has committed.

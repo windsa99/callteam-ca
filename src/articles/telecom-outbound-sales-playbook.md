@@ -167,6 +167,8 @@ Use one verified event and one job.
 
 > Hi [First Name], this is [Name] with [Company]. I am not assuming the current provider or network needs replacing. I saw [verified site, cloud, workforce, or contract event] and wanted to ask one question: where does the current environment create the most constraint around [sites, applications, voice, users, resilience, or management]?
 
+<div data-team-excerpt="open-the-telecom-cold-call-with-a-bounded-question" data-team-label="opener"></div>
+
 For SD-WAN, the question may concern a group of sites and applications. For UCaaS, it may concern voice, collaboration, user administration, contact integration, or renewal. For carrier services, it may concern coverage, access, service coordination, or contract timing.
 
 Do not use public outages, security events, or customer complaints to accuse the buyer of a failure.

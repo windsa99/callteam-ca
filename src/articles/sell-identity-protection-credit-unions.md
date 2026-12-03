@@ -135,6 +135,8 @@ CallTeam's Buyer Signal Radar ranks accounts using verifiable institutional chan
 >
 > Would a short comparison be useful if it starts with what you already provide and where another service would fit?
 
+<div data-team-excerpt="copy-this-credit-union-identity-protection-script" data-team-label="script"></div>
+
 The full [credit union identity protection cold call script](/resources/cold-call-scripts/credit-union-identity-protection-cold-call-script/) includes alternate openings, discovery, current-provider objections, qualification, and meeting criteria.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to build the institution list, buyer map, signal model, approved message, call flow, and handoff standard.

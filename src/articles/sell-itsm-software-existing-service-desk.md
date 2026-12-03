@@ -153,6 +153,8 @@ The distinction increases credibility because it allows the seller to say when s
 >
 > If it is worth examining, would a focused workflow review be more useful than a general product demonstration?
 
+<div data-team-excerpt="copy-this-itsm-software-call-script" data-team-label="script"></div>
+
 Use the signal only if it is verified. The complete [ITSM software cold call script](/resources/cold-call-scripts/itsm-software-cold-call-script/) includes openings, discovery questions, incumbent responses, qualification, and meeting language.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the ITSM buyer group, research signals, approved message, qualification standard, and meeting handoff.

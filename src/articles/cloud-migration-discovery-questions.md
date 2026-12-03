@@ -229,6 +229,8 @@ Ask which applications must move together, which shared services need to exist f
 >
 > A technical working session around [scope], [dependency or risk], and [next decision] may be more useful than a general cloud presentation. Would [time] work if the right architecture or application owner joins?
 
+<div data-team-excerpt="copy-this-technical-cloud-discovery-opener" data-team-label="opener"></div>
+
 Copy the structure and use only the technical context you can support. The full [technical cloud migration discovery call script](/resources/cold-call-scripts/technical-cloud-migration-discovery-call-script/) includes objections, shorter versions, personalization guidance, campaign planning, and handoff requirements.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the technical accounts, buyer roles, discovery boundaries, qualification standard, meeting purpose, and CRM handoff.

@@ -152,6 +152,8 @@ Use the property event and operating job without claiming that the site has fail
 
 > Hi [First Name], this is [Name] with [Company]. I noticed your team recently took over management of the Riverside office property. We support building teams with after-hours coverage during management transitions. I wanted to ask how backup vendor coverage is being handled at that location.
 
+<div data-team-excerpt="open-the-call-around-a-real-property-premise" data-team-label="opener"></div>
+
 The buyer can confirm the site, redirect the call, explain that coverage is complete, or identify a review. The opening is more useful than asking whether the company wants to improve its properties.
 
 If you are the broker calling ownership, try the [commercial real estate cold calling script for property owners](/resources/cold-call-scripts/commercial-real-estate-cold-calling-script-property-owners/). It gives you both sides of the call when the owner plans to hold the building.

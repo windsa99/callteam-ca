@@ -148,6 +148,8 @@ An effective opening names the account event and the process it may affect.
 
 > Hi [First Name], this is [Name] with [Company]. I noticed the organization has added several operating locations. We work with HR teams on the employee-data and manager handoffs that become harder across a distributed workforce. I wanted to ask how onboarding is being coordinated as those sites grow.
 
+<div data-team-excerpt="write-the-opener-in-employee-workflow-language" data-team-label="opener"></div>
+
 The buyer can explain that the process is stable, handled in another system, owned by a colleague, or worth reviewing. The call earns information without telling HR that its employee experience is broken.
 
 ## Qualify the workflow, adoption, and governance

@@ -195,6 +195,8 @@ Define the scope, people, evidence, timing, success criteria, and decision that 
 >
 > It sounds like the useful next step is not a replacement pitch. It is a [bounded session] to compare [current tradeoff] with [desired outcome]. Would [time] work?
 
+<div data-team-excerpt="copy-this-status-quo-cold-call-script" data-team-label="script"></div>
+
 Adapt the framework to the account signal and current process. The [ERP competitive replacement cold call script](/resources/cold-call-scripts/erp-competitive-replacement-cold-call-script/) applies it when a buyer already has an established platform.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to build the account model, status quo questions, call script, qualification thresholds, follow-up, and handoff.

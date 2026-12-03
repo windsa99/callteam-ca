@@ -153,6 +153,8 @@ A 3PL can earn a small role by supporting a new channel, providing overflow, cre
 >
 > Would a short operating review be useful if we centre it on your actual order profile and service requirements?
 
+<div data-team-excerpt="copy-this-3pl-fulfilment-call-script" data-team-label="script"></div>
+
 The complete [3PL fulfilment cold call script](/resources/cold-call-scripts/3pl-fulfillment-cold-call-script/) includes segment openings, discovery, objections, qualification, and meeting language.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the brand segment, Buyer Signal Radar inputs, fulfilment problem, qualification standard, and handoff.

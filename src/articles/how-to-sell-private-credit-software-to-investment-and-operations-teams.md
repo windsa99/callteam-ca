@@ -142,6 +142,8 @@ Use the operating chain and leave the buzzwords out.
 
 > Hi [First Name], [Your Name] with [Company]. Quick question. Across underwriting, portfolio monitoring and reporting, where do spreadsheets or disconnected systems create the most friction for the team today?
 
+<div data-team-excerpt="copy-this-private-credit-opener" data-team-label="opener"></div>
+
 If the buyer says the current environment works, ask whether a fund event, reporting change or platform review could create a future window. If a stage is named, stay with that process.
 
 The complete [private credit software cold call script](/resources/cold-call-scripts/private-credit-software-cold-call-script/) includes a short version, voicemail, operations opener and specialized objection handling.

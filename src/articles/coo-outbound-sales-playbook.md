@@ -169,6 +169,8 @@ Name the company change, cross-functional consequence, and uncertainty.
 
 > Hi [First Name], this is [Name] with [Company]. I saw the company added three operating locations. We work with multi-site teams when growth changes how service exceptions are managed across regions. I do not know whether that is an issue for your organization, but is the operating model being reviewed or is the current process scaling well?
 
+<div data-team-excerpt="open-the-coo-cold-call-with-an-executive-question" data-team-label="opener"></div>
+
 The COO may confirm the decision, refer the process owner, or reject the premise. All three outcomes are useful.
 
 Do not begin with a long company introduction or a list of product capabilities. The executive first needs to understand which decision the call is testing.

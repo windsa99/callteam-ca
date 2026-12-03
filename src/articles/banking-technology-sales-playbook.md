@@ -167,6 +167,8 @@ Use the workflow and admit what remains unknown.
 
 > Hi [First Name], this is [Name] with [Company]. I know a bank cannot casually replace the systems it relies on, so I am not calling with a broad transformation pitch. I wanted to ask about one thing: which customer or operations workflow creates the most friction around your current environment today?
 
+<div data-team-excerpt="open-the-banking-technology-cold-call-narrowly" data-team-label="opener"></div>
+
 When a verified signal exists, connect it without claiming a private problem:
 
 > I saw the bank introduced [product or market change]. I do not know whether that affects [specific workflow], but is the current process handling the change well, or is that something the team is reviewing?

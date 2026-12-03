@@ -174,6 +174,8 @@ A cold call should not claim that an unknown environment will be easy to connect
 
 > We work with enterprise IT teams that are modernizing service workflows while identity, asset, monitoring, and reporting systems still need to stay connected. I noticed your platform consolidation initiative and wanted to ask whether integration ownership is part of the current review, or whether the priority is elsewhere.
 
+<div data-team-excerpt="use-an-integration-call-script-that-earns-discovery" data-team-label="script"></div>
+
 If the buyer names a concern, use a branch that captures its shape:
 
 > That makes sense. Is the main question technical compatibility, the effort your team would need to contribute, security approval, or the operational risk of a failed handoff? I do not want to guess at the answer. If the issue is active, the useful next step would be a short session with the right technical owner and the systems in scope.

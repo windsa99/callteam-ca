@@ -158,6 +158,8 @@ The opener should connect the account premise to a question the buyer can answer
 
 > Hi [First Name], this is [Name] with [Company]. I noticed the team is expanding customer operations. We help software companies reduce the manual handoffs between support and account teams. I wanted to ask how that workflow is being managed as volume grows.
 
+<div data-team-excerpt="open-the-cold-call-around-one-workflow" data-team-label="opener"></div>
+
 The buyer can explain that the process is stable, owned elsewhere, being reviewed, or becoming difficult. Every honest answer improves the account record. The [B2B SaaS cold call script](/resources/cold-call-scripts/b2b-saas-cold-call-script/) provides the full conversation structure for a product-demo motion.
 
 ## Qualify the opportunity before the demonstration

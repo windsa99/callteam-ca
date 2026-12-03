@@ -135,6 +135,8 @@ CallTeam's Buyer Signal Radar combines public account events, buyer behaviour, c
 >
 > Would a short workflow demonstration be useful if it shows the applicant experience, underwriter review, and what happens when data is unavailable?
 
+<div data-team-excerpt="copy-this-income-verification-sales-script" data-team-label="script"></div>
+
 Use the complete [income verification software cold call script for credit unions](/resources/cold-call-scripts/income-verification-software-cold-call-script-credit-unions/) for additional discovery, privacy and integration objections, qualification, and meeting language.
 
 **Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define lending segments, verified signals, decision-makers, approved claims, qualification rules, and handoff requirements.

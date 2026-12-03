@@ -168,6 +168,8 @@ Use one verified account event and one job.
 
 > Hi [First Name], this is [Name] with [Company]. I saw the organization is expanding [asset or program]. We work with energy teams around [specific operating job]. I do not know whether that change affects the current process, but is [workflow question] something the team is reviewing or is the existing approach covering it well?
 
+<div data-team-excerpt="open-the-energy-cold-call-with-a-bounded-question" data-team-label="opener"></div>
+
 For a utility cybersecurity call, the question might concern one OT asset group or access path. For field inspection, it might concern how evidence, exceptions, and corrective actions move across sites. For asset software, it might concern the decision delayed by incomplete or disconnected information.
 
 Do not use public incidents, reliability events, or regulatory pressure to accuse the buyer of a weakness.

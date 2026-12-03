@@ -192,6 +192,8 @@ Copy this version and replace the brackets before calling:
 
 > Hi, [Name] with [Company]. I am calling about [one business issue] for [team or location]. I was trying to reach [buyer or role]. Would that sit with them, or can you point me in the right direction?
 
+<div data-team-excerpt="callteam-field-card-gatekeeper-script" data-team-label="script"></div>
+
 If asked whether it is sales:
 
 > Yes, it is a business development call. The specific reason is [issue]. If that is not relevant there, I am happy to take the correction.

@@ -134,6 +134,8 @@ Use language a property manager can answer without translating product features.
 
 > Hi [First Name], [Your Name] with [Company]. Quick question. When packages arrive at [Property], do they mostly go straight to residents, or is your team still receiving, storing and handing a large number of them back out?
 
+<div data-team-excerpt="copy-this-parcel-locker-opener" data-team-label="opener"></div>
+
 If staff is heavily involved, ask where the process becomes hardest. If the property already uses lockers, qualify capacity, overflow, carrier use, maintenance and the portfolio's next review. Existing equipment does not automatically mean a replacement opportunity.
 
 The complete [parcel locker cold call script for property managers](/resources/cold-call-scripts/parcel-locker-cold-call-script-property-managers/) provides a short version, voicemail and buyer-specific questions.

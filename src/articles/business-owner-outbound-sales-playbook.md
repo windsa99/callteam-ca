@@ -140,6 +140,8 @@ The following language is an illustrative example for a seller offering enquiry 
 
 > Hi [Name], [Your Name] from [Company]. We help [type of business] follow up on new customer enquiries. Do you handle that yourself, or does someone on the team own it?
 
+<div data-team-excerpt="use-a-business-owner-cold-call-opener-with-one-question" data-team-label="opener"></div>
+
 If the owner handles it, ask about the current process. Listen for a problem before presenting a solution.
 
 > When you are busy serving customers, how do new enquiries get picked up?

@@ -148,6 +148,8 @@ The opening should make the workflow visible and leave room for the buyer to rej
 
 > Hi [First Name], this is [Name] with [Company]. I saw the team is expanding customer support while consolidating service tools. We help support leaders test which repetitive requests can be handled with AI while keeping escalation with people. I wanted to ask how you are deciding which interactions are eligible.
 
+<div data-team-excerpt="open-the-call-with-a-bounded-operating-question" data-team-label="opener"></div>
+
 The question is about operating design, not AI enthusiasm. A buyer can explain that the work is handled, the use case is unsafe, the timing is early, or an evaluation is active.
 
 ## Qualify inputs, outputs, actions, and exceptions
