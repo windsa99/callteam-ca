@@ -1,0 +1,26 @@
+#simple-guide.tv-mb .lp-brief h2 { color: #fff; }
+.tv-mb .lp-brief .starting-rate { color: white; margin: 1rem 0; }
+.tv-mb .starting-rate strong { display: block; font: 900 clamp(2.55rem, 4.8vw, 3.8rem)/1.05 Archivo, Arial, sans-serif; letter-spacing: -.045em; }
+.tv-mb .lp-brief .price-detail { color: white; font-weight: 600; text-underline-offset: .2em; }
+#simple-guide.tv-mb .sg-table tbody td { font-size: 1rem; }
+.tv-mb .case-result { margin: 1rem 0; color: #242424; }
+.tv-mb .case-result strong {
+  display: block;
+  font: 900 clamp(2.5rem, 4.5vw, 3.6rem)/1 Archivo, Arial, sans-serif;
+  letter-spacing: -.045em;
+}
+.tv-mb .quote-example h3 { margin-bottom: .65rem; }
+.tv-mb .quote-math {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.4rem 0;
+}
+.tv-mb .quote-math div { border-top: 2px solid var(--orange); padding-top: .75rem; }
+.tv-mb .quote-math dt { font-size: .94rem; }
+.tv-mb .quote-math dd { margin: .25rem 0 0; font: 700 1.65rem/1.2 Archivo, Arial, sans-serif; }
+.tv-mb .quote-math small { display: block; margin-top: .2rem; font: 400 .94rem/1.4 Inter, Arial, sans-serif; }
+@media (max-width: 760px) {
+  #simple-guide.tv-mb .sg-table td::before { font-size: .875rem; color: #444; }
+  .tv-mb .quote-math { grid-template-columns: 1fr; }
+}
