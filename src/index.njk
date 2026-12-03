@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css"]
+pageStyles: ["/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css", "/assets/css/home-client-highlight.css"]
 hasInlineContact: true
 title: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
 seoTitle: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
@@ -151,6 +151,12 @@ awardPlacements: true
 {% from "components/award-recognition.njk" import awardPanel, bookingRecognition with context %}
 {% from "components/nominee-recognition.njk" import nomineeRecognition with context %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
+{% from "partials/client-campaign-results.njk" import campaignCard with context %}
+{% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
+{% set bellwether = cases["bellwether-technologies-outbound-client-acquisition"][0] %}
+{% set mainstreet = cases["mainstreet-research-lead-generation"][0] %}
+{% set maxSold = cases["maxsold-partnership-outreach"][0] %}
+{% set anytime = cases["anytime-fitness-membership-reactivation"][0] %}
 
 
 <main class="home-outbound-page">
@@ -159,7 +165,7 @@ awardPlacements: true
       <div class="home-eyebrow">Done-for-you B2B outbound calling</div>
       <h1>We make the calls. You get more <span class="highlight">qualified sales conversations.</span></h1>
       <p class="home-hero-lead">CallTeam can build the prospect list or use the leads you already have. We call decision-makers, keep following up, qualify the opportunity, and book the right conversations for your sales team.</p>
-      <p>No hiring another SDR. No good list sitting untouched. No calendar filled with meetings that never should have been booked.</p>
+      <p class="home-scale"><span><strong>650,000+</strong> outbound calls</span> <span aria-hidden="true">·</span> <span><strong>150+</strong> clients served</span></p>
       <div class="home-cta-row">
         <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener" aria-describedby="home-strategy-call-note">Book a Free B2B Strategy Call</a>
         <a href="#homepage-preview-video" class="btn-secondary" data-inline-play data-process-video-placement="homepage-hero">Watch How We Work · 78 sec</a>
@@ -168,57 +174,56 @@ awardPlacements: true
       <div class="home-hero-note" id="home-strategy-call-note"><span aria-hidden="true"></span>We’ll review your market, identify the right buyers and explain how we would run the outreach.</div>
     </div>
 
-    <div class="home-hero-system" role="img" aria-label="CallTeam system showing prospect lists entering human-led calling, qualification, and booked sales conversations">
-      <div class="home-system-head">
-        <span>CallTeam Calling System</span>
-        <strong><i></i> Campaign active</strong>
+    <aside class="home-hero-system home-featured-case" aria-labelledby="home-featured-client">
+      <h2 id="home-featured-client">{{ bellwether.data.client.name }}</h2>
+      <div class="home-featured-result">
+        <p class="home-featured-metric"><strong>{{ bellwether.data.caseResults[0].value }}</strong> new clients</p>
+        <p class="home-featured-detail">In {{ bellwether.data.caseResults[1].value }} of outbound calling for its telephone town hall, texting and polling services.</p>
       </div>
-      <div class="home-system-inputs">
-        <span>Your leads</span>
-        <span>CRM contacts</span>
-        <span>New list</span>
-      </div>
-      <div class="home-system-core">
-        <small>Human-led execution</small>
-        <strong>Call + Follow Up</strong>
-        <p>Real people start the conversation, handle the first resistance, and keep the next step moving.</p>
-      </div>
-      <div class="home-system-gate">
-        <span>Fit</span><span>Role</span><span>Need</span><span>Timing</span>
-      </div>
-      <div class="home-system-output">
-        <div><small>Qualified</small><strong>Meeting booked</strong></div>
-        <b>→</b>
-      </div>
-    </div>
+      <a class="home-system-output" href="{{ bellwether.url }}"><strong>Read the Bellwether case study</strong><b aria-hidden="true">→</b></a>
+    </aside>
   </section>
 
-
-{{ awardPanel("recognition-home", "strip", "Multi-award-winning B2B outbound calling & appointment setting.", "Internationally recognised for B2B lead generation, outbound calling and appointment setting.") }}
-{{ nomineeRecognition("home") }}
-<section class="home-proof-strip" aria-label="CallTeam track record">
-    <div class="home-proof-grid">
-      <div><strong>650,000+</strong><span>outbound calls made</span></div>
-      <div><strong>150+</strong><span>clients served</span></div>
-      <div><strong>Fortune 100/500</strong><span>sales experience</span></div>
-    </div>
-    <p>CallTeam has made 650,000+ outbound calls and served 150+ clients.</p>
-  </section>
 
   <section id="home-client-proof" class="home-client-proof" aria-labelledby="home-client-proof-heading">
     <div class="container-wide">
       <h2 id="home-client-proof-heading">Companies our team has done work for</h2>
       <ul class="experience-brand-grid" aria-label="Selected companies">
         <li><img src="/assets/images/experience/wells-fargo.png" alt="Wells Fargo" loading="lazy" decoding="async"></li>
+        <li><img src="/assets/images/experience/chase.svg" alt="Chase Bank" loading="lazy" decoding="async"></li>
         <li><img src="/assets/images/experience/mainstreet.png" alt="Mainstreet Research" loading="lazy" decoding="async"></li>
         <li><img src="/assets/images/experience/bellwether.jpg" alt="Bellwether Technologies" loading="lazy" decoding="async"></li>
         <li><img src="/assets/images/experience/maxwell.png" alt="MaxWell Realty Canada" loading="lazy" decoding="async"></li>
         <li><img src="/assets/images/experience/homelife.jpg" alt="HomeLife Realty" loading="lazy" decoding="async"></li>
+        <li><a href="{{ anytime.url }}" aria-label="Read the Anytime Fitness case study"><img src="{{ anytime.data.client.logo }}" alt="Anytime Fitness" loading="lazy" decoding="async"></a></li>
+        <li><a href="{{ maxSold.url }}" aria-label="Read the MaxSold case study"><img class="experience-maxsold" src="/assets/images/experience/maxsold-home.png" alt="MaxSold" loading="lazy" decoding="async"></a></li>
+        <li class="experience-brand-pair" aria-label="CIBC Visa experience">
+          <img src="/assets/images/experience/cibc.png" alt="CIBC" loading="lazy" decoding="async">
+          <span class="experience-brand-divider" aria-hidden="true"></span>
+          <img src="/assets/images/experience/visa.png" alt="Visa" loading="lazy" decoding="async">
+        </li>
       </ul>
       <h2 id="home-client-results" class="client-campaign-heading">What our outbound calls delivered</h2>
-      {% include "partials/client-campaign-results.njk" %}
+      <div class="client-campaign-grid">
+        {{ campaignCard(mainstreet.data.client.name,
+          mainstreet.data.caseResults[0].value ~ " research deals in " ~ mainstreet.data.caseResults[1].value,
+          "Food Banks Canada was one of the clients we helped Mainstreet bring in.", mainstreet.url) }}
+        {{ campaignCard(maxSold.data.client.name,
+          maxSold.data.caseResults[1].value ~ " auctioneers signed up in six months",
+          "A separate calling campaign secured " ~ maxSold.data.caseResults[0].value ~ " estate referral partnerships.", maxSold.url) }}
+        <article class="client-campaign-card">
+          <h3>Alberta fleet repair campaign</h3>
+          <p class="client-campaign-result">2 new customers</p>
+          <p>Of the <strong>30 meetings booked in November</strong>, 14 were confirmed held by month-end. Bookings include inbound responses. The campaign lead later reported both customer wins.</p>
+          <a href="/resources/canadian-b2b-cold-calling-report/">Read the Canadian campaign report</a>
+        </article>
+      </div>
+      <p class="home-study-link"><a href="/resources/b2b-cold-calling-report/">See the data behind 24,901 outbound calls <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
+
+{{ awardPanel("recognition-home", "strip", "Multi-award-winning B2B outbound calling & appointment setting.", "Internationally recognised for B2B lead generation, outbound calling and appointment setting.") }}
+{{ nomineeRecognition("home") }}
 
   <section id="home-campaign-results" class="home-campaign-results" aria-labelledby="home-campaign-results-heading">
     <div class="container-wide">

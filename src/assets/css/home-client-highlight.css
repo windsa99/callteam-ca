@@ -1,0 +1,100 @@
+.home-hero .home-scale {
+  color: var(--black);
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.65;
+}
+
+.home-scale span { display: inline-block; }
+.home-scale span[aria-hidden] { padding: 0 .25em; }
+
+.home-featured-case h2 {
+  margin: 0 0 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--home-line);
+  color: var(--white);
+  font-size: clamp(18px, 2vw, 23px);
+  line-height: 1.2;
+}
+
+.home-featured-result {
+  padding: clamp(20px, 3vw, 34px);
+  margin-bottom: 16px;
+  border: 1px solid var(--orange);
+  border-radius: 8px;
+}
+
+.home-featured-case .home-featured-metric {
+  margin: 0;
+  color: var(--white);
+  font: 700 clamp(23px, 2.4vw, 33px)/1.12 'Archivo', sans-serif;
+}
+
+.home-featured-metric strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--orange);
+  font-size: clamp(68px, 7vw, 98px);
+  font-weight: 900;
+  letter-spacing: -.055em;
+  line-height: .95;
+}
+
+.home-featured-case .home-featured-detail {
+  max-width: 38ch;
+  margin: 14px 0 0;
+  color: #e2e7ec;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.home-featured-case .home-system-output { text-decoration: none; }
+.home-featured-case .home-system-output:hover strong { text-decoration: underline; }
+
+.home-client-proof .experience-brand-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.home-client-proof .experience-brand-pair { grid-column: span 2; }
+
+.home-client-proof .experience-brand-grid .experience-brand-pair img {
+  max-height: 36px;
+}
+
+.home-client-proof .experience-brand-grid .experience-maxsold {
+  width: 152px;
+  height: auto;
+}
+
+.home-client-proof .experience-brand-grid a {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 48px;
+}
+
+.home-study-link { margin: 18px 0 0; }
+.home-study-link a {
+  color: var(--black);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.home-study-link a:hover { text-decoration-thickness: 2px; }
+
+.home-featured-case a:focus-visible,
+.home-client-proof a:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+  .home-client-proof .experience-brand-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .home-client-proof .experience-brand-pair { grid-column: auto; }
+}
+
+@media (max-width: 680px) {
+  .home-client-proof .experience-brand-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-client-proof .experience-brand-grid .experience-brand-pair { grid-column: 1 / -1; }
+  .home-client-proof .experience-brand-grid .experience-brand-pair img { max-height: 30px; }
+}
