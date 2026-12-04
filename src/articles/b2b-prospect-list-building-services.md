@@ -161,6 +161,8 @@ Request a sample covering the actual segments you intend to target. Review sever
 
 Check account fit, relevant location, buyer role, available contact details, sources, dates, duplicates and exclusions. Record each problem using a clear category so the supplier can correct the selection logic. A stale title and an entirely wrong industry require different fixes.
 
+Run the sample through the [free B2B lead list checker](/b2b-lead-list-checker/) to see which contacts have a direct dial, which share a company line and which records need repair.
+
 Agree on acceptance and replacement rules in advance. Missing promised fields, duplicate records or accounts outside the brief can be data-delivery issues; a relevant prospect declining a conversation is a sales outcome. The contract should not confuse those two situations or imply that contact accuracy guarantees interest.
 
 ## Confirm data use, outreach requirements and ownership
