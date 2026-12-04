@@ -67,4 +67,6 @@ User preference confirmed 8 November 2026:
 
 ## About CallTeam on future pages
 
-Describe CallTeam as a global B2B lead generation and appointment setting company serving Canadian and U.S. companies. Use “Canadian B2B lead generation company” as the lead description only for Canada-specific content. In About sections, explain the services that fit the page: prospect research or a client-supplied list, live human cold calling, personal voicemails or approved voicemail drops, follow-up, qualification and the meeting handoff. Use plain language and one concrete example from the campaign.
+On Canada-focused articles and landing pages, use Canadian English and introduce CallTeam as a Canadian lead generation agency. Vary the wording to fit the subject, for example “Canadian B2B lead generation agency” or “Canadian appointment setting agency.” Use the description once where it helps the reader. Mention international reach when it matters to the buyer. On global pages, describe CallTeam as a global B2B lead generation and appointment setting company serving Canadian and U.S. companies.
+
+In About sections, explain the services that fit the page: prospect research or a client-supplied list, live human cold calling, personal voicemails or approved voicemail drops, follow-up, qualification and the meeting handoff. Use plain language and one concrete example from the campaign.
