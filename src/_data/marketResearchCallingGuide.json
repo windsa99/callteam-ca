@@ -1,0 +1,189 @@
+{
+  "id": "CT-R113",
+  "number": 113,
+  "slug": "market-research-cold-calling-script",
+  "title": "Market Research Cold Calling Script",
+  "seoTitle": "Market Research Cold Calling Script for B2B Lead Generation",
+  "primaryKeyword": "market research cold calling script",
+  "secondaryKeywords": [
+    "market research lead generation",
+    "survey sales script",
+    "selling public opinion research",
+    "B2B appointment setting for research firms",
+    "nonprofit survey project"
+  ],
+  "category": "Professional services · Market research",
+  "industry": "Market research, polling and survey services",
+  "subindustry": "Research agencies, nonprofits and associations",
+  "serviceCategory": "B2B lead generation for market research firms",
+  "buyers": [
+    "Director of Programs",
+    "Insights Director",
+    "Executive Director",
+    "Account Director"
+  ],
+  "filters": [
+    "executive",
+    "operations"
+  ],
+  "objective": "Book a scoping call for a survey that informs a decision",
+  "archetype": "Research brief",
+  "icp": "Organizations weighing a decision that needs input from customers, members or residents.",
+  "scenario": "A nonprofit planning a report on hunger wants to hear from Canadians beyond its own supporters.",
+  "publishedDate": "2026-12-04",
+  "enhancedSchema": true,
+  "metaDescription": "Use this free market research cold calling script for B2B lead generation. Reach survey buyers, qualify a research brief and book a call with the project lead.",
+  "opening": "Hi [Name], it’s [Rep] with [Research Firm]. I saw your report on food bank use. Do you also ask Canadians how serious they think hunger is?",
+  "bridge": "Our research lead can help you turn that question into a national poll.",
+  "cta": "Could we take fifteen minutes with our research lead to sketch out the questions you’d take back to your director?",
+  "fullScript": "Rep: Hi [Name], it’s [Rep] with [Research Firm]. I saw your report on food bank use. Do you also ask Canadians how serious they think hunger is?\n\nBuyer: We hear from donors and volunteers. We’ve talked about running a poll for our next report.\n\nRep: What decision are you hoping this research will help you make?\n\nBuyer: Which issue to focus on in our fall campaign. We know what our supporters think. I’d like to know what the wider public thinks.\n\nRep: Do you need a national picture, or do you need to compare provinces?\n\nBuyer: A national picture is enough. We need the results before we choose the campaign message.\n\nRep: Who signs off on the questions?\n\nBuyer: Our communications director. I put the brief together for her.\n\nRep: Could we take fifteen minutes with our research lead to sketch out the questions you’d take back to your director?\n\nBuyer: Yes. Tuesday morning works.\n\nRep: How’s ten? If you bring the question your team most wants answered, we can start there.\n\nBuyer: Ten works. Send me the invite.",
+  "quickAnswer": "A qualified market research lead can name the decision, whose opinion matters and when the findings are due. Once you know those three things, ask who can approve the brief.",
+  "questions": [
+    "What would you do differently once you had the answers?",
+    "Who do you need to hear from beyond your own contacts?",
+    "When does the person making the decision need the findings?",
+    "Who should join a first conversation about the research brief?"
+  ],
+  "personalization": [
+    "Check one public project before calling.",
+    "Use the organization’s own name for the audience.",
+    "Ask which voices its current feedback misses.",
+    "Repeat the deadline back before arranging a meeting."
+  ],
+  "objections": [
+    {
+      "objection": "We do our own surveys.",
+      "response": "“Who usually answers them?” If the buyer already hears from everyone they need, thank them. If one group is missing, ask how they’ve tried to reach it."
+    },
+    {
+      "objection": "We already have a research partner.",
+      "response": "“Do they cover the whole brief, including the groups that are harder to reach?” Only offer a conversation if the buyer names a gap."
+    },
+    {
+      "objection": "Send me a proposal.",
+      "response": "“Happy to scope it. What question does the proposal need to answer, and when do you need a decision?” Those details let a research lead decide what to price."
+    },
+    {
+      "objection": "There’s no budget yet.",
+      "response": "“When do you decide which projects get funded?” If the buyer wants a callback, agree on a date. Log the funding decision before counting a meeting."
+    }
+  ],
+  "alternatives": [
+    {
+      "label": "Fill-in research sales script",
+      "description": "Use a project the organization has made public.",
+      "script": "Hi [Name], [Rep] from [Firm]. I saw [project]. How are you hearing from [audience] before you decide [choice]?\n\nWho else needs a say? When do you have to decide?\n\nWould it help to bring [project owner] and our researcher together to look at [gap]?"
+    },
+    {
+      "label": "Agency or association opener",
+      "description": "Call the person responsible for a client brief or member study.",
+      "script": "Hi [Name], it’s [Rep] at [Firm]. When a brief calls for member feedback, who works out how to hear from the members who rarely reply?"
+    },
+    {
+      "label": "Voicemail for the project owner",
+      "description": "Mention one decision the buyer will recognize.",
+      "script": "Hi [Name], [Rep] with [Firm], [number]. I saw the proposal for [project]. I have a question about how you’ll hear from [audience] before [decision date]. You can reach me at [number]."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Who buys market research services?",
+      "answer": "Start with whoever will use the findings. That could be a nonprofit program director, an insights lead at a business or an agency account director working on a client brief."
+    },
+    {
+      "question": "What should the rep say if there’s no survey planned?",
+      "answer": "Ask how the team intends to make the decision. If existing information answers the question, close the call. A new project needs a reason to exist."
+    },
+    {
+      "question": "When should you discuss sample size and price?",
+      "answer": "After the buyer explains the audience, deadline and decision. Have the researcher assess how to reach that audience before quoting a sample or a fee."
+    },
+    {
+      "question": "How do you end a research sales call?",
+      "answer": "Ask the owner to bring one question to a short scoping call. In the invite, write down the decision the research will support and the audience the buyer needs to reach."
+    },
+    {
+      "question": "How do you measure lead generation for a research firm?",
+      "answer": "Track calls that uncover a project, scoping meetings held, briefs requested and proposals won. Count a deal when the work is awarded. Keep a suggested introduction separate from a held meeting."
+    }
+  ],
+  "related": [
+    "telephone-town-hall-cold-calling-script",
+    "lead-generation-agency-cold-call-script",
+    "b2b-appointment-setting-cold-call-script"
+  ],
+  "guides": [
+    {
+      "title": "Questions that qualify a B2B meeting",
+      "url": "/articles/negative-qualification-questions-that-improve-b2b-meetings/",
+      "description": "Decide when a buyer has given you enough reason to book."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AAPOR’s survey research guidance",
+      "url": "https://aapor.org/standards-and-ethics/best-practices/",
+      "note": "A reference for the researcher who will define the population and choose a sampling approach."
+    }
+  ],
+  "relevantServices": [
+    {
+      "title": "Professional services lead generation",
+      "href": "/services/professional-services-lead-generation/",
+      "description": "Reach buyers who commission specialist work."
+    },
+    {
+      "title": "B2B appointment setting",
+      "href": "/services/b2b-appointment-setting/",
+      "description": "Define which project details earn a meeting."
+    },
+    {
+      "title": "Outsourced SDR services",
+      "href": "/services/outsourced-sdr/",
+      "description": "Give researchers one team to handle prospecting and follow-up."
+    }
+  ],
+  "fieldGuide": {
+    "subhead": "Use this free market research cold calling script to reach people who buy surveys. The example follows a nonprofit weighing a national poll for its next public awareness campaign.",
+    "heroLabel": "Open with something the buyer has published",
+    "forWho": "A rep selling survey or public opinion research",
+    "forBuyer": "The lead responsible for a business, agency or nonprofit decision",
+    "nextStep": "A short call to scope one research question",
+    "sectionTitle": "A cold call to the person planning a survey",
+    "sectionLead": "Practice call inspired by CallTeam’s work with Mainstreet Research. A nonprofit is planning its next report on hunger and wants to hear from the public.",
+    "keyLine": "What decision are you hoping this research will help you make?",
+    "keyReason": "The buyer’s answer changes the next question. Once you know the poll will shape a campaign message, you can ask whose opinion should guide it.",
+    "qualificationHeading": "What makes a research lead worth following up?",
+    "qualificationText": "Donors and volunteers have already chosen to support the cause. Ask whether the research needs their views, the views of the general public, or both. That choice changes who the researcher needs to reach.",
+    "worksheetName": "Blank research brief",
+    "worksheetHeading": "The brief your researcher should get",
+    "worksheetLead": "Here’s what the caller can pass to the research lead before Tuesday’s meeting.",
+    "worksheetLabels": [
+      "Decision",
+      "Audience gap",
+      "Deadline",
+      "Next step"
+    ],
+    "worksheetExample": [
+      "Choose an issue to focus on in the fall awareness campaign.",
+      "Canadian adults beyond the nonprofit’s donor and volunteer lists. A national picture is enough.",
+      "Results needed before the campaign message is chosen. Confirm the date at the meeting.",
+      "Brief owner agreed to Tuesday at ten. The communications director approves the questions. Budget is still open."
+    ],
+    "worksheetBlank": "Decision to support:\nPeople the buyer needs to hear from:\nWho is missing today:\nFindings needed by:\nProject owner and funding status:\nAgreed follow-up and confirmed attendees:",
+    "objectionHeading": "When the buyer already runs surveys or asks for pricing",
+    "alternativesHeading": "Adapt the opener for your research buyer",
+    "faqHeading": "Market research sales questions",
+    "provenance": "CallTeam’s work with Mainstreet Research included outreach to organizations that buy public opinion polling. A proposal for Food Banks Canada asked how seriously Canadians viewed hunger. We used that research question to write this example.",
+    "aboutText": "CallTeam is a global B2B lead generation and appointment setting company serving Canadian and U.S. businesses. For research firms, our reps find the people who commission studies, call them directly and qualify upcoming projects. We follow up with personal voicemails or approved voicemail drops. Your researcher gets the buyer’s question and deadline before the meeting.",
+    "evidenceURL": "/case-studies/mainstreet-research-lead-generation/",
+    "evidenceLabel": "Read the Mainstreet Research case study",
+    "evidenceNote": "CallTeam reports 4+ research deals in the campaign’s first 90 days. The case study also documents Mainstreet’s research for Food Banks Canada.",
+    "serviceHeading": "Reach buyers who commission research",
+    "serviceText": "Which studies do you want more of? Start with the decisions your research helps clients make and work back to the people responsible for them.",
+    "serviceURL": "/services/professional-services-lead-generation/",
+    "serviceLabel": "Professional services lead generation",
+    "finalHeading": "Who buys your next research project?",
+    "finalText": "Tell us which audiences you can reach and what your research team needs to know before it takes a meeting."
+  }
+}

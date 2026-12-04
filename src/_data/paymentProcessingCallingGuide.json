@@ -1,0 +1,232 @@
+{
+  "id": "CT-R017",
+  "slug": "payment-processing-cold-call-script",
+  "title": "Payment Processing Cold Call Script",
+  "seoTitle": "Payment Processing Cold Call Script for Merchant Services",
+  "metaDescription": "Copy a free payment processing cold call script for merchant services lead generation. Ask retailers about terminal issues, handle rate objections and book a review.",
+  "category": "Payments",
+  "industry": "Retail, automotive, hospitality, professional services and ecommerce",
+  "subindustry": "Merchant acquiring, terminals and card payments",
+  "serviceCategory": "Payment processing and merchant services",
+  "icp": "Merchants processing meaningful card volume and experiencing possible fee, funding, terminal, support or ecommerce-payment issues.",
+  "companySize": "SMB and mid-market merchants",
+  "geography": "North America",
+  "buyers": [
+    "Owner",
+    "CFO",
+    "Controller",
+    "Operations Manager",
+    "Retail Director",
+    "Ecommerce Director"
+  ],
+  "buyerLevel": "Owner, finance and operations buyer",
+  "objective": "Book a review of a checkout problem with the merchant who owns it",
+  "scenario": "A retailer uses a second terminal when its main checkout cannot take a customer’s preferred payment method.",
+  "triggers": [
+    "Fee increase",
+    "Funding delay",
+    "Chargeback issue",
+    "Terminal replacement",
+    "New location",
+    "Ecommerce launch",
+    "Contract review"
+  ],
+  "archetype": "Checkout problem",
+  "primaryKeyword": "payment processing cold call script",
+  "secondaryKeywords": [
+    "merchant services sales script",
+    "POS terminal sales script",
+    "credit card processing cold call",
+    "merchant services lead generation",
+    "merchant appointment setting"
+  ],
+  "filters": [
+    "Executive",
+    "Operations",
+    "Finance",
+    "Commerce"
+  ],
+  "opening": "Hi [Name], it’s [Rep] with [Company]. Do customers ever ask to pay a way your terminal won’t take?",
+  "questions": [
+    "What happens at the till when that payment method comes up?",
+    "How often does someone have to use the second machine?",
+    "Who knows the terminal model and the point-of-sale system it connects to?",
+    "Who would review the costs or approve a change if there’s a workable option?"
+  ],
+  "bridge": "With the wallet name and till model, we can check compatibility and price the setup.",
+  "cta": "If you could take that wallet on the main till, would that be worth a look?",
+  "fullScript": "Rep: Hi [Name], it’s [Rep] with [Company]. Do customers ever ask to pay a way your terminal won’t take?\n\nOwner: Sometimes. There’s a mobile wallet people ask for. We keep a second machine for that.\n\nRep: What does your cashier have to do when that happens?\n\nOwner: Key the amount into the second machine, then enter the sale in the till.\n\nRep: And at closing, do those sales show up in the same report?\n\nOwner: No. My manager matches them by hand.\n\nRep: If you could take that wallet on the main till, would that be worth a look?\n\nOwner: Maybe. What would it cost?\n\nRep: Which wallet is it, and what till are you using? With those two details, I can check whether it works and price that setup.\n\nOwner: My manager has the model number. Send me a note and I’ll get you both.\n\nRep: Will do. I’ll put the two questions in the email so you can forward it.\n\n[If their current terminal takes everything they need]\nRep: Good to hear. Is there anything you’d change about deposits or support?\nIf they’re happy with both, thank them and finish the call.",
+  "objections": [
+    {
+      "objection": "Our processor is fine.",
+      "response": "“Good. Is there anything staff still have to do by hand at checkout?” If everything runs smoothly, thank the owner and move on."
+    },
+    {
+      "objection": "Just send your rates.",
+      "response": "“Which sales should I use for the comparison: in-store, online or both?” Agree on the payment mix before the specialist puts figures in writing."
+    },
+    {
+      "objection": "We’re under contract.",
+      "response": "“When do you normally review it?” If the owner wants to revisit it at renewal, record the month and ask permission to call then."
+    },
+    {
+      "objection": "I’m not sending my statement.",
+      "response": "“That’s fine. We can check the equipment question with the till and terminal models.” If costs come up later, the merchant can review a redacted statement with the specialist."
+    }
+  ],
+  "whyItWorks": "A store owner can describe a checkout issue from the last busy shift. The specialist can then check one payment method against the actual till.",
+  "whyBreakdown": [
+    {
+      "label": "Start at the counter",
+      "text": "Find out what a cashier does when a requested payment method is missing."
+    },
+    {
+      "label": "Check the setup",
+      "text": "A terminal model gives the specialist something concrete to verify."
+    },
+    {
+      "label": "Earn the follow-up",
+      "text": "Agree on the question the owner wants answered before suggesting a meeting."
+    }
+  ],
+  "personalization": [
+    "For a shop, ask what happens at the counter.",
+    "For a controller, ask who reconciles deposits.",
+    "For an online seller, ask about the checkout page.",
+    "Confirm the actual wallet and model before proposing equipment."
+  ],
+  "alternatives": [
+    {
+      "label": "Fill-in merchant services script",
+      "description": "Use the merchant’s own words for the problem.",
+      "script": "Hi [Name], [Rep] with [Company]. What happens when someone wants to pay with [method] at [location]?\n\nHow often does [workaround] come up? Who handles that on a busy shift?\n\nWould [person] have ten minutes to check [specific question] with us?"
+    },
+    {
+      "label": "Finance opener for a statement review",
+      "description": "For a merchant whose main concern is deposits or cost.",
+      "script": "Hi [Name], it’s [Rep] at [Company]. When you match this month’s deposits to card sales, is there a charge or timing difference you still have to chase down?\n\nIf yes: Would you pick one recent example for us to review with whoever reconciles the account?"
+    },
+    {
+      "label": "Voicemail for a store owner",
+      "description": "Give them one checkout question to call back about.",
+      "script": "Hi [Name], [Rep] at [Company], [number]. I’m calling about payment methods customers ask for at the till. If your staff use a second machine for any of them, I’d like to hear how that works. My number is [number]."
+    }
+  ],
+  "campaignPlan": {
+    "listFocus": "Established merchants with meaningful in-person, ecommerce or recurring card volume, several locations or visible changes to their payment setup.",
+    "callAround": "A new location, ecommerce launch, terminal refresh, contract review, fee change, funding problem or public complaint about payment operations.",
+    "meetingReady": "The buyer owns or influences payments, can share the current setup or statement and has a service, cost or operational reason to review it.",
+    "handoff": "Capture payment channels, locations, current provider if shared, statement availability, main concern, contract timing, equipment and decision-makers."
+  },
+  "faqs": [
+    {
+      "question": "Who should you ask for on a merchant services cold call?",
+      "answer": "A cashier can explain what happens at checkout. The store manager often knows the equipment. Ask who approves the processing agreement before booking a commercial review."
+    },
+    {
+      "question": "What if the retailer already accepts every payment method customers request?",
+      "answer": "Try one question about deposits or support. If the owner is satisfied, close the call. There is no reason to book an equipment demo."
+    },
+    {
+      "question": "Can a rep quote a lower processing rate on the first call?",
+      "answer": "A headline rate leaves out the merchant’s payment mix, equipment and other charges. Ask which transactions they want compared and have the specialist price the same sale both ways."
+    },
+    {
+      "question": "How do you qualify a payment processing appointment?",
+      "answer": "Confirm the checkout or settlement issue, who owns it and what the buyer agreed to review. An owner who requests rates by email is still a follow-up until they accept a time."
+    },
+    {
+      "question": "How does the script change for ecommerce?",
+      "answer": "Ask which payment options customers request at online checkout and who manages that setup. A review can cover the checkout integration, payment mix and refunds without bringing store terminals into the conversation."
+    }
+  ],
+  "related": [
+    "foreign-exchange-cold-calling-script",
+    "credit-union-identity-protection-cold-call-script",
+    "income-verification-software-cold-call-script-credit-unions"
+  ],
+  "relevantServices": [
+    {
+      "title": "Fintech lead generation",
+      "href": "/services/fintech-lead-generation/",
+      "description": "Build a merchant list around the channels and systems your team supports."
+    },
+    {
+      "title": "B2B appointment setting",
+      "href": "/services/b2b-appointment-setting/",
+      "description": "Book an owner or operator for an agreed review."
+    },
+    {
+      "title": "Outsourced SDR services",
+      "href": "/services/outsourced-sdr/",
+      "description": "Have a calling team handle store-level follow-up."
+    }
+  ],
+  "publishedDate": "2026-08-16",
+  "number": 17,
+  "modifiedDate": "2026-12-04",
+  "enhancedSchema": true,
+  "quickAnswer": "For merchant services lead generation, qualify the problem before you book the owner’s time. A second terminal matters if staff have to rekey sales, customers walk away or someone has to reconcile two batches at closing.",
+  "guides": [
+    {
+      "title": "How to sell payment processing",
+      "url": "/articles/sell-payment-processing-differentiate/",
+      "description": "Use statement-level questions when a merchant wants to compare deposits, service or costs."
+    },
+    {
+      "title": "Handle a request to send information",
+      "url": "/articles/send-me-information-sales-objection/",
+      "description": "Write a follow-up the owner can forward to the store manager."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Accepting card payments in Canada",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/merchants.html",
+      "note": "The Financial Consumer Agency of Canada explains card transactions and the roles of payment providers."
+    }
+  ],
+  "fieldGuide": {
+    "subhead": "Call a retailer about what happens at checkout. This free merchant services script gives you a way into the conversation even when the owner is happy with their processor.",
+    "heroLabel": "Start at the checkout",
+    "forWho": "A merchant services rep or payment terminal provider",
+    "forBuyer": "Store owner, operations manager or finance lead",
+    "nextStep": "An equipment check or a statement review with the right person",
+    "sectionTitle": "A merchant services cold call at a busy store",
+    "sectionLead": "Practice call. A shop owner already accepts the wallet customers ask for. The rep finds out what it costs the staff in time.",
+    "keyLine": "What does your cashier have to do when that happens?",
+    "keyReason": "The owner already has a way to take the payment. Asking what the cashier does exposes the extra work, including a second report the manager has to match at closing.",
+    "qualificationHeading": "What counts as a qualified merchant lead?",
+    "qualificationText": "The owner agreed to send equipment details. Record that as a follow-up. Book a review once the manager agrees to a time and knows what your specialist will check.",
+    "worksheetName": "Blank merchant handoff",
+    "worksheetHeading": "What to hand your payments specialist",
+    "worksheetLead": "Give the specialist enough to verify compatibility before anyone recommends a replacement.",
+    "worksheetLabels": [
+      "Current checkout",
+      "Extra work at the store",
+      "Who can verify it",
+      "Agreed next step"
+    ],
+    "worksheetExample": [
+      "Main till plus a separate machine for one mobile wallet.",
+      "Cashiers enter the sale twice. The manager matches two reports at closing.",
+      "Store manager has the till model and can confirm the wallet name.",
+      "Owner agreed to reply to the rep’s email with both details. Pricing comes after the compatibility check."
+    ],
+    "worksheetBlank": "Store and contact:\nSales channel and payment method:\nTerminal / till model (if known):\nWorkaround and frequency:\nWho checks compatibility / approves costs:\nWhat the merchant agreed to next:",
+    "objectionHeading": "What to say about rates, contracts and statements",
+    "alternativesHeading": "Retail opener, finance version and voicemail",
+    "faqHeading": "Payment processing sales questions",
+    "provenance": "CallTeam adapted a merchant terminal sales plan into this retail script. We took one feature from that plan, accepting several payment methods on one device, and asked what it would change for the cashier.",
+    "aboutText": "CallTeam is a global B2B lead generation company. Payments teams in Canada and the U.S. hire us for outsourced cold calling and appointment setting. Our reps call merchants, leave personal voicemails or approved voicemail drops, and follow up with the store manager. Your specialist gets the checkout issue and the next step the merchant agreed to.",
+    "evidenceURL": "/case-studies/fintech-payment-platform-appointment-setting/",
+    "evidenceLabel": "See CallTeam’s payment platform case study",
+    "evidenceNote": "In a separate 90-day campaign for a payments platform, CallTeam booked 15 qualified demos. Three became closed deals.",
+    "serviceHeading": "Find merchants your payments team can help",
+    "serviceText": "Tell us which terminals, payment methods and sales channels you support. We use that to choose stores and qualify the right conversations.",
+    "serviceURL": "/services/fintech-lead-generation/",
+    "serviceLabel": "Fintech lead generation",
+    "finalHeading": "Which merchants are worth calling?",
+    "finalText": "Bring your target market and one checkout problem your team can solve. We’ll discuss who to call and what should qualify for a meeting."
+  }
+}

@@ -879,4 +879,5 @@ module.exports = [
   ...require("./callScriptsWaveFourteen"),
   ...require("./callScriptsWaveFifteen.json"),
   ...require("./callScriptsWaveSixteen.json"),
+  require("./marketResearchCallingGuide.json"),
 ];

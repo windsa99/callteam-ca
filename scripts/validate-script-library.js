@@ -73,7 +73,7 @@ function resolveInternalUrl(url, sourceFile) {
 }
 
 assert(fs.existsSync(output), "Build output is missing. Run npm run build first.");
-assert(scripts.length === 112, `Expected 112 scripts, found ${scripts.length}.`);
+assert(scripts.length === 113, `Expected 113 scripts, found ${scripts.length}.`);
 assert(new Set(scripts.map((script) => script.id)).size === scripts.length, "Resource IDs must be unique.");
 assert(new Set(scripts.map((script) => script.slug)).size === scripts.length, "Resource slugs must be unique.");
 assert(new Set(scripts.map((script) => script.seoTitle)).size === scripts.length, "SEO titles must be unique.");
@@ -115,8 +115,8 @@ for (const script of scripts) {
     assert(script.publishedDate === expectedDate, `${script.slug}: incorrect publication date.`);
     assert(script.campaignPlan, `${script.slug}: campaign plan missing.`);
     assert(script.faqs && script.faqs.length >= 2, `${script.slug}: campaign FAQs missing.`);
-    assert(html.includes("How to use this script for B2B appointment setting"), `${script.slug}: appointment-setting section missing.`);
-    assert(html.includes("Using this script in a real outbound campaign"), `${script.slug}: campaign FAQ section missing.`);
+    assert(html.includes(script.fieldGuide ? script.fieldGuide.worksheetHeading : "How to use this script for B2B appointment setting"), `${script.slug}: appointment-setting section missing.`);
+    assert(html.includes(script.fieldGuide ? script.fieldGuide.faqHeading : "Using this script in a real outbound campaign"), `${script.slug}: campaign FAQ section missing.`);
     forbiddenPublicTerms.forEach((term) => assert(!new RegExp(term, "i").test(html), `${script.slug}: private identifier ${term} found.`));
   }
   if (waveFourIds.has(script.id) || waveFiveIds.has(script.id) || waveSixIds.has(script.id) || waveSevenIds.has(script.id) || (waveEightIds.has(script.id) && !script.fieldGuide) || waveNineIds.has(script.id) || waveTenIds.has(script.id) || waveElevenIds.has(script.id)) {
