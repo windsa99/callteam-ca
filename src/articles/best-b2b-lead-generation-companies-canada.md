@@ -143,7 +143,7 @@ Shortlist The Sales Factory when you need managed sales development reps to test
 
 ## What does a Canadian lead generation campaign cost?
 
-Ask for setup, monthly fees, licensed data and meeting charges in the same currency. Get the minimum term and cancellation notice in writing.
+Use the [Canadian campaign budget planner](/b2b-lead-generation-canada/#canadian-budget-planner) to set your 90-day budget in CAD. Ask each provider to quote setup, monthly fees, licensed data and meeting charges in the same currency. Get the minimum term and cancellation notice in writing.
 
 An illustrative US$12,000 campaign with 20 bookings costs US$600 per booking. If 12 meetings take place, each held meeting costs US$1,000. If eight of those qualify, you paid US$1,500 per held, qualified meeting.
 

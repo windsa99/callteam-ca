@@ -222,4 +222,4 @@ const faqs = [
   { question: 'Can CallTeam call leads from my LinkedIn or email campaign?', answer: 'Yes. We can work the accounts you already have, make live calls and add the next step to the agreed CRM workflow. We define which replies or accounts to call before launch.' },
 ];
 
-module.exports = { checkedDate, checkedLabel, providers, costs, faqs };
+module.exports = { monthlyUsd: callTeamMonthly, checkedDate, checkedLabel, providers, costs, faqs };
