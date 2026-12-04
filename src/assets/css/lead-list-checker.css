@@ -99,3 +99,5 @@
  .ll-table-wrap tr{position:relative;border-bottom:1px solid var(--line);padding:12px 14px}.ll-table-wrap tr:last-child{border:0}.ll-table-wrap td{display:block;padding:2px 0;border:0}
  .ll-table-wrap td:first-child:not([colspan]){float:right;color:var(--muted);font-size:.8rem}.ll-table-wrap td:first-child:not([colspan])::before{content:"#"}
 }
+
+.ll-card .ll-example-note{margin:10px 0 0;padding-top:10px;border-top:1px solid #515952;color:#d2d8d1;font-size:.87rem}

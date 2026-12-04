@@ -62,3 +62,53 @@ test("10,000 rows accepted; over-limit inputs rejected; spreadsheet formulas exp
   const rows=m.parse(m.exportCsv(audit('Name,Company,Title,Mobile\n=2+2,@demo,Buyer,+1 2025550100'),"all")).rows;
   assert.equal(rows[0][1],"'=2+2");assert.equal(rows[0][2],"'@demo");assert.equal(rows[0][6],"'"+ "+1 2025550100");
 });
+
+test("mobile-first keeps a duplicate's best callable number and never counts a held or shared mobile", () => {
+  const r = audit([
+    "Id,Name,Company,Job title,Cell number,Direct phone,Phone,DoNotCall",
+    "A,Lee West,Demo,Buyer,,2025550111,,No",
+    "B,Sam Hall,Demo,Buyer,2025550112,,,Yes",
+    "C,Al Dane,Demo,Buyer,2025550113,,,No",
+    "D,Kim Day,Demo,Buyer,2025550113,,,No",
+    "A,Lee West,Demo,Buyer,2025550114,2025550111,,No",
+    "E,Pat Hill,Demo,Buyer,,,2025550115,No",
+    "F,Max Dean,Demo,Buyer,,2025550116,,No",
+    "G,Ali Rose,Demo,,2025550117,,,No"
+  ].join("\n"));
+  assert.equal(r.mobileCount,1);
+  assert.deepEqual(m.selectedRecords(r,"mobile").map(x=>x.record),[5]);
+  assert.deepEqual(m.selectedRecords(r,"all").map(x=>x.record),[5,7,3,4,6,8,1,2]);
+  assert.match(r.records[0].reasons[0],/record 5/);
+  assert.deepEqual(m.parse(m.exportCsv(r,"mobile")).rows.map(x=>x[6]),["2025550114"]);
+  assert.equal(m.parse(m.exportCsv(r,"0")).rows[0][6],"2025550114");
+});
+
+for (const size of [500,1000]) {
+  test(size + " mixed leads produce the expected mobile-first list, counts and matching downloads", () => {
+    const {csv, expected} = bulkExample(size);
+    const result = audit(csv);
+    assert.deepEqual(result.counts, expected.queues);
+    assert.equal(result.mobileCount, expected.mobile);
+    const all = m.selectedRecords(result,"all");
+    assert.equal(new Set(all.map(x=>x.record)).size,size);
+    assert(all.slice(0,expected.mobile).every(x=>x.route==="Mobile" && x.queue===0));
+    for (const filter of ["all","mobile","0","1","2","3"]) {
+      const entries=m.selectedRecords(result,filter), exported=m.parse(m.exportCsv(result,filter)).rows;
+      assert.deepEqual(exported.map(x=>Number(x[0])),entries.map(x=>x.record));
+      if (filter==="3") assert(exported.every(x=>x[6]===""));
+    }
+  });
+}
+function bulkExample(size) {
+  const rows = [["Contact ID","Name","Company","Job title","Cell Phone","Direct Phone","Company Phone","DoNotCall"]];
+  for(let i=0;i<size;i++){
+    const block=i-i%10, type=i%10, person=type===9 ? block+3 : i;
+    const number="202"+String(5400000+person);
+    rows.push(["ID"+person,"Test Contact "+person,"Sample Company "+block,"Buyer",
+      [3,5,7,8,9].includes(type) ? number : "",
+      [0,4].includes(type) ? number : "",
+      [1,6].includes(type) ? "303"+String(5600000+block) : "",
+      type===7 ? "Yes" : "No"]);
+  }
+  return {csv: rows.map(row=>row.join(",")).join("\r\n"), expected:{mobile: size*0.3, queues:[size*0.5,size*0.2,size*0.1,size*0.2]}};
+}

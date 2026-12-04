@@ -33,7 +33,7 @@
   function warn(message) { el("error").textContent = message; el("error").hidden = false; }
   function renderRows() {
     const filter = el("view").value;
-    const entries = report.records.filter(r => filter === "all" || r.queue === Number(filter));
+    const entries = model.selectedRecords(report,filter);
     const start = pageNumber * pageSize;
     const slice = entries.slice(start,start + pageSize);
     const body = document.createDocumentFragment();
@@ -61,13 +61,13 @@
     const mapping = [...el("columns").querySelectorAll("select")].map(s=>s.value);
     if (mapping.every(v=>v === "ignore")) {
       el("map").open = true;
-      warn("Choose at least one column to check, then select Apply mapping.");
+      warn("Choose at least one column to check, then select Use these columns.");
       el("work").scrollIntoView({block:"start"}); return;
     }
     report = model.audit(dataset.rows,mapping);
     el("results").hidden = false; el("map").open = false;
     const unknown = mapping.filter(v=>v === "ignore").length;
-    el("map-label").textContent = "Review column mapping (" + (mapping.length-unknown) + " of " + mapping.length + " assigned)";
+    el("map-label").textContent = "Check your column labels (" + (mapping.length-unknown) + " of " + mapping.length + " assigned)";
     el("total").textContent = number(report.total) + (report.total === 1 ? " record checked" : " records checked") + " · " + dataset.label;
     report.counts.forEach((count,index)=>{
       const box = node("div",undefined,"ll-metric ll-m" + index);
@@ -75,13 +75,15 @@
     });
     const [direct,routed,repair,held] = report.counts;
     const insight = [];
-    if (direct) insight.push("Start with " + number(direct) + (direct === 1 ? " direct call." : " direct calls."));
-    else if (routed) insight.push("Start with the company queue and ask for the named buyer.");
-    if (repair && report.topFix) insight.push("Most common repair: " + report.topFix[0].toLowerCase() + " (" + number(report.topFix[1]) + (report.topFix[1] === 1 ? " record)." : " records)."));
+    if (report.mobileCount) insight.push("Call " + number(report.mobileCount) + (report.mobileCount === 1 ? " cell phone first." : " cell phones first."));
+    const desk = direct - report.mobileCount;
+    if (desk) insight.push((report.mobileCount ? "Then try " : "Start with ") + number(desk) + (desk === 1 ? " direct work number." : " direct work numbers."));
+    if (!direct && routed) insight.push("Call the company and ask for the person on your list.");
+    if (repair && report.topFix) insight.push("Most common fix: " + report.topFix[0].toLowerCase() + " (" + number(report.topFix[1]) + (report.topFix[1] === 1 ? " record)." : " records)."));
     if (!direct && !routed && !repair && held) insight.push("Keep these records out of the dialler until you review the hold reason.");
     el("next").textContent = insight.join(" ");
-    const holdTally = held ? number(report.suppressed) + " held for calling flags · " + number(report.duplicates) + " held as duplicates. " : "";
-    el("flag-note").textContent = holdTally + (report.stopMapped ? "Check your latest suppression list before dialling." : "No do-not-call column mapped. Review the mapping and check your suppression list before dialling.");
+    const holdTally = held ? number(report.suppressed) + " held for do-not-call or unclear flags · " + number(report.duplicates) + " held as duplicates. " : "";
+    el("flag-note").textContent = holdTally + (report.stopMapped ? "Check your do-not-call list before dialling." : "No do-not-call column selected. Check your do-not-call list before dialling.");
     renderRows();
     el("status").textContent = "Check complete. " + el("total").textContent + ".";
     el("results-title").focus({preventScroll:true}); el("results").scrollIntoView({block:"start"});
@@ -99,7 +101,7 @@
       select.value = initial[i]; field.append(select); el("columns").append(field);
     });
     el("source").textContent = label + " · " + number(parsed.rows.length) + (parsed.rows.length === 1 ? " record" : " records");
-    el("work").hidden = false; el("map-label").textContent = "Review column mapping";
+    el("work").hidden = false; el("map-label").textContent = "Check your column labels";
     showResults();
   }
   async function loadFile(file) {
@@ -125,7 +127,7 @@
   drop.addEventListener("drop",e=>{e.preventDefault(); drop.classList.remove("ll-dragging"); loadFile(e.dataTransfer.files[0]);});
   el("clear").addEventListener("click",()=>{reset(); el("file").focus(); el("status").textContent = "List cleared.";});
   el("recheck").addEventListener("click",showResults);
-  el("columns").addEventListener("change",()=>{clearResult(); el("status").textContent = "Apply the new mapping to update the queues.";});
+  el("columns").addEventListener("change",()=>{clearResult(); el("status").textContent = "Select Use these columns to update your list.";});
   el("view").addEventListener("change",()=>{pageNumber = 0; renderRows();});
   el("prev").addEventListener("click",()=>{pageNumber--; renderRows();});
   el("more").addEventListener("click",()=>{pageNumber++; renderRows();});
@@ -133,7 +135,7 @@
     if (!report) return;
     const csv = model.exportCsv(report,el("view").value);
     const url = URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
-    const link = node("a"); link.href = url; link.download = "CallTeam-call-queue.csv";
+    const link = node("a"); link.href = url; link.download = el("view").value === "mobile" ? "CallTeam-cell-phones.csv" : "CallTeam-call-queue.csv";
     document.body.append(link); link.click(); link.remove();
     setTimeout(()=>URL.revokeObjectURL(url),1000);
     el("status").textContent = "Queue CSV prepared.";

@@ -13,7 +13,7 @@
     email: ["email","email address","work email","business email","primary email","contact email"],
     company: ["company","company name","account","account name","organization","organization name","organisation","associated company","primary associated company","company / account"],
     role: ["title","job title","role","position","contact title","person title"],
-    mobile: ["mobile","mobile phone","mobile number","mobile phone number","cell","cell phone","cellphone","cell phone number","person mobile phone"],
+    mobile: ["mobile","mobile phone","mobile number","mobile phone number","cell","cell phone","cellphone","cell phone number","cell number","cell numbers","cell phone numbers","mobile numbers","person mobile phone"],
     direct: ["direct dial","direct phone","direct number","work direct phone","work direct number","work direct number or extension","direct business phone","work direct","direct line"],
     office: ["company number","company phone","company phone number","corporate phone","corporate phone number","company or branch number","switchboard","main line","main phone","office phone","headquarters phone","hq phone","account phone"],
     phone: ["phone","phone number","work phone","contact phone","business phone","primary phone","other phone","other phone number"],
@@ -83,7 +83,7 @@
   const allowedFlag = /^(?:no|n|false|0|off|clear|cleared|callable|allowed|ok to call|no restriction|not suppressed|not on (?:dnc|do not call)(?: list)?)$/;
   const yesFlag = /^(?:yes|y|true|1|on|shared)$/;
   const phoneFields = ["mobile","direct","office","phone"];
-  const queues = ["Call directly","Route through company","Repair record","Hold"];
+  const queues = ["Call directly","Call the company","Fix before calling","Hold"];
   const priority = { mobile: 0, direct: 1, office: 2, phone: 3 };
   const routeName = { mobile: "Mobile", direct: "Direct dial", office: "Company line", phone: "Unlabelled phone" };
   const genericInbox = /^(?:info|support|sales|contact|admin|hello|office|team|reception|billing|service|marketing|accounts|enquiries|inquiries|dispatch|operations|jobs|hr|customerservice)$/;
@@ -143,7 +143,8 @@
       const queue = reasons.length ? 2 : route.personal ? 0 : 1;
       const result = { record:r.record, name:r.name, company:r.company, role:r.role, phone:route?.raw || "", group, queue, reasons, route:route ? (route.shared && route.kind !== "office" ? "Shared line" : routeName[route.kind]) : "No usable number" };
       const existing = best.get(group);
-      if (!existing || queue < existing.queue || (queue === existing.queue && reasons.length < existing.reasons.length)) best.set(group,result);
+      const preferMobile = queue === 0 && existing?.queue === 0 && result.route === routeName.mobile && existing.route !== routeName.mobile;
+      if (!existing || queue < existing.queue || preferMobile || (queue === existing.queue && reasons.length < existing.reasons.length)) best.set(group,result);
       return result;
     });
     const counts = [0,0,0,0], fixes = new Map();
@@ -159,10 +160,18 @@
       counts[r.queue]++;
     }
     const topFix = [...fixes].sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0]))[0];
-    return { records:audited, counts, total:audited.length, suppressed, duplicates, topFix, stopMapped:mapping.includes("stop") };
+    const mobiles = audited.filter(r => r.queue === 0 && r.route === routeName.mobile);
+    const otherDirect = audited.filter(r => r.queue === 0 && r.route !== routeName.mobile);
+    const callOrder = [...mobiles, ...otherDirect, ...audited.filter(r => r.queue === 1), ...audited.filter(r => r.queue === 2), ...audited.filter(r => r.queue === 3)];
+    return { records:audited, callOrder, mobileCount:mobiles.length, counts, total:audited.length, suppressed, duplicates, topFix, stopMapped:mapping.includes("stop") };
+  }
+  function selectedRecords(report, filter) {
+    if (filter === "mobile") return report.callOrder.slice(0, report.mobileCount);
+    if (filter === "all") return report.callOrder;
+    return report.callOrder.filter(row => row.queue === Number(filter));
   }
   function summary(report) {
-    return ["CallTeam lead list check • " + report.total + " records", ...queues.map((q,i) => q + ": " + report.counts[i]), "Held for calling restrictions or unclear flags: " + report.suppressed, "Held as duplicate records: " + report.duplicates, report.topFix ? "Most common repair: " + report.topFix[0] + " (" + report.topFix[1] + " records)" : "No field repairs flagged.", report.stopMapped ? "Calling flags checked from this file." : "No calling restriction column mapped. Check your suppression list before dialling."].join("\n");
+    return ["CallTeam lead list check • " + report.total + " records", ...queues.map((q,i) => q + ": " + report.counts[i]), "Cell phones in the direct-call list: " + report.mobileCount, "Held for calling restrictions or unclear flags: " + report.suppressed, "Held as duplicate records: " + report.duplicates, report.topFix ? "Most common repair: " + report.topFix[0] + " (" + report.topFix[1] + " records)" : "No field repairs flagged.", report.stopMapped ? "Calling flags checked from this file." : "No calling restriction column mapped. Check your suppression list before dialling."].join("\n");
   }
   function exportCsv(report,filter) {
     // Spreadsheet apps may execute formula-like source fields even in quoted CSV.
@@ -171,8 +180,8 @@
       const safe = /^[\s\uFEFF]*[=+@-]/.test(raw) ? "'" + raw : raw;
       return '"' + safe.replace(/"/g, '""') + '"';
     }
-    const entries = report.records.filter(r => filter === "all" || r.queue === Number(filter));
+    const entries = selectedRecords(report,filter);
     return "\uFEFF" + [["Source record","Contact","Company","Job title","Queue","Phone route","Selected number","Next action"], ...entries.map(r=>[r.record,r.name,r.company,r.role,queues[r.queue],r.route,r.queue < 2 ? r.phone : "",r.reasons.join(" / ")])].map(row=>row.map(makeCell).join(",")).join("\r\n");
   }
-  return { parse, audit, labels, mapHeaders, queues, limits, summary, exportCsv, phoneKey };
+  return { parse, audit, labels, mapHeaders, queues, limits, selectedRecords, summary, exportCsv, phoneKey };
 });

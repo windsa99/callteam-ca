@@ -3,7 +3,7 @@ layout: layouts/base.njk
 permalink: "/b2b-lead-list-checker/"
 title: "Free B2B Lead List Checker"
 seoTitle: "Free B2B Lead List Checker for Cold Calling | CallTeam"
-description: "Check your CRM export before you dial. Find direct dials, shared switchboards, duplicates and missing fields. Get a call queue from your CSV. Free, no signup."
+description: "Check your lead list before you dial. See which cell phones to call first, which company numbers to try and which leads need fixing. Free CSV checker."
 canonicalUrl: "https://www.callteam.ca/b2b-lead-list-checker/"
 socialImage: "https://www.callteam.ca/assets/images/lead-list-checker-preview.png"
 socialImageWidth: 1200
@@ -27,21 +27,22 @@ modified: "2026-12-03"
     <nav aria-label="Breadcrumb" class="ll-crumb"><a href="/resources/outbound-sales-library/">Outbound sales resources</a><span aria-hidden="true">/</span>Lead list checker</nav>
     <div class="ll-hero">
       <div><h1>Free B2B<br>lead list <em>checker.</em></h1>
-        <p class="ll-deck">Who can your reps call today? Turn a CRM export into a calling queue. Spot direct dials, shared switchboards and records that need work.</p>
+        <p class="ll-deck">Drop in your lead list. See which cell phones to call first, which work numbers to try next and which leads need fixing.</p>
         <div class="ll-actions"><a href="#check-list" class="ll-button ll-primary">Check my list</a><button type="button" class="ll-link ll-js" data-sample>Try the sample</button></div>
         <p class="ll-note">Free. No signup. Your contacts stay in your browser.</p>
       </div>
       <aside class="ll-card" aria-labelledby="ll-sample-title">
-        <div class="ll-card-top"><h2 id="ll-sample-title">Sample call queue</h2><span>CSV</span></div>
+        <div class="ll-card-top"><h2 id="ll-sample-title">Sample call list</h2><span>CSV</span></div>
         <div class="ll-hero-count"><strong>{{ leadList.sample.total }}</strong><span>sample records</span></div>
         <div class="ll-bar" aria-hidden="true">{% for item in leadList.legend %}<i class="ll-c{{ loop.index0 }}" style="flex:{{ item.count }}"></i>{% endfor %}</div>
         <ul class="ll-legend">{% for item in leadList.legend %}<li><span><i class="ll-c{{ loop.index0 }}"></i>{{ item.name }}</span><strong>{{ item.count }}</strong></li>{% endfor %}</ul>
+        <p class="ll-example-note">{{ leadList.sample.mobileCount }} of the {{ leadList.sample.counts[0] }} direct calls are cell phones.</p>
       </aside>
     </div>
   </div></div>
   <div class="ll-wrap">
     <section id="check-list" class="ll-section" aria-labelledby="ll-input-title">
-      <div class="ll-section-head"><h2 id="ll-input-title">Check your list</h2><p>Start with an Apollo, HubSpot or Salesforce CSV, or any spreadsheet with a header row.</p></div>
+      <div class="ll-section-head"><h2 id="ll-input-title">Check your list</h2><p>Save your spreadsheet as a CSV and choose the file below. Apollo, HubSpot and Salesforce exports work too.</p></div>
       <noscript><p>Enable JavaScript to check a file. The sample queue and the rules below are available here.</p></noscript>
       <div class="ll-input-grid ll-js">
         <div class="ll-drop" id="ll-drop">
@@ -58,30 +59,31 @@ modified: "2026-12-03"
       <p id="ll-error" role="alert" hidden></p>
       <div id="ll-work" hidden>
         <div class="ll-work-head"><h3 id="ll-source">List loaded</h3><button class="ll-link" id="ll-clear" type="button">Clear list</button></div>
-        <details id="ll-map"><summary id="ll-map-label">Review column mapping</summary><p>Choose what each column contains. Extra columns can stay on Ignore.</p><div class="ll-map-grid" id="ll-columns"></div><button class="ll-button ll-dark" id="ll-recheck" type="button">Apply mapping</button></details>
+        <details id="ll-map"><summary id="ll-map-label">Check your column labels</summary><p>Choose what each column contains. Extra columns can stay on Ignore.</p><div class="ll-map-grid" id="ll-columns"></div><button class="ll-button ll-dark" id="ll-recheck" type="button">Use these columns</button></details>
       </div>
     </section>
     <section id="ll-results" class="ll-section" aria-labelledby="ll-results-title" hidden>
-      <div class="ll-section-head"><h2 id="ll-results-title" tabindex="-1">Your call queue</h2><p id="ll-total"></p></div>
+      <div class="ll-section-head"><h2 id="ll-results-title" tabindex="-1">Your call list</h2><p id="ll-total"></p></div>
       <div class="ll-counts" id="ll-counts"></div>
       <div class="ll-insight"><strong>Where to start</strong><span id="ll-next"></span></div>
       <p class="ll-fine" id="ll-flag-note"></p>
-      <div class="ll-table-head"><label for="ll-view">Show records <select id="ll-view"><option value="all">All queues</option>{% for item in leadList.legend %}<option value="{{ loop.index0 }}">{{ item.name }}</option>{% endfor %}</select></label><button id="ll-export" type="button" class="ll-link">Download queue CSV</button></div>
-      <div class="ll-table-wrap"><table><caption class="sr-only">Source records, calling routes and recommended actions</caption><thead><tr><th scope="col">Record</th><th scope="col">Contact</th><th scope="col">Queue</th><th scope="col">Next action</th></tr></thead><tbody id="ll-rows"></tbody></table></div>
+      <div class="ll-table-head"><label for="ll-view">Show records <select id="ll-view"><option value="all">All leads in calling order</option><option value="mobile">Cell phones only</option>{% for item in leadList.legend %}<option value="{{ loop.index0 }}">{{ item.name }}</option>{% endfor %}</select></label><button id="ll-export" type="button" class="ll-link">Download this list (CSV)</button></div>
+      <div class="ll-table-wrap"><table><caption class="sr-only">Source records, calling routes and recommended actions</caption><thead><tr><th scope="col">Record</th><th scope="col">Contact</th><th scope="col">Call list</th><th scope="col">Next action</th></tr></thead><tbody id="ll-rows"></tbody></table></div>
       <div class="ll-paging"><button class="ll-link" type="button" id="ll-prev">Previous</button><span id="ll-range"></span><button class="ll-link" type="button" id="ll-more">Next</button></div>
-      <div class="ll-handoff"><div><h3>Share the team brief</h3><p>Copy queue counts and the most common repair. Contact details stay out of the summary.</p></div><button class="ll-button ll-dark" type="button" id="ll-copy">Copy list summary</button></div><textarea aria-label="Team summary to copy" id="ll-copy-fallback" rows="7" readonly hidden></textarea>
+      <div class="ll-handoff"><div><h3>Share the results</h3><p>Copy the counts and the most common fix. The summary leaves out names and phone numbers.</p></div><button class="ll-button ll-dark" type="button" id="ll-copy">Copy list summary</button></div><textarea aria-label="Team summary to copy" id="ll-copy-fallback" rows="7" readonly hidden></textarea>
       <div class="ll-meeting"><div><h3>Want CallTeam to work this list?</h3><p>Bring the summary. We’ll discuss who to call first and what qualifies as a meeting.</p></div><a href="https://calendly.com/hello-callteam/new-meeting" class="ll-button ll-primary" data-booking-placement="lead-list-result">Talk to CallTeam about my list</a></div>
     </section>
     <p id="ll-status" class="sr-only" role="status" aria-live="polite"></p>
-    <section class="ll-section ll-method" aria-labelledby="ll-rules"><div><h2 id="ll-rules">What makes a lead list call-ready?</h2><p>A rep needs a named contact, company, job title and a usable phone format. The number type determines the first move.</p><a class="ll-link" href="/resources/how-to-buy-cold-calling-leads/#calling-template">Get the blank calling-list template</a></div>
-      <dl>{% for row in [["Call directly","Use a labelled mobile or direct dial listed for one contact in the file."],["Route through company","Use the switchboard to ask for the buyer. A shared or unlabelled number stays in this queue."],["Repair record","Add the missing name, company, role or phone. Correct a malformed number before assigning the record."],["Hold","Review matching contact records and calling restrictions. A restriction on one matching record holds the whole contact."]] %}<div><dt><i class="ll-c{{ loop.index0 }}"></i>{{ row[0] }}</dt><dd>{{ row[1] }}</dd></div>{% endfor %}</dl>
+    <section class="ll-section ll-method" aria-labelledby="ll-rules"><div><h2 id="ll-rules">Who should I call first?</h2><p>Start with contacts who have a name, company, job title and a number labelled mobile or cell. Direct work numbers come next.</p><a class="ll-link" href="/resources/how-to-buy-cold-calling-leads/#calling-template">Get the blank calling-list template</a></div>
+      <dl>{% for row in [["Call directly","Choose “Cell phones only” to see or download just those calls."],["Call the company","Two buyers can share a switchboard. Keep both names and ask for the person you need. If a number has no label, check who answers."],["Fix before calling","Fill in the missing name, company, job title or phone number. The checker tells you what each lead needs."],["Hold","Skip duplicate entries and contacts with a do-not-call flag. An unclear calling flag also puts a contact on hold."]] %}<div><dt><i class="ll-c{{ loop.index0 }}"></i>{{ row[0] }}</dt><dd>{{ row[1] }}</dd></div>{% endfor %}</dl>
     </section>
     <section class="ll-section ll-faq" aria-labelledby="ll-questions"><h2 id="ll-questions">Common questions</h2>
+      <details><summary>Can it tell if a number is a cell phone?</summary><p>It reads the column labels in your file. If a column just says “Phone”, the checker can’t tell whether it’s a cell. It checks the format. It doesn’t dial the number or look up missing ones.</p></details>
       <details><summary>Can two buyers share a number?</summary><p>Yes. In the sample, two Northline Demo managers share one switchboard. Both stay in the company queue. A repeated contact ID on a different record goes on hold. <a href="/assets/downloads/lead-list-checker-sample.csv" download="CallTeam-sample-lead-list.csv">Download the sample CSV</a>.</p></details>
       <details><summary>How does the checker find duplicates?</summary><p>It matches contact IDs and individual email addresses. For records without either, it checks for an exact full name, company and phone match. It keeps the most complete callable record and flags the others with its record number.</p></details>
-      <details><summary>Does the checker verify phone numbers or permission to call?</summary><p>It checks number format, column labels and calling flags in your file. A live connection, the buyer’s current role and permission to call require separate checks. Apply your suppression list before dialling.</p></details>
+      <details><summary>Does the checker verify phone numbers or permission to call?</summary><p>It checks number format, column labels and calling flags in your file. A live connection, the buyer’s current role and permission to call require separate checks. Check your do-not-call list before dialling.</p></details>
       <details><summary>Where does my CRM export go?</summary><p>Your browser reads it on this device. Clear the list or close the page to remove it from the tool. Your private queue CSV includes the contact, role, route and next action. Source record numbers match the order of nonblank contacts in your file. Held records export without phone numbers.</p></details>
     </section>
-    <section class="ll-section ll-related"><h2>Put your list to work</h2><p>See how CallTeam <a href="/services/fleet-lead-generation/#fleet-territory">selects fleet accounts by territory and buying role</a>, or use the <a href="/cold-call-script-checker/">free cold call script checker</a> to tighten your opener.</p><a class="ll-link" href="/services/b2b-appointment-setting/">Explore B2B appointment setting</a></section>
+    <section class="ll-section ll-related"><h2>Why CallTeam built this checker</h2><p>On our <a href="/services/fleet-lead-generation/#fleet-territory">fleet campaigns</a>, we call the person who approves repairs. Sometimes we have their cell. Sometimes we have the depot’s front desk. Those lead to different conversations, so we built a tool that shows reps which number they have.</p><p>Once you know whom to call, use the <a href="/cold-call-script-checker/">free cold call script checker</a> to practise your opening.</p><a class="ll-link" href="/services/b2b-appointment-setting/">Explore B2B appointment setting</a></section>
   </div>
 </main>
