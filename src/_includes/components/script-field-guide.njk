@@ -10,12 +10,13 @@
       <h1>{{ resource.title }}</h1>
       <p class="script-resource-lead">{{ guide.subhead }}</p>
       <div class="fg-first-line"><strong>{{ guide.heroLabel }}</strong><p>“{{ resource.opening }}”</p></div>
+      {% if resource.authorKey %}<p class="fg-edition">From the campaign files of <a href="{{ authors[resource.authorKey].url }}">{{ authors[resource.authorKey].name }}</a></p>{% endif %}
       <div class="script-hero-actions">
         <button type="button" class="btn-primary" data-copy-target="full-script">Copy the full script</button>
         <a class="btn-secondary" href="#complete-script">Read the full script</a>
       </div>
     </div>
-    <aside class="script-resource-summary" aria-label="Who this call is for">
+    <aside {% if resource.modifiedDate %}id="who-it-is-for" {% endif %}class="script-resource-summary" aria-label="Who this call is for">
       <span>Call brief · {{ resource.number }}</span>
       <dl>
         <div><dt>Who is calling?</dt><dd>{{ guide.forWho }}</dd></div>
@@ -41,12 +42,13 @@
         <p>{{ guide.sectionLead }}</p>
         {{ scriptInstall("script-copy") }}
         <div class="script-copy-block"><pre id="full-script">{{ resource.fullScript }}</pre></div>
+        {% if guide.keyLine %}<aside {% if resource.modifiedDate %}id="why-it-works" {% endif %}class="fg-first-line" aria-label="The line to keep"><strong>The line to keep</strong><p>“{{ guide.keyLine }}”</p><p>{{ guide.keyReason }}</p></aside>{% endif %}
         <p class="fg-next"><a href="#alternatives">Use the fill-in version for your own call</a> · <a href="#handoff">{{ guide.handoffLinkLabel or 'Copy the handoff note' }}</a></p>
       </section>
 
       <section id="qualification" class="script-content-section">
         <span class="script-kicker">Listen before you ask again</span><h2>{{ guide.qualificationHeading }}</h2>
-        <p class="script-analysis-lead">{{ resource.quickAnswer }}</p><p>{{ guide.qualificationText }}</p>
+        <p class="script-analysis-lead">{{ resource.quickAnswer }}</p><p{% if resource.modifiedDate %} id="buyer-signal-radar"{% endif %}>{{ guide.qualificationText }}</p>
         <ol class="script-question-list">{% for question in resource.questions %}<li><span>{{ loop.index }}</span><p>{{ question }}</p></li>{% endfor %}</ol>{% if guide.routingRows %}
         <h3 id="{{ guide.routingId or 'fleet-repair-routing' }}">{{ guide.routingHeading }}</h3>
         <dl class="fg-note">{% for row in guide.routingRows %}<div><dt>{{ row[0] }}</dt><dd>{{ row[1] }}</dd></div>{% endfor %}</dl>{% endif %}{% for example in coldCallExamples %}{% if example.slug == resource.slug %}
@@ -54,7 +56,7 @@
       </section>
 
       <section id="handoff" class="script-content-section">
-        <span class="script-kicker">{{ guide.worksheetKicker or 'From the call to the CRM' }}</span><h2>{{ guide.worksheetHeading }}</h2><p>{{ guide.worksheetLead }}</p>{% if guide.exampleEmail %}
+        <span class="script-kicker">{{ guide.worksheetKicker or 'From the call to the CRM' }}</span><h2{% if resource.modifiedDate %} id="campaign-plan"{% endif %}>{{ guide.worksheetHeading }}</h2><p>{{ guide.worksheetLead }}</p>{% if guide.exampleEmail %}
         <h3>{{ guide.exampleEmailHeading }}</h3>
         <div class="script-copy-block"><pre id="sample-email">{{ guide.exampleEmail }}</pre></div>
         <button class="script-copy-button" type="button" data-copy-target="sample-email">Copy the sample email</button>{% endif %}
@@ -71,7 +73,7 @@
       </section>
 
       <section id="alternatives" class="script-content-section">
-        <span class="script-kicker">Make it yours</span><h2>{{ guide.alternativesHeading }}</h2>
+        <span class="script-kicker">Make it yours</span><h2{% if resource.modifiedDate %} id="personalization"{% endif %}>{{ guide.alternativesHeading }}</h2>
         {% for item in resource.alternatives %}<article class="fg-variant"><div class="script-section-heading"><div><h3>{{ item.label }}</h3><p>{{ item.description }}</p></div><button type="button" class="script-copy-button" data-copy-target="alternative-{{ loop.index }}" aria-label="Copy {{ item.label | lower }}">Copy</button></div><div class="script-copy-block"><pre id="alternative-{{ loop.index }}">{{ item.script }}</pre></div></article>{% endfor %}
         <p class="fg-next">Have your own opener? <a href="/cold-call-script-checker/">Check your cold call script</a>.</p>
       </section>
@@ -83,10 +85,10 @@
 
       <section id="about-callteam" class="script-content-section">
         <span class="script-kicker">Editorial and source notes</span><h2>How CallTeam put this script together</h2>
-        <p>{{ guide.provenance }}</p><p class="fg-edition">Prepared by <a href="/about/">CallTeam</a> · <time datetime="{{ resource.publishedDate }}">{{ resource.publishedDate | readableDate }}</time></p>
+        <p>{{ guide.provenance }}</p>{% if guide.aboutText %}<h3>About CallTeam</h3><p>{{ guide.aboutText }}</p>{% endif %}<p class="fg-edition">Prepared by <a href="/about/">CallTeam</a> · {% if resource.modifiedDate %}Updated {% endif %}<time datetime="{{ resource.modifiedDate or resource.publishedDate }}">{{ (resource.modifiedDate or resource.publishedDate) | readableDate }}</time></p>
         <p><a href="{{ guide.evidenceURL }}">{{ guide.evidenceLabel }}</a>. {{ guide.evidenceNote }}</p>
         <h3>References</h3><ul class="fg-links">{% for source in resource.sources %}<li><a href="{{ source.url }}">{{ source.title }}</a>. {{ source.note }}</li>{% endfor %}</ul>
-        <h3>Related calling guides</h3><ul class="fg-links">{% for item in resource.guides %}<li><a href="{{ item.url }}">{{ item.title }}</a>. {{ item.description }}</li>{% endfor %}</ul>
+        <h3{% if resource.modifiedDate %} id="supporting-guides"{% endif %}>Related calling guides</h3><ul class="fg-links">{% for item in resource.guides %}<li><a href="{{ item.url }}">{{ item.title }}</a>. {{ item.description }}</li>{% endfor %}</ul>
       </section>
 
       <section id="campaign-help" class="script-content-section">

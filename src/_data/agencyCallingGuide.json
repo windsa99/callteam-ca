@@ -1,0 +1,188 @@
+{
+  "id": "CT-R043",
+  "number": 43,
+  "slug": "lead-generation-agency-cold-call-script",
+  "title": "Lead Generation Agency Cold Call Script",
+  "seoTitle": "Lead Generation Agency Cold Call Script for B2B Sales",
+  "primaryKeyword": "lead generation agency cold call script",
+  "secondaryKeywords": [
+    "B2B lead generation script",
+    "selling appointment setting services",
+    "outsourced SDR cold calling script",
+    "CallTeam sales script",
+    "sales leader cold call"
+  ],
+  "category": "B2B lead generation",
+  "industry": "B2B lead generation agencies and outsourced sales teams",
+  "subindustry": "Human cold calling and appointment setting",
+  "serviceCategory": "Selling outsourced B2B lead generation",
+  "buyers": [
+    "VP of Sales",
+    "Business Owner",
+    "Sales Director"
+  ],
+  "filters": [
+    "executive",
+    "operations"
+  ],
+  "objective": "Book a working call about one group of accounts the sales team is missing",
+  "archetype": "Account coverage",
+  "icp": "Teams with a defined market and prospects their own reps want to reach.",
+  "scenario": "A sales leader has a prospect list and a team focused on current deals.",
+  "publishedDate": "2026-08-23",
+  "modifiedDate": "2026-12-04",
+  "enhancedSchema": true,
+  "metaDescription": "Copy CallTeam’s B2B lead generation agency cold call script. Reach a sales leader, respond to “we have reps” and book a meeting about accounts they want to win.",
+  "opening": "Hi [Name], Alex at CallTeam. When there’s a company you’d like to win, who makes the first call?",
+  "bridge": "We can take a list like that, make the calls and bring your rep in when an account fits.",
+  "cta": "Would you have ten minutes on Thursday to look at which accounts you’d want called first?",
+  "fullScript": "Rep: Hi [Name], Alex at CallTeam. When there’s a company you’d like to win, who makes the first call?\n\nBuyer: Our sales reps do. We’ve got three of them.\n\nRep: When they’re busy closing deals, do they still get through the list?\n\nBuyer: The big accounts, yes. There’s a group of distributors we haven’t touched.\n\nRep: Which ones would you want them talking to?\n\nBuyer: Independent distributors in Ontario. We’ve got the names. We just haven’t called.\n\nRep: What would make one of those calls worth handing to your rep?\n\nBuyer: They’d need to carry our type of product and be open to adding a supplier.\n\nRep: We can call that list and find that out. Would ten minutes on Thursday work to look at the first few distributors together?\n\nBuyer: Yes. Bring my regional manager in. She owns Ontario.\n\nRep: What time works for you both? I’ll put the Ontario list and those two qualifying questions in the invite.\n\n[If they have full coverage]\nRep: Sounds like your team has it handled. Thanks for taking my call.\n\n[If they have no list]\nRep: Which companies would make the list if someone put it together for you?\nIf they can name a market: We can research those accounts too. Who would take the first qualified conversation on your side?",
+  "quickAnswer": "A sales leader who wants “more leads” still needs to tell you who they want to reach. Ask for one group their reps would call tomorrow if they had the time. That answer gives the meeting an agenda.",
+  "questions": [
+    "Which accounts keep getting pushed to next week?",
+    "What would your salesperson need to hear before they’d take the meeting?",
+    "Who will follow up when someone agrees to talk?"
+  ],
+  "personalization": [
+    "Use your own name and agency in the opener.",
+    "Ask for one territory or account group.",
+    "Repeat the buyer’s conditions in the invitation.",
+    "Bring the person who owns that market into the planning call."
+  ],
+  "objections": [
+    {
+      "objection": "We have our own SDRs.",
+      "response": "“Which accounts do they get to last?” If every priority account gets a call, leave it there. If the buyer names a segment, ask why it keeps slipping."
+    },
+    {
+      "objection": "The last agency booked bad meetings.",
+      "response": "“What made your reps turn those meetings down?” Get one example. Ask what the caller should have checked before anyone sent an invite."
+    },
+    {
+      "objection": "Just send your pricing.",
+      "response": "“Sure. Do you have a list you want called, or would you need us to build it too?” Send the scope they asked for. Agree on a callback only if they want one."
+    },
+    {
+      "objection": "How many meetings can you guarantee?",
+      "response": "“What counts as a meeting your rep would actually take?” Define the buyer, fit and reason to meet before discussing volume."
+    }
+  ],
+  "alternatives": [
+    {
+      "label": "Fill-in agency script",
+      "description": "Replace the service description with the work your caller can own.",
+      "script": "Hi [Name], [Rep] with [Agency]. Who makes the first call to [type of account]?\n\n[If their reps do] Which accounts get pushed back when the team gets busy?\n\nWhat would your rep need us to confirm with [buyer] before an introduction?\n\nWould [day] work to pick a few accounts in [market] and agree on what to ask?"
+    },
+    {
+      "label": "Founder opener",
+      "description": "For an owner who still makes the sales calls.",
+      "script": "Hi [Name], it’s [Rep] at [Agency]. When things get busy with customers, who has time to call the next company you want to win?\n\n[If it falls to the owner] Is there a group you’ve been meaning to call?"
+    },
+    {
+      "label": "Voicemail",
+      "description": "Use a market you have a reason to mention.",
+      "script": "Hi [Name], it’s [Rep] with [Agency] at [number]. I’m calling about prospecting into [market]. If there’s a list your reps haven’t had time to call, we can help work through it. My number is [number]."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How does a lead generation agency open a B2B cold call?",
+      "answer": "Ask who makes the first call to an account the business wants to win. A founder, sales rep or SDR may own it. Their answer tells you what to ask next."
+    },
+    {
+      "question": "How do you sell appointment setting to a company with sales reps?",
+      "answer": "Ask about one territory, product or prospect list that gets less attention. If they name one, find out whether the team wants help reaching it and who would take the meetings."
+    },
+    {
+      "question": "What if the prospect already has a list?",
+      "answer": "Ask who is on it, when they were last contacted and which companies to exclude. Find out what the rep should learn on the phone before handing the account back to sales."
+    },
+    {
+      "question": "When should an agency ask for a meeting?",
+      "answer": "Once the buyer identifies a group worth calling and what a useful introduction would look like. Offer a short working session to review a few example accounts together."
+    },
+    {
+      "question": "What should a caller record after the conversation?",
+      "answer": "Log the target market, list status, buyer’s acceptance criteria, sales owner and agreed next step. If the buyer asked only for a price, record a pricing request."
+    }
+  ],
+  "related": [
+    "b2b-appointment-setting-cold-call-script",
+    "digital-marketing-agency-cold-call-script-paid-media",
+    "b2b-saas-cold-call-script"
+  ],
+  "guides": [
+    {
+      "title": "Qualification questions for better B2B meetings",
+      "url": "/articles/negative-qualification-questions-that-improve-b2b-meetings/",
+      "description": "Find out when a prospect belongs outside the campaign."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CallTeam’s published sales-leader opener",
+      "url": "https://www.callteam.ca/resources/cold-call-scripts/",
+      "note": "The free script library includes the original teaching example and its 35-second opener lesson."
+    }
+  ],
+  "relevantServices": [
+    {
+      "title": "B2B lead generation",
+      "href": "/services/b2b-lead-generation/",
+      "description": "Start with a prospect list or ask CallTeam to build one."
+    },
+    {
+      "title": "Outsourced SDR services",
+      "href": "/services/outsourced-sdr/",
+      "description": "Add calling capacity for a specific market."
+    },
+    {
+      "title": "B2B appointment setting",
+      "href": "/services/b2b-appointment-setting/",
+      "description": "Agree on what your salesperson needs before an introduction."
+    }
+  ],
+  "fieldGuide": {
+    "subhead": "Use this free agency script when a sales leader says their reps already prospect. Find the accounts that keep slipping and earn a meeting about one of them.",
+    "heroLabel": "CallTeam’s sales-leader opener",
+    "forWho": "An agency rep selling B2B lead generation or appointment setting",
+    "forBuyer": "A sales leader or business owner",
+    "nextStep": "Review a short list of accounts and agree on what qualifies",
+    "sectionTitle": "How to sell lead generation to a team that already has reps",
+    "sectionLead": "The opener comes from CallTeam’s published sales-leader example. The dialogue below develops it into a practice call.",
+    "keyLine": "What would make one of those calls worth handing to your rep?",
+    "keyReason": "The buyer has just named a list. Now they tell you what good work looks like. “Carries our type of product and is open to another supplier” gives your caller two things to find out.",
+    "qualificationHeading": "What would the sales team accept?",
+    "qualificationText": "Listen for a buyer they can describe, a reason that buyer would meet and someone on their side who will take the call.",
+    "worksheetHeading": "What the regional manager should see in the invite",
+    "worksheetName": "Blank agency handoff note",
+    "worksheetLead": "Example from the distributor conversation.",
+    "worksheetLabels": [
+      "Market and list",
+      "What the rep must confirm",
+      "Sales owner",
+      "Next step"
+    ],
+    "worksheetExample": [
+      "Independent distributors in Ontario. Buyer has a list that has not been called.",
+      "Carries the product category and is open to another supplier.",
+      "Regional manager for Ontario. Sales leader will include her.",
+      "Review a handful of accounts Thursday. Confirm the time and attendees."
+    ],
+    "worksheetBlank": "Target customers and territory:\nList source and exclusions:\nWho owns the follow-up:\nWhat the prospect must confirm:\nAgreed meeting purpose, date and time:",
+    "objectionHeading": "Four replies agency reps hear",
+    "alternativesHeading": "Agency template, founder opener and voicemail",
+    "faqHeading": "Questions about lead generation agency cold calls",
+    "provenance": "This practice call expands the sales-leader example in CallTeam’s script library. The distributor conversation shows how a rep can agree on meeting criteria before asking for time.",
+    "aboutText": "CallTeam is a global B2B lead generation company. Canadian and U.S. sales teams hire us for outsourced cold calling and appointment setting. Bring your own list or have us build one. Our reps make live calls, leave personal voicemails or use approved voicemail drops, and follow up. When we book a meeting, your rep gets the buyer’s reason for taking it.",
+    "evidenceURL": "/resources/b2b-cold-calling-report/",
+    "evidenceLabel": "See CallTeam’s 60-day calling benchmark",
+    "evidenceNote": "The report covers 24,901 dials by six reps and explains what the team counted as a booking.",
+    "serviceHeading": "Have accounts your reps haven’t reached?",
+    "serviceText": "Choose one market you want to open. We’ll work through who to call and what a qualified introduction looks like for your team.",
+    "serviceURL": "/services/b2b-lead-generation/",
+    "serviceLabel": "See how CallTeam runs lead generation",
+    "finalHeading": "Bring one list to the conversation",
+    "finalText": "We’ll look at who you want to reach, who should make the call and what your team would accept as a qualified meeting."
+  }
+}

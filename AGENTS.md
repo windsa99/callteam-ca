@@ -64,3 +64,7 @@ User preference confirmed 8 November 2026:
 - Link product facts to official sources and keep an accurate checked date. Any genuinely material commercial disclosure still belongs in a short, relevant note.
 - On agency comparison pages, describe CallTeam’s live voicemails and approved voicemail drops where relevant to the calling scope. Distinguish a voicemail left during a call from a prerecorded drop used after reaching voicemail.
 - Preserve SEO targeting, useful cross-links, free resources and booking calls to action when tightening copy. Test affected tools and links before publication.
+
+## About CallTeam on future pages
+
+Describe CallTeam as a global B2B lead generation and appointment setting company serving Canadian and U.S. companies. Use “Canadian B2B lead generation company” as the lead description only for Canada-specific content. In About sections, explain the services that fit the page: prospect research or a client-supplied list, live human cold calling, personal voicemails or approved voicemail drops, follow-up, qualification and the meeting handoff. Use plain language and one concrete example from the campaign.

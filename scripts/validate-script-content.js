@@ -47,7 +47,7 @@ for (const script of scripts) {
   assert(script.personalization.length >= 4, `${script.slug}: needs at least four personalization instructions.`);
   const publicText = JSON.stringify(script);
   forbidden.forEach((term) => assert(!new RegExp(term, "i").test(publicText), `${script.slug}: private identifier ${term} found.`));
-  if (waveSixIds.has(script.id) || waveSevenIds.has(script.id) || waveEightIds.has(script.id) || waveNineIds.has(script.id) || waveTenIds.has(script.id) || waveElevenIds.has(script.id) || waveTwelveIds.has(script.id)) {
+  if (waveSixIds.has(script.id) || waveSevenIds.has(script.id) || (waveEightIds.has(script.id) && !script.fieldGuide) || waveNineIds.has(script.id) || waveTenIds.has(script.id) || waveElevenIds.has(script.id) || waveTwelveIds.has(script.id)) {
     assert(!publicText.includes("—"), `${script.slug}: em dash found in new public content.`);
     assert(script.whyBreakdown.length === 4, `${script.slug}: needs four distinct why-it-works points.`);
     assert(script.signalRadar && script.signalRadar.signals.length === 4, `${script.slug}: needs four Buyer Signal Radar inputs.`);

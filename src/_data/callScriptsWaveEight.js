@@ -212,99 +212,7 @@ const resources = [
     related: ["cybersecurity-risk-assessment-cold-call-script", "cloud-migration-cold-call-script-for-cios", "itsm-software-cold-call-script"],
     relevantServices: [appointmentSetting("Reach IT and operations buyers around a credible service or coverage decision."), outsourcedSdr("Add MSP account research, live calling, qualification and documented meeting handoff."), aiGtm("Prioritize organizations showing relevant IT capacity, expansion, technology and governance signals." )],
   },
-  {
-    id: "CT-R043",
-    slug: "lead-generation-agency-cold-call-script",
-    title: "Lead Generation Agency Cold Call Script for Appointment Setting",
-    seoTitle: "Lead Generation Agency Cold Call Script",
-    metaDescription: "Use this free lead generation cold call script to reach revenue leaders, qualify pipeline gaps and book appointment-setting discovery meetings.",
-    publishedDate: "2026-08-23",
-    category: "B2B Lead Generation Services",
-    industry: "Lead generation agencies, appointment-setting companies and outsourced sales providers",
-    subindustry: "Human cold calling, multichannel outbound, outsourced SDR and qualified meeting programs",
-    serviceCategory: "B2B lead generation and appointment setting",
-    icp: "B2B companies with a defined offer and market, a real pipeline objective, adequate sales follow-up and a need for additional outbound research or execution capacity.",
-    companySize: "Founder-led B2B companies through global revenue organizations",
-    geography: "Global",
-    buyers: ["Chief Revenue Officer", "VP Sales", "Head of Growth", "Revenue Operations Leader", "Demand Generation Director", "Founder or CEO", "Sales Development Leader"],
-    buyerLevel: "Revenue, sales, growth and executive services buyer",
-    objective: "Book a qualified B2B lead generation or appointment-setting discovery call",
-    scenario: "The buyer receives constant agency pitches, may have an internal SDR team and wants proof that the provider understands market fit, qualification and sales capacity before discussing meeting volume.",
-    triggers: ["New sales leader", "New market launch", "SDR hiring gap", "Founder-led sales", "Pipeline target change", "Product launch", "Territory expansion"],
-    archetype: "Pipeline constraint and outbound-fit diagnostic",
-    primaryKeyword: "lead generation cold call script",
-    secondaryKeywords: ["lead generation agency sales script", "appointment setting cold call script", "B2B lead generation script", "outsourced SDR cold call script"],
-    filters: ["Executive", "Operations"],
-    copyLabel: "Copy this script",
-    opening: "Hi [First Name], [Your Name] with [Agency]. I am calling because B2B revenue teams can have a strong offer and still struggle to create enough qualified first conversations in a specific market. Where is the constraint for your team right now: account research, live outreach, consistent activity, qualification or sales follow-up?",
-    questions: [
-      "Which offer, buyer and geography would an outbound campaign need to support?",
-      "How are new conversations generated today, and where does that motion lose consistency or quality?",
-      "What must be true for a meeting to count as qualified for your sales team?",
-      "Does the team have the capacity and process to follow up quickly when a prospect agrees to talk?",
-    ],
-    bridge: "We build focused B2B outbound campaigns around a specific offer and buying problem. The work can include account research, buyer mapping, human cold calling, qualification and calendar booking, with the handoff designed around the sales team's real acceptance criteria rather than a raw meeting target.",
-    cta: "Would a short campaign-fit session be useful to map one market, qualification standard and realistic handoff before discussing volume?",
-    objections: [
-      { objection: "We already have SDRs.", response: "That can be a strong reason to be selective. Is there a market, campaign, language, research task or capacity peak the internal team should not absorb, or is coverage where you need it?" },
-      { objection: "Lead generation agencies send bad meetings.", response: "That happens when qualification is vague or incentives reward calendar volume. What exact conditions should make sales accept or reject a meeting, and how should the provider document them?" },
-      { objection: "We tried outsourced lead generation before.", response: "What broke down: targeting, message, caller quality, qualification, show rate, reporting or sales follow-up? Any new program should be designed around that failure, not repeat the same operating model." },
-      { objection: "How many meetings can you guarantee?", response: "A responsible forecast depends on market size, offer fit, data, access, message and the qualification bar. We can define the inputs and reporting, but I would not invent a guaranteed output before examining the campaign." },
-    ],
-    whyItWorks: "This script sells lead generation by diagnosing the revenue system rather than promising a number of meetings. It identifies where outside capacity may fit, defines qualification with the buyer and tests whether the sales team can convert the opportunity after handoff.",
-    whyBreakdown: [
-      { label: "It names the real bottleneck", text: "Research, access, activity, qualification and follow-up are different problems that require different campaign designs." },
-      { label: "It complements internal teams", text: "The agency can support a market or capacity gap without suggesting that employed SDRs are failing." },
-      { label: "It defines meeting quality", text: "Acceptance criteria are established before volume expectations and commercial terms." },
-      { label: "It protects credibility", text: "The caller refuses an unsupported guarantee and explains which inputs make forecasting possible." },
-    ],
-    personalization: [
-      "Choose one offer, buyer group and geography; a broad promise to build pipeline for anything will weaken the call.",
-      "Use hiring, funding, leadership, product or expansion signals only when they support a reasonable outbound-capacity hypothesis.",
-      "For founders, discuss repeatability. For revenue leaders, discuss coverage and qualification. For RevOps, discuss process, data and handoff integrity.",
-      "Do not claim guaranteed meetings, pipeline or revenue. Use approved case evidence with its original market, scope and measurement conditions.",
-    ],
-    alternatives: [
-      { label: "Short version", description: "Use when a revenue leader asks for the premise.", script: "Hi [First Name], [Your Name] with [Agency]. Across account research, live outreach, qualification and follow-up, which part of creating new B2B conversations is least consistent for your team today?" },
-      { label: "Voicemail", description: "Leave a focused campaign-fit message.", script: "Hi [First Name], this is [Your Name] with [Agency]. I am reaching out about qualified appointment setting for [offer or market], including research, human calling and meeting handoff. I will send a short note. My number is [Phone Number]." },
-      { label: "Founder opener", description: "Use when outbound still depends on the founder.", script: "Hi [First Name], [Your Name] with [Agency]. As the company grows, which sales conversations still depend on you personally, and which part of that prospecting motion would you want another team to make repeatable?" },
-    ],
-    signalRadar: {
-      heading: "Prioritize companies with an outbound capacity question",
-      summary: "The CallTeam Buyer Signal Radar separates broad demand for growth from a specific reason to consider outsourced outreach. It looks for an offer, market and operating change that can support a real appointment-setting decision.",
-      signals: [
-        { label: "Revenue leadership", text: "A new CRO, VP Sales or growth leader can create a review of market coverage, process and pipeline sources." },
-        { label: "Go-to-market expansion", text: "A new product, vertical, geography or partner strategy can require focused research and conversations outside the core motion." },
-        { label: "Capacity change", text: "Open SDR roles, restructuring and founder-led selling can reveal an execution gap without proving the team is underperforming." },
-        { label: "Commercial timing", text: "Funding, annual planning and a new sales target can create a window to define the campaign, budget and acceptance criteria." },
-      ],
-      activation: "CallTeam AI GTM organizes the account signal, offer fit, buyer map and campaign hypothesis before human outreach. The caller then verifies the revenue constraint, qualification rules and follow-up capacity so only defensible campaign opportunities advance.",
-    },
-    campaignPlan: {
-      listFocus: "B2B companies with a clear offer, reachable market, meaningful contract value, sales capacity and a reason to add outbound research or calling support.",
-      callAround: "A new revenue leader, product or territory launch, SDR hiring gap, funding event, founder-led sales constraint or stated pipeline initiative.",
-      meetingReady: "The buyer can identify the campaign offer, audience, geography, current motion, constraint, qualification standard, sales owner and reason to evaluate outside help.",
-      handoff: "Capture the offer, ICP, territory, current channels, pipeline objective, prior campaign history, meeting criteria, sales capacity, systems, decision team, timeline and next-session agenda.",
-    },
-    faqs: [
-      { question: "What is a good cold call script for a lead generation agency?", answer: "Ask where the revenue team is constrained across research, outreach, qualification or follow-up. Then qualify one offer, audience and acceptance standard before presenting the agency model." },
-      { question: "Who buys B2B appointment-setting services?", answer: "Founders, CROs, sales leaders, growth executives, RevOps and sales-development leaders may own the decision. The right contact depends on whether the problem is strategy, capacity, process or market coverage." },
-      { question: "How should an agency answer the bad-leads objection?", answer: "Agree that calendar volume is not enough. Ask the buyer to define a sales-accepted meeting, document disqualifiers and require the provider to pass context with every handoff." },
-      { question: "Should a lead generation company guarantee meetings?", answer: "A provider can commit to process, staffing, activity, reporting and qualification standards. A meeting guarantee without examining market size, offer fit, access and acceptance criteria can create the wrong incentives." },
-      { question: "Does this page compete with CallTeam's service pages?", answer: "No. This resource teaches agencies and sales teams how to structure the prospecting conversation. CallTeam's service pages explain what buyers receive when they engage CallTeam for execution." },
-    ],
-    aboutCallTeam: {
-      heading: "About CallTeam, a global B2B lead generation and cold-calling company",
-      paragraphs: [
-        "CallTeam is a global B2B lead generation company specializing in human cold calling, appointment booking, outsourced SDR execution and complex account research. We help technology and service providers identify the right market, map the buying committee, develop a problem-led call strategy, speak with decision-makers and place qualified meetings straight into the client's calendar. Each handoff includes the reason the prospect agreed to talk, the situation discussed, the qualification evidence and the next-step expectation. That makes our work different from a contact list, automated message sequence or calendar-volume program that leaves sales to discover whether the meeting has value.",
-        "Our outbound teams support SaaS and AI companies, cybersecurity providers, healthcare and financial-technology vendors, manufacturers, logistics organizations, workforce platforms, professional services firms and other B2B sectors across global markets. CallTeam adapts the campaign to the buyer, industry language, sales cycle, jurisdiction and evidence available. We build appointment-setting systems that can complement internal sales development, open a new territory, test a defined offer or supply specialist calling capacity. We do not treat every response as intent, use unsupported revenue claims or force unqualified prospects onto a calendar. Skilled people conduct the conversation and apply the agreed acceptance standard.",
-        "CallTeam AI GTM and the owned CallTeam Buyer Signal Radar strengthen targeting and preparation by organizing public company changes, buyer roles, campaign hypotheses and approved proof. These systems help callers understand why an account may be relevant, while human review protects accuracy, tone and judgment. The agency scripts and campaign guides in our resource library help buyers compare responsibilities before engaging a provider. Use them to discuss account preparation, calling coverage, meeting acceptance and the information your sales team needs after an appointment is booked.",
-      ],
-      points: ["Global ICP, account and buyer research", "Human B2B cold calling and appointment booking", "Documented sales-accepted qualification", "AI-assisted preparation with accountable human execution"],
-    },
-    related: ["digital-marketing-agency-cold-call-script-paid-media", "recruitment-agency-cold-call-script-global-talent", "outsourced-pmo-services-cold-call-script"],
-    relevantServices: [appointmentSetting("Build qualified B2B conversations around an agreed sales-acceptance standard."), outsourcedSdr("Add account research, skilled human calling, follow-up and calendar handoff."), aiGtm("Use company signals, role maps and campaign intelligence to prioritize outreach." )],
-  },
+  require("./agencyCallingGuide.json"),
   {
     id: "CT-R044",
     slug: "custom-software-development-cold-call-script",
@@ -494,7 +402,7 @@ const resources = [
 ];
 
 resources.forEach((resource) => {
-  resource.fullScript = completeScript(resource.opening, resource.questions, resource.bridge, resource.cta);
+  if (!resource.fieldGuide) resource.fullScript = completeScript(resource.opening, resource.questions, resource.bridge, resource.cta);
 });
 
 module.exports = resources;

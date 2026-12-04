@@ -1,0 +1,383 @@
+[
+  {
+    "id": "CT-R111",
+    "number": 111,
+    "slug": "foreign-exchange-cold-calling-script",
+    "title": "Foreign Exchange Cold Calling Script for Importers and Exporters",
+    "seoTitle": "Foreign Exchange Cold Calling Script for Importers and Exporters",
+    "primaryKeyword": "foreign exchange cold calling script",
+    "secondaryKeywords": [
+      "FX sales script",
+      "corporate foreign exchange",
+      "currency exchange cold call",
+      "financial services lead generation",
+      "CFO",
+      "treasury",
+      "USD supplier payments"
+    ],
+    "category": "Financial services · Foreign exchange",
+    "industry": "Corporate FX and cross-border payments",
+    "subindustry": "Canadian importers and exporters",
+    "serviceCategory": "B2B foreign exchange lead generation",
+    "buyers": [
+      "Controller",
+      "Treasury Manager",
+      "CFO",
+      "Business Owner"
+    ],
+    "filters": [
+      "finance",
+      "commerce"
+    ],
+    "objective": "Earn a second quote on one upcoming currency conversion",
+    "archetype": "Rate comparison",
+    "icp": "Businesses that buy or sell foreign currency to settle real invoices.",
+    "scenario": "A Canadian importer pays a U.S. supplier in U.S. dollars.",
+    "publishedDate": "2026-12-04",
+    "enhancedSchema": true,
+    "authorKey": "harjSingh",
+    "metaDescription": "Copy a free foreign exchange cold calling script for B2B financial services. Call importers and exporters, handle the bank objection and earn a second quote.",
+    "opening": "Hi [Name], it’s [Rep] with [FX firm]. When a U.S. supplier bills you in dollars, are you the one who buys the U.S. funds?",
+    "bridge": "I’m calling because we quote those payments too.",
+    "cta": "Next time you buy U.S. dollars, would you give me a shot at quoting the same payment?",
+    "fullScript": "Rep: Hi [Name], it’s [Rep] with [FX firm]. When a U.S. supplier bills you in dollars, are you the one who buys the U.S. funds?\n\nBuyer: I am. We already use our bank.\n\nRep: Makes sense. When you buy U.S. dollars, do you usually get a second quote?\n\nBuyer: No, I just go online and book it.\n\nRep: Got it. Next time you buy U.S. dollars, would you give me a shot at quoting the same payment?\n\nBuyer: Depends. What’s your rate?\n\nRep: Roughly how many U.S. dollars do you need?\n\nBuyer: Around fifty thousand.\n\nRep: And when does your supplier need to receive it?\n\nBuyer: Next Friday. I usually book it on Wednesday.\n\nRep: Would Wednesday morning work? I’ll price what it would cost in Canadian dollars to get US$50,000 to your supplier by Friday. You can compare that with the bank while both quotes are open.\n\nBuyer: Give me a call at ten.\n\nRep: Ten on Wednesday, [time zone]. Is this the best number to reach you?\n\n[If someone else handles it]\nRep: Who normally books the currency for those invoices?\n\n[If they pay from an existing U.S. dollar balance]\nRep: Do you ever have to buy extra U.S. dollars to cover a payment?\nIf they say no: Understood. Sounds like you have it covered. Thanks for your time.",
+    "quickAnswer": "Listen for three things before asking for a callback: which currency changes hands, who books it and when the buyer will compare quotes. A company can pay U.S. suppliers for years without needing to buy a single U.S. dollar.",
+    "questions": [
+      "When the U.S. invoice comes in, do you buy dollars or pay from a U.S. balance?",
+      "Who gets the quote and approves the conversion?",
+      "When do you normally book the currency for the next payment?"
+    ],
+    "personalization": [
+      "Use a currency the prospect actually buys or sells.",
+      "Start with the supplier invoice for an importer and customer receipts for an exporter.",
+      "Repeat the amount in the correct currency.",
+      "Confirm the buyer’s time zone before logging the callback."
+    ],
+    "objections": [
+      {
+        "objection": "We get a good rate at the bank.",
+        "response": "“Good. Would a second number be useful on the next payment?” If they say yes, ask when they plan to price it. If they’re happy with one quote, thank them."
+      },
+      {
+        "objection": "Email me your rate.",
+        "response": "“Happy to. What amount and delivery date should I use?” If they only want today’s indication, label it that way and tell them when you can give a firm quote."
+      },
+      {
+        "objection": "Head office handles currency.",
+        "response": "“Who at head office books those payments?” If local sites have no role and the buyer can’t refer you, close the call."
+      },
+      {
+        "objection": "Our rate is already locked in.",
+        "response": "“Understood. Is the next payment covered in full?” If it is, ask whether there’s a later date when they want a comparison."
+      }
+    ],
+    "alternatives": [
+      {
+        "label": "Fill-in FX sales script",
+        "description": "Choose the currency and direction before you dial.",
+        "script": "Hi [Name], it’s [Rep] at [Firm]. Who handles it when you [buy/sell currency] for [supplier invoices/customer receipts]?\n\nHow do you price that today?\n\nWould you be open to a second quote when you next [buy/sell currency]?\n\n[If yes] What amount should we price, and when will you have the other quote in front of you?"
+      },
+      {
+        "label": "Exporter opener",
+        "description": "For a Canadian business receiving U.S. dollars.",
+        "script": "Hi [Name], it’s [Rep] with [FX firm]. When a U.S. customer pays you, do you keep the U.S. dollars or convert some back into Canadian dollars?\n\n[If they convert] Who decides when to sell those dollars?\n\n[If they own it] Would you compare how many Canadian dollars you’d receive on the next conversion?"
+      },
+      {
+        "label": "Voicemail",
+        "description": "Leave one reason to call back.",
+        "script": "Hi [Name], [Rep] at [FX firm], [number]. I’m calling to see if you’d like a second quote the next time you buy U.S. dollars for a supplier. Again, it’s [Rep] at [number]."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who should an FX sales rep call first?",
+        "answer": "At a small importer, ask the owner or controller who buys the currency. At a larger company, start with treasury. Accounts payable can often point you to the person who books the conversion."
+      },
+      {
+        "question": "How do you respond to “we use our bank” on an FX cold call?",
+        "answer": "Ask whether they check a second price when they buy currency. If they’re open to one, agree on a transaction and the time they normally book it."
+      },
+      {
+        "question": "How do you compare two FX quotes fairly?",
+        "answer": "Use the same currency pair, direction, amount, delivery date and quote time. For an importer, compare the total cost to deliver the same amount after fees. For an exporter, compare the net proceeds."
+      },
+      {
+        "question": "Can you use the Bank of Canada rate as a customer quote?",
+        "answer": "The Bank of Canada publishes indicative averages. For a live comparison, ask each provider for a quote the buyer could use at that time and check when it expires."
+      },
+      {
+        "question": "What counts as a qualified lead in corporate FX?",
+        "answer": "A buyer who actually converts currency and agrees to compare a specific upcoming transaction. Record the amount or range, the timing and who should receive the quote."
+      }
+    ],
+    "related": [
+      "payment-processing-cold-call-script",
+      "outsourced-accounting-services-cold-call-script",
+      "b2b-appointment-setting-cold-call-script"
+    ],
+    "guides": [
+      {
+        "title": "How to get meetings with CFOs",
+        "url": "/articles/get-meetings-with-cfos-b2b/",
+        "description": "Prepare for a finance buyer who asks what the call is worth."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bank of Canada daily exchange rates",
+        "url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/",
+        "note": "The central bank explains how it calculates its indicative averages."
+      }
+    ],
+    "relevantServices": [
+      {
+        "title": "Financial services appointment setting",
+        "href": "/services/financial-services-appointment-setting/",
+        "description": "See how CallTeam qualifies specialist financial services opportunities."
+      },
+      {
+        "title": "Canadian B2B lead generation",
+        "href": "/b2b-lead-generation-canada/",
+        "description": "Reach Canadian finance teams and follow up on agreed dates."
+      },
+      {
+        "title": "Plan an outbound campaign",
+        "href": "/b2b-outbound-campaign-planner/",
+        "description": "Define the accounts and buyers your FX desk can serve."
+      }
+    ],
+    "fieldGuide": {
+      "subhead": "Selling corporate FX? Ask for one chance to quote the buyer’s next payment. Here’s how to get there when a controller says, “We already use our bank.”",
+      "heroLabel": "Open with the invoice",
+      "forWho": "A corporate FX broker or payments rep",
+      "forBuyer": "The person who buys or sells currency for the business",
+      "nextStep": "A second quote when the buyer is ready to book",
+      "sectionTitle": "The FX cold call, from first question to callback",
+      "sectionLead": "Worked example. A Canadian controller buys U.S. dollars for supplier payments. The amount and dates are illustrative.",
+      "keyLine": "Next time you buy U.S. dollars, would you give me a shot at quoting the same payment?",
+      "keyReason": "The controller can say yes and keep their bank. You’ve earned one chance to show your price. The line that makes it actionable is the follow-up about when they actually book.",
+      "qualificationHeading": "Does this company actually convert currency?",
+      "qualificationText": "An exporter may already bring in enough U.S. dollars to cover its imports. Ask about that first. If the company has nothing to convert, move on.",
+      "worksheetName": "Blank FX callback note",
+      "worksheetHeading": "What the FX desk needs before Wednesday’s call",
+      "worksheetLead": "Here’s what the rep can pass along from the example.",
+      "worksheetLabels": [
+        "Direction",
+        "Amount and deadline",
+        "Buyer and timing",
+        "Still to confirm"
+      ],
+      "worksheetExample": [
+        "Buy USD with CAD for a supplier invoice.",
+        "Deliver US$50,000 by Friday.",
+        "Controller agreed to compare quotes Wednesday at 10, in the confirmed time zone.",
+        "At quote time, confirm total CAD cost, fees and how long each price is firm."
+      ],
+      "worksheetBlank": "Buyer and contact route:\nCurrency bought / sold:\nAmount and delivery date:\nWhen the buyer will compare quotes (date, time, zone):\nFees and quote expiry to confirm:",
+      "objectionHeading": "What to say when the buyer likes their bank",
+      "alternativesHeading": "Exporter script, fill-in version and voicemail",
+      "faqHeading": "Questions about foreign exchange cold calling",
+      "provenance": "This script draws on Harj Singh’s work as a Senior Corporate Trader at Mercantile Exchange. His 2018 sales follow-up invited the buyer to compare a rate on their next transaction. The dialogue above recreates how a rep can make that ask today.",
+      "aboutText": "CallTeam is a global B2B lead generation and appointment setting company serving businesses in Canada and the United States. Our reps make live cold calls to the people who book currency trades. We leave personal voicemails or use approved voicemail drops when a buyer is unavailable. When someone wants a second quote, your FX desk gets the currency pair, amount and agreed callback time.",
+      "evidenceURL": "/case-studies/financial-services-appointment-setting/",
+      "evidenceLabel": "See a separate financial services campaign",
+      "evidenceNote": "That engagement involved outsourced analyst support. It shows how CallTeam qualified work for a specialist.",
+      "serviceHeading": "Put an FX rep in front of the right buyer",
+      "serviceText": "Which currencies and transaction sizes can your desk serve? We use those details to build the list and choose the first question.",
+      "serviceURL": "/services/financial-services-appointment-setting/",
+      "serviceLabel": "Financial services appointment setting",
+      "finalHeading": "Who should your FX desk call next?",
+      "finalText": "Tell us which businesses you can serve and what your trader needs to know before a callback."
+    }
+  },
+  {
+    "id": "CT-R112",
+    "number": 112,
+    "slug": "telephone-town-hall-cold-calling-script",
+    "title": "Telephone Town Hall Cold Calling Script",
+    "seoTitle": "Telephone Town Hall Cold Calling Script for Municipal Outreach",
+    "primaryKeyword": "telephone town hall cold calling script",
+    "secondaryKeywords": [
+      "telephone town hall sales script",
+      "teletown hall",
+      "virtual town hall",
+      "public engagement",
+      "municipal outreach",
+      "event services lead generation",
+      "Bellwether Technologies"
+    ],
+    "category": "Public engagement · Event services",
+    "industry": "Municipal communications and public engagement",
+    "subindustry": "Telephone town halls for municipalities and associations",
+    "serviceCategory": "B2B lead generation for event services",
+    "buyers": [
+      "Communications Director",
+      "Public Engagement Manager",
+      "Member Relations Director"
+    ],
+    "filters": [
+      "operations",
+      "executive"
+    ],
+    "objective": "Book a planning call for a specific public meeting",
+    "archetype": "Upcoming event",
+    "icp": "Municipalities or associations with a scheduled public discussion or member Q&A.",
+    "scenario": "A town is preparing a budget meeting and wants residents to ask questions.",
+    "publishedDate": "2026-12-04",
+    "enhancedSchema": true,
+    "authorKey": "harjSingh",
+    "metaDescription": "Copy a free telephone town hall sales script based on Bellwether campaign experience. Reach municipal communications teams, handle Zoom objections and book a planning call.",
+    "opening": "Hi [Name], it’s [Rep] with [Company]. I saw the town has a budget meeting coming up. How can residents ask a question if they can’t make it in person?",
+    "bridge": "We can bring residents into the meeting by phone and have a moderator take their questions live.",
+    "cta": "Would ten minutes with your meeting lead be useful to work out how phone questions would reach the chair?",
+    "fullScript": "Rep: Hi [Name], it’s [Rep] with [Company]. I saw the town has a budget meeting coming up. How can residents ask a question if they can’t make it in person?\n\nBuyer: We stream it. People can watch from home.\n\nRep: Can they ask the chair a question while it’s live?\n\nBuyer: They email us beforehand. We’d like to take a few on the night.\n\nRep: We can bring residents into the meeting by phone and have a moderator take their questions live. Who decides how questions get to the chair?\n\nBuyer: Our clerk runs that part. I handle communications.\n\nRep: Would ten minutes with you and the clerk be useful to walk through one resident’s call, from picking up the phone to asking the chair a question?\n\nBuyer: Send me something I can forward.\n\nRep: Sure. Would a one-page outline of how the moderator screens a question and passes it to the chair help?\n\nBuyer: Yes. We’re meeting with the clerk on Monday.\n\nRep: I’ll get that to you before Monday. Would Tuesday work for a quick call after you’ve had the discussion?\n\n[If they agree] Confirm the email, callback time and time zone. Log the clerk’s involvement as unconfirmed until the clerk accepts.\n\n[If live questions already work well]\nRep: Sounds like residents can take part the way you want. Thanks for walking me through it.\n\n[If there’s no announced meeting]\nRep: Who plans your public Q&As? I’m trying to find out whether there’s one coming up where residents could join by phone.",
+    "quickAnswer": "A town hall is worth discussing when the organizer can name a meeting, an audience and something they want people to do during the event. In this example, residents can watch from home. The opening is the chance to ask the chair a question.",
+    "questions": [
+      "What meeting are you preparing for, and when is it?",
+      "How can someone listening from home put a question to the speaker?",
+      "Who decides how questions get screened and put through?"
+    ],
+    "personalization": [
+      "Check the public meeting notice before referencing a date or topic.",
+      "Use residents for municipalities and members for associations.",
+      "Ask about one participation gap before describing the service.",
+      "Confirm who runs the agenda before inviting anyone else."
+    ],
+    "objections": [
+      {
+        "objection": "We already use Zoom.",
+        "response": "“Can someone who joins by phone put a question to the chair today?” If they can and the format works for the organizer, the call has done its job."
+      },
+      {
+        "objection": "Can you send pricing?",
+        "response": "“Sure. What date are you considering, and roughly how many people would you invite?” Ask whether they need a moderator. That gives you a scope you can price."
+      },
+      {
+        "objection": "We already have a supplier.",
+        "response": "“How did the audience questions go at the last meeting?” If the buyer names an issue, ask what they’d want handled differently next time."
+      },
+      {
+        "objection": "We have to go through procurement.",
+        "response": "“Who publishes the requirements, and where should I look?” Follow the process the buyer identifies."
+      }
+    ],
+    "alternatives": [
+      {
+        "label": "Fill-in town hall script",
+        "description": "Use the organizer’s published event name.",
+        "script": "Hi [Name], it’s [Rep] with [Company]. I saw [organization] is planning [event]. How will [residents/members] ask a question if they join remotely?\n\n[If they identify a gap] How would you like that to work?\n\nWe can [one capability that fits]. Would it help to go through that with [event owner] before [planning date]?"
+      },
+      {
+        "label": "Association opener",
+        "description": "Use for a member briefing with a live Q&A.",
+        "script": "Hi [Name], it’s [Rep] with [Company]. Who looks after your member briefing? I’m calling about the Q&A. How do members away from their desks get a question to your speaker?"
+      },
+      {
+        "label": "Voicemail",
+        "description": "Mention an event you have verified.",
+        "script": "Hi [Name], this is [Rep] at [Company], [number]. I saw the notice for [event]. We help organizers take live questions from residents joining by phone. If you’re working out how the Q&A will run, you can reach me at [number]."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who buys telephone town hall services?",
+        "answer": "Start with whoever owns the event. At a municipality that may be a communications director, engagement manager or clerk. At an association, ask for member relations or the person running the briefing."
+      },
+      {
+        "question": "What if the organizer has no event scheduled?",
+        "answer": "Ask when the team sets its next consultation calendar. If they invite a follow-up, record the date. Otherwise, end the call and watch for a published meeting notice."
+      },
+      {
+        "question": "When should a rep mention live polling?",
+        "answer": "When the organizer needs an answer from the audience during the meeting. Ask what they want to learn and how they plan to use the result. If their only priority is questions for the chair, stay with that."
+      },
+      {
+        "question": "What should go into a town hall proposal?",
+        "answer": "Confirm the event date, expected audience, how people join, who hosts, who screens questions and whether a recording is needed. Those details let the organizer compare proposals for the same event."
+      },
+      {
+        "question": "Is this a script for inviting residents to attend?",
+        "answer": "This is a B2B sales call to the organization planning the event. A resident invitation is a separate call with the meeting date, joining instructions and a contact for questions."
+      }
+    ],
+    "related": [
+      "event-marketing-software-cold-call-script",
+      "b2b-appointment-setting-cold-call-script",
+      "cold-call-script-after-unanswered-sales-email"
+    ],
+    "guides": [
+      {
+        "title": "How to get past a B2B gatekeeper",
+        "url": "/articles/how-to-get-past-b2b-gatekeeper-without-sounding-deceptive/",
+        "description": "Ask the municipal office for the person who runs the meeting."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bellwether Technologies",
+        "url": "https://www.bellwethertechnologies.ca/",
+        "note": "Bellwether describes the telephone town hall service and the organizations it serves."
+      }
+    ],
+    "relevantServices": [
+      {
+        "title": "B2B appointment setting",
+        "href": "/services/b2b-appointment-setting/",
+        "description": "Qualify an event, its owner and a planning conversation."
+      },
+      {
+        "title": "Lead generation in Canada",
+        "href": "/b2b-lead-generation-canada/",
+        "description": "Build a list of Canadian organizations with upcoming projects."
+      },
+      {
+        "title": "Plan a calling campaign",
+        "href": "/b2b-outbound-campaign-planner/",
+        "description": "Work through your audience, reason for calling and next step."
+      }
+    ],
+    "fieldGuide": {
+      "subhead": "Call the person planning the meeting. One question will tell you whether a telephone town hall would give their residents something the current format doesn’t.",
+      "heroLabel": "Open with the meeting",
+      "forWho": "A rep selling telephone town hall services",
+      "forBuyer": "A municipal communications or public engagement lead",
+      "nextStep": "A planning call about one event and its live Q&A",
+      "sectionTitle": "The town hall call, from meeting notice to follow-up",
+      "sectionLead": "Worked example. Use the budget-meeting opener only after you’ve seen the notice. The dialogue illustrates a municipal sales call.",
+      "keyLine": "Can they ask the chair a question while it’s live?",
+      "keyReason": "The organizer has already told you residents can watch. This question finds out whether they can take part. Their answer tells you whether to discuss moderation or thank them and hang up.",
+      "qualificationHeading": "Is there a meeting worth pursuing?",
+      "qualificationText": "Before you dial, check the meeting notice for the date, topic and ways to participate. Ask about the one thing the notice leaves unanswered.",
+      "worksheetName": "Blank town hall brief",
+      "worksheetHeading": "What to send the event team after the call",
+      "worksheetLead": "The buyer asked for material to take to the clerk. This is enough for the next rep to follow through.",
+      "worksheetLabels": [
+        "Project",
+        "What works today",
+        "What they want",
+        "Agreed follow-up"
+      ],
+      "worksheetExample": [
+        "Upcoming municipal budget meeting. Confirm the event date.",
+        "Residents can watch the stream and email questions in advance.",
+        "Take some live questions from residents who join by phone.",
+        "Send a one-page moderator outline before Monday. Confirm a call time for Tuesday if the buyer agrees."
+      ],
+      "worksheetBlank": "Event, date and topic:\nWho owns the agenda:\nHow residents participate now:\nWhat the organizer wants to change:\nMaterial requested and delivery date:\nAgreed callback and owner:",
+      "objectionHeading": "What if they already stream the meeting?",
+      "alternativesHeading": "Association opener, fill-in template and voicemail",
+      "faqHeading": "Questions about selling telephone town halls",
+      "provenance": "Harj Singh’s May 2020 follow-up for Bellwether Technologies described a municipal telephone town hall with a moderator, screened questions, live polling and an audio recording. This reconstruction builds the sales conversation around one of those jobs: getting a resident’s question to the chair.",
+      "aboutText": "CallTeam runs global B2B lead generation and appointment setting campaigns for Canadian and U.S. companies. For a telephone town hall campaign, our callers check the meeting notice, call the organizer and ask how residents can take part. If the organizer is unavailable, we leave a live voicemail or use an approved voicemail drop. We follow up before the organizer finalizes the agenda.",
+      "evidenceURL": "/case-studies/bellwether-technologies-outbound-client-acquisition/",
+      "evidenceLabel": "Read the Bellwether case study",
+      "evidenceNote": "The campaign team reported 27+ new clients over 12 months across telephone town halls, mass texting and polling combined.",
+      "serviceHeading": "Reach the person planning the next public meeting",
+      "serviceText": "Tell us which events your team can deliver and how far ahead you need to be involved. We’ll use that window to choose which organizers to call.",
+      "serviceURL": "/services/b2b-appointment-setting/",
+      "serviceLabel": "Explore B2B appointment setting",
+      "finalHeading": "Which organizations have a meeting coming up?",
+      "finalText": "Tell us what your event team handles. We’ll discuss the audience, the timing and the person who should take the first call."
+    }
+  }
+]
