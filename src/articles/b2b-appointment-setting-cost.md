@@ -134,6 +134,8 @@ Track the meetings booked during the period you paid for. Give late bookings tim
 
 The starting price assumes you have a clear offer, target accounts ready to call and a team able to take meetings. You also need to provide CRM and calendar access. Most programs start with a three-month engagement. CallTeam quotes new list research, licensed data and extra markets separately.
 
+To price your own campaign, [preview your scope and request a written appointment setting quote](/b2b-appointment-setting-quote/).
+
 CallTeam manages the script, calls and follow-up. We qualify the buyer, confirm meetings and send sales the business reason, notes and agreed next step. If you receive a lower quote, ask whether it covers that same work. Check who owns rescheduling and whether sales can see why a meeting was booked.
 
 {% from "components/process-video-preview.njk" import processVideoPreview %}

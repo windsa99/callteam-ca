@@ -185,6 +185,8 @@ The [CRTC’s business calling guidance](https://crtc.gc.ca/eng/phone/telemarket
 
 Send the same brief to the two providers you would actually hire. Include the companies and job roles you want, the provinces and languages, what counts as a meeting, and which seller will take it. Specify who should report results and how often.
 
+If CallTeam is on your shortlist, [request a written quote for your Canadian campaign](/b2b-appointment-setting-quote/) with your target market and list needs.
+
 Ask what happens to an interested buyer who needs to wait until next quarter. A useful plan names the person who owns the callback, where the date is recorded and whether follow-up continues if your contract ends. Also ask who updates the CRM if the buyer moves companies during the campaign. These details affect how much work your sellers inherit.
 
 If you already have a list, [compare B2B lead qualification companies](/resources/best-b2b-lead-qualification-companies/) and ask what each will check before calling. Have the provider explain how existing customers, active deals and stop requests will be excluded. Then ask to see the first progress report your team would receive and which numbers you can export.

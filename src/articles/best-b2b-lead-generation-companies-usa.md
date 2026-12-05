@@ -181,6 +181,8 @@ Specify the states, time zones and buyer roles you want to reach. If callers mus
 
 Give the provider your approved offer, existing accounts, exclusions and current opportunities. Ask how it will avoid duplicate outreach, route replies and manage follow-up around your sales calendar. Clear exclusions protect relationships as well as reporting quality.
 
+If CallTeam is on your shortlist, [preview your scope and request a quote for your U.S. campaign](/b2b-appointment-setting-quote/).
+
 <!-- US campaign example link: cta-us-agencies-example -->
 {% set usExamplePreviousCta = contextToolCta %}
 {% set contextToolCta = { id: "cta-us-agencies-example", accessibleName: "Explore a worked US lead generation campaign", copy: "See how target selection, qualification and sales handoff work together in one illustrative US campaign before assessing a provider's process.", href: "/us-b2b-lead-generation-campaign-example/", label: "See a US Campaign from Call to Meeting" } %}

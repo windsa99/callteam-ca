@@ -1,0 +1,248 @@
+---
+layout: layouts/base.njk
+permalink: "/b2b-appointment-setting-quote/"
+title: "Get a B2B appointment setting quote"
+seoTitle: "B2B Lead Generation & Appointment Setting Quote | CallTeam"
+description: "Comparing B2B lead generation companies? See CallTeam’s starting price and client results. Preview your campaign and request a written quote."
+canonicalUrl: "https://www.callteam.ca/b2b-appointment-setting-quote/"
+date: "2026-12-05"
+modified: "2026-12-05"
+hasInlineContact: true
+disableSessionReplay: true
+pageStyles:
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/appointment-setting-quote.css"
+pageScripts:
+  - "/assets/js/appointment-setting-quote.js"
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set quoteUrl = canonicalUrl %}
+{% set startingFee = leadGenerationPricingReport.costs.callTeamMonthly | replace("/month", "") %}
+{% set caseStudies = collections.namedCaseStudies | groupby("fileSlug") %}
+{% set maxwell = caseStudies["maxwell-realty-canada-appointment-setting"][0] %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ quoteUrl }}#webpage",
+      "url": "{{ quoteUrl }}",
+      "name": {{ seoTitle | json | safe }},
+      "description": {{ description | json | safe }},
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified | sitemapDate }}",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntity": { "@id": "{{ quoteUrl }}#service" },
+      "breadcrumb": { "@id": "{{ quoteUrl }}#breadcrumb" }
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ quoteUrl }}#service",
+      "name": "CallTeam B2B lead generation and appointment setting",
+      "serviceType": "Managed B2B lead generation and appointment setting",
+      "url": "{{ site.url }}/services/b2b-appointment-setting/",
+      "provider": { "@id": "{{ site.organizationId }}" },
+      "areaServed": [
+        { "@type": "Country", "name": "United States" },
+        { "@type": "Country", "name": "Canada" }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ quoteUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "B2B appointment setting quote", "item": "{{ quoteUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+
+<main class="quote-page" id="quote-page">
+  <div class="quote-hero-shell">
+    <div class="quote-wrap">
+      <nav class="quote-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Appointment setting quote</span>
+      </nav>
+      <section class="quote-hero" aria-labelledby="quote-title">
+        <div class="quote-hero-copy">
+          <h1 id="quote-title">{{ title }}</h1>
+          <p>CallTeam manages B2B lead generation in the U.S. and Canada, from live calls to qualified meetings.</p>
+          <div class="quote-hero-price">
+            <strong>From {{ startingFee }} per month</strong>
+            <span>For teams with a clear offer and a prospect list ready to call.</span>
+          </div>
+          <div class="quote-actions">
+            <a class="quote-button" href="#quote-builder">Preview my campaign scope <span aria-hidden="true">↓</span></a>
+            <span>No email needed to preview.</span>
+          </div>
+        </div>
+
+        <aside class="quote-proof" aria-labelledby="quote-proof-heading">
+          <h2 id="quote-proof-heading">{{ maxwellTestimonial.company }}</h2>
+          <p class="quote-proof-result"><strong>{{ maxwell.data.caseResults[0].value }}</strong> <span>appointments booked<br>in {{ maxwell.data.caseResults[1].value }}</span></p>
+          <figure>
+            <blockquote>“{{ maxwellTestimonial.outcome }}”</blockquote>
+            <figcaption>{{ maxwellTestimonial.name }}</figcaption>
+          </figure>
+          <a class="quote-link" href="{{ maxwellTestimonial.permalink }}">Read the client review and case study</a>
+        </aside>
+      </section>
+    </div>
+  </div>
+
+  <section class="quote-intake-section quote-wrap" id="quote-builder" aria-labelledby="quote-builder-title">
+    <div class="quote-section-heading">
+      <h2 id="quote-builder-title">What would your campaign cover?</h2>
+      <p>Choose a market, describe your buyer and tell us whether you have a prospect list.</p>
+    </div>
+    <form class="contact-form quote-intake" id="quote-intake" action="https://formspree.io/f/xbdvejea" method="POST" data-starting-fee="{{ startingFee }}">
+      <div class="contact-form-trap" hidden aria-hidden="true">
+        <label for="quote-gotcha">Leave this field empty</label>
+        <input id="quote-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <input type="hidden" name="source" value="B2B appointment setting quote">
+
+      <div class="quote-builder-grid">
+        <fieldset class="quote-fields">
+          <legend class="sr-only">Campaign scope</legend>
+          <div class="quote-field">
+            <label for="quote-market">Where do you want to sell?</label>
+            <select name="target_market" id="quote-market" required>
+              <option value="">Choose a market</option>
+              <option value="United States">United States</option>
+              <option value="Canada">Canada</option>
+              <option value="United States and Canada">United States and Canada</option>
+              <option value="Another market">Another market</option>
+            </select>
+          </div>
+          <div class="quote-field">
+            <label for="quote-buyer">Who should we reach?</label>
+            <input name="target_buyer" type="text" id="quote-buyer" maxlength="120" pattern=".*\S.*" placeholder="e.g. Fleet managers at delivery companies" required>
+          </div>
+          <div class="quote-field">
+            <label for="quote-list">Do you have a prospect list?</label>
+            <select name="prospect_list" id="quote-list" required>
+              <option value="">Choose the closest fit</option>
+              <option value="Ready to use">I have a list ready to use</option>
+              <option value="Needs enrichment">I have a list that needs work</option>
+              <option value="Needs research">I need a list built</option>
+            </select>
+          </div>
+          <button class="quote-button" id="quote-preview-button" type="button" hidden>Show my campaign scope <span aria-hidden="true">→</span></button>
+        </fieldset>
+
+        <div class="quote-scope">
+          <div id="quote-scope-default">
+            <h3>What your quote will spell out</h3>
+            <dl class="quote-lines">
+              <div><dt>Prospect list</dt><dd>Which accounts we can start with and what research is needed.</dd></div>
+              <div><dt>Calls and follow-up</dt><dd>Who we call, how we follow up and what we report each week.</dd></div>
+              <div><dt>Qualified meetings</dt><dd>The criteria we agree on and the notes your sellers receive.</dd></div>
+              <div><dt>Campaign fees</dt><dd>The monthly fee, currency, term and any separate data or research costs.</dd></div>
+            </dl>
+          </div>
+          <div id="quote-scope-result" hidden tabindex="-1" role="region" aria-labelledby="quote-scope-title">
+            <h3 id="quote-scope-title">Your campaign scope</h3>
+            <dl class="quote-lines">
+              <div><dt>Buyer and market</dt><dd id="quote-scope-buyer"></dd></div>
+              <div><dt>Prospect list</dt><dd id="quote-scope-list"></dd></div>
+              <div><dt>Calls and handoff</dt><dd>We’ll plan outreach for this audience, confirm what earns a meeting and agree on what goes in the CRM.</dd></div>
+              <div><dt>Pricing basis</dt><dd id="quote-scope-price"></dd></div>
+            </dl>
+            <a class="quote-link" href="#contact">Continue to the written quote request <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="quote-contact" id="contact">
+        <div>
+          <h3>Request your written quote</h3>
+          <p>We’ll review your market, offer and list needs, then follow up by email.</p>
+          <a class="quote-link" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="appointment-setting-quote">Prefer to talk through the campaign?</a>
+        </div>
+        <div class="quote-contact-fields">
+          <div class="quote-field">
+            <label for="quote-name">Your name</label>
+            <input type="text" id="quote-name" name="name" autocomplete="name" maxlength="120" required>
+          </div>
+          <div class="quote-field">
+            <label for="quote-company">Company name</label>
+            <input type="text" id="quote-company" name="company" autocomplete="organization" maxlength="160" required>
+          </div>
+          <div class="quote-field quote-field-wide">
+            <label for="quote-email">Work email</label>
+            <input type="email" id="quote-email" name="email" autocomplete="email" maxlength="254" required>
+          </div>
+          <div class="quote-field quote-field-wide">
+            <label for="quote-message">What do you sell?</label>
+            <textarea id="quote-message" name="message" rows="3" maxlength="1500" aria-describedby="quote-message-help" required></textarea>
+            <p id="quote-message-help">Include any launch date or meeting requirements you already have.</p>
+          </div>
+          <button class="quote-button quote-field-wide" type="submit">Request my written quote <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <div class="quote-work-shell">
+    <section class="quote-work quote-wrap" aria-labelledby="quote-work-title">
+      <div>
+        <h2 id="quote-work-title">What sales gets with each qualified meeting</h2>
+        <p>We run live calls, use approved voicemail where appropriate and follow up. When a buyer fits the criteria we agreed on, your seller gets the buyer’s reason for meeting and the next step in the CRM.</p>
+        <div class="quote-handoff">
+          <h3>Example CRM handoff</h3>
+          <dl class="quote-lines">
+            <div><dt>Who</dt><dd>Fleet manager responsible for repair vendors at a regional delivery company.</dd></div>
+            <div><dt>Why now</dt><dd>Repairs are backing up. The buyer is evaluating a second vendor before adding vehicles next quarter.</dd></div>
+            <div><dt>Next step</dt><dd>Agreed to a Tuesday call to review turnaround times, service area and onboarding.</dd></div>
+          </dl>
+        </div>
+      </div>
+      {{ processVideoPreview("Watch CallTeam’s calling process", "See how an account moves from the call list to your sales calendar.", "appointment-setting-quote") }}
+    </section>
+  </div>
+
+  <section class="quote-track-record" aria-labelledby="quote-track-record-title">
+    <div class="quote-wrap quote-results">
+      <div>
+        <h2 id="quote-track-record-title">Bookings and attendance in a live campaign</h2>
+        <p>CallTeam ran this campaign for an Alberta commercial services company. The booking count includes inbound responses.</p>
+        <a class="quote-link" href="/resources/canadian-b2b-cold-calling-report/#meetings">Read the November campaign report</a>
+      </div>
+      <dl class="quote-stats">
+        <div><dt>Meetings booked in November 2026</dt><dd>30</dd></div>
+        <div><dt>Confirmed held by month-end</dt><dd>14</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="quote-faq quote-wrap" aria-labelledby="quote-faq-title">
+    <div class="quote-section-heading">
+      <h2 id="quote-faq-title">Before you request a B2B lead generation quote</h2>
+    </div>
+    <div class="quote-faq-items">
+      <div>
+        <h3>What do we need before launch?</h3>
+        <p>Bring an established offer and a sales team ready to take meetings. We’ll confirm the target market and the CRM and calendar access needed for handoff.</p>
+      </div>
+      <div>
+        <h3>Can CallTeam build my list?</h3>
+        <p>Yes. We can build a list or fill gaps in the one you bring. Your quote itemizes new research, contact validation and any licensed data.</p>
+      </div>
+      <div>
+        <h3>How long is the first engagement?</h3>
+        <p>Most programs start with three months. Your quote confirms the term, billing currency and any extra market or language coverage. See the <a href="/pricing/">full program pricing and scope</a>.</p>
+      </div>
+      <div>
+        <h3>How do I compare quotes from B2B lead generation companies?</h3>
+        <p>Compare the total cost for the same term. Ask who pays for data, how a meeting qualifies and what your seller receives before the call. Use our <a href="/lead-generation-proposal-comparison/">proposal comparison tool</a> to check the quotes side by side.</p>
+      </div>
+    </div>
+    <a class="quote-link" href="/services/b2b-appointment-setting/">Explore CallTeam’s B2B appointment setting service</a>
+  </section>
+</main>
