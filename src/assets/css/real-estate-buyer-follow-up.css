@@ -1,0 +1,44 @@
+/* Loaded only by the residential buyer follow-up script. */
+.header-cta,
+.script-copy-button:not(.script-share-button),
+.cta-band .btn-light,
+.contact-form .form-submit {
+  background: var(--orange);
+  color: var(--black);
+}
+
+.header-cta:hover,
+.script-copy-button:not(.script-share-button):is(:hover, .is-copied),
+.cta-band .btn-light:hover,
+.contact-form .form-submit:hover {
+  background: var(--black);
+  color: var(--orange);
+}
+
+.script-breadcrumb {
+  color: var(--grey-text);
+}
+
+.script-breadcrumb a,
+.script-resource-page .card-link {
+  color: var(--black);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.script-field-guide .script-resource-hero .section-label,
+.script-section-heading > div > span,
+.script-kicker,
+.script-related-section .section-label,
+.script-related-grid article > span,
+.contact-section .section-label {
+  color: var(--black);
+  border-inline-start: 3px solid var(--orange);
+  padding-inline-start: 0.55em;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+.script-question-list li > span {
+  color: var(--black);
+}
