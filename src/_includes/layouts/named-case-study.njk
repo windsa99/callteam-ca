@@ -107,7 +107,18 @@ pageStyles:
     </div>
   </section>
 
-  {% if publicEvidence %}
+  {% if clientReview %}
+  <section id="client-testimonial" class="case-testimonial" aria-labelledby="case-client-review-title">
+    <div class="container-wide">
+      <h2 id="case-client-review-title">Client review</h2>
+      <figure class="client-quote">
+        <blockquote><p>“{{ clientReview.quote }}”</p></blockquote>
+        <figcaption><strong>{{ clientReview.name }}</strong>, {{ clientReview.title }}, {{ client.name }}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  {% endif %}{% if publicEvidence %}
   <section class="named-case-public-proof" aria-labelledby="public-proof-title">
     <div class="container-wide">
       <div class="section-label">Public project evidence</div>

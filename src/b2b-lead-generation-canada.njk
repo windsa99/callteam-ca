@@ -14,6 +14,8 @@ awardPlacements: true
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set service = marketServices.canada %}
 {% set nomination = canadianChoiceAward2027 %}
+{% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
+{% set mainstreet = cases["mainstreet-research-lead-generation"][0] %}
 {% include "commercial/market-schema.njk" %}
 <main class="mp-page mp-market-page" id="canada-lead-generation">
   <div class="mp-hero-shell">
@@ -96,7 +98,7 @@ awardPlacements: true
               <p class="mp-label">Mainstreet Research</p>
               <h3>4+ new research deals in 90 days</h3>
               <p>We called organizations that commission research. One project was a national survey for Food Banks Canada.</p>
-              <a href="/case-studies/mainstreet-research-lead-generation/">See how Mainstreet won research work</a>
+              <a href="{{ mainstreet.url }}#client-testimonial">Read {{ mainstreet.data.clientReview.name }}’s review</a>
             </article>
             <article class="mp-case">
               <p class="mp-label">MaxSold</p>

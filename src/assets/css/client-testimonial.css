@@ -108,15 +108,3 @@
   font-size: 1.0625rem;
   line-height: 1.5;
 }
-
-@media (min-width: 1000px) {
-  .home-testimonial-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 681px) and (max-width: 999px) {
-  .home-anytime-result {
-    grid-column: 1 / -1;
-  }
-}

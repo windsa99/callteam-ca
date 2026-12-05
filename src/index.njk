@@ -205,6 +205,11 @@ awardPlacements: true
             <p><strong>27 former members signed up again</strong> in six months. Our callers reached out with an offer to rejoin.</p>
             <a class="client-quote-source" href="{{ anytimeFeedback.permalink }}">{{ anytimeFeedback.label }}</a>
           </article>
+          <figure class="client-quote">
+            <blockquote><p>“{{ mainstreet.data.clientReview.quote }}”</p></blockquote>
+            <figcaption><strong>{{ mainstreet.data.clientReview.name }}</strong>, {{ mainstreet.data.clientReview.title }}, {{ mainstreet.data.client.name }}</figcaption>
+            <a class="client-quote-source" href="{{ mainstreet.url }}#client-testimonial">Read {{ mainstreet.data.clientReview.name }}’s review</a>
+          </figure>
         </div>
       </div>
       <h2 id="home-client-proof-heading">Companies our team has done work for</h2>
