@@ -1,0 +1,55 @@
+.case-testimonial,
+#maxwell-client-voice {
+  scroll-margin-top: 96px;
+}
+
+.cs2-named-page .case-testimonial {
+  background: #fff8f3;
+  padding-block: clamp(36px, 5vw, 64px);
+}
+
+.client-quote {
+  max-width: 54rem;
+  margin: 24px 0 0;
+  border-inline-start: 4px solid var(--orange);
+  padding-inline-start: clamp(16px, 3vw, 32px);
+  color: var(--black, #171717);
+}
+
+.client-quote blockquote,
+.client-quote blockquote p {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(1.2rem, 2.05vw, 1.65rem);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.client-quote figcaption {
+  margin-top: 14px;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.client-quote figcaption small {
+  display: block;
+  color: #4e4b49;
+  font-size: .875rem;
+}
+
+.client-quote a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.client-quote a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.client-quote-source {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: 600;
+}

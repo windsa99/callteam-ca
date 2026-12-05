@@ -28,7 +28,7 @@ pageStyles:
       "mainEntityOfPage": { "@id": "{{ canonicalUrl }}#webpage" },
       "headline": {{ caseHeadline | json | safe }},
       "description": {{ description | json | safe }},
-      "datePublished": "{{ modified }}",
+      "datePublished": "{{ originalPublication or modified }}",
       "dateModified": "{{ modified }}",
       "author": { "@id": "{{ site.organizationId }}" },
       "publisher": { "@id": "{{ site.organizationId }}" },
