@@ -11,6 +11,7 @@ module.exports = {
     { before: "Need research, calling, qualification and handoff managed together? Explore our ", label: "B2B lead generation services", url: "/services/b2b-lead-generation/", after: " to see the campaign scope." }
   ],
   "msp-cold-call-script-managed-it-services": [
+    { before: "Already spoke with the buyer? Use the ", label: "MSP callback planner", url: "/services/msp-lead-generation/#msp-callback-planner", after: " to plan the next call and copy the CRM note. " },
     { before: "For related technical-service outreach, see the ", label: "IT disaster recovery campaign case study", url: "/case-studies/it-disaster-recovery-appointment-setting/", after: ". The case covers specialist recovery services; use its targeting and handoff lessons when planning your own offer." }
   ],
   "disaster-recovery-services-cold-call-script": [

@@ -1,0 +1,44 @@
+<section class="mp-section msp-callback" id="conversations" aria-labelledby="msp-callback-title">
+  <div class="mp-wrap" id="msp-callback-planner">
+    <header class="cb-intro">
+      <h2 id="msp-callback-title">MSP callback planner</h2>
+      <p>“We already have an IT provider.” What do you say next? Choose the buyer’s reply to get a call opener, a follow-up plan and a note for your CRM.</p>
+    </header>
+    <div class="cb-workspace">
+      <div class="cb-inputs">
+        <h3>What did the buyer say?</h3>
+        <fieldset hidden aria-label="Buyer response and callback details">
+          <label for="cb-situation">Buyer’s reply</label>
+          <select id="cb-situation" name="situation">{% for item in mspCallback.situations %}<option value="{{ item.value }}">{{ item.label }}</option>{% endfor %}</select>
+          <div data-timing-fields>
+            <label for="cb-agreement">Did they ask for another call?</label>
+            <select id="cb-agreement" name="agreement">
+              <option value="none">We didn’t agree to a callback</option><option value="open">Yes, but we didn’t pick a time</option><option value="month">Yes, they named a month</option><option value="day">Yes, they gave me a date</option>
+            </select>
+            <div data-month-field hidden><label for="cb-month">Agreed callback month</label><input id="cb-month" name="month" type="month" placeholder="YYYY-MM"></div>
+            <div data-day-field hidden><label for="cb-day">Agreed callback date</label><input id="cb-day" name="day" type="date" placeholder="YYYY-MM-DD"></div>
+            <label for="cb-review">IT review month <span>(optional)</span></label><input id="cb-review" name="review" type="month" placeholder="YYYY-MM" aria-describedby="cb-review-help">
+            <p id="cb-review-help" class="cb-hint">Leave blank unless the buyer confirmed it.</p>
+          </div>
+          <div class="cb-tools"><button type="button" data-example>Try a contract review example</button><button type="button" data-reset>Reset</button></div>
+        </fieldset>
+        <noscript><p>The example shows a buyer who already has an IT provider. Turn on JavaScript to try other replies.</p></noscript>
+      </div>
+      <div class="cb-result">
+        <p class="cb-label">Your next move</p>
+        <p data-message hidden role="status"></p>
+        <div data-plan>
+          <div aria-live="polite" aria-atomic="true">
+            <h3 data-action>{{ mspCallback.initial.action }}</h3>
+            <p data-timing>{{ mspCallback.initial.timing }}</p>
+            <div data-opener-group><h4>What to say</h4><blockquote data-opener>{{ mspCallback.initial.opener }}</blockquote></div>
+          </div>
+          <label for="cb-note">CRM note</label>
+          <textarea id="cb-note" data-note readonly rows="3">{{ mspCallback.initial.note }}</textarea>
+          <div class="cb-copy-row"><button type="button" data-copy hidden>Copy CRM note</button><span data-copy-status role="status"></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="cb-book"><div><h3>Want CallTeam to make the calls?</h3><p>Bring your service area and the kinds of IT clients you want to reach.</p></div><a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="msp-callback-planner" target="_blank" rel="noopener">Plan my MSP calling campaign</a></div>
+  </div>
+</section>
