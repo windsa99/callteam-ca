@@ -37,7 +37,14 @@ pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/hiring-guide.
           <div class="hg-result"><strong>27+</strong><div><b>new clients</b><span>in 12 months</span></div></div>
           <p>Our callers helped Bellwether find organizations that needed telephone town halls, mass texting or phone polling.</p>
           <p class="hg-asof">Client count reported by the campaign team.</p>
-          <div class="hg-record-links"><a href="{{ bellwether }}">Read the Bellwether case study</a></div>
+          <figure class="client-quote hg-client-quote">
+            <blockquote><p>“{{ bellwetherTestimonial.repeat }}”</p></blockquote>
+            <figcaption><strong>{{ bellwetherTestimonial.name }}</strong>, {{ bellwetherTestimonial.company }}</figcaption>
+          </figure>
+          <div class="hg-record-links">
+            <a href="{{ bellwetherTestimonial.permalink }}">Read why Bellwether brought us back</a>
+            <a href="{{ maxwellTestimonial.permalink }}">What happened after MaxWell’s meetings?</a>
+          </div>
         </section>
         <div class="hg-actions"><a class="hg-button" href="{{ booking }}" data-booking-placement="hiring-guide-hero">Talk through my lead list</a><a href="#hiring-guide-process-video" data-inline-play data-process-video-placement="hiring-guide-hero">Watch how we work · 78 sec</a></div>
       </div>

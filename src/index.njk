@@ -1,12 +1,12 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css", "/assets/css/home-client-highlight.css"]
+pageStyles: ["/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css", "/assets/css/home-client-highlight.css", "/assets/css/client-testimonial.css"]
 hasInlineContact: true
 title: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
 seoTitle: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
 description: "Done-for-you B2B outbound calling, prospect list building, lead follow-up, qualification, and appointment setting that creates better sales conversations."
 canonicalUrl: "https://www.callteam.ca/"
-modified: "2026-11-26"
+modified: "2026-12-04"
 socialTitle: "B2B Outbound Calling & Appointment Setting | CallTeam"
 socialDescription: "We can build the list or use the leads you already have, make the calls, follow up, qualify the opportunity, and book the conversation."
 faqSchema: |
@@ -187,6 +187,21 @@ awardPlacements: true
 
   <section id="home-client-proof" class="home-client-proof" aria-labelledby="home-client-proof-heading">
     <div class="container-wide">
+      <div id="client-testimonials" class="home-client-testimonials" role="region" aria-labelledby="home-testimonial-heading">
+        <h2 id="home-testimonial-heading">What clients say about the meetings</h2>
+        <div class="home-testimonial-grid">
+          <figure class="client-quote">
+            <blockquote><p>“{{ bellwetherTestimonial.opening }}”</p></blockquote>
+            <figcaption><strong>{{ bellwetherTestimonial.name }}</strong>, {{ bellwetherTestimonial.company }}</figcaption>
+            <a class="client-quote-source" href="{{ bellwetherTestimonial.permalink }}">Read Ferd’s full testimonial</a>
+          </figure>
+          <figure class="client-quote">
+            <blockquote><p>“{{ maxwellTestimonial.outcome }}”</p></blockquote>
+            <figcaption><strong>{{ maxwellTestimonial.name }}</strong>, {{ maxwellTestimonial.company }}</figcaption>
+            <a class="client-quote-source" href="{{ maxwellTestimonial.permalink }}">Read Robert’s full testimonial</a>
+          </figure>
+        </div>
+      </div>
       <h2 id="home-client-proof-heading">Companies our team has done work for</h2>
       <ul class="experience-brand-grid" aria-label="Selected companies">
         <li><img src="/assets/images/experience/wells-fargo.png" alt="Wells Fargo" loading="lazy" decoding="async"></li>

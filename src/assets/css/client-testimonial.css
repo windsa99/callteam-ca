@@ -53,3 +53,43 @@
   margin-top: 10px;
   font-weight: 600;
 }
+
+.home-client-testimonials {
+  margin-bottom: clamp(32px, 4vw, 56px);
+  scroll-margin-top: 100px;
+}
+
+.home-testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 40px);
+}
+
+.home-testimonial-grid .client-quote {
+  margin: 0;
+}
+
+.home-testimonial-grid blockquote p {
+  font-size: clamp(1.125rem, 1.6vw, 1.375rem);
+}
+
+#hiring-guide .hg-client-quote {
+  color: inherit;
+  margin: 16px 0;
+  padding-inline-start: 15px;
+}
+
+#hiring-guide .hg-client-quote blockquote p {
+  color: inherit;
+  font-size: 1.0625rem;
+}
+
+#hiring-guide .hg-client-quote figcaption {
+  margin-top: 8px;
+}
+
+@media (max-width: 680px) {
+  .home-testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+}
