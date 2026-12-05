@@ -54,7 +54,7 @@
     total.textContent = money(result.cad, 'CAD');
     equivalent.textContent = money(result.usd, 'USD') + ' equivalent';
     unitCost.textContent = result.perMeeting === null ? '—' : money(result.perMeeting, 'CAD');
-    unitNote.textContent = meetings === 0 ? 'With zero held meetings, there is no per-meeting cost to calculate.'
+    unitNote.textContent = meetings === 0 ? 'A per-meeting cost needs at least one held meeting.'
       : meetings === null ? 'Enter a whole number of held meetings.'
       : 'Based on ' + meetings + (meetings === 1 ? ' held meeting.' : ' held meetings.');
   }

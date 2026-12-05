@@ -5,7 +5,7 @@
     <div class="budget-sheet">
       <div class="budget-inputs">
         <h3>90-day campaign budget planner</h3>
-        <p>Use three monthly payments and the number of meetings you expect buyers to attend.</p>
+        <p>Enter your monthly fee once. Count only meetings you expect buyers to attend.</p>
         <fieldset class="budget-controls" hidden aria-label="Canadian campaign budget assumptions">
           <div class="budget-fields">
             <div><label for="budget-monthly">Monthly calling fee (USD)</label>
@@ -38,11 +38,11 @@
         </dl>
       </div>
     </div>
-    <p class="budget-source">On <time datetime="{{ canadianBudget.rateDate }}">{{ canadianBudget.rateLabel }}</time>, US$1 was worth CA${{ canadianBudget.rate }}. Use your bank’s rate for your own forecast. <a href="{{ canadianBudget.rateSource }}">Bank of Canada rate record</a></p>
+    <p class="budget-source">On <time datetime="{{ canadianBudget.rateDate }}">{{ canadianBudget.rateLabel }}</time>, US$1 was worth CA${{ canadianBudget.rate }}. You can enter your bank’s rate. <a href="{{ canadianBudget.rateSource }}">Bank of Canada rate record</a></p>
     <details class="budget-example">
       <summary>How the estimate works</summary>
-      <p>Using the starting fee and no extras, US$12,000 × {{ canadianBudget.rate }} = {{ canadianBudget.exampleCad }}. If {{ canadianBudget.held }} meetings take place, the cost is {{ canadianBudget.examplePerMeeting }} each. The meeting count is a planning assumption.</p>
-      <p>Add setup or list research once. Include recurring extras in the monthly fee. A held meeting counts when the buyer attends. <a href="/resources/canadian-b2b-cold-calling-report/">See how we tracked booked and held meetings in Alberta.</a></p>
+      <p>With no extras, US$12,000 × {{ canadianBudget.rate }} = {{ canadianBudget.exampleCad }}. Divide by {{ canadianBudget.held }} held meetings in this example to get {{ canadianBudget.examplePerMeeting }} per meeting.</p>
+      <p>Enter setup and list research under one-time fees. Add recurring charges to the monthly fee. <a href="/resources/canadian-b2b-cold-calling-report/">See how we tracked booked and held meetings in Alberta.</a></p>
     </details>
     <div class="mp-actions budget-actions">
       <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="canadian-budget-review" target="_blank" rel="noopener">Review my Canadian campaign budget</a>
