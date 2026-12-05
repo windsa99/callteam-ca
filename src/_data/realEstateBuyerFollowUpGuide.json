@@ -1,0 +1,198 @@
+{
+  "id": "CT-R114",
+  "number": 114,
+  "slug": "real-estate-buyer-lead-follow-up-script",
+  "title": "Real Estate Buyer Lead Follow-Up Script",
+  "seoTitle": "Real Estate Buyer Lead Follow-Up Script for Online Leads",
+  "metaDescription": "Use this free real estate buyer lead follow-up script to call online homebuyer leads, respond to “just looking,” and offer a price comparison or a showing.",
+  "primaryKeyword": "real estate buyer lead follow-up script",
+  "secondaryKeywords": [
+    "real estate internet lead script",
+    "online homebuyer lead follow-up",
+    "real estate website registration script",
+    "buyer consultation script",
+    "just looking objection",
+    "real estate lead generation",
+    "buyer lead voicemail"
+  ],
+  "category": "Residential real estate",
+  "industry": "Residential real estate agents, teams and brokerages",
+  "subindustry": "Online homebuyer inquiries",
+  "serviceCategory": "Real estate lead follow-up and appointment setting",
+  "buyers": [
+    "Homebuyer",
+    "Residential property buyer"
+  ],
+  "filters": [
+    "commerce",
+    "operations"
+  ],
+  "objective": "Agree on a useful next step with an online homebuyer",
+  "archetype": "Website inquiry follow-up",
+  "icp": "Residential real estate teams following up with people who registered on their own listing site.",
+  "scenario": "A buyer registered to compare two-bedroom homes and wants to know whether a particular asking price is typical.",
+  "publishedDate": "2026-12-04",
+  "enhancedSchema": true,
+  "opening": "Hi [Name], it’s [Agent] with [Brokerage]. You signed up on [Site] to look at homes. How’s the search going?",
+  "bridge": "I’ll send them today and include the asking price and monthly fees for each.",
+  "cta": "Would it help if I emailed you two similar places in the same area?",
+  "fullScript": "Agent: Hi [Name], it’s [Agent] with [Brokerage]. You signed up on [Site] to look at homes. How’s the search going?\n\nBuyer: Oh, I’m just looking.\n\nAgent: Fair enough. Did one of the homes catch your eye, or are you mostly getting a feel for prices?\n\nBuyer: Mostly prices. I saw a two-bedroom townhouse on Elm Street. I couldn’t tell if that was a normal price around there.\n\nAgent: What would make a fair comparison for you? Same area, same size?\n\nBuyer: Both, if you can. I keep getting listings from clear across town.\n\nAgent: Would it help if I emailed you two similar places in the same area?\n\nBuyer: Yes. Just those two for now. We’re a few months out.\n\nAgent: You’ve got it. I’ll send them today and include the asking price and monthly fees for each. I’ll leave the next move with you.\n\nIf the buyer wants a specific home instead:\n\nBuyer: Actually, it was the end unit on Elm. Can I see it?\n\nAgent: I’ll check whether it’s still available. Are you already working with an agent on this one?\n\nBuyer: No. We’d like to see the place after work.\n\nAgent: Would you prefer Wednesday at six or Thursday at five? I can request either.\n\nBuyer: Thursday at five.\n\nAgent: I’ll request it and text you once it’s confirmed.",
+  "quickAnswer": "Start with why the buyer registered. Someone comparing prices may want two nearby listings. Someone asking about one address may want availability or a showing. Let their answer decide the next step.",
+  "questions": [
+    "Which home or area were you looking at?",
+    "What would make another listing a useful comparison?",
+    "Are you gathering ideas, or do you have a move coming up?",
+    "If you’d like to see the home, are you already working with an agent?"
+  ],
+  "personalization": [
+    "Use the site or brokerage name the buyer will recognize.",
+    "Only mention an address if the buyer gave it or asked about it.",
+    "Use the property type and area the buyer names.",
+    "Record whether the buyer wants an email, a callback or no more contact."
+  ],
+  "objections": [
+    {
+      "objection": "Just send me listings.",
+      "response": "“Sure. Which area and home type should I stick to?” Agree on how many they want and send that selection."
+    },
+    {
+      "objection": "We’re months away.",
+      "response": "“What would be useful in the meantime?” If they want to keep browsing on their own, leave it there. If they ask for a later call, agree on the month."
+    },
+    {
+      "objection": "I already have an agent.",
+      "response": "“Thanks for letting me know. I’ll leave the showing with your agent.” Update the lead record so a teammate doesn’t restart the pitch."
+    },
+    {
+      "objection": "I don’t want calls.",
+      "response": "“Understood. I’ll mark that now. Thanks for telling me.” End the call and update the contact preference."
+    }
+  ],
+  "alternatives": [
+    {
+      "label": "Fill-in buyer follow-up script",
+      "description": "Use this after a buyer signs up or asks about a property.",
+      "script": "Hi [Name], it’s [Agent] at [Brokerage]. You [signed up on our site / asked about the home on Street]. What were you hoping to find out?\n\n[If comparing prices] Which [area] and [home type] should I use?\n\n[If asking to visit] I’ll check availability. Are you working with an agent on this home?\n\n[Close] I’ll [agreed action] by [time]."
+    },
+    {
+      "label": "Specific listing inquiry",
+      "description": "For someone who left a question about one address.",
+      "script": "Hi [Name], this is [Agent] with [Brokerage]. You asked whether [address] has [feature]. I checked with [source], and [verified answer]. What else would you need to know before deciding whether to see it?"
+    },
+    {
+      "label": "Voicemail after a website inquiry",
+      "description": "Leave enough detail for the buyer to recognize you.",
+      "script": "Hi [Name], it’s [Agent] at [Brokerage]. You asked about homes on our website. If there’s a listing you’d like me to check, my number is [number]. Again, that’s [number]."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What should I say when I call an online real estate buyer lead?",
+      "answer": "Give your name, brokerage and the reason for calling. If the buyer submitted a question about a particular property, answer it first. For a general website registration, ask what brought them to the site."
+    },
+    {
+      "question": "How do I respond when a buyer says “I’m just looking”?",
+      "answer": "Ask whether they’re comparing prices or looking at a particular home. A buyer can answer that without committing to a meeting or sharing their budget."
+    },
+    {
+      "question": "When should I ask about financing or a home they need to sell?",
+      "answer": "When the buyer starts talking about a move. Ask what has to happen before they can buy. If they only want listing details today, start there."
+    },
+    {
+      "question": "How do I turn a listing inquiry into a showing?",
+      "answer": "Find out what the buyer wants to see in person, ask whether they have an agent, and check availability. Agree on a preferred time, then confirm it with the listing agent before sending a showing confirmation."
+    },
+    {
+      "question": "What should I send after a buyer lead call?",
+      "answer": "Send the item you agreed on. For a price comparison, include the listings, the relevant details and an easy way to reply. For a confirmed showing, send the address, date, time and where to meet."
+    }
+  ],
+  "related": [
+    "commercial-real-estate-cold-calling-script-property-owners",
+    "b2b-appointment-setting-cold-call-script",
+    "lead-generation-agency-cold-call-script"
+  ],
+  "guides": [
+    {
+      "title": "Who should handle inbound lead follow-up?",
+      "url": "/articles/outsourced-inbound-lead-follow-up/",
+      "description": "Decide who answers new inquiries, qualifies interest and passes a conversation to sales."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CMHC’s homebuying guide and worksheets",
+      "url": "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying",
+      "note": "For a Canadian buyer who asks for a checklist to compare homes."
+    }
+  ],
+  "relevantServices": [
+    {
+      "title": "Lead reactivation",
+      "href": "/services/lead-reactivation/",
+      "description": "Reconnect with past property inquiries and record who still wants help."
+    },
+    {
+      "title": "Appointment setting",
+      "href": "/services/b2b-appointment-setting/",
+      "description": "See what the caller confirms before handing a meeting to your team."
+    },
+    {
+      "title": "SDR training",
+      "href": "/services/sdr-training/",
+      "description": "Coach callers on listening, handling hesitation and closing a follow-up call."
+    }
+  ],
+  "fieldGuide": {
+    "callTypeLabel": "Free buyer follow-up script",
+    "subhead": "Use this free script when a homebuyer registers on your listing site and says, “I’m just looking.” One question helps you decide whether to send comparable listings, check a property or leave them to browse.",
+    "heroLabel": "Open with the website they used",
+    "forWho": "A residential agent or brokerage lead coordinator",
+    "forBuyer": "A homebuyer who registered or asked about a listing",
+    "nextStep": "A comparison, a showing request or permission to follow up later",
+    "sectionTitle": "The first call after a buyer registers online",
+    "sectionLead": "In this example, the buyer wants to compare asking prices. The second ending shows what changes when they want to see a particular home.",
+    "keyLine": "Fair enough. Did one of the homes catch your eye, or are you mostly getting a feel for prices?",
+    "keyReason": "“Are you ready to buy?” is easy to answer with a no. Asking what caught their eye gives the buyer room to tell you about the townhouse, the price or the move they’re considering.",
+    "qualificationHeading": "What should an agent ask before offering a showing?",
+    "qualificationText": "If the buyer wants to compare prices, ask which area and property type to use. Active listings show asking prices. If they want to know what homes sold for, offer recent sales you can verify and share.",
+    "worksheetName": "Blank buyer follow-up note",
+    "worksheetHeading": "What the next agent needs to know",
+    "worksheetLead": "Someone reading this note tomorrow should know exactly what the brokerage promised.",
+    "worksheetLabels": [
+      "What brought them in",
+      "Search preferences",
+      "Buying stage",
+      "Agreed action"
+    ],
+    "worksheetExample": [
+      "Comparing the asking price of a townhouse on Elm Street.",
+      "Two-bedroom townhouses nearby. Skip listings across town.",
+      "A few months out. No showing requested.",
+      "Email two comparable listings today with asking prices and monthly fees. Buyer will reach out if interested."
+    ],
+    "worksheetBlank": "Lead source or listing:\nWhat the buyer wants to know:\nArea, home type and must-haves:\nTiming or representation, if discussed:\nAgreed next step, owner and date:\nContact preference:",
+    "exampleEmailHeading": "Follow-up email for the price shopper",
+    "exampleEmail": "Subject: Two townhouses near Elm Street\n\nHi [Name],\n\nHere are the two nearby two-bedrooms we discussed:\n[Listing 1] — [asking price], [monthly fee]\n[Listing 2] — [asking price], [monthly fee]\n\n[One verified difference worth knowing about.]\n\nIf either raises a question, you can reply here.\n[Agent]",
+    "objectionHeading": "What to say when the buyer wants space",
+    "alternativesHeading": "Fill-in script, listing inquiry and voicemail",
+    "faqHeading": "Questions about following up with online buyer leads",
+    "provenance": "Robert Fyfe’s 2016 training handout, Opening Script, followed up with people who had registered on a real estate website. It treated “just looking” as the research stage. CallTeam wrote the dialogue, price comparison and showing example on this page.",
+    "aboutText": "CallTeam is a global B2B lead generation and appointment setting company serving businesses in Canada and the U.S. For brokerages, our callers follow up on past inquiries, leave personal voicemails or approved voicemail drops, and pass interested buyers to the right agent with their property question and preferred next step.",
+    "evidenceURL": "/case-studies/homelife-realty-lead-reactivation/",
+    "evidenceLabel": "Read the HomeLife Realty lead reactivation case study",
+    "evidenceNote": "In a separate six-month campaign, CallTeam called older real estate leads and recorded 36 webinar registrations and 18 follow-up appointments.",
+    "serviceHeading": "Help your brokerage follow up with older inquiries",
+    "serviceText": "If buyer inquiries are sitting in your database, give the caller a reason to reconnect and the agent a clear record of what the buyer asked for.",
+    "serviceURL": "/services/lead-reactivation/",
+    "serviceLabel": "Explore lead reactivation services",
+    "finalHeading": "Which buyer leads still want to hear from you?",
+    "finalText": "Bring a sample of your inquiry sources and tell us what your agents need before taking a callback.",
+    "callStepLabels": [
+      "Identify the inquiry",
+      "Find out what the buyer wants",
+      "Offer a useful comparison",
+      "Agree on the next step"
+    ]
+  }
+}

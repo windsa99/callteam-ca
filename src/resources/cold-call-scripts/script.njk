@@ -52,10 +52,10 @@ eleventyComputed:
       "description": {{ resource.metaDescription | json | safe }},
       "url": "https://www.callteam.ca/resources/cold-call-scripts/{{ resource.slug }}/",
       "step": [
-        { "@type": "HowToStep", "position": 1, "name": "Open the conversation", "text": {{ resource.opening | json | safe }} },
-        { "@type": "HowToStep", "position": 2, "name": "Qualify the operating problem", "text": {{ resource.questions | join(' ') | json | safe }} },
-        { "@type": "HowToStep", "position": 3, "name": "Connect the problem to the offer", "text": {{ resource.bridge | json | safe }} },
-        { "@type": "HowToStep", "position": 4, "name": "Ask for a useful next step", "text": {{ resource.cta | json | safe }} }
+        { "@type": "HowToStep", "position": 1, "name": {% if resource.fieldGuide.callStepLabels %}{{ resource.fieldGuide.callStepLabels[0] | json | safe }}{% else %}"Open the conversation"{% endif %}, "text": {{ resource.opening | json | safe }} },
+        { "@type": "HowToStep", "position": 2, "name": {% if resource.fieldGuide.callStepLabels %}{{ resource.fieldGuide.callStepLabels[1] | json | safe }}{% else %}"Qualify the operating problem"{% endif %}, "text": {{ resource.questions | join(' ') | json | safe }} },
+        { "@type": "HowToStep", "position": 3, "name": {% if resource.fieldGuide.callStepLabels %}{{ resource.fieldGuide.callStepLabels[2] | json | safe }}{% else %}"Connect the problem to the offer"{% endif %}, "text": {{ resource.bridge | json | safe }} },
+        { "@type": "HowToStep", "position": 4, "name": {% if resource.fieldGuide.callStepLabels %}{{ resource.fieldGuide.callStepLabels[3] | json | safe }}{% else %}"Ask for a useful next step"{% endif %}, "text": {{ resource.cta | json | safe }} }
       ]
     },
     {
