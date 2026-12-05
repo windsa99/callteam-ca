@@ -93,3 +93,30 @@
     grid-template-columns: 1fr;
   }
 }
+
+.home-anytime-result {
+  scroll-margin-top: 100px;
+}
+
+.home-anytime-result h3 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+}
+
+.home-anytime-result p {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 1000px) {
+  .home-testimonial-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 681px) and (max-width: 999px) {
+  .home-anytime-result {
+    grid-column: 1 / -1;
+  }
+}
