@@ -449,6 +449,68 @@ faqSchema: |
   color: var(--white);
 }
 
+.case-hub-reviews {
+  background: var(--white);
+  scroll-margin-top: 96px;
+}
+
+.case-hub-review-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.5vw, 26px);
+}
+
+.case-hub-review {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: clamp(18px, 2.8vw, 30px);
+  background: var(--white);
+  border: 1px solid #d9d9d9;
+  border-inline-start: 4px solid var(--orange);
+  border-radius: 12px;
+}
+
+.case-hub-review h3,
+.case-hub-review p,
+.case-hub-review figure,
+.case-hub-review blockquote {
+  margin: 0;
+}
+
+.case-hub-review figcaption {
+  margin-top: 8px;
+  color: var(--grey-text);
+}
+
+.case-hub-review-link,
+.case-hub-reviews-jump {
+  color: var(--black);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.case-hub-review-link {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.case-hub-reviews-jump {
+  align-self: center;
+  padding: 8px 4px;
+}
+
+.case-hub-reviews .btn-primary {
+  color: var(--black);
+}
+
+.case-hub-reviews a:focus-visible,
+.case-hub-reviews-jump:focus-visible {
+  outline: 2px solid var(--black);
+  outline-offset: 4px;
+}
+
 .case-hub-method-grid,
 .case-hub-library-grid {
   display: grid;
@@ -623,6 +685,7 @@ faqSchema: |
 
   .case-hub-proof .container-wide,
   .case-hub-card-results,
+  .case-hub-review-grid,
   .case-hub-method-grid,
   .case-hub-standard-flow,
   .case-hub-library-grid {
@@ -694,6 +757,7 @@ faqSchema: |
       <div class="case-hub-actions">
         <a href="#featured-case-study" class="btn-primary">View the Featured Case Study</a>
         <a href="#named-case-studies" class="btn-secondary">Explore Named Case Studies</a>
+        <a href="#client-reviews" class="case-hub-reviews-jump">Client reviews</a>
         <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-secondary" target="_blank" rel="noopener">Discuss Your Sales Problem</a>
       </div>
     </div>
@@ -745,6 +809,68 @@ faqSchema: |
           </div>
         </a>
         {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  {% set namedCasesBySlug = namedCases | groupby("fileSlug") %}
+  {% set mainstreet = namedCasesBySlug["mainstreet-research-lead-generation"][0] %}
+  {% set bellwether = namedCasesBySlug["bellwether-technologies-outbound-client-acquisition"][0] %}
+  {% set maxwell = namedCasesBySlug["maxwell-realty-canada-appointment-setting"][0] %}
+  {% set anytime = namedCasesBySlug["anytime-fitness-membership-reactivation"][0] %}
+  {% set clientReviews = [
+    {
+      entry: mainstreet,
+      result: mainstreet.data.caseResults[0].value ~ " research deals in " ~ mainstreet.data.caseResults[1].value,
+      quote: mainstreet.data.clientReview.quote,
+      name: mainstreet.data.clientReview.name,
+      role: mainstreet.data.clientReview.title,
+      href: mainstreet.url ~ "#client-testimonial"
+    },
+    {
+      entry: bellwether,
+      result: bellwether.data.caseResults[0].value ~ " new clients in " ~ bellwether.data.caseResults[1].value,
+      quote: bellwetherTestimonial.outcome,
+      name: bellwetherTestimonial.name,
+      role: bellwetherTestimonial.title,
+      href: bellwetherTestimonial.permalink
+    },
+    {
+      entry: maxwell,
+      result: maxwell.data.caseResults[0].value ~ " appointments booked in " ~ maxwell.data.caseResults[1].value,
+      quote: maxwellTestimonial.outcome,
+      name: maxwellTestimonial.name,
+      href: maxwellTestimonial.permalink
+    },
+    {
+      entry: anytime,
+      result: anytime.data.caseResults[0].value ~ " membership sign-ups in " ~ anytime.data.caseResults[1].value,
+      feedback: "Rob F., a Calgary club owner, said the callers quickly learned how his gym worked and helped bring former members back.",
+      href: anytimeFeedback.permalink
+    }
+  ] %}
+  <section id="client-reviews" class="case-hub-reviews" aria-labelledby="client-reviews-title" tabindex="-1">
+    <div class="container-wide">
+      <h2 id="client-reviews-title">Client reviews</h2>
+      <div class="case-hub-review-grid">
+        {% for review in clientReviews %}
+        <article class="case-hub-review">
+          <h3>{{ review.entry.data.client.name }}</h3>
+          <p><strong>{{ review.result }}</strong></p>
+          {% if review.quote %}
+          <figure>
+            <blockquote><p>“{{ review.quote }}”</p></blockquote>
+            <figcaption><strong>{{ review.name }}</strong>{% if review.role %}, {{ review.role }}{% endif %}</figcaption>
+          </figure>
+          {% else %}
+          <p>{{ review.feedback }}</p>
+          {% endif %}
+          <a class="case-hub-review-link" href="{{ review.href }}">Read the {{ review.entry.data.client.name }} case study</a>
+        </article>
+        {% endfor %}
+      </div>
+      <div class="case-hub-actions">
+        <a class="btn-primary" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="client-reviews">Discuss your campaign</a>
       </div>
     </div>
   </section>
