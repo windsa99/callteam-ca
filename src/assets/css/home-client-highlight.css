@@ -7,6 +7,10 @@
 .home-scale span { display: inline-block; }
 .home-scale span[aria-hidden] { padding: 0 .25em; }
 
+.home-hero .home-cta-row .btn-primary {
+  color: var(--black);
+}
+
 .home-featured-case h2 {
   margin: 0 0 16px;
   padding-bottom: 14px;
@@ -97,4 +101,12 @@
   .home-client-proof .experience-brand-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .home-client-proof .experience-brand-grid .experience-brand-pair { grid-column: 1 / -1; }
   .home-client-proof .experience-brand-grid .experience-brand-pair img { max-height: 30px; }
+}
+
+@media (max-width: 640px) {
+  .home-outbound-page .home-hero {
+    gap: 26px;
+    padding-top: 36px;
+    padding-bottom: 54px;
+  }
 }
