@@ -572,3 +572,5 @@
 @media (max-width: 470px) {
   .budget-fields { grid-template-columns: 1fr; }
 }
+
+#anytime-canada-result { scroll-margin-top: 100px; }
