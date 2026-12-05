@@ -188,17 +188,17 @@ awardPlacements: true
   <section id="home-client-proof" class="home-client-proof" aria-labelledby="home-client-proof-heading">
     <div class="container-wide">
       <div id="client-testimonials" class="home-client-testimonials" role="region" aria-labelledby="home-testimonial-heading">
-        <h2 id="home-testimonial-heading">Client feedback and campaign results</h2>
+        <h2 id="home-testimonial-heading">Client reviews</h2>
         <div class="home-testimonial-grid">
           <figure class="client-quote">
             <blockquote><p>“{{ bellwetherTestimonial.opening }}”</p></blockquote>
             <figcaption><strong>{{ bellwetherTestimonial.name }}</strong>, {{ bellwetherTestimonial.company }}</figcaption>
-            <a class="client-quote-source" href="{{ bellwetherTestimonial.permalink }}">Read Ferd’s full testimonial</a>
+            <a class="client-quote-source" href="{{ bellwetherTestimonial.permalink }}">{{ bellwetherTestimonial.label }}</a>
           </figure>
           <figure class="client-quote">
             <blockquote><p>“{{ maxwellTestimonial.outcome }}”</p></blockquote>
             <figcaption><strong>{{ maxwellTestimonial.name }}</strong>, {{ maxwellTestimonial.company }}</figcaption>
-            <a class="client-quote-source" href="{{ maxwellTestimonial.permalink }}">Read Robert’s full testimonial</a>
+            <a class="client-quote-source" href="{{ maxwellTestimonial.permalink }}">{{ maxwellTestimonial.label }}</a>
           </figure>
           <article class="client-quote home-anytime-result" id="anytime-fitness-calgary" aria-labelledby="home-anytime-heading">
             <h3 id="home-anytime-heading">Anytime Fitness in Calgary</h3>

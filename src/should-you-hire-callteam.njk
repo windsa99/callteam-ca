@@ -42,8 +42,8 @@ pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/hiring-guide.
             <figcaption><strong>{{ bellwetherTestimonial.name }}</strong>, {{ bellwetherTestimonial.company }}</figcaption>
           </figure>
           <div class="hg-record-links">
-            <a href="{{ bellwetherTestimonial.permalink }}">Read why Bellwether brought us back</a>
-            <a href="{{ maxwellTestimonial.permalink }}">What happened after MaxWell’s meetings?</a>
+            <a href="{{ bellwetherTestimonial.permalink }}">{{ bellwetherTestimonial.label }}</a>
+            <a href="{{ maxwellTestimonial.permalink }}">{{ maxwellTestimonial.label }}</a>
           </div>
         </section>
         <div class="hg-actions"><a class="hg-button" href="{{ booking }}" data-booking-placement="hiring-guide-hero">Talk through my lead list</a><a href="#hiring-guide-process-video" data-inline-play data-process-video-placement="hiring-guide-hero">Watch how we work · 78 sec</a></div>
@@ -105,7 +105,7 @@ pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/hiring-guide.
         <figure id="maxwell-client-voice" class="client-quote">
           <blockquote><p>“{{ maxwellTestimonial.outcome }}”</p></blockquote>
           <figcaption><strong>{{ maxwellTestimonial.name }}</strong>, {{ maxwellTestimonial.company }}</figcaption>
-          <a class="client-quote-source" href="{{ maxwellTestimonial.permalink }}">Read the full MaxWell testimonial</a>
+          <a class="client-quote-source" href="{{ maxwellTestimonial.permalink }}">{{ maxwellTestimonial.label }}</a>
         </figure>
       </section>
       <section id="benchmarks" class="hg-section">
