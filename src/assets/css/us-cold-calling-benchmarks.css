@@ -1,0 +1,23 @@
+#us-study .report-body section > :is(h2,p) { margin-inline: 0; }
+#us-study .report-hero { grid-template-columns: minmax(0,1.35fr) minmax(0,.85fr); }
+#us-study .us-headline { font-size: clamp(2.7rem,5.3vw,4.8rem); max-width: 16ch; }
+#us-study .us-figure { font: 700 clamp(4rem,7.5vw,6.25rem)/1 Archivo,Arial,sans-serif; color: var(--orange); margin: .15em 0 0; letter-spacing: -.06em; }
+#us-study .report-score h2 { margin: 0; font-size: 1.125rem; letter-spacing: normal; }
+#us-study .us-unit { color: white; font-weight: 600; font-size: 1.125rem; margin-bottom: 16px; }
+#us-study .us-equation { padding-top: 12px; border-top: 1px solid #757575; color: #e5e5e5; margin-bottom: 0; font-variant-numeric: tabular-nums; }
+#us-study .report-body h3 { font-size: 1.25rem; margin: 1.15em 0 .35em; }
+#us-study .us-week-table { font-variant-numeric: tabular-nums; }
+#us-study .us-week-table tbody th { width: auto; }
+#us-study .us-week-table .us-total { background: #f4f3f0; font-weight: 700; }
+#us-study .us-plan { background: #f4f3f0; border-left: 4px solid var(--orange); padding: clamp(16px,3vw,28px); }
+#us-study .us-plan label, #us-study .us-plan output { display: block; font-weight: 700; }
+#us-study .us-plan input { width: 8em; max-width: 100%; padding: .65em; margin: .5em 0; border: 1px solid #555; border-radius: 4px; background: white; color: #111; font: inherit; }
+#us-study .us-plan output { font-family: Archivo,Arial,sans-serif; font-size: 1.4rem; }
+#us-study .us-plan [data-us-plan]:not([hidden]) { margin-bottom: 1rem; }
+#us-study .us-plan .lp-button { max-width: 100%; }
+#us-study .report-body a:not(.lp-button), #us-study .report-byline a { text-decoration: underline; }
+#us-study .report-byline, #us-study .lp-breadcrumb { color: #484848; }
+@media (max-width: 760px) {
+  #us-study .report-hero { grid-template-columns: minmax(0,1fr); }
+  #us-study .report-table td { grid-template-columns: minmax(105px,.85fr) minmax(0,1.15fr); }
+}
