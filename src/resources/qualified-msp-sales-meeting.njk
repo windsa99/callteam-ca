@@ -1,0 +1,152 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/qualified-msp-sales-meeting/"
+title: "What Counts as a Qualified MSP Sales Meeting?"
+seoTitle: "What Counts as a Qualified MSP Sales Meeting? | CallTeam"
+description: "Use five checks to qualify managed IT sales meetings. See what to ask buyers with an IT provider and copy a scorecard for your sales handoff."
+canonicalUrl: "https://www.callteam.ca/resources/qualified-msp-sales-meeting/"
+contentLanguage: "en"
+ogType: "article"
+modified: "2026-12-06"
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/buyer-guides.css"
+pageScripts:
+  - "/assets/js/simple-buying-guide.js"
+---
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set service = "/services/msp-lead-generation/" %}
+{% set caseStudy = "/case-studies/it-disaster-recovery-appointment-setting/" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "mainEntityOfPage": "{{ canonicalUrl }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "inLanguage": "{{ contentLanguage }}",
+      "dateModified": "{{ modified }}",
+      "citation": ["{{ site.url }}{{ caseStudy }}"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumbs",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "Qualified MSP sales meetings", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="cp ct-buyer-guide" id="simple-guide">
+  <header class="cp-hero">
+    <div class="cp-wrap">
+      <nav class="cp-crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Qualified MSP sales meetings</span>
+      </nav>
+      <div class="cp-hero-grid">
+        <div>
+          <p class="cp-eyebrow">Managed IT sales</p>
+          <h1>{{ title }}</h1>
+          <p class="cp-lead">Book when the company fits your managed IT services, someone involved in the decision agrees to attend, and there’s a reason to talk now. Record what they want to cover before you send the invite.</p>
+          <div class="cp-actions">
+            <a class="cp-button" href="#msp-scorecard">Get the meeting scorecard</a>
+            <a class="cp-button cp-quiet" href="#plan-msp-outreach">Plan an MSP campaign</a>
+          </div>
+          <p class="cp-credit">By CallTeam · <time datetime="{{ modified }}">December 6, 2026</time></p>
+        </div>
+        <aside class="cp-proof" aria-labelledby="msp-evidence">
+          <p class="cp-proof-title" id="msp-evidence">CallTeam IT disaster recovery case study</p>
+          <div class="cp-proof-primary"><strong>22</strong><span>meetings booked in six months</span></div>
+          <p class="ct-buyer-proof-detail">Callers asked what systems the company ran, how it planned to recover after an outage and who would join a technical call.</p>
+          <p class="cp-proof-source"><a href="{{ caseStudy }}">Read the case and its counting rules</a></p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#msp-checks">Five checks before booking</a>
+      <a href="#msp-objections">Handle common replies</a>
+      <a href="#msp-handoff">Compare two handoffs</a>
+      <a href="#msp-scorecard">Copy the scorecard</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="msp-checks">
+        <div class="cp-copy"><h2>Five checks before you book</h2><p>A managed service provider (MSP) can sell to a company that already has IT support. Find the reason the buyer would review it.</p></div>
+        <dl class="cp-rows">
+          <div><dt>Company fit</dt><dd>“How many staff or sites need IT support?” Check them against the customers you can serve.</dd></div>
+          <div><dt>Person involved</dt><dd>“Who reviews your IT support contract?” Ask whether that person can join the call.</dd></div>
+          <div><dt>Current setup</dt><dd>“Who handles IT today?” Find out what an outside provider covers and what the company does in-house.</dd></div>
+          <div><dt>Reason and timing</dt><dd>“What would make you review it, and when?” Listen for an outage, a new site or a contract coming up for review.</dd></div>
+          <div><dt>Agreed next step</dt><dd>“What should we cover on that call?” Write it in the invite. Confirm a time and who’s coming.</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="msp-objections">
+        <div class="cp-copy"><h2>What do you say when they already have IT support?</h2></div>
+        <dl class="cp-rows ct-buyer-objections">
+          <div><dt>“We’re happy with our IT company.”</dt><dd>“Good to hear. When do you normally sit down with them to review the service?”</dd></div>
+          <div><dt>“We’re locked into a contract.”</dt><dd>“When does it come up for review? Would it help if I checked in before then?”</dd></div>
+          <div><dt>“Send me ballpark pricing.”</dt><dd>“Sure. How many people need support, and is there anything you want covered that you don’t get today?”</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="msp-handoff">
+        <div class="cp-copy"><h2>Book it or follow up?</h2><p>Here’s how two example calls would look in your sales notes.</p></div>
+        <div class="ct-buyer-examples">
+          <article class="cp-note">
+            <h3>Book it</h3>
+            <p>The operations director at a 60-person manufacturer manages the IT contract. Slow outage response is hurting shifts. The contract is up in three months. They agreed to a Tuesday call to discuss response times.</p>
+          </article>
+          <article class="cp-note">
+            <h3>Follow up</h3>
+            <p>The office manager says their provider is working well and asks for pricing. The owner reviews the contract next spring. Send the details they asked for and get permission to check back closer to the review.</p>
+          </article>
+        </div>
+        <div class="ct-buyer-player">{{ processVideoWatch("Watch the 78-second CallTeam handoff walkthrough", "msp-meeting-guide-handoff") }}</div>
+      </section>
+      <section class="cp-section" id="msp-scorecard">
+        <div class="cp-copy"><h2>MSP meeting scorecard</h2><p>Paste it into your sales notes. Give the rep who takes the meeting enough context to pick up where the call left off.</p></div>
+        <div class="ct-buyer-tool">
+          <pre id="sg-resource-text" tabindex="0" aria-label="MSP meeting scorecard">Company, staff and locations —
+Contact and role in the IT decision —
+Current IT provider or in-house setup —
+Reason to talk and review date —
+Who will attend, meeting time and topic —
+Outcome (booked or follow-up) —</pre>
+          <button class="cp-button" id="sg-copy-resource" type="button" hidden>Copy the MSP scorecard</button>
+          <p class="ct-buyer-status" id="sg-copy-status" role="status"></p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <section class="cp-close" id="plan-msp-outreach" aria-labelledby="msp-outreach-heading">
+    <div class="cp-wrap cp-close-inner">
+      <div>
+        <h2 id="msp-outreach-heading">About CallTeam</h2>
+        <p>CallTeam is a global B2B lead generation company. We provide human-led cold calling, B2B appointment setting and outsourced SDR services. We can build your prospect list or work from your leads. Our reps leave personal voicemails and follow up.</p>
+        <p>We serve companies in Canada and the U.S. and help international businesses reach buyers as they enter either market.</p>
+        <p>For managed IT campaigns, we learn what the buyer wants to review and when. We book an appointment once there’s a clear reason to meet. Your sales rep gets the notes, the agreed topic and who plans to attend.</p>
+        <p>CallTeam has made <a href="/">650,000+ outbound calls and served 150+ clients</a>.</p>
+      </div>
+      <div class="cp-close-actions">
+        <p>Tell us which IT services you sell and who you serve. We’ll walk through what a qualified meeting looks like for your team.</p>
+        <a class="cp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="msp-meeting-guide-book">Book an MSP campaign planning call</a>
+        <a href="{{ service }}">Explore MSP lead generation services</a>
+      </div>
+    </div>
+  </section>
+</main>

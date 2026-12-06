@@ -1,0 +1,94 @@
+.ct-buyer-guide h1 {
+  max-width: 18ch;
+  font-size: clamp(2.65rem, 4.7vw, 4.65rem);
+}
+
+.ct-buyer-guide .cp-hero-grid {
+  padding-block: clamp(27px, 3.75vw, 49px) clamp(34px, 4vw, 54px);
+}
+
+.ct-buyer-guide .cp-proof dl {
+  margin-top: 20px;
+}
+
+.ct-buyer-proof-detail {
+  margin-top: 20px;
+  color: #e1e6e3;
+  line-height: 1.55;
+}
+
+.ct-buyer-player {
+  max-width: 580px;
+  margin-top: 20px;
+}
+
+.ct-buyer-objections dd {
+  color: #37413e;
+}
+
+.ct-buyer-examples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 17px;
+}
+
+.ct-buyer-examples .cp-note {
+  margin: 0;
+}
+
+.ct-buyer-examples p {
+  margin-top: 9px;
+  line-height: 1.6;
+}
+
+.ct-buyer-tool {
+  border: 1px solid var(--cp-line);
+  border-left: 3px solid var(--orange);
+  background: var(--cp-soft);
+  padding: clamp(16px, 3vw, 25px);
+}
+
+.ct-buyer-tool pre {
+  margin: 0 0 18px;
+  font: inherit;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.ct-buyer-tool button {
+  cursor: pointer;
+}
+
+.ct-buyer-tool button[hidden] {
+  display: none;
+}
+
+.ct-buyer-tool :is(button, pre):focus-visible {
+  outline: 3px solid #176a9e;
+  outline-offset: 4px;
+}
+
+.ct-buyer-status:not(:empty) {
+  margin-top: 9px;
+}
+
+.ct-buyer-guide .cp-close {
+  scroll-margin-top: 90px;
+}
+
+.ct-buyer-guide .cp-close-actions p {
+  margin: 0;
+}
+
+@media (max-width: 720px) {
+  .ct-buyer-guide h1 {
+    max-width: 100%;
+    font-size: clamp(2.3rem, 9.8vw, 3.75rem);
+  }
+
+  .ct-buyer-examples {
+    grid-template-columns: 1fr;
+  }
+}
