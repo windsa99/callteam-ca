@@ -3,20 +3,28 @@
 {% set csvPath = "/assets/downloads/2027-cold-calling-benchmark-data.csv" %}
 {% set reportDoi = "10.5281/zenodo.24771482" %}
 {% set reportDoiUrl = "https://doi.org/" ~ reportDoi %}
+{% set datasetTitle = "CallTeam U.S. B2B cold calling benchmarks from 24,901 dials" %}
+{% set datasetVersion = "1.0.0" %}
+{% set datasetDoi = "10.5281/zenodo.24895572" %}
+{% set datasetDoiUrl = "https://doi.org/" ~ datasetDoi %}
 
 {% macro dataset(site, secondaryPage=false) %}
 {
   "@type": "Dataset",
   "@id": "{{ site.url }}{{ datasetPath }}",
   "url": "{{ site.url }}{{ datasetPath }}",
-  {% if secondaryPage %}"sameAs": "{{ site.url }}{{ datasetPath }}",{% endif %}
+  "identifier": "{{ datasetDoiUrl }}",
+  "sameAs": [{% if secondaryPage %}"{{ site.url }}{{ datasetPath }}", {% endif %}"{{ datasetDoiUrl }}"],
   "name": "CallTeam B2B outbound calling benchmarks, October–December 2026",
-  "alternateName": "CallTeam U.S. Cold Calling Benchmarks",
+  "alternateName": ["CallTeam U.S. Cold Calling Benchmarks", {{ datasetTitle | json | safe }}],
   "description": "Six reps made 24,901 outbound dials to U.S. prospects. They recorded 3,523 connects, 1,023 conversations and 201 booking outcomes. The data include weekly totals, repeat attempts, bookings after no answer and booking-call duration.",
   "creator": {"@type": "Organization", "@id": "{{ site.organizationId }}", "name": "{{ site.name }}"},
   "temporalCoverage": "2026-10-23/2026-12-01",
   "spatialCoverage": {"@type": "Country", "name": "United States"},
+  "datePublished": "2026-12-02",
   "dateModified": "2026-12-02",
+  "version": "{{ datasetVersion }}",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
   "measurementTechnique": "Anonymized call log checked against rep, weekly and funnel reports. Earlier calls matched by prospect identifier, dialled number and outreach sequence.",
   "variableMeasured": [
     "Dials", "Dialer connects", "Conversations", "Booking outcomes", "Dials per booking",
@@ -29,4 +37,8 @@
     "contentUrl": "{{ site.url }}{{ csvPath }}"
   }
 }
+{% endmacro %}
+
+{% macro citeDataset() %}
+<p>CallTeam (2026). <cite>{{ datasetTitle }}</cite>. Version {{ datasetVersion }}. <a href="{{ datasetDoiUrl }}">Dataset DOI {{ datasetDoi }}</a>.</p>
 {% endmacro %}

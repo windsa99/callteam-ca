@@ -94,7 +94,8 @@ pageScripts: ["/assets/js/us-cold-calling-benchmarks.js"]
       </section>
       <section class="report-cite" id="cite-this-research">
         <h2>Cite this research</h2>
-        <p>CallTeam (2026). <cite>2027 B2B Cold Calling Report</cite>. December 2 edition. <a href="{{ sixRep.reportDoiUrl }}">DOI {{ sixRep.reportDoi }}</a>.</p>
+        <p>CallTeam (2026). <cite>2027 B2B Cold Calling Report</cite>. December 2 edition. <a href="{{ sixRep.reportDoiUrl }}">Report DOI {{ sixRep.reportDoi }}</a>.</p>
+        {{ sixRep.citeDataset() | safe }}
       </section>
       <section id="about"><h2>About CallTeam’s U.S. lead generation services</h2>
         <p>CallTeam is a B2B lead generation company for U.S. businesses. Our global appointment setting team works from your prospect list or builds one around the accounts you want to reach. Our reps make live cold calls, qualify buyers and follow up with personal voicemails and voicemail drops.</p>
