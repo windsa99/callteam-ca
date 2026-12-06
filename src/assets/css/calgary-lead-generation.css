@@ -1,0 +1,24 @@
+.cgy .cgy-feature-title {
+  color: #fff;
+  font: 800 clamp(1.9rem, 3.6vw, 3.25rem)/1.04 Archivo, Arial, sans-serif;
+  letter-spacing: -.04em;
+  margin: .45rem 0 .65rem;
+}
+.cgy .cgy-feature-copy { color: #e6eeef; margin: 0 0 .8rem; }
+.cgy .cgy-proof-note { background: var(--wash); align-self: center; margin: 0; }
+.cgy .cgy-check { background: #fff; }
+.cgy .cgy-check select {
+  width: 100%;
+  min-height: 48px;
+  padding: .5rem;
+  border: 1px solid #65747c;
+  border-radius: 3px;
+  color: var(--ink);
+  background: #fff;
+  font: inherit;
+}
+.cgy .cgy-check select:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.cgy .cgy-check output { padding-top: .4rem; }
+.cgy .tlg-feature img { object-position: center 22%; }
+.cgy .cgy-credit { font-size: .875rem; margin-top: 1.5rem; }
+.cgy .cgy-credit a { display: inline; margin: 0; }

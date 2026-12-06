@@ -189,7 +189,7 @@ awardPlacements: true
           </div>
           <dl class="canada-markets">
             {% for market in service.markets %}
-            <div><dt>{{ market.region }}</dt><dd>{{ market.cities }}{% if market.region == "Ontario" %} <a href="/b2b-lead-generation-toronto/">Explore B2B lead generation in Toronto and the GTA</a>.{% endif %}</dd></div>
+            <div><dt>{{ market.region }}</dt><dd>{{ market.cities }}{% if market.region == "Ontario" %} <a href="/b2b-lead-generation-toronto/">Explore B2B lead generation in Toronto and the GTA</a>.{% elif market.region == "Alberta" %} <a href="/b2b-lead-generation-calgary/">See Calgary lead generation and appointment setting</a>.{% endif %}</dd></div>
             {% endfor %}
           </dl>
           <div class="canada-cross-border" id="cross-border">
