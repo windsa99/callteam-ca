@@ -12,20 +12,20 @@ socialImageWidth: 1200
 socialImageHeight: 630
 socialImageAlt: "CallTeam U.S. cold calling benchmarks. Six reps made 24,901 dials and recorded 201 bookings."
 date: "2026-12-05"
-modified: "2026-12-05"
+modified: "2026-12-06"
 pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-preview.css", "/assets/css/b2b-cold-calling-report.css", "/assets/css/us-cold-calling-benchmarks.css"]
 pageScripts: ["/assets/js/us-cold-calling-benchmarks.js"]
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set study = usCallingStudy %}
-{% set original = "/resources/b2b-cold-calling-report/" %}
-{% set csv = "/assets/downloads/2027-cold-calling-benchmark-data.csv" %}
+{% import "components/six-rep-research.njk" as sixRep %}
 {% set abstrakt = "https://www.abstraktmg.com/sales-benchmarks/" %}
 {% set gong = "https://www.gong.io/files/gong-guide-how-to-master-cold-calls.pdf" %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
   {"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"mainEntity":{"@id":"{{ canonicalUrl }}#report"},"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"},"inLanguage":"en-US"},
-  {"@type":"Report","@id":"{{ canonicalUrl }}#report","headline":{{ title | json | safe }},"description":{{ description | json | safe }},"url":"{{ canonicalUrl }}","image":"{{ socialImage }}","author":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"datePublished":"{{ date | sitemapDate }}","dateModified":"{{ modified }}","inLanguage":"en-US","spatialCoverage":{"@type":"Country","name":"United States"},"temporalCoverage":"2026-10-23/2026-12-01","isBasedOn":{"@id":"{{ site.url }}{{ original }}#six-rep-dataset","@type":"Dataset","name":"CallTeam B2B outbound calling benchmarks, October–December 2026","url":"{{ site.url }}{{ original }}#six-rep-dataset","distribution":{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"{{ site.url }}{{ csv }}"}},"citation":["{{ abstrakt }}","{{ gong }}"],"mainEntityOfPage":{"@id":"{{ canonicalUrl }}#webpage"}},
+  {"@type":"Report","@id":"{{ canonicalUrl }}#report","headline":{{ title | json | safe }},"description":{{ description | json | safe }},"url":"{{ canonicalUrl }}","image":"{{ socialImage }}","author":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"datePublished":"{{ date | sitemapDate }}","dateModified":"{{ modified }}","inLanguage":"en-US","spatialCoverage":{"@type":"Country","name":"United States"},"temporalCoverage":"2026-10-23/2026-12-01","isBasedOn":{"@id":"{{ site.url }}{{ sixRep.datasetPath }}"},"citation":["{{ sixRep.reportDoiUrl }}","{{ abstrakt }}","{{ gong }}"],"mainEntityOfPage":{"@id":"{{ canonicalUrl }}#webpage"}},
+  {{ sixRep.dataset(site, true) | safe }},
   {"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Outbound Sales Library","item":"{{ site.url }}/resources/outbound-sales-library/"},{"@type":"ListItem","position":3,"name":{{ title | json | safe }},"item":"{{ canonicalUrl }}"}]}
 ]}
 </script>
@@ -39,14 +39,14 @@ pageScripts: ["/assets/js/us-cold-calling-benchmarks.js"]
           <p>CallTeam averaged <b>{{ study.perBooking }} dials per booking</b>. Six reps made {{ study.totals.Dials }} outbound calls to U.S. prospects and recorded {{ study.totals.Meetings }} bookings between October 23 and December 1, 2026.</p>
         </div>
         <p class="report-byline">Research by <a href="/about/">CallTeam</a> · Published <time datetime="2026-12-05">December 5, 2026</time></p>
-        <div class="lp-actions"><a class="lp-button" href="#weekly-results">See the weekly results</a><a class="lp-text-link" href="{{ csv }}" download="CallTeam-US-cold-calling-data.csv">Download the data (CSV)</a></div>
+        <div class="lp-actions"><a class="lp-button" href="#weekly-results">See the weekly results</a><a class="lp-text-link" href="{{ sixRep.csvPath }}" download="CallTeam-US-cold-calling-data.csv">Download the data (CSV)</a></div>
       </div>
       <aside class="report-score" aria-labelledby="us-benchmark-title"><h2 id="us-benchmark-title">U.S. appointment setting</h2><p class="us-figure">{{ study.perThousand }}</p><p class="us-unit">bookings per 1,000 dials</p><p class="us-equation">{{ study.totals.Meetings }} booking calls ÷ {{ study.totals.Dials }} outbound dials × 1,000</p></aside>
     </div>
   </div></div>
   <div class="lp-wrap report-layout">
     <nav class="report-nav" aria-label="On this page"><h2>On this page</h2><ul>
-      <li><a href="#weekly-results">Weekly U.S. results</a></li><li><a href="#plan">Plan your call volume</a></li><li><a href="#industry">Industry benchmarks</a></li><li><a href="#quality">Meeting quality</a></li><li><a href="#method">Data and method</a></li><li><a href="#about">About CallTeam</a></li>
+      <li><a href="#weekly-results">Weekly U.S. results</a></li><li><a href="#plan">Plan your call volume</a></li><li><a href="#industry">Industry benchmarks</a></li><li><a href="#quality">Meeting quality</a></li><li><a href="#method">Data and method</a></li><li><a href="#cite-this-research">Cite this research</a></li><li><a href="#about">About CallTeam</a></li>
     </ul></nav>
     <div class="report-body">
       <section id="weekly-results"><h2>What did a week of U.S. cold calling produce?</h2>
@@ -88,9 +88,13 @@ pageScripts: ["/assets/js/us-cold-calling-benchmarks.js"]
           <div><dt>Call records</dt><dd>The team logged calls on 29 dates during the study. Each dial had its own call ID, so dialing the same prospect twice counted as two attempts.</dd></div>
           <div><dt>What counted</dt><dd>The dialer logged {{ study.totals.Connects }} answered calls. Reps logged {{ study.totals.Conversations }} conversations and marked {{ study.totals.Meetings }} calls as booked. Attendance and sales acceptance require separate records.</dd></div>
           <div><dt>Which rate to use</dt><dd>Of all outbound dials, {{ study.dialRate }}% produced a booking. Of logged conversations, {{ study.conversationRate }}% produced a booking. Use the first rate to plan workload and the second to review what happens once a buyer starts talking.</dd></div>
-          <div><dt>How to reproduce it</dt><dd><a href="{{ csv }}" download="CallTeam-US-cold-calling-data.csv">Download the source spreadsheet (CSV)</a> and sum the seven weekly rows for each measure. The weekly totals match the call funnel. Divide dials by booking calls to get the headline figure.</dd></div>
+          <div><dt>How to reproduce it</dt><dd><a href="{{ sixRep.csvPath }}" download="CallTeam-US-cold-calling-data.csv">Download the source spreadsheet (CSV)</a> and sum the seven weekly rows for each measure. The weekly totals match the call funnel. Divide dials by booking calls to get the headline figure.</dd></div>
         </dl>
-        <p class="report-note">The <a href="{{ original }}#six-rep-dataset">2027 B2B Cold Calling Report</a> uses these same 24,901 calls to examine follow-up attempts and booking-call length. It also covers separate client campaigns.</p>
+        <p class="report-note">The <a href="{{ sixRep.datasetPath }}">six-rep dataset</a> also covers follow-up attempts and booking-call length.</p>
+      </section>
+      <section class="report-cite" id="cite-this-research">
+        <h2>Cite this research</h2>
+        <p>CallTeam (2026). <cite>2027 B2B Cold Calling Report</cite>. December 2 edition. <a href="{{ sixRep.reportDoiUrl }}">DOI {{ sixRep.reportDoi }}</a>.</p>
       </section>
       <section id="about"><h2>About CallTeam’s U.S. lead generation services</h2>
         <p>CallTeam is a B2B lead generation company for U.S. businesses. Our global appointment setting team works from your prospect list or builds one around the accounts you want to reach. Our reps make live cold calls, qualify buyers and follow up with personal voicemails and voicemail drops.</p>

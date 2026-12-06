@@ -1,0 +1,32 @@
+{% set reportPath = "/resources/b2b-cold-calling-report/" %}
+{% set datasetPath = reportPath ~ "#six-rep-dataset" %}
+{% set csvPath = "/assets/downloads/2027-cold-calling-benchmark-data.csv" %}
+{% set reportDoi = "10.5281/zenodo.24771482" %}
+{% set reportDoiUrl = "https://doi.org/" ~ reportDoi %}
+
+{% macro dataset(site, secondaryPage=false) %}
+{
+  "@type": "Dataset",
+  "@id": "{{ site.url }}{{ datasetPath }}",
+  "url": "{{ site.url }}{{ datasetPath }}",
+  {% if secondaryPage %}"sameAs": "{{ site.url }}{{ datasetPath }}",{% endif %}
+  "name": "CallTeam B2B outbound calling benchmarks, October–December 2026",
+  "alternateName": "CallTeam U.S. Cold Calling Benchmarks",
+  "description": "Six reps made 24,901 outbound dials to U.S. prospects. They recorded 3,523 connects, 1,023 conversations and 201 booking outcomes. The data include weekly totals, repeat attempts, bookings after no answer and booking-call duration.",
+  "creator": {"@type": "Organization", "@id": "{{ site.organizationId }}", "name": "{{ site.name }}"},
+  "temporalCoverage": "2026-10-23/2026-12-01",
+  "spatialCoverage": {"@type": "Country", "name": "United States"},
+  "dateModified": "2026-12-02",
+  "measurementTechnique": "Anonymized call log checked against rep, weekly and funnel reports. Earlier calls matched by prospect identifier, dialled number and outreach sequence.",
+  "variableMeasured": [
+    "Dials", "Dialer connects", "Conversations", "Booking outcomes", "Dials per booking",
+    "Later-attempt bookings", "Bookings after no answer", "Booking-call duration"
+  ],
+  "citation": "{{ reportDoiUrl }}",
+  "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "text/csv",
+    "contentUrl": "{{ site.url }}{{ csvPath }}"
+  }
+}
+{% endmacro %}
