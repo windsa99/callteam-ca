@@ -6,7 +6,7 @@ seoTitle: "How to Book B2B Appointments in Canada | CallTeam Playbook"
 description: "Plan a Canadian B2B calling campaign with free cold calling scripts, a script checker and lessons from an Alberta campaign that booked 35 meetings."
 canonicalUrl: "https://www.callteam.ca/resources/how-to-book-b2b-appointments-canada/"
 date: "2026-12-03"
-modified: "2026-12-03"
+modified: "2026-12-06"
 contentLanguage: "en-CA"
 ogType: "article"
 pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/canada-appointment-playbook.css"]
@@ -20,7 +20,26 @@ pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/canada-appoin
 {
   "@context":"https://schema.org",
   "@graph":[
-    {"@type":"Article","@id":"{{ canonicalUrl }}#guide","url":"{{ canonicalUrl }}","mainEntityOfPage":"{{ canonicalUrl }}","headline":{{ title | json | safe }},"description":{{ description | json | safe }},"inLanguage":"en-CA","datePublished":"2026-12-03","dateModified":"2026-12-03","author":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"spatialCoverage":{"@type":"Country","name":"Canada"},"citation":["{{ site.url }}{{ report }}","{{ site.url }}{{ benchmark }}","{{ site.url }}/case-studies/mainstreet-research-lead-generation/","{{ site.url }}/case-studies/maxwell-realty-canada-appointment-setting/","{{ site.url }}/case-studies/homelife-realty-lead-reactivation/"]},
+    {"@type":"Article","@id":"{{ canonicalUrl }}#guide","url":"{{ canonicalUrl }}","mainEntityOfPage":"{{ canonicalUrl }}","headline":{{ title | json | safe }},"description":{{ description | json | safe }},"inLanguage":"en-CA","datePublished":"2026-12-03","dateModified":"{{ modified }}","author":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"spatialCoverage":{"@type":"Country","name":"Canada"},"hasPart":{"@id":"{{ canonicalUrl }}#campaign-data"},"citation":["{{ site.url }}{{ report }}","{{ site.url }}{{ benchmark }}","{{ site.url }}/case-studies/mainstreet-research-lead-generation/","{{ site.url }}/case-studies/maxwell-realty-canada-appointment-setting/","{{ site.url }}/case-studies/homelife-realty-lead-reactivation/"]},
+    {
+      "@type": "Dataset",
+      "@id": "{{ canonicalUrl }}#campaign-data",
+      "url": "{{ site.url }}{{ albertaFleetUpdate.pagePath }}",
+      "name": {{ albertaFleetUpdate.title | json | safe }},
+      "description": "Aggregate results from one commercial vehicle repair campaign in Alberta. Through December 3, 2026, CallTeam logged 1,400 outbound attempts and recorded 35 distinct campaign bookings and 14 meetings confirmed held. Bookings include inbound responses.",
+      "identifier": "https://doi.org/{{ albertaFleetUpdate.doi }}",
+      "sameAs": "https://doi.org/{{ albertaFleetUpdate.doi }}",
+      "creator": {"@type":"Organization","@id":"{{ site.organizationId }}","name":"{{ site.name }}"},
+      "datePublished": "2026-12-06",
+      "temporalCoverage": "2026-11-02/2026-12-03",
+      "spatialCoverage": {"@type":"AdministrativeArea","name":"Alberta, Canada"},
+      "version": "{{ albertaFleetUpdate.version }}",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "measurementTechnique": "Outbound attempts come from the call log and include repeat dials. The meeting tracker supplies distinct bookings and confirmed attendance.",
+      "variableMeasured": ["Outbound attempts", "Campaign meetings booked", "Meetings confirmed held"],
+      "citation": "{{ site.url }}{{ report }}",
+      "distribution": {"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"{{ site.url }}{{ albertaFleetUpdate.csvPath }}"}
+    },
     {"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Outbound Sales Library","item":"{{ site.url }}{{ library }}"},{"@type":"ListItem","position":3,"name":"Canadian appointment setting playbook","item":"{{ canonicalUrl }}"}]}
   ]
 }
@@ -38,7 +57,7 @@ pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/canada-appoin
             <a class="cp-button" href="/resources/cold-call-scripts/">Find a free cold calling script</a>
             <a class="cp-button cp-quiet" href="/cold-call-script-checker/">Check my script</a>
           </div>
-          <p class="cp-credit">By <a href="/about/">CallTeam</a> · Updated <time datetime="2026-12-03">December 3, 2026</time></p>
+          <p class="cp-credit">By <a href="/about/">CallTeam</a> · Updated <time datetime="{{ modified }}">December 6, 2026</time></p>
         </div>
         <aside class="cp-proof" aria-labelledby="cp-proof-title">
           <p class="cp-proof-title" id="cp-proof-title">Alberta fleet repair campaign</p>
@@ -126,6 +145,11 @@ pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/canada-appoin
           </table>
         </div>
         <p class="cp-fine">These figures come from CallTeam’s call log and meeting tracker for one Alberta campaign. The <a href="{{ report }}">published Canadian cold calling report</a> covers November 2–30 and includes the downloadable results for that period.</p>
+        <div class="cp-note cp-copy" id="campaign-data">
+          <h3>Download and cite the December 3 data</h3>
+          <p>CallTeam (2026). <cite>{{ albertaFleetUpdate.title }}</cite>. Version {{ albertaFleetUpdate.version }}. <a href="https://doi.org/{{ albertaFleetUpdate.doi }}">Dataset DOI {{ albertaFleetUpdate.doi }}</a>.</p>
+          <div class="cp-links"><a href="{{ albertaFleetUpdate.csvPath }}" download>Download the campaign data (CSV)</a></div>
+        </div>
         <div class="cp-copy"><h3>When is a second call worth making?</h3><p>In a separate 60-day study, six CallTeam reps logged 24,901 dials. Of the 201 calls marked booked, 42 followed an earlier unanswered call to the same prospect and number. If the account fits, leave room for a second attempt.</p></div>
         <p class="cp-links"><a href="{{ benchmark }}#follow-up-chart">Read the six-rep follow-up study</a><a href="/b2b-meeting-quality-check/">Check your meeting quality</a></p>
       </section>

@@ -1,0 +1,8 @@
+campaign_scope,period_start,period_end,measure,value,unit,counting_note
+One Alberta commercial vehicle repair campaign,2026-11-02,2026-11-30,Outbound attempts,1013,attempts,"November calls logged in the outbound tracker, including repeat attempts and calls logged as failed or cancelled."
+One Alberta commercial vehicle repair campaign,2026-12-01,2026-12-03,Outbound attempts,387,attempts,"Additional outbound attempts recorded from December 1 to 3, including repeat dials."
+One Alberta commercial vehicle repair campaign,2026-11-02,2026-12-03,Outbound attempts,1400,attempts,"Sum of 1,013 November attempts and 387 December attempts."
+One Alberta commercial vehicle repair campaign,2026-11-02,2026-11-30,Campaign meetings booked,30,meetings,"Distinct meeting records booked by November 30, including inbound responses."
+One Alberta commercial vehicle repair campaign,2026-12-01,2026-12-03,Campaign meetings booked,5,meetings,"Increase in distinct campaign bookings between the November 30 and December 3 snapshots."
+One Alberta commercial vehicle repair campaign,2026-11-02,2026-12-03,Campaign meetings booked,35,meetings,"Distinct meeting records in the campaign tracker by December 3, including inbound responses."
+One Alberta commercial vehicle repair campaign,2026-11-02,2026-12-03,Meetings confirmed held,14,meetings,"Meetings whose attendance was confirmed in the tracker by December 3."

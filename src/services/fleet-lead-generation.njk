@@ -7,7 +7,7 @@ description: "CallTeam books meetings with commercial fleet buyers for repair sh
 canonicalUrl: "https://www.callteam.ca/services/fleet-lead-generation/"
 contentLanguage: "en-CA"
 date: "2026-12-03"
-modified: "2026-12-03"
+modified: "2026-12-06"
 authorKey: "harjSingh"
 pageStyles:
   - "/assets/css/canada-appointment-playbook.css"
@@ -27,7 +27,7 @@ fleetQuestions:
 ---
 {% from "components/inline-video.njk" import inlineWatch %}
 {% from "components/process-video-preview.njk" import processVideoWatch %}
-{% set proof = "/resources/how-to-book-b2b-appointments-canada/#measurement" %}
+{% set proof = albertaFleetUpdate.pagePath %}
 {% set report = "/resources/canadian-b2b-cold-calling-report/" %}
 {% set network = "https://www.fleetresponse.com/body-shops/" %}
 {% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
@@ -55,14 +55,14 @@ fleetQuestions:
         <h1>Fleet lead generation <em>for auto repair and collision shops</em></h1>
         <p class="cp-lead">CallTeam finds fleets near your shop, calls the people who approve repairs and books meetings for your estimator or service manager.</p>
         <div class="cp-actions"><a class="cp-button" href="{{ booking }}" data-booking-placement="fleet-hero">Plan my fleet outreach</a><a class="cp-button cp-quiet" href="#fleet-script">Hear the fleet call</a></div>
-        <p class="cp-credit">By <a href="{{ authors.harjSingh.url }}">{{ authors.harjSingh.name }}</a> · <time datetime="{{ modified }}">December 3, 2026</time></p>
+        <p class="cp-credit">By <a href="{{ authors.harjSingh.url }}">{{ authors.harjSingh.name }}</a> · <time datetime="{{ date | sitemapDate }}">December 3, 2026</time></p>
       </div>
       <aside class="cp-proof" aria-labelledby="fleet-proof">
         <p class="cp-proof-title" id="fleet-proof">Campaign results · Alberta, Canada</p>
         <div class="cp-proof-primary"><strong>2</strong><span>new customers won</span></div>
         <p class="fleet-proof-credit">Confirmed by the Alberta campaign lead. <a href="{{ report }}#results">Read the customer results</a>.</p>
         <dl><div><dt>Meetings booked</dt><dd>35</dd></div><div><dt>Marked held</dt><dd>14</dd></div><div><dt>Outbound attempts</dt><dd>1,400</dd></div></dl>
-        <p class="cp-proof-source">Activity through December 3, 2026. Bookings include inbound responses. <a href="{{ proof }}">See how we counted</a>.</p>
+        <p class="cp-proof-source">Activity through December 3, 2026. Bookings include inbound responses. <a href="{{ proof }}">See how we counted</a> · <a href="https://doi.org/{{ albertaFleetUpdate.doi }}">Dataset DOI</a>.</p>
       </aside>
     </div>
   </div></header>
