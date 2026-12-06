@@ -1,0 +1,149 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/how-collision-shops-win-fleet-accounts/"
+title: "How Collision Shops Win Commercial Fleet Accounts"
+seoTitle: "How Collision Shops Win Commercial Fleet Accounts | CallTeam"
+description: "Learn how to land commercial fleet accounts for your collision shop. See CallTeam’s Alberta campaign results and copy a checklist for getting the first estimate."
+canonicalUrl: "https://www.callteam.ca/resources/how-collision-shops-win-fleet-accounts/"
+contentLanguage: "en"
+ogType: "article"
+modified: "2026-12-06"
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/buyer-guides.css"
+pageScripts:
+  - "/assets/js/simple-buying-guide.js"
+---
+{% from "components/inline-video.njk" import inlineWatch %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set service = "/services/fleet-lead-generation/" %}
+{% set script = "/resources/cold-call-scripts/fleet-account-cold-calling-script-auto-body-shops/" %}
+{% set dataset = "https://doi.org/" + albertaFleetUpdate.doi %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "mainEntityOfPage": "{{ canonicalUrl }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "inLanguage": "{{ contentLanguage }}",
+      "dateModified": "{{ modified }}",
+      "citation": ["{{ site.url }}{{ albertaFleetUpdate.pagePath }}", "{{ dataset }}"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumbs",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "Commercial fleet accounts", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="cp ct-buyer-guide" id="simple-guide">
+  <header class="cp-hero">
+    <div class="cp-wrap">
+      <nav class="cp-crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Commercial fleet accounts</span>
+      </nav>
+      <div class="cp-hero-grid">
+        <div>
+          <p class="cp-eyebrow">Fleet repair sales</p>
+          <h1>{{ title }}</h1>
+          <p class="cp-lead">Start with fleets near your shop that run vehicles you can repair. Find out who can approve a backup shop. If there’s an opening, agree on what you’ll need to quote the first vehicle.</p>
+          <div class="cp-actions">
+            <a class="cp-button" href="#fleet-checklist">Get the fleet account checklist</a>
+            <a class="cp-button cp-quiet" href="#plan-fleet-outreach">Plan a fleet outreach call</a>
+          </div>
+          <p class="cp-credit">By CallTeam · <time datetime="{{ modified }}">December 6, 2026</time></p>
+        </div>
+        <aside class="cp-proof" aria-labelledby="fleet-evidence">
+          <p class="cp-proof-title" id="fleet-evidence">CallTeam’s Alberta fleet repair campaign</p>
+          <div class="cp-proof-primary"><strong>1,400</strong><span>outbound attempts</span></div>
+          <dl>
+            <div><dt>Campaign meetings booked</dt><dd>35</dd></div>
+            <div><dt>Confirmed held by Dec. 3</dt><dd>14</dd></div>
+          </dl>
+          <p class="cp-proof-source">November 2 to December 3, 2026. Bookings include inbound responses. <a href="{{ albertaFleetUpdate.pagePath }}">See how we counted</a> · <a href="{{ dataset }}">Cite the dataset</a>.</p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#first-estimate">Get to the first estimate</a>
+      <a href="#fleet-objections">Handle common replies</a>
+      <a href="#fleet-checklist">Copy the checklist</a>
+      <a href="#plan-fleet-outreach">Plan your outreach</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="first-estimate">
+        <div class="cp-copy">
+          <h2>How do you get the first fleet repair job?</h2>
+          <p>Offer to be a backup for work your shop can handle. A local plumbing company with vans that return to the same yard every night gives you a place to start.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>Check the fit</dt><dd>Find out what they drive and where the vehicles park. Confirm their vans or trucks fit your bays and ask how quickly they need a vehicle back.</dd></div>
+          <div><dt>Find who can approve you</dt><dd>Ask who sends vehicles out and who can add shops to the vendor list. Get the steps and paperwork from that person.</dd></div>
+          <div><dt>Agree on the first estimate</dt><dd>Ask where to send the quote, who approves it and what they need from you. Have one person at your shop own the reply.</dd></div>
+        </dl>
+        <div class="cp-note cp-copy">
+          <h3>Keep four dates in your log</h3>
+          <p>Estimate requested, shop approved, first vehicle in and first job paid. Each tells you what to follow up on.</p>
+        </div>
+      </section>
+      <section class="cp-section" id="fleet-objections">
+        <div class="cp-copy"><h2>What do you say when a fleet pushes back?</h2></div>
+        <dl class="cp-rows ct-buyer-objections">
+          <div><dt>“We already have a shop.”</dt><dd>“When a van needs work and they’re full, can you send it somewhere else?”</dd></div>
+          <div><dt>“Every shop goes through purchasing.”</dt><dd>“Who handles new shops, and when do they next review the list?”</dd></div>
+          <div><dt>“Just email me your rates.”</dt><dd>“Sure. Is this for a vehicle you need fixed now or to have a backup shop on file?”</dd></div>
+        </dl>
+        <div class="ct-buyer-player">{{ inlineWatch("Play the practice fleet call", "callteam-fleet-repair-cold-call-demo", 1920, 1080, true, "fleet-account-guide-practice") }}</div>
+        <p class="cp-links"><a href="{{ script }}">Read the full fleet cold call script</a><a href="/resources/cold-call-audio-examples/#cae-fleet-words">Read the practice transcript</a></p>
+      </section>
+      <section class="cp-section" id="fleet-checklist">
+        <div class="cp-copy"><h2>Fleet account checklist</h2><p>Copy one for each fleet so your estimator knows what the buyer needs and who to call.</p></div>
+        <div class="ct-buyer-tool">
+          <pre id="sg-resource-text" tabindex="0" aria-label="Fleet account checklist">Company and depot —
+Vehicles and repair work —
+Current shop and backup rules —
+Person who can add a shop —
+Paperwork and estimate contact —
+First vehicle or next step, with date —</pre>
+          <button class="cp-button" id="sg-copy-resource" type="button" hidden>Copy the fleet checklist</button>
+          <p class="ct-buyer-status" id="sg-copy-status" role="status"></p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <section class="cp-close" id="plan-fleet-outreach" aria-labelledby="fleet-outreach-heading">
+    <div class="cp-wrap cp-close-inner">
+      <div>
+        <h2 id="fleet-outreach-heading">About CallTeam</h2>
+        <p>CallTeam is a global B2B lead generation and appointment setting company. Our outsourced SDR services include human-led cold calling, personal voicemails and follow-up. We can find fleet contacts or use the prospect list you already have.</p>
+        <p>We serve companies in Canada and the U.S. and help international businesses reach buyers as they enter either market.</p>
+        <p>We ask who approves repairs and what the fleet needs. When we book an appointment, your estimator gets the reason for the meeting and the details they need to prepare a quote.</p>
+        <p>CallTeam has made <a href="/">650,000+ outbound calls and served 150+ clients</a>.</p>
+      </div>
+      <div class="cp-close-actions">
+        <p>Bring your service area and the vehicles your shop repairs. We’ll help you decide which fleets to call first.</p>
+        <a class="cp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="fleet-account-guide-book">Book a fleet outreach planning call</a>
+        <a href="{{ service }}">Explore fleet lead generation services</a>
+      </div>
+    </div>
+  </section>
+</main>
