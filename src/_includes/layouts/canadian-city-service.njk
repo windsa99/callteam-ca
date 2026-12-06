@@ -1,0 +1,51 @@
+---
+layout: layouts/base.njk
+---
+{% set canada = "/b2b-lead-generation-canada/" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set quote = "/b2b-appointment-setting-quote/#quote-builder" %}
+{% set price = leadGenerationPricingReport.costs.callTeamMonthly | replace("/month", "") %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+  {"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"inLanguage":"en-CA","isPartOf":{"@id":"{{ site.websiteId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"mainEntity":{"@id":"{{ canonicalUrl }}#service"},"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"},"citation":{{ citySources | json | safe }}},
+  {"@type":"Service","@id":"{{ canonicalUrl }}#service","name":{{ title | json | safe }},"url":"{{ canonicalUrl }}","provider":{"@id":"{{ site.organizationId }}"},"serviceType":["B2B lead generation","Outsourced cold calling","B2B appointment setting"],"areaServed":{"@type":"City","name":{{ city | json | safe }},"containedInPlace":{"@type":"AdministrativeArea","name":{{ province | json | safe }}}}},
+  {"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Canadian lead generation","item":"{{ site.url }}{{ canada }}"},{"@type":"ListItem","position":3,"name":{{ city | json | safe }},"item":"{{ canonicalUrl }}"}]}
+]}
+</script>
+<main class="tlg regional" id="{{ citySlug }}-lead-generation">
+  <div class="tlg-shell">
+    <nav class="tlg-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ canada }}">Canadian lead generation</a><span aria-hidden="true">/</span><span aria-current="page">{{ city }}</span></nav>
+    <div class="tlg-hero">
+      <div class="tlg-lead">
+        <h1>{{ heroHeading }} <span>{{ heroFinish }}</span></h1>
+        <p>{{ heroLead }}</p>
+        <div class="tlg-actions"><a class="tlg-btn" href="{{ booking }}" data-booking-placement="{{ citySlug }}-hero">Book a free strategy call</a><a href="{{ quote }}">Get a {{ city }} campaign quote</a></div>
+      </div>
+      <aside class="tlg-feature" aria-labelledby="proof-title">
+        <img src="/assets/images/{{ citySlug }}-skyline.jpg" alt="{{ socialImageAlt }}" width="1200" height="630" fetchpriority="high">
+        <div class="tlg-feature-body"><h2 id="proof-title">{{ proofLabel }}</h2>
+          <p class="tlg-result"><strong>{{ proofNumber }}</strong><span>{{ proofMetric }}<br>{{ proofPeriod }}</span></p>
+          <a href="#campaign-proof">{{ proofLink }}</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+  <nav class="tlg-jump" aria-label="On this page"><div class="tlg-shell"><a href="#campaign-proof">Client results</a><a href="#call-examples">{{ examplesLabel }}</a><a href="#sales-handoff">Meeting handoff</a><a href="#pricing">Pricing</a></div></nav>
+  {{ content | safe }}
+  <section class="tlg-section tlg-shell tlg-split" id="pricing">
+    <div><h2>{{ priceHeading }}</h2><p class="tlg-price">From <strong>{{ price }}</strong> per month</p><p>{{ priceScope }}</p>
+      <div class="tlg-links"><a href="/pricing/">See pricing and scope</a><a href="{{ canada }}#canadian-budget-planner">Plan your budget in Canadian dollars</a></div>
+    </div>
+    <div class="tlg-book"><h3>{{ bookingHeading }}</h3><p>{{ bookingLead }}</p>
+      <div class="tlg-actions"><a class="tlg-btn" href="{{ booking }}" data-booking-placement="{{ citySlug }}-pricing">{{ bookingLabel }}</a><a href="{{ quote }}">Request a written quote</a></div>
+    </div>
+  </section>
+  <div class="tlg-wash"><section class="tlg-section tlg-shell tlg-split" id="about">
+    <div><h2>About CallTeam</h2><p>{{ aboutCopy }}</p><a href="/about/">Meet CallTeam</a>
+      <p class="regional-credit">{{ city }} photograph by <a href="{{ photoSource }}">Quintin Soloviev</a>. Cropped under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
+    <div class="tlg-faq"><h3>{{ city }} campaign questions</h3>
+      {% for item in cityFaq %}<details><summary>{{ item.question }}</summary><p>{{ item.answer }}</p></details>{% endfor %}
+    </div>
+  </section></div>
+</main>
