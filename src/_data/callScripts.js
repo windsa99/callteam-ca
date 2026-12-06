@@ -695,9 +695,9 @@ CTA: Would it be useful to review one lane or overflow scenario and see whether 
       },
     ],
     related: [
+      "freight-broker-cold-call-script-shipper-bid-list",
       "3pl-fulfillment-cold-call-script",
       "erp-modernization-cold-call-script-for-cfos",
-      "ai-voice-agent-cold-call-script",
     ],
     relevantServices: [
       {
@@ -882,4 +882,5 @@ module.exports = [
   require("./marketResearchCallingGuide.json"),
   require("./realEstateBuyerFollowUpGuide.json"),
   require("./hotelGroupSalesGuide.json"),
+  require("./freightBrokerBidGuide.json"),
 ];

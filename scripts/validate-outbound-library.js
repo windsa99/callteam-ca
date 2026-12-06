@@ -128,7 +128,7 @@ for (const file of articleFiles) {
   const section = outboundLibrary.primarySectionFor(slug);
   if (!section || !section.url || !section.id) fail(`Article has no primary library section: ${slug}`);
 }
-if (callScripts.length !== 115) fail(`Expected 115 cold-call scripts, found ${callScripts.length}.`);
+if (callScripts.length !== 116) fail(`Expected 116 cold-call scripts, found ${callScripts.length}.`);
 
 for (const route of requiredRoutes) {
   const file = routeToFile(route);

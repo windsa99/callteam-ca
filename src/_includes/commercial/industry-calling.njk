@@ -77,6 +77,7 @@
         <p class="mp-label">Sample opening question</p>
         <blockquote><p>“{{ service.calling.opener }}”</p></blockquote>
         <p><a href="{{ service.calling.script.url }}">{{ service.calling.script.label }}</a></p>
+        {% if service.calling.bidScript %}<p><a href="{{ service.calling.bidScript.url }}">{{ service.calling.bidScript.label }}</a></p>{% endif %}
         <a class="mp-text-link" href="/cold-call-script-checker/">Check your own call opener</a>
       </aside>
     </div>

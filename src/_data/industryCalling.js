@@ -40,6 +40,7 @@ module.exports = {
       opener: 'When your primary carrier is full on that lane, who handles backup coverage?',
       followUp: 'We log each call and set a callback when the shipper gives us a review date. Where agreed, we leave a live voicemail or use an approved voicemail drop.',
       guide: { label: 'Logistics sales prospecting playbook', url: '/articles/logistics-sales-prospecting-playbook/' },
+      bidScript: { label: 'Freight broker cold call script for a shipper’s next bid', url: '/resources/cold-call-scripts/freight-broker-cold-call-script-shipper-bid-list/' },
       script: { label: 'Logistics overflow and drayage cold call script', url: '/resources/cold-call-scripts/logistics-overflow-drayage-cold-call-script/' }
     },
     pricing: 'Your quote reflects the lanes or markets you cover, the shipper research you need and the calling and follow-up involved.',

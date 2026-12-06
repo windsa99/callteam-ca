@@ -1,0 +1,12 @@
+/* Opt in on the outside sales buying guide. */
+.header-cta, .contact-form .form-submit,
+#simple-guide .lp-button { background: #ff5a1f; color: #111; }
+.header-cta:hover, .contact-form .form-submit:hover,
+#simple-guide .lp-button:hover { background: #111; color: #ff936c; }
+#simple-guide .lp-brief a { color: #fff; text-decoration: underline; }
+#simple-guide .lp-hero .lp-kicker { color: #77432c; }
+#simple-guide .lp-hero h1 small { display: block; margin-top: .25em; }
+@media (min-width: 761px) {
+  #simple-guide #field-shortlist th:first-child { width: 17%; }
+  #simple-guide #field-shortlist thead th:last-child { width: 18%; }
+}

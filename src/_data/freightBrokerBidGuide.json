@@ -1,0 +1,111 @@
+{
+  "id": "CT-R116",
+  "number": 116,
+  "pageStyles": ["/assets/css/script-market-guides.css", "/assets/css/hotel-group-sales.css"],
+  "slug": "freight-broker-cold-call-script-shipper-bid-list",
+  "title": "Freight Broker Cold Call Script to Get on a Shipper’s Bid List",
+  "seoTitle": "Freight Broker Cold Call Script for Shipper Bid Lists",
+  "metaDescription": "Copy a free freight broker cold call script for shipper prospecting. Find out who invites brokers to bid, what to send and when to follow up before the list closes.",
+  "primaryKeyword": "freight broker cold call script",
+  "secondaryKeywords": ["shipper prospecting script", "freight broker sales script", "freight broker lead generation", "shipper bid list"],
+  "category": "Freight brokerage",
+  "industry": "Transportation and logistics",
+  "subindustry": "Contract freight procurement",
+  "serviceCategory": "B2B lead generation",
+  "buyers": ["Transportation manager", "Freight procurement manager", "Shipping manager"],
+  "filters": ["operations"],
+  "objective": "Find out how a shipper selects brokers for its next bid and agree on one follow-up.",
+  "archetype": "Shipper bid invitation",
+  "icp": "Shippers that use brokers on lanes the brokerage can cover.",
+  "scenario": "A shipper bids a dry-van lane in March and puts the invitation list together in February.",
+  "publishedDate": "2026-12-05",
+  "enhancedSchema": true,
+  "opening": "When you put a lane out for bid, how does a new broker get on the list?",
+  "bridge": "When do you decide who gets the invitation?",
+  "cta": "Can I email that one page today and call you the first week of February?",
+  "fullScript": "Broker: Hi [Name], it’s [Rep] with [Brokerage]. We handle dry-van freight out of Ohio. When you put a lane out for bid, how does a new broker get on the list?\n\nShipper: We’ve already got brokers. We bid in March.\n\nBroker: Got it. When do you decide who gets the invitation?\n\nShipper: I put the list together in February. Procurement sends the invites.\n\nBroker: Which lanes, if any, are you open to adding a broker on?\n\nShipper: Columbus to Indianapolis is one we’ll look at. Dry van.\n\nBroker: What would you want to see from us for that lane?\n\nShipper: One page on what you cover out of Columbus. Send it to me. I don’t need rates yet.\n\nBroker: Can I email that one page today and call you the first week of February?\n\nShipper: Yes. Use [work email].\n\nBroker: Thanks, [Name]. I’ll put Columbus to Indianapolis in the subject so you can find it.",
+  "quickAnswer": "A freight broker calling about contract freight needs four things: a lane the shipper opens to brokers, the person who chooses bidders, what they want to see and when they choose the list.",
+  "questions": [
+    "Which lanes do you open to brokers?",
+    "Who puts the invitation list together?",
+    "What do you need from a broker before you’ll consider them?",
+    "When should I get that to you?"
+  ],
+  "personalization": [
+    "Name an origin and equipment type your brokerage actually serves.",
+    "Use the shipper’s term for the review, whether they call it a bid, RFP or tender.",
+    "Confirm who can consider your details before sending a lane sheet.",
+    "Record the invitation deadline separately from the date rates are due."
+  ],
+  "objections": [
+    {"objection":"We already have brokers.","response":"“Do you ever consider someone new when you review lanes?” If they do, ask which lane. If their list is closed, thank them for letting you know."},
+    {"objection":"We only use asset-based carriers.","response":"“Understood. Thanks for saving me the follow-up.” Mark the account as carrier-only and end the call."},
+    {"objection":"Everything goes through a portal.","response":"“Can a new broker register there, or does someone on your team have to invite us?” Write down the route they give you and use it."},
+    {"objection":"Email me your information.","response":"“Sure. Which origin or equipment type should I cover?” If they have no lane in mind, send the overview they requested and leave the timing with them."}
+  ],
+  "alternatives": [
+    {"label":"Fill-in script for your lane","description":"Use a market you know and let the shipper name the opportunity.","script":"Hi [Name], it’s [Rep] at [Brokerage]. We handle [equipment] out of [origin]. How do you choose which brokers can bid on a lane?\n\n[If they’re open to another broker] Who reviews new brokers, and when do they pick the list?\n\n[If they ask for details] What should I send for [lane]? Can I follow up [agreed time] with [contact]?"},
+    {"label":"Voicemail for a transportation manager","description":"Make the question clear enough for the buyer to forward it.","script":"Hi [Name], it’s [Rep] at [Brokerage]. We cover [equipment] out of [origin]. I’m trying to find who reviews new brokers for your next freight bid. My direct number is [number]. Thanks."},
+    {"label":"Callback before the invitation list closes","description":"Pick up where the shipper left off.","script":"Hi [Name], it’s [Rep] at [Brokerage]. You asked me to call this week about the Columbus lane. Did the coverage sheet give you what you need to consider us for the March bid?\n\n[If yes] How will procurement send the invitation?\n\n[If something is missing] What should I get to you, and by when?"}
+  ],
+  "faqs": [
+    {"question":"Who should a freight broker cold call at a shipper?","answer":"Start with the transportation or shipping manager. Ask who decides which providers can bid on contract lanes. Procurement may send the invitations even when the transportation team selects the names."},
+    {"question":"What if the shipper gives me a bid month?","answer":"Ask when they decide who can take part. A March bid might have a February review for new brokers. Get the contact’s permission to call back during that earlier window."},
+    {"question":"Should I quote a freight rate on the first call?","answer":"Let the shipper tell you what they need. If they invite a quote, confirm the lane, equipment, pickup and delivery requirements, volume and submission deadline before your pricing team responds."},
+    {"question":"Which documents should a broker send after the call?","answer":"Follow the buyer’s instructions. They may ask for a lane sheet, a registration form or documents through a supplier portal. In this example they asked for one page on dry-van coverage out of Columbus."},
+    {"question":"What counts as getting on the bid list?","answer":"Look for confirmation from the person who owns the list or an invitation from procurement. Until then, record what you sent and the callback you agreed on. An invitation still leaves the freight award open."}
+  ],
+  "related": ["logistics-overflow-drayage-cold-call-script", "cold-call-script-after-unanswered-sales-email", "b2b-appointment-setting-cold-call-script"],
+  "guides": [
+    {"title":"How to win logistics accounts that already have carriers","url":"/articles/logistics-win-accounts-existing-carriers/","description":"Use the buyer’s review process to find a realistic opening."},
+    {"title":"Logistics sales prospecting playbook","url":"/articles/logistics-sales-prospecting-playbook/","description":"Choose the shippers and lanes worth calling first."}
+  ],
+  "sources": [
+    {"title":"DAT’s guide to shipper RFP invitations","url":"https://iq.support.dat.com/5-broker-benchmark-5a6442e8/carrierbroker-guide-how-to-access-shipper-rfps-submit-8df5c1e0","note":"Shows how an invited provider receives a bid request, submits prices and receives an award decision."},
+    {"title":"Schneider’s guide to transportation RFPs","url":"https://schneider.com/resources/best-practices/how-to-create-an-effective-transportation-request-for-proposal","note":"Explains how shippers define freight requirements and select participants."}
+  ],
+  "relevantServices": [
+    {"title":"Freight broker lead generation","href":"/services/freight-broker-lead-generation/","description":"Reach shippers on the lanes you want to grow."},
+    {"title":"B2B cold calling","href":"/services/b2b-cold-calling/","description":"Put a live caller on the accounts your reps want to open."},
+    {"title":"B2B appointment setting","href":"/services/b2b-appointment-setting/","description":"Bring your rep into a conversation when a buyer agrees to discuss a lane."}
+  ],
+  "fieldGuide": {
+    "callTypeLabel":"Free cold calling script",
+    "subhead":"The shipper says, “We bid in March.” Ask one more question before you hang up. By March, they may have already picked every broker they’ll invite.",
+    "heroLabel":"Ask the shipper",
+    "forWho":"A freight broker prospecting for contract lanes",
+    "forBuyer":"The person who reviews brokers or runs the freight bid",
+    "nextStep":"Permission to send the coverage requested and follow up before invitations go out",
+    "sectionTitle":"The call when a shipper says they bid in March",
+    "sectionLead":"In this example, the broker knows the Ohio dry-van market. The shipper supplies the lane and explains who handles the list.",
+    "keyLine":"When do you decide who gets the invitation?",
+    "keyReason":"March is when the shipper wants prices. February is when your name can still get on the list.",
+    "qualificationHeading":"What should you ask a shipper before a freight bid?",
+    "qualificationText":"If the shipping manager points you to procurement, ask who to contact and whether you can mention the referral.",
+    "worksheetName":"Blank shipper call note",
+    "worksheetHeading":"What to email the shipper and log in your CRM",
+    "worksheetLead":"Send the page the buyer asked for. Give your next caller enough detail to pick up the conversation in February.",
+    "worksheetLabels":["Lane and equipment","Who owns the list","What to send","Next contact"],
+    "worksheetExample":["Columbus to Indianapolis, dry van.","Transportation manager chooses names. Procurement sends invitations.","One page on dry-van coverage out of Columbus. Rates were not requested.","Call the transportation manager in the first week of February. Invitation still pending."],
+    "worksheetBlank":"Shipper and contact:\nLane and equipment:\nWho chooses bidders:\nWho sends invitations:\nWhat the buyer wants and where to send it:\nWhen the list is decided:\nAgreed callback:\nInvitation status:",
+    "blankCopyLabel":"Copy the shipper call note",
+    "handoffLinkLabel":"Copy the email or shipper call note",
+    "exampleEmailHeading":"Bid-list follow-up email",
+    "exampleEmail":"Subject: Columbus to Indianapolis | March dry-van bid\n\nHi [Name],\n\nHere’s the one-page summary you asked for on our dry-van coverage out of Columbus. I’ll call the first week of February while you’re putting the March bid list together.\n\nThanks,\n[Rep]\n[Brokerage] | [direct number]",
+    "objectionHeading":"What to say when the shipper already has brokers",
+    "alternativesHeading":"A fill-in call, voicemail and February callback",
+    "faqHeading":"Freight broker prospecting questions",
+    "provenance":"CallTeam wrote this example around a shipper’s planned freight bid. DAT and Schneider describe the procurement steps below. The lane, dates and dialogue are illustrative.",
+    "aboutText":"CallTeam is a global B2B lead generation and appointment setting company serving Canadian and U.S. companies. For a freight brokerage, our team researches shipper accounts, makes live calls and follows up by phone or email. We can leave a personal voicemail or an approved voicemail drop. Your rep gets the lane, buyer and next agreed step.",
+    "evidenceURL":"/resources/cold-call-scripts/logistics-overflow-drayage-cold-call-script/",
+    "evidenceLabel":"For a shipper that needs backup capacity now, use the overflow and drayage script",
+    "evidenceNote":"That call starts with a load the current provider may have trouble covering.",
+    "serviceHeading":"Find shippers that will consider your brokerage",
+    "serviceText":"Give us the markets you cover and the freight you want. We’ll find out which shippers consider brokers, who reviews them and when your rep should call.",
+    "serviceURL":"/services/freight-broker-lead-generation/",
+    "serviceLabel":"Explore freight broker lead generation",
+    "finalHeading":"Which lane do you want to grow?",
+    "finalText":"Tell us the origin, equipment and type of shipper you want to reach. We can work from your list or research one for you.",
+    "callStepLabels":["Ask how new brokers get considered","Qualify the lane and buyer","Find the invitation deadline","Agree on the email and callback"]
+  }
+}

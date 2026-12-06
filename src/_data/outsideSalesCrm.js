@@ -6,12 +6,14 @@ const providers = [
     field: 'Territory maps, route planning and offline access to field records.',
     plan: 'Industry Leader',
     annualRate: 99,
-    qualifier: 'Five-seat minimum.',
+    startingPrice: true,
+    qualifier: 'Starting price. Confirm the quote for your team.',
     good: 'Reps can open account records, add notes and log check-ins offline.',
-    weak: 'Enterprise starts at ten seats. If you keep another CRM, confirm which fields sync and which system takes priority.',
-    verdict: 'Demo it first if five or more reps cover established B2B territories. Skip it if you work alone.',
+    weak: 'If you keep another CRM, check which fields sync and which system takes priority when two people edit a visit.',
+    verdict: 'Demo it first if reps cover established territories and routinely lose signal between stops.',
     sources: [
-      ['Plans and seat minimums', 'https://mapmycustomers.com/pricing'],
+      ['Published plan prices', 'https://mapmycustomers.com/pricing'],
+      ['Voice notes, routes and CRM sync', 'https://mapmycustomers.com/faq'],
       ['Offline field work', 'https://mapmycustomers.com/learning-center/does-sales-territory-mapping-software-work-offline'],
     ],
   },
@@ -43,6 +45,7 @@ const providers = [
     weak: 'Two-way sync and teams over ten need Sales Accelerate.',
     verdict: 'Try Sales Pro if a small team needs to plan repeat visits and stay on top of callbacks.',
     sources: [
+      ['Talk-to-text notes', 'https://repmove.app/ai-sales-assistant/'],
       ['Published plans', 'https://repmove.app/pricing-plans/'],
       ['Plan limits and integrations', 'https://repmove.app/get-started/'],
     ],
@@ -84,14 +87,14 @@ const providers = [
     id: 'badger-maps',
     name: 'Badger Maps',
     fit: 'Teams keeping their CRM and fixing routes',
-    field: 'Multi-stop routing. Core features require an internet connection.',
+    field: 'Multi-stop routing. Standard needs a connection to save new notes.',
     plan: 'Business',
     annualRate: 58,
     monthlyRate: 69,
-    qualifier: 'Add the CRM cost and confirm connector pricing.',
+    qualifier: 'Budget for each rep’s CRM licence if you connect one.',
     good: 'Reps can map stops using the account records they already have.',
-    weak: 'A downloaded map gives limited offline access. Check which fields the connector can update in your CRM.',
-    verdict: 'Try it when driving eats up the day. Pass if reps must reliably change records in areas with poor coverage.',
+    weak: 'Standard can navigate with a downloaded Google map. New notes and record edits need a connection.',
+    verdict: 'Try it when driving eats up the day. Check the offline workflow on the app version your team would receive.',
     sources: [
       ['Business and Enterprise pricing', 'https://www.badgermapping.com/pricing/'],
       ['Offline limits', 'https://www.badgermapping.com/knowledgebase/does-badger-work-offline/'],
@@ -103,9 +106,8 @@ const providers = [
     fit: 'Established Salesforce teams',
     field: 'Routing and account maps in the Salesforce workflow.',
     plan: 'Maps add-on',
-    monthlyRate: 75,
+    annualRate: 75,
     qualifier: 'List rate for Maps alone. Salesforce licences and setup can add cost.',
-    addOn: true,
     good: 'Managers can see account coverage on a map using the records their team already maintains.',
     weak: 'Salesforce offers Maps in some bundles. It lists no standalone Maps trial. Ask what setup costs.',
     verdict: 'Shortlist Maps if you already run Salesforce and have an admin to set it up. For a new CRM, price simpler options first.',
@@ -170,21 +172,55 @@ function seatPrice(provider) {
   const rates = [];
   if (provider.annualRate) rates.push(dollars(provider.annualRate) + '/rep/month, billed annually');
   if (provider.monthlyRate) {
-    const basis = provider.addOn ? ' list rate' : ', monthly billing';
-    rates.push(dollars(provider.monthlyRate) + '/rep/month' + basis);
+    rates.push(dollars(provider.monthlyRate) + '/rep/month, monthly billing');
   }
-  return rates.join(' or ') || provider.price;
+  if (!rates.length) return provider.price;
+  return (provider.startingPrice ? 'From ' : '') + rates.join(' or ');
 }
 
 function teamPrice(provider, seats) {
   if (provider.annualRate) {
-    return dollars(provider.annualRate * seats) + '/mo equivalent · ' + dollars(provider.annualRate * seats * 12) + '/yr';
+    return (provider.startingPrice ? 'From ' : '') + dollars(provider.annualRate * seats) + '/mo equivalent · ' + dollars(provider.annualRate * seats * 12) + '/yr';
   }
-  if (provider.monthlyRate) return dollars(provider.monthlyRate * seats) + '/mo' + (provider.addOn ? ' for the add-on' : '');
+  if (provider.monthlyRate) return dollars(provider.monthlyRate * seats) + '/mo';
   return provider.price;
 }
 
+const fieldShortlist = [
+  {
+    id: 'repmove',
+    route: 'Save a route template for your regular stops.',
+    offline: 'Ask the vendor to save a visit in airplane mode and show it after reconnecting.',
+    notes: 'Dictate a note in RepMove. Sales Pro has one-way integrations. Check which way your notes travel.',
+  },
+  {
+    id: 'badger-maps',
+    route: 'Plan and reorder stops from your existing accounts.',
+    offline: 'Standard can navigate a downloaded Google map. It needs signal to save a new note.',
+    notes: 'Business includes voice-to-CRM and two-way sync for one CRM object. Try it on the record your team uses.',
+  },
+  {
+    id: 'map-my-customers',
+    route: 'Put accounts in driving order and add or remove stops.',
+    offline: 'Log a check-in or voice note without signal. Both sync when service returns.',
+    notes: 'Check the activity on the customer record. Industry Leader includes two-way CRM sync.',
+  },
+  {
+    id: 'leadbeam',
+    route: 'Pro includes the Compass route planner.',
+    offline: 'Have the vendor show a voice note saved offline and the record it creates after reconnection.',
+    notes: 'Pulse turns speech into mapped CRM fields. Dictate a price request and check the account, amount and next task.',
+  },
+];
+
 module.exports = {
+  fieldRows: fieldShortlist.map(row => {
+    const provider = providers.find(item => item.id === row.id);
+    return [
+      '<a href="#' + provider.id + '">' + provider.name + '</a><br>' + provider.plan,
+      row.route, row.offline, row.notes, '<strong>' + teamPrice(provider, 5) + '</strong>',
+    ];
+  }),
   providers: providers.map(provider => ({
     ...provider,
     price: provider.plan + ' · ' + seatPrice(provider),
@@ -197,7 +233,8 @@ module.exports = {
   ]),
   reviewed: 'November 17, 2026',
   faqs: [
-    { q: 'What is the best CRM for outside sales reps?', a: 'Start with Map My Customers for five or more reps covering B2B territories. Try RepMove for a smaller team that makes repeat visits.' },
+    { q: 'What is the best CRM for outside sales reps?', a: 'Start with Map My Customers if reps need to record visits while offline. Try RepMove Sales Pro for repeat routes. If the team already has a CRM and loses time planning stops, compare Badger Maps.' },
+    { q: 'How much does field sales software cost for five reps?', a: 'On annual billing, five seats work out to $270 USD per month for RepMove Sales Pro, $290 for Badger Maps Business, from $495 for Map My Customers Industry Leader and $745 for Leadbeam Pro. Include any separate CRM licences in your budget.' },
     { q: 'What is the cheapest outside sales CRM in this comparison?', a: 'Pipedrive Lite and Zoho CRM Standard each cost $14 USD per user per month on annual billing. Route planning costs extra with both setups.' },
     { q: 'Which field sales tools work offline?', a: 'Map My Customers, Skynamo, SalesRabbit and Pipedrive document offline features. Test the action your rep needs most, such as saving a note or taking an order.' },
     { q: 'What should I buy if we already have a CRM?', a: 'Check Salesforce Maps for Salesforce or RouteIQ for Zoho. Try Badger Maps if all you need is better routing. Make sure visit notes reach the correct record.' },
