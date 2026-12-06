@@ -3,7 +3,7 @@ layout: layouts/base.njk
 permalink: "/resources/outreach-vs-salesloft/"
 title: "Outreach vs Salesloft for Cold Calling: Dialers & Pricing"
 seoTitle: "Outreach vs Salesloft for Cold Calling: Dialers & Pricing"
-description: "Compare Outreach and Salesloft dialers for SDR cold calling. See 25-rep calling costs, what needs a quote and when a dedicated dialer is worth testing."
+description: "Compare Outreach and Salesloft for cold calling. See dialer costs for one, three or five reps, what needs a quote and when to try a dedicated dialer."
 canonicalUrl: "https://www.callteam.ca/resources/outreach-vs-salesloft/"
 modified: "2026-12-05"
 contentLanguage: "en-CA"
@@ -23,11 +23,12 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
 </div></section>
 
 <section class="lp-section lp-paper" id="costs"><div class="lp-wrap">
-{{ g.heading('02','Team pricing','What would 25 calling reps pay?','Assume all 25 reps call the U.S. and Canada for 12 months. The figures below cover calling before tax. Each platform subscription, implementation and any manager seats need a separate quote.') }}
-{{ g.table('Calling costs for 25 SDRs, excluding platform subscriptions',['Cost item','Outreach','Salesloft'],guide.costRows) }}
-<p class="lp-small">For 25 year-round users, every $1 difference in the monthly platform seat price changes the annual bill by $300. Outreach shows its rates with a dollar sign. Confirm the currency on your order. Salesloft’s standard billing currency is USD unless your order or invoice specifies another currency.</p>
+{{ g.heading('02','Team pricing','What does the dialer cost for one, three or five reps?','Start with the number of people who make calls. These are US/Canada voice costs before tax. Both vendors quote their platform subscriptions separately. Ask each to confirm any minimum commitment.') }}
+{{ g.table('US/Canada calling costs before the platform subscription',['Voice plan','1 caller','3 callers','5 callers'],guide.costRows) }}
+<p class="lp-small">The annual figures assume the same callers for 12 months. Outreach uses a dollar sign on its rate card. Confirm the currency on your order. Salesloft bills in USD unless your order or invoice specifies another currency.</p>
 {{ g.sources([['Outreach Voice rate card','https://www.outreach.ai/outreach-voice-pricing'],['Salesloft Dialer rates','https://help.salesloft.com/s/article/Dialer-Pricing-Guide'],['Salesloft calling terms','https://www.salesloft.com/legal/product-specific-terms'],['Salesloft billing terms','https://www.salesloft.com/legal/msa-2026-02-10']]) }}
-<div class="sg-two sg-after"><div><h3>What counts as a minute?</h3><p>Outreach rounds each connected call up to a whole minute. A 70-second conversation through the computer counts as two minutes. Bridging through a rep’s external phone doubles the minute usage.</p>{{ g.sources([['How Outreach bills voice minutes','https://support.outreach.io/support/solutions/articles/159000426400-understanding-outreach-voice-billing']]) }}</div><div><h3>When can Salesloft charge an overage?</h3><p>Salesloft may charge for excess usage if the team goes over its pooled threshold in any two months within a rolling 12-month period. Get the rate in writing if your busy season could put you over.</p></div></div>
+<div class="sg-two sg-after"><div><h3>What counts as a minute?</h3><p>Outreach rounds each connected call up to a whole minute. A 70-second conversation through the computer counts as two minutes. Bridging through a rep’s external phone doubles the minute usage.</p>{{ g.sources([['How Outreach bills voice minutes','https://support.outreach.io/support/solutions/articles/159000426400-understanding-outreach-voice-billing']]) }}</div><div><h3>When can Salesloft charge an overage?</h3><p>Salesloft pools 3,000 minutes a month per licensed unlimited caller. That gives three callers 9,000 minutes and five callers 15,000. Salesloft may charge for excess usage if the team exceeds its threshold in any two months within a rolling year.</p></div></div>
+<p class="lp-small">With Salesloft’s variable LocalDial pricing, a new local number costs $1 to set up and $1 per month to keep. Ask whether your calling module covers the area codes you need.</p>
 <p class="dg-related"><a href="#buying-questions">Copy the five questions to send with your quote request →</a></p>
 </div></section>
 
