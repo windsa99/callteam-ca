@@ -1,0 +1,140 @@
+---
+layout: layouts/base.njk
+permalink: "/b2b-lead-generation-usa/"
+canonicalUrl: "https://www.callteam.ca/b2b-lead-generation-usa/"
+title: "B2B lead generation services for U.S. companies"
+seoTitle: "U.S. B2B Lead Generation Services From $4,000/mo | CallTeam"
+description: "Hire CallTeam for B2B cold calling and appointment setting in the U.S. See results from 24,901 dials, review a sample handoff and get a written quote."
+contentLanguage: "en-US"
+date: "2026-12-05"
+modified: "2026-12-05"
+socialImage: "https://www.callteam.ca/assets/images/us-lead-generation-services.png"
+socialImageWidth: 1200
+socialImageHeight: 630
+socialImageAlt: "CallTeam B2B lead generation services for U.S. companies. 201 bookings from 24,901 U.S. dials."
+pageStyles:
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/us-lead-generation-services.css"
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set study = usCallingStudy %}
+{% set report = "/resources/us-cold-calling-benchmarks/" %}
+{% set followUpStudy = "/resources/b2b-cold-calling-report/#follow-up" %}
+{% set quote = "/b2b-appointment-setting-quote/#quote-builder" %}
+{% set example = "/us-b2b-lead-generation-campaign-example/#uce-handoff" %}
+{% set caseStudy = "/case-studies/saas-demo-appointment-setting/" %}
+{% set price = leadGenerationPricingReport.costs.callTeamMonthly | replace("/month", "") %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage", "@id": "{{ canonicalUrl }}#webpage", "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }}, "description": {{ description | json | safe }}, "inLanguage": "en-US",
+      "isPartOf": {"@id": "{{ site.websiteId }}"}, "publisher": {"@id": "{{ site.organizationId }}"},
+      "mainEntity": {"@id": "{{ canonicalUrl }}#service"}, "breadcrumb": {"@id": "{{ canonicalUrl }}#breadcrumb"},
+      "citation": ["{{ site.url }}{{ report }}","{{ site.url }}{{ followUpStudy }}","{{ site.url }}{{ caseStudy }}","{{ site.url }}/pricing/","{{ site.url }}{{ maxwellTestimonial.permalink }}"],
+      "datePublished": "{{ date | sitemapDate }}", "dateModified": "{{ modified | sitemapDate }}"
+    },
+    {
+      "@type": "Service", "@id": "{{ canonicalUrl }}#service", "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }}, "serviceType": ["B2B lead generation", "Outsourced cold calling", "B2B appointment setting"],
+      "provider": {"@id": "{{ site.organizationId }}"}, "areaServed": {"@type":"Country","name":"United States"},
+      "audience": {"@type":"BusinessAudience","audienceType":"U.S. companies selling to other businesses"},
+      "description": "CallTeam provides B2B lead generation and appointment setting for U.S. companies. Its global team researches accounts, makes live cold calls and books qualified meetings for sales reps."
+    },
+    {
+      "@type": "BreadcrumbList", "@id": "{{ canonicalUrl }}#breadcrumb",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},
+        {"@type":"ListItem","position":2,"name":"Services","item":"{{ site.url }}/services/"},
+        {"@type":"ListItem","position":3,"name":{{ title | json | safe }},"item":"{{ canonicalUrl }}"}
+      ]
+    }
+  ]
+}
+</script>
+<main class="usg" id="us-lead-generation">
+  <div class="usg-hero-wrap"><div class="usg-wrap">
+    <nav class="usg-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">U.S. lead generation</span></nav>
+    <div class="usg-hero">
+      <header class="usg-intro">
+        <h1>B2B lead generation services <span>for U.S. companies</span></h1>
+        <p>Give us the accounts you want to win, or tell us who to find. CallTeam’s reps make the cold calls, follow up with interested buyers and book qualified meetings for your sales team.</p>
+        <div class="usg-actions"><a class="usg-btn" href="{{ quote }}">Get a U.S. campaign quote <span aria-hidden="true">→</span></a><a class="usg-link" href="#sales-handoff">See what sales receives</a></div>
+      </header>
+      <aside class="usg-evidence" aria-labelledby="usg-proof-title">
+        <h2 id="usg-proof-title">U.S. calling results</h2>
+        <p class="usg-big">{{ study.totals.Meetings }} <span>bookings</span></p>
+        <p class="usg-dials">Six reps made {{ study.totals.Dials }} calls to U.S. prospects. That’s one booking per {{ study.perBooking }} dials.</p>
+        <figure class="usg-chart">
+          <figcaption>Bookings by week</figcaption>
+          <ol role="list" style="--peak: {{ study.peakWeeklyBookings }}">{% for week in study.weeks %}
+            <li><time datetime="{{ week.date }}">{{ week.label }}</time><span class="usg-bar" aria-hidden="true" style="--bookings: {{ week.bookings }}"></span><strong>{{ week.bookings }}</strong></li>
+          {% endfor %}</ol>
+        </figure>
+        <p class="usg-period">Oct. 23–Dec. 1, 2026 · First and last weeks are partial.</p>
+        <a href="{{ report }}">See the U.S. benchmark and source data</a>
+      </aside>
+    </div>
+  </div></div>
+  <nav class="usg-jump" aria-label="On this page"><div class="usg-wrap">
+    <a href="#campaign">Campaign services</a><a href="#sales-handoff">Meeting handoff</a><a href="#client-results">Client results</a><a href="#pricing">Pricing</a>
+  </div></nav>
+
+  <section class="usg-section usg-wrap" id="campaign" aria-labelledby="usg-services-title">
+    <div class="usg-section-intro"><h2 id="usg-services-title">What does CallTeam handle?</h2>
+      <p>If your sellers spend their week running demos and closing deals, we take the prospecting off their calendar.</p></div>
+    <dl class="usg-steps">
+      <div><dt>Prospect research</dt><dd>Send your list or have us build one by industry, territory and job title. We check each account against your criteria and remove existing customers and open deals before dialing.</dd></div>
+      <div><dt>Live cold calling and follow-up</dt><dd>Our reps open with a question about the buyer’s work. If the buyer asks us to call back, we agree on a time. When we reach voicemail, we leave a personal message or use a voicemail drop you’ve approved.</dd></div>
+      <div><dt>Qualification and appointment setting</dt><dd>You decide what makes a meeting worth taking. We check the buyer’s role, their reason for talking and the next step. A request for information stays in follow-up until the buyer agrees to a meeting.</dd></div>
+    </dl>
+  </section>
+
+  <div class="usg-band"><section class="usg-section usg-wrap" id="sales-handoff" aria-labelledby="usg-handoff-title">
+    <div class="usg-section-intro"><h2 id="usg-handoff-title">What will your sales rep know before the meeting?</h2>
+      <p>Here’s a sample handoff for a company selling invoice approval software to U.S. distributors. The rep can open the meeting with the problem the controller already described.</p></div>
+    <div class="usg-pair">
+      <div class="usg-record">
+        <h3>Sample CRM note</h3>
+        <dl><div><dt>Buyer</dt><dd>Controller for a distributor with three branches.</dd></div>
+          <div><dt>Reason to meet</dt><dd>Approvals come back by email. Finance calls branch managers to find out who signed off.</dd></div>
+          <div><dt>Agreed next step</dt><dd>Walk through one invoice together on Tuesday at 10:30 a.m. Chicago time. The controller set aside 20 minutes.</dd></div>
+          <div><dt>Still to confirm</dt><dd>Who approves a software purchase and what budget they have.</dd></div></dl>
+        <a href="{{ example }}">Read the call and full handoff</a>
+      </div>
+      {{ processVideoPreview("Watch a campaign from first call to handoff", "See how our reps choose accounts, qualify interest and brief the seller in 78 seconds.", "us-lead-generation") }}
+    </div>
+  </section></div>
+
+  <section class="usg-section usg-wrap" id="client-results" aria-labelledby="usg-results-title">
+    <div class="usg-section-intro"><h2 id="usg-results-title">What happened after the meetings?</h2>
+      <p>A location-data software company hired us to reach buyers who evaluate commercial properties. Our reps asked how they researched a site, then booked demos around the answers.</p></div>
+    <div class="usg-pair">
+      <div class="usg-case"><h3>Software campaign results</h3>
+        <dl><div><dt>Qualified demos in 90 days</dt><dd>11</dd></div><div><dt>Sales opportunities</dt><dd>4</dd></div><div><dt>Customers signed within six months</dt><dd>2</dd></div></dl>
+        <a href="{{ caseStudy }}">Read the software client’s case study</a>
+      </div>
+      <figure class="usg-review"><figcaption>Client review</figcaption>
+        <blockquote>“{{ maxwellTestimonial.outcome }}”</blockquote>
+        <p><strong>{{ maxwellTestimonial.name }}</strong><br>{{ maxwellTestimonial.company }}</p>
+        <a href="{{ maxwellTestimonial.permalink }}">Read the original review</a>
+      </figure>
+    </div>
+  </section>
+
+  <div class="usg-price-band"><section class="usg-section usg-wrap usg-price" id="pricing" aria-labelledby="usg-price-title">
+    <div><h2 id="usg-price-title">What does U.S. lead generation cost?</h2><p class="usg-price-line">From <strong>{{ price }}</strong> per month</p>
+      <a href="/pricing/">See CallTeam’s pricing and terms</a></div>
+    <div><p>The starting fee covers managed calling and appointment setting. You provide the offer, a ready-to-call list and access to your CRM and calendar. Your written quote includes the cost of any list building or extra calling capacity you request.</p>
+      <div class="usg-actions"><a class="usg-btn" href="{{ quote }}">Get my written quote <span aria-hidden="true">→</span></a><a href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="us-lead-generation-pricing">Book a free call</a></div>
+    </div>
+  </section></div>
+
+  <section class="usg-section usg-wrap usg-about" id="about"><h2>About CallTeam</h2>
+    <p>CallTeam is a B2B lead generation and appointment setting company for U.S. sales teams. Our global team makes live cold calls and tracks callbacks in your CRM. Each week, you see which buyers booked, who asked for more time and what your reps need to do next.</p>
+    <p>In our U.S. calling study, 42 bookings came after an earlier call to the same buyer went unanswered. <a href="{{ followUpStudy }}">See the follow-up data</a>.</p>
+    <a href="/about/">Meet the team behind the calls</a>
+  </section>
+</main>

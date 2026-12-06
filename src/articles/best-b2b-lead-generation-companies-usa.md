@@ -138,7 +138,7 @@ ctaText: "Bring your offer and the US buyers you want to reach. We’ll discuss 
 
 ## Why hire CallTeam for a US lead generation campaign?
 
-Put CallTeam on your shortlist when you need a focused US calling campaign. With our [US market entry service](/services/us-market-entry-sales/), we agree on a buyer segment, test your opening on live calls and track the objections buyers raise. Your sellers get qualified meetings and CRM notes they can use to prepare. That gives your team direct feedback from a new market while you build pipeline.
+See [CallTeam’s B2B lead generation services for U.S. companies](/b2b-lead-generation-usa/) for campaign results, a sample meeting handoff and the starting price. With our [US market entry service](/services/us-market-entry-sales/), we agree on a buyer segment, test your opening on live calls and track the objections buyers raise. Your sellers get qualified meetings and CRM notes they can use to prepare. That gives your team direct feedback from a new market while you build pipeline.
 
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 <div class="outbound-buying-video">

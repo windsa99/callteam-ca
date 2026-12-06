@@ -27,6 +27,7 @@ const weeks = rows.map(([date, week]) => ({
 }));
 module.exports = {
   weeks, counts, totals: Object.fromEntries(Object.entries(counts).map(([k,v]) => [k,fmt(v)])),
+  peakWeeklyBookings: Math.max(...rows.map(([, week]) => week.Meetings)),
   perBooking: Math.round(counts.Dials / counts.Meetings),
   perThousand: (1000 * counts.Meetings / counts.Dials).toFixed(2),
   dialRate: (100 * counts.Meetings / counts.Dials).toFixed(2),

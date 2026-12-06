@@ -213,7 +213,7 @@ The [agency versus freelance caller guide](/articles/cold-calling-agency-vs-free
 
 ## Where CallTeam adds value to a US campaign
 
-CallTeam is a practical option when a B2B company needs consistent research, calling and follow-up connected to qualification and sales handoff. We work with your offer, exclusions, account data and sales capacity to establish a campaign that your team can evaluate.
+With [CallTeam’s managed U.S. calling service](/b2b-lead-generation-usa/), your sales team gets the buyer’s reason for meeting and the agreed next step. We work with your offer, exclusions, account data and sales capacity to establish a campaign that your team can evaluate.
 
 Our callers test the relevance of the offer in conversation, handle objections, qualify the next step and document what remains unknown. AI-assisted preparation helps identify useful account context, with human responsibility for the live exchange and any commitment made to the prospect.
 
