@@ -40,7 +40,8 @@
           },
           "note": "Ask which calling and coaching features the quoted subscription includes."
         }
-      ]
+      ],
+      "teamNote": "Its product guide lists a two-seat minimum. Ask for a written price for all three callers."
     },
     {
       "id": "orum",
@@ -76,7 +77,8 @@
           },
           "note": "Coaching and other add-ons can cost extra. Confirm the package and contract term."
         }
-      ]
+      ],
+      "teamNote": "The published minimum is nine seats. Ask what the team would pay for six unused seats."
     },
     {
       "id": "close",
@@ -134,7 +136,8 @@
           },
           "note": "Calls, phone numbers and optional AI usage cost extra."
         }
-      ]
+      ],
+      "teamNote": "Growth includes the power dialer and CRM. Numbers and billed minutes cost extra."
     },
     {
       "id": "apollo",
@@ -180,7 +183,8 @@
           },
           "note": "The paid Apollo subscription and calling credits are additional. The add-on alone is not the total."
         }
-      ]
+      ],
+      "teamNote": "Add three eligible paid seats and any calling credits. Confirm the dialing features on your quoted add-on."
     },
     {
       "id": "phoneburner",
@@ -258,7 +262,8 @@
           },
           "note": "Includes in-app callbacks. Optional reputation products cost extra. Check calling limits."
         }
-      ]
+      ],
+      "teamNote": "Standard includes calling. Check Professional if the reps need browser softphone dialing."
     },
     {
       "id": "kixie",
@@ -308,7 +313,8 @@
           },
           "note": "Up to four lines. Ask whether Human Voice Detection is included in the quote."
         }
-      ]
+      ],
+      "teamNote": "Ask for the Single-Line PowerDialer quote and any minimum commitment."
     },
     {
       "id": "justcall",
@@ -384,7 +390,8 @@
           },
           "note": "Ask for the predictive or dynamic package, usage allowances and contract term."
         }
-      ]
+      ],
+      "teamNote": "Pro includes power dialing. Check how your calling region and Sales Dialer callbacks are billed."
     },
     {
       "id": "aircall",
@@ -430,7 +437,8 @@
           },
           "note": "Extra numbers and usage may cost more. AI Assist Pro is a separate add-on."
         }
-      ]
+      ],
+      "teamNote": "Three licences meet the minimum. One number is included across the team."
     },
     {
       "id": "cloudtalk",
@@ -524,7 +532,8 @@
           },
           "note": "Expert and Parallel add-on included here. Power mode is also included."
         }
-      ]
+      ],
+      "teamNote": "This setup includes Essential and the Power Dialer add-on for all three seats."
     },
     {
       "id": "mojo",
@@ -580,10 +589,15 @@
           },
           "note": "Voice, recording and lead data cost extra."
         }
-      ]
+      ],
+      "teamNote": "Three $10 access accounts plus three $89 licences. Recording and Mojo Voice are optional."
     }
   ],
   "faqs": [
+    {
+      "q": "How much does a cold call dialer cost for three reps?",
+      "a": "With three local numbers and 1,500 eligible U.S. outbound billed minutes, Aircall Professional works out to USD 162 per month on annual billing. Close Growth comes to USD 321.45 on an annual plan or USD 351.45 on monthly billing. These examples exclude tax, inbound calls, texts and optional extras."
+    },
     {
       "q": "What is the best cold calling dialer for a small sales team?",
       "a": "Start with the workflow you need and the minimum purchase. Close is worth considering when you also need a CRM. PhoneBurner and Mojo support individual callers. JustCall has a two-seat minimum, Aircall Professional needs three, and Orum’s public pricing specifies nine. Test your list and callbacks before choosing."

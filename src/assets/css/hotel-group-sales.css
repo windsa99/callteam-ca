@@ -1,0 +1,8 @@
+/* Page-specific contrast for the room block script. */
+.header-cta, .script-hero-actions .btn-primary, .script-copy-button:not(.script-share-button),
+.cta-band .btn-light, .contact-form .form-submit { background:var(--orange); color:var(--black); }
+.script-field-guide .section-label, .script-field-guide .script-kicker, .script-section-heading > div > span,
+.script-field-guide .fg-first-line strong { color:var(--black); border-left:3px solid var(--orange); padding-left:.55em; }
+.script-field-guide .script-breadcrumb a, .script-field-guide .card-link { color:var(--black); text-decoration:underline; }
+.header-cta:hover, .script-hero-actions .btn-primary:hover, .script-copy-button:not(.script-share-button):hover,
+.contact-form .form-submit:hover { background:var(--black); color:var(--orange); }
