@@ -86,3 +86,28 @@
 #zoominfo-guide [id]{scroll-margin-top:calc(var(--lp-header-offset,76px) + 85px)}
 #zoominfo-guide .lp-provider-head h3{color:#ff5a1f}
 @media(max-width:760px){#zoominfo-guide .zi-two-col,#zoominfo-guide .zi-decisions{grid-template-columns:1fr;gap:25px}#zoominfo-guide .zi-price-note{padding:24px}#zoominfo-guide .lp-brief h2{font-size:32px}#zoominfo-guide .zi-decisions h3{font-size:25px}}
+
+#zoominfo-guide .zi-picks {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+}
+#zoominfo-guide .zi-picks li {
+  display: block;
+  padding: 14px 0;
+  border-top: 1px solid #505050;
+  border-bottom: 0;
+}
+#zoominfo-guide .zi-picks li:last-child { padding-bottom: 0; }
+#zoominfo-guide .zi-picks a { color: white; text-decoration: none; }
+#zoominfo-guide .zi-picks strong {
+  color: var(--orange);
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+#zoominfo-guide .zi-picks li p { color: #ddd; font-size: 0.875rem; line-height: 1.55; }
+#zoominfo-guide .zi-picks a:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+#zoominfo-guide .lp-brief h2 { color: white; }
+#zoominfo-guide .lp-hero h1 span { display: inline; color: var(--orange); }
+#zoominfo-guide .lp-method a { text-decoration: underline; text-underline-offset: 0.15em; }
