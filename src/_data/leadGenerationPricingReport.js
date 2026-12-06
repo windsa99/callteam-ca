@@ -1,5 +1,6 @@
 const checkedDate = '2026-11-17';
 const checkedLabel = 'November 17, 2026';
+const downloadPath = '/assets/downloads/2027-b2b-lead-generation-agency-prices.csv';
 
 const callTeamMonthly = 4000;
 const belkinsSetup = 1500;
@@ -222,4 +223,4 @@ const faqs = [
   { question: 'Can CallTeam call leads from my LinkedIn or email campaign?', answer: 'Yes. We can work the accounts you already have, make live calls and add the next step to the agreed CRM workflow. We define which replies or accounts to call before launch.' },
 ];
 
-module.exports = { monthlyUsd: callTeamMonthly, checkedDate, checkedLabel, providers, costs, faqs };
+module.exports = { monthlyUsd: callTeamMonthly, checkedDate, checkedLabel, downloadPath, providers, costs, faqs };

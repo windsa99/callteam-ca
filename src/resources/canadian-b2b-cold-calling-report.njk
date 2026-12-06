@@ -6,7 +6,7 @@ seoTitle: "2027 Canadian B2B Cold Calling Report | 30 Meetings Booked"
 description: "CallTeam logged 1,013 outbound attempts for one Alberta client in November 2026. The campaign booked 30 meetings, with 14 confirmed held by month-end."
 canonicalUrl: "https://www.callteam.ca/resources/canadian-b2b-cold-calling-report/"
 date: "2026-12-02"
-modified: "2026-12-02"
+modified: "2026-12-06"
 contentLanguage: "en-CA"
 ogType: "article"
 socialImage: "https://www.callteam.ca/assets/images/canadian-b2b-cold-calling-report-2027.png"
@@ -18,13 +18,15 @@ pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-previe
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set dataPath = "/assets/downloads/canadian-b2b-cold-calling-report-2027.csv" %}
 {% set benchmark = "/resources/b2b-cold-calling-report/" %}
+{% set reportDoi = "10.5281/zenodo.24771557" %}
+{% set reportDoiUrl = "https://doi.org/" ~ reportDoi %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"inLanguage":"en-CA","breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"},"mainEntity":{"@id":"{{ canonicalUrl }}#report"}},
-    {"@type":"Report","@id":"{{ canonicalUrl }}#report","headline":{{ title | json | safe }},"description":{{ description | json | safe }},"url":"{{ canonicalUrl }}","image":{{ socialImage | json | safe }},"inLanguage":"en-CA","author":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"datePublished":"{{ date | sitemapDate }}","dateModified":"{{ modified }}","temporalCoverage":"2026-11-02/2026-11-30","mainEntityOfPage":{"@id":"{{ canonicalUrl }}#webpage"},"hasPart":{"@id":"{{ canonicalUrl }}#dataset"},"citation":["{{ site.url }}{{ benchmark }}","https://www.abstraktmg.com/our-process/"]},
-    {"@type":"Dataset","@id":"{{ canonicalUrl }}#dataset","url":"{{ canonicalUrl }}#results","name":"CallTeam Canadian B2B cold calling campaign results, November 2026","description":"Aggregate call outcomes and meeting records from one Alberta campaign, including 1,013 outbound attempts, 158 confirmed live outbound conversations, 30 campaign meetings booked and 14 confirmed held. The campaign lead separately reported two new customers.","creator":{"@id":"{{ site.organizationId }}"},"dateModified":"{{ modified }}","temporalCoverage":"2026-11-02/2026-11-30","spatialCoverage":{"@type":"Place","name":"Alberta, Canada"},"measurementTechnique":"Counts from campaign call records, distinct contact identifiers and unique meeting records. Customer count is attributed to the campaign lead.","variableMeasured":["Outbound attempts","Confirmed live outbound conversations","Distinct interested outbound contacts","Information requests","Outbound calls marked booked","Campaign meetings booked","Meetings confirmed held","Reported new customers"],"distribution":{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"{{ site.url }}{{ dataPath }}"}},
+    {"@type":"Report","@id":"{{ canonicalUrl }}#report","headline":{{ title | json | safe }},"description":{{ description | json | safe }},"url":"{{ canonicalUrl }}","image":{{ socialImage | json | safe }},"inLanguage":"en-CA","author":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"datePublished":"{{ date | sitemapDate }}","dateModified":"{{ modified }}","temporalCoverage":"2026-11-02/2026-11-30","mainEntityOfPage":{"@id":"{{ canonicalUrl }}#webpage"},"hasPart":{"@id":"{{ canonicalUrl }}#dataset"},"archivedAt":"{{ reportDoiUrl }}","citation":["{{ site.url }}{{ benchmark }}","https://www.abstraktmg.com/our-process/"]},
+    {"@type":"Dataset","@id":"{{ canonicalUrl }}#dataset","url":"{{ canonicalUrl }}#results","name":"CallTeam Canadian B2B cold calling campaign results, November 2026","description":"Aggregate call outcomes and meeting records from one Alberta campaign, including 1,013 outbound attempts, 158 confirmed live outbound conversations, 30 campaign meetings booked and 14 confirmed held. The campaign lead separately reported two new customers.","creator":{"@id":"{{ site.organizationId }}"},"dateModified":"2026-12-02","temporalCoverage":"2026-11-02/2026-11-30","spatialCoverage":{"@type":"Place","name":"Alberta, Canada"},"measurementTechnique":"Counts from campaign call records, distinct contact identifiers and unique meeting records. Customer count is attributed to the campaign lead.","variableMeasured":["Outbound attempts","Confirmed live outbound conversations","Distinct interested outbound contacts","Information requests","Outbound calls marked booked","Campaign meetings booked","Meetings confirmed held","Reported new customers"],"citation":"{{ reportDoiUrl }}","distribution":{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"{{ site.url }}{{ dataPath }}"}},
     {"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Outbound Sales Library","item":"{{ site.url }}/resources/outbound-sales-library/"},{"@type":"ListItem","position":3,"name":"Canadian cold calling report","item":"{{ canonicalUrl }}"}]}
   ]
 }
@@ -117,7 +119,7 @@ pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-previe
       <section class="report-cite" id="cite">
         <h2>Cite this report</h2>
         <blockquote class="report-quote"><p>CallTeam logged 1,013 outbound attempts in one Alberta B2B campaign in November 2026. The campaign booked 30 meetings, including inbound responses. By month-end, <a class="chart-citation" href="#meeting-chart">14 meetings</a> were confirmed held.</p></blockquote>
-        <p>CallTeam. <cite>How one Canadian B2B cold calling campaign booked 30 meetings.</cite> 2027 Canadian Cold Calling Report. Published <time datetime="{{ date | sitemapDate }}">December 2, 2026</time>. <a href="/resources/canadian-b2b-cold-calling-report/#results">Link to the results</a>.</p>
+        <p>CallTeam. <cite>How one Canadian B2B cold calling campaign booked 30 meetings.</cite> 2027 Canadian Cold Calling Report. Published <time datetime="{{ date | sitemapDate }}">December 2, 2026</time>. <a href="{{ reportDoiUrl }}">DOI {{ reportDoi }}</a>.</p>
         <div class="report-downloads"><a href="{{ dataPath }}" download>Download the aggregate figures and definitions (CSV)</a></div>
       </section>
 

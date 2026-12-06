@@ -1,9 +1,11 @@
+const { downloadPath } = require('../_data/leadGenerationPricingReport');
+
 const escapeCsv = value => '"' + String(value).replaceAll('"', '""') + '"';
 
 module.exports = class {
   data() {
     return {
-      permalink: '/assets/downloads/2027-b2b-lead-generation-agency-prices.csv',
+      permalink: downloadPath,
       eleventyExcludeFromCollections: true,
     };
   }
