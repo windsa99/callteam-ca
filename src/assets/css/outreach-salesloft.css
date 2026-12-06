@@ -1,0 +1,23 @@
+/* This guide uses dark text on CallTeam orange for its primary actions. */
+.header-cta, .contact-form .form-submit, #simple-guide .lp-button {
+  background: var(--orange);
+  color: var(--black);
+}
+.header-cta:hover, .contact-form .form-submit:hover, #simple-guide .lp-button:hover {
+  background: var(--black);
+  color: var(--orange);
+}
+/* The shared buying-guide button sets an important foreground colour. */
+#simple-guide .lp-button { color: var(--black) !important; }
+#simple-guide .lp-button:hover { color: var(--orange) !important; }
+#simple-guide .lp-hero h1 small { display: block; margin-top: .25em; }
+#simple-guide .lp-hero .lp-kicker, #simple-guide .lp-section:not(.lp-dark) .lp-kicker {
+  color: var(--black);
+  border-left: 3px solid var(--orange);
+  padding-left: .6em;
+}
+#simple-guide .lp-brief .lp-kicker { color: white; }
+#simple-guide #costs .dg-table td strong {
+  display: inline;
+  font-size: 1.05em;
+}
