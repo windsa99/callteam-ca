@@ -1,0 +1,159 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/how-hotels-find-local-corporate-accounts/"
+title: "How Hotels Find Local Corporate Accounts"
+seoTitle: "How Hotels Find Local Corporate Accounts | CallTeam"
+description: "Find nearby companies that book hotel rooms for work. Use a short cold call, qualify upcoming stays and copy a corporate account prospecting worksheet."
+canonicalUrl: "https://www.callteam.ca/resources/how-hotels-find-local-corporate-accounts/"
+contentLanguage: "en"
+ogType: "article"
+modified: "2026-12-06"
+organizationAwards:
+  - International Elite 100 Global Awards 2026
+  - Global 100 · GPMG 2027 edition
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/buyer-guides.css"
+pageScripts:
+  - "/assets/js/simple-buying-guide.js"
+---
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set script = "/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/" %}
+{% set groupScript = "/resources/cold-call-scripts/hotel-group-sales-call-script-event-planners/" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "mainEntityOfPage": "{{ canonicalUrl }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "inLanguage": "{{ contentLanguage }}",
+      "dateModified": "{{ modified }}",
+      "citation": ["{{ site.url }}{{ script }}"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumbs",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "Local hotel corporate accounts", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="cp ct-buyer-guide" id="simple-guide">
+  <header class="cp-hero">
+    <div class="cp-wrap">
+      <nav class="cp-crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Local hotel corporate accounts</span>
+      </nav>
+      <div class="cp-hero-grid">
+        <div>
+          <p class="cp-eyebrow">Hotel corporate sales</p>
+          <h1>{{ title }}</h1>
+          <p class="cp-lead">Start with companies that bring people to work near your hotel. Find out who books their rooms and when the next stay is.</p>
+          <div class="cp-actions">
+            <a class="cp-button" href="#hotel-worksheet">Get the hotel prospecting worksheet</a>
+            <a class="cp-button cp-quiet" href="#plan-hotel-outreach">Plan hotel outreach</a>
+          </div>
+          <p class="cp-credit">By CallTeam · <time datetime="{{ modified }}">December 6, 2026</time></p>
+        </div>
+        <aside class="cp-proof" aria-labelledby="hotel-opener-heading">
+          <p class="cp-proof-title" id="hotel-opener-heading">A quick hotel cold call opener</p>
+          <blockquote class="ct-buyer-call-line">“Hey, [Name]? It’s [Rep] from [Hotel]. Are you the person who handles hotel stays for your team?”</blockquote>
+          <p class="ct-buyer-proof-detail">Unsure about the title? Ask “Are you still the office manager at [Company]?”</p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#hotel-prospects">Find companies to call</a>
+      <a href="#hotel-questions">Ask and qualify</a>
+      <a href="#hotel-handoff">Get the next stay</a>
+      <a href="#hotel-worksheet">Copy the worksheet</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="hotel-prospects">
+        <div class="cp-copy">
+          <h2>Which local companies should your hotel call?</h2>
+          <p>Look for nearby job sites, business parks and offices that bring in people from out of town.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>Contractors with a local project</dt><dd>Check project announcements for companies bringing in crews. Ask for the project coordinator or whoever arranges lodging.</dd></div>
+          <div><dt>Employers that train staff on-site</dt><dd>Look for offices or training centres that bring in employees from other cities. Start with the office manager or travel coordinator.</dd></div>
+          <div><dt>Plants and warehouses with visiting teams</dt><dd>Look for new equipment, installations or site openings that may bring in vendors or technicians. Ask operations who handles their stays.</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="hotel-questions">
+        <div class="cp-copy">
+          <h2>How do you qualify a hotel account on the call?</h2>
+          <p>If you reach the main line, try “Hey, who handles hotel rooms for people visiting your [City] site?”</p>
+          <p>Once you have the right person, ask “Do you use one hotel most of the time, or book each trip as it comes up?”</p>
+        </div>
+        <dl class="cp-rows ct-buyer-objections">
+          <div><dt>“We already have a hotel.”</dt><dd>“If they’re full, can your team pick a local backup?”</dd></div>
+          <div><dt>“Head office books it.”</dt><dd>“Who reviews hotel options for your [City] site?”</dd></div>
+          <div><dt>“Just send your rates.”</dt><dd>“Sure. Is this for a trip you have coming up or a rate for regular stays?”</dd></div>
+        </dl>
+        <p class="cp-links"><a href="{{ script }}">Read the full hotel corporate accounts cold call script</a></p>
+      </section>
+      <section class="cp-section" id="hotel-handoff">
+        <div class="cp-copy">
+          <h2>What makes a hotel account worth following up?</h2>
+          <p>Ask whether your hotel is close enough to the site, what rooms they need and who can approve the stay. Agree on a next step, like checking dates or sending a quote.</p>
+        </div>
+        <div class="cp-note cp-copy">
+          <h3>Example handoff</h3>
+          <p>The project coordinator can use a backup hotel. Five technicians each need a room for three nights, plus parking for two vans. The hotel sales manager will check availability and email options on Thursday.</p>
+          <p><strong>Five rooms for three nights equals 15 room nights.</strong> Ask how often the crew visits before you estimate regular demand.</p>
+        </div>
+        <p class="cp-links"><a href="{{ groupScript }}">Use the group sales script for a one-time event</a></p>
+        <div class="ct-buyer-player">{{ processVideoWatch("Watch how CallTeam qualifies and hands off a call", "hotel-corporate-guide-handoff") }}</div>
+      </section>
+      <section class="cp-section" id="hotel-worksheet">
+        <div class="cp-copy"><h2>Hotel corporate account worksheet</h2><p>Copy one for each company. Fill it in as you learn how they book rooms.</p></div>
+        <div class="ct-buyer-tool">
+          <pre id="sg-resource-text" tabindex="0" aria-label="Hotel corporate account worksheet">Company and nearby site —
+Who books rooms and who approves the hotel —
+Reason people visit —
+Dates and how often they come —
+Rooms × nights per visit —
+Must-haves such as parking or early breakfast —
+Agreed next step and date —</pre>
+          <button class="cp-button" id="sg-copy-resource" type="button" hidden>Copy the hotel worksheet</button>
+          <p class="ct-buyer-status" id="sg-copy-status" role="status"></p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <section class="cp-close" id="plan-hotel-outreach" aria-labelledby="hotel-about-callteam">
+    <div class="cp-wrap cp-close-inner">
+      <div>
+        <h2 id="hotel-about-callteam">About CallTeam</h2>
+        <p>CallTeam is a multi-award-winning global B2B lead generation and appointment setting company. For hotels, we use human-led cold calling to find who books rooms, ask about their next stay and pass the details to your sales manager.</p>
+        <p>Our outsourced SDR team can build your prospect list or use yours. We work with companies in Canada and the U.S. and help international businesses reach buyers in either market.</p>
+        <p>We’ve made <a href="/">650,000+ outbound calls and served 150+ clients</a>. Our wins include the <a href="/awards/">2026 International Elite 100 and the 2027 Global 100</a>.</p>
+      </div>
+      <div class="cp-close-actions">
+        <p>Tell us your location and which stays you want more of. We’ll help you pick the first companies to call.</p>
+        <a class="cp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="hotel-corporate-guide-book">Book a hotel outreach planning call</a>
+        <a href="/services/b2b-appointment-setting/">Explore B2B appointment setting</a>
+      </div>
+    </div>
+  </section>
+</main>
