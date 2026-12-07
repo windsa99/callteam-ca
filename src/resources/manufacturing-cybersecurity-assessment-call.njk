@@ -1,0 +1,183 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/manufacturing-cybersecurity-assessment-call/"
+title: "Who Should Join a Manufacturing Cybersecurity Assessment Call?"
+seoTitle: "Manufacturing Cybersecurity Assessment Call | CallTeam"
+description: "Get the right decision-makers to a manufacturing cybersecurity assessment call. See who to invite, what to ask on a cold call and copy a short agenda."
+canonicalUrl: "https://www.callteam.ca/resources/manufacturing-cybersecurity-assessment-call/"
+contentLanguage: "en"
+ogType: "article"
+modified: "2026-12-06"
+organizationAwards:
+  - International Elite 100 Global Awards 2026
+  - Global 100 · GPMG 2027 edition
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/buyer-guides.css"
+pageScripts:
+  - "/assets/js/simple-buying-guide.js"
+---
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set caseStudy = "/case-studies/manufacturing-cybersecurity-appointment-setting/" %}
+{% set script = "/resources/cold-call-scripts/ot-security-cold-call-script-for-manufacturers/" %}
+{% set demo = "/resources/cold-call-audio-examples/#cybersecurity" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "mainEntityOfPage": "{{ canonicalUrl }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "inLanguage": "{{ contentLanguage }}",
+      "dateModified": "{{ modified }}",
+      "citation": ["{{ site.url }}{{ caseStudy }}", "{{ site.url }}{{ script }}", "{{ site.url }}{{ demo }}"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumbs",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "Manufacturing cybersecurity assessment call", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="cp ct-buyer-guide" id="simple-guide">
+  <header class="cp-hero">
+    <div class="cp-wrap">
+      <nav class="cp-crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Manufacturing cybersecurity assessment call</span>
+      </nav>
+      <div class="cp-hero-grid">
+        <div>
+          <p class="cp-eyebrow">Cybersecurity sales to manufacturers</p>
+          <h1>{{ title }}</h1>
+          <p class="cp-lead">Bring the IT or security lead, the person who runs the plant and the people who approve scope and budget. Aim to get every decision-maker for the next step on the same call.</p>
+          <div class="cp-actions">
+            <a class="cp-button" href="#assessment-attendees">See who to invite</a>
+            <a class="cp-button cp-quiet" href="#assessment-invite">Get the meeting invite</a>
+          </div>
+          <p class="cp-credit">By CallTeam · <time datetime="{{ modified }}">December 6, 2026</time></p>
+        </div>
+        <aside class="cp-proof" aria-labelledby="manufacturing-assessment-proof">
+          <p class="cp-proof-title" id="manufacturing-assessment-proof">CallTeam manufacturing cybersecurity campaign</p>
+          <div class="cp-proof-primary"><strong>9</strong><span>qualified appointments booked</span></div>
+          <dl>
+            <div><dt>Sales opportunities</dt><dd>3</dd></div>
+            <div><dt>Campaign period</dt><dd>90 days</dd></div>
+          </dl>
+          <p class="cp-proof-source"><a href="{{ caseStudy }}">Read the manufacturing campaign case study</a></p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#assessment-attendees">Find the decision-makers</a>
+      <a href="#assessment-call-script">Use the cold call script</a>
+      <a href="#assess-meeting-fit">Qualify the meeting</a>
+      <a href="#assessment-invite">Copy the invite and agenda</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="assessment-attendees">
+        <div class="cp-copy">
+          <h2>Which decision-makers need to be there?</h2>
+          <p>Ask who can agree on the assessment, who can approve work at the plant and who can approve a purchase. One person may cover more than one role.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>IT or security lead</dt><dd>Owns the security review and can explain what needs a closer look.</dd></div>
+          <div><dt>Plant operations or OT lead</dt><dd>Owns the equipment or systems that run production. They can say what access and timing will work for the plant.</dd></div>
+          <div><dt>Scope and budget approvers</dt><dd>Bring whoever can approve what the work covers and what the company can spend. They may be different people.</dd></div>
+          <div><dt>Procurement or vendor risk</dt><dd>Bring them in if they have to clear the provider or approve the work before it can start.</dd></div>
+          <div><dt>Current IT provider</dt><dd>Include them when they manage systems in scope or need to coordinate access with the plant team.</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="assessment-call-script">
+        <div class="cp-copy">
+          <h2>How do you find the right people on the cold call?</h2>
+          <p>Start with one plant and one reason to talk. Find out who owns security before asking for time.</p>
+        </div>
+        <div class="cp-call">
+          <p class="cp-label">Manufacturing cybersecurity opener</p>
+          <blockquote>“Hey, [Name]? It’s [Rep] from [Company]. Are you the person who handles cybersecurity for [Plant]?”</blockquote>
+          <p>“Is that handled in-house or through a provider? If we reviewed security for [Plant], who else would need to join?”</p>
+        </div>
+        <dl class="cp-rows ct-buyer-objections">
+          <div><dt>“Our provider handles it.”</dt><dd>“Got it. Does their review cover the plant floor, the office, or both?”</dd></div>
+          <div><dt>“We can’t interrupt production.”</dt><dd>“Who should we include to agree on what the review can cover and when?”</dd></div>
+          <div><dt>“Send me the details.”</dt><dd>“Sure. Who’ll review them with you, and what do they need to see?”</dd></div>
+        </dl>
+        <p class="cp-links"><a href="{{ script }}">Read the full manufacturing OT security script</a> <a href="{{ demo }}">Hear a short cybersecurity practice call</a></p>
+      </section>
+      <section class="cp-section" id="assess-meeting-fit">
+        <div class="cp-copy">
+          <h2>What makes the assessment meeting qualified?</h2>
+          <p>Confirm which plant or process they want to review and why it matters now. Ask who can agree on the scope, timing and spend. Book a time once everyone knows what the group will decide.</p>
+        </div>
+        <div class="cp-note cp-copy">
+          <h3>Ask before you send the invite</h3>
+          <p>“Besides you, who needs to sign off on the scope or budget? Can we get them and your plant lead on the same call?”</p>
+          <p>If an approver can’t attend, agree on who will brief them and when they’ll make the decision.</p>
+        </div>
+        <div class="cp-note">
+          <h3>Example handoff to the security specialist</h3>
+          <dl>
+            <div><dt>Reason</dt><dd>The IT lead wants to review the plant’s incident response plan before the next exercise.</dd></div>
+            <div><dt>Attendees</dt><dd>IT and plant operations will join. The operations director can approve the assessment budget and is on the invite.</dd></div>
+            <div><dt>Next step</dt><dd>Thursday at 10 a.m. Eastern for 15 minutes to agree on what the review should cover and which shifts to work around.</dd></div>
+          </dl>
+        </div>
+        <div class="ct-buyer-player">{{ processVideoWatch("See what CallTeam passes to sales before the meeting", "manufacturing-assessment-handoff") }}</div>
+      </section>
+      <section class="cp-section" id="assessment-invite">
+        <div class="cp-copy">
+          <h2>Copy the cybersecurity assessment invite and agenda</h2>
+          <p>Fill this in with the buyer before you send it. Put the decision you want from the call in the agenda.</p>
+        </div>
+        <div class="ct-buyer-tool">
+          <pre id="sg-resource-text" tabindex="0" aria-label="Manufacturing cybersecurity assessment meeting invite">Subject — [Plant] cybersecurity assessment planning
+IT or security owner —
+Plant operations or OT owner —
+People who approve scope and budget —
+Vendor risk, procurement or IT provider if needed —
+Date, time and time zone —
+First 5 minutes — Why this site needs a review
+Next 5 minutes — What the review covers and when it can run
+Last 5 minutes — Who approves the work and the next step
+If an approver can’t join — Who will brief them and when?</pre>
+          <button class="cp-button" id="sg-copy-resource" type="button" hidden>Copy the meeting invite</button>
+          <p class="ct-buyer-status" id="sg-copy-status" role="status"></p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <section class="cp-close" id="plan-cybersecurity-outreach" aria-labelledby="manufacturing-assessment-about">
+    <div class="cp-wrap cp-close-inner">
+      <div>
+        <h2 id="manufacturing-assessment-about">About CallTeam</h2>
+        <p>CallTeam is a multi-award-winning global B2B lead generation and appointment setting company. For cybersecurity vendors, we research target companies or work from your list. Our reps make human-led cold calls and follow up to find who owns the review and why they’re open to a meeting.</p>
+        <p>We run outsourced SDR campaigns in the U.S. and Canada and help international firms enter either market. The handoff gives your specialist the site, reason for the review and who needs to be on the call.</p>
+        <p>We’ve supported <a href="/">150+ clients and made 650,000+ outbound calls</a>. See our <a href="/awards/">Global 100 and International Elite 100 awards</a>.</p>
+      </div>
+      <div class="cp-close-actions">
+        <p>Bring one assessment you sell and a plant you want to reach. We’ll talk through who we’d call and how we’d qualify the meeting.</p>
+        <a class="cp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="manufacturing-assessment-guide-book">Book a cybersecurity campaign call</a>
+        <a href="/services/cybersecurity-lead-generation/">Explore cybersecurity lead generation</a>
+      </div>
+    </div>
+  </section>
+</main>

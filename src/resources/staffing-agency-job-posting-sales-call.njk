@@ -1,0 +1,187 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/staffing-agency-job-posting-sales-call/"
+title: "How Staffing Agencies Turn a Job Posting Into a Client Meeting"
+seoTitle: "Staffing Agency Cold Call for an Open Job | CallTeam"
+description: "Call hiring managers about a live job posting. Ask how the search is going, offer full-time or contract options and qualify the staffing intake meeting."
+canonicalUrl: "https://www.callteam.ca/resources/staffing-agency-job-posting-sales-call/"
+contentLanguage: "en"
+ogType: "article"
+modified: "2026-12-06"
+organizationAwards:
+  - International Elite 100 Global Awards 2026
+  - Global 100 · GPMG 2027 edition
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/buyer-guides.css"
+pageScripts:
+  - "/assets/js/simple-buying-guide.js"
+---
+{% from "components/inline-video.njk" import inlineWatch %}
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set script = "/resources/cold-call-scripts/it-staffing-cold-call-script-hiring-managers/" %}
+{% set demoSource = "/resources/cold-call-audio-examples/#it-staffing" %}
+{% set caseStudy = "/case-studies/hr-software-lead-generation/" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "mainEntityOfPage": "{{ canonicalUrl }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "inLanguage": "{{ contentLanguage }}",
+      "dateModified": "{{ modified }}",
+      "citation": ["{{ site.url }}{{ script }}", "{{ site.url }}{{ demoSource }}", "{{ site.url }}{{ caseStudy }}"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumbs",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "Staffing agency job posting sales call", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="cp ct-buyer-guide" id="simple-guide">
+  <header class="cp-hero">
+    <div class="cp-wrap">
+      <nav class="cp-crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Staffing agency job posting sales call</span>
+      </nav>
+      <div class="cp-hero-grid">
+        <div>
+          <p class="cp-eyebrow">Staffing agency sales</p>
+          <h1>{{ title }}</h1>
+          <p class="cp-lead">Call about one open role. Ask the hiring manager how the search is going. Find out whether they want a full-time hire or contract help, then offer a next step that fits.</p>
+          <div class="cp-actions">
+            <a class="cp-button" href="#staffing-call-script">Read the call script</a>
+            <a class="cp-button cp-quiet" href="#staffing-intake-worksheet">Get the intake worksheet</a>
+          </div>
+          <p class="cp-credit">By CallTeam · <time datetime="{{ modified }}">December 6, 2026</time></p>
+        </div>
+        <aside class="cp-proof" aria-labelledby="staffing-first-question">
+          <p class="cp-proof-title" id="staffing-first-question">What to ask the hiring manager</p>
+          <blockquote class="ct-buyer-call-line">“How’s the search going for the [Role]?”</blockquote>
+          <p class="ct-buyer-proof-detail">Hear where they need help before you talk about your talent pool.</p>
+          <p class="cp-proof-source"><a href="#staffing-options">See what to offer for each answer</a></p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#staffing-postings">Find a role to call about</a>
+      <a href="#staffing-call-script">Open the call</a>
+      <a href="#staffing-options">Offer a hiring option</a>
+      <a href="#staffing-qualify">Qualify the intake</a>
+      <a href="#staffing-intake-worksheet">Copy the worksheet</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="staffing-postings">
+        <div class="cp-copy">
+          <h2>Which job postings should a staffing agency call about?</h2>
+          <p>Start with an active role on the employer’s careers page. Pick a job in a market and specialty your agency can serve. Write down one detail you can use on the call, like the shift or start date.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>Role and location</dt><dd>Check the title, work site and posted hiring type. Note whether it’s a permanent hire or a contract.</dd></div>
+          <div><dt>Employer contact</dt><dd>Look for the hiring manager or recruiter assigned to the role. At the main number, ask who owns that specific hire.</dd></div>
+          <div><dt>What you can offer</dt><dd>Know which skills and locations your talent pool covers. If you’d need to start a fresh search, be ready to explain the first step.</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="staffing-call-script">
+        <div class="cp-copy">
+          <h2>What do you say to the hiring manager?</h2>
+          <p>Name the firm you represent and the job you saw. Give them time to answer before you offer help.</p>
+        </div>
+        <div class="cp-call">
+          <p class="cp-label">Staffing cold call opener</p>
+          <blockquote>“Hey, [Name]? It’s [Rep], calling for [Staffing Firm]. I saw the [Role] opening in [City]. Are you the person hiring for it?”</blockquote>
+          <p>Once they confirm, ask “How’s the search going?” If they’re still looking, ask “Are you set on full-time, or would contract coverage help while you search?”</p>
+        </div>
+        <p class="cp-links"><a href="{{ script }}">See the full IT staffing cold call script</a></p>
+      </section>
+      <section class="cp-section" id="staffing-options">
+        <div class="cp-copy">
+          <h2>How do you offer help without pushing for a meeting?</h2>
+          <p>Tie your offer to the gap they describe. If it’s a fit, ask what experience, start date and pay or rate range they’ve approved.</p>
+        </div>
+        <dl class="cp-rows ct-buyer-objections">
+          <div><dt>“We need a full-time hire.”</dt><dd>“We recruit [Role] in [Market]. Would it help to see a few profiles that fit the experience you need?” Make that offer when you have suitable candidates.</dd></div>
+          <div><dt>“We need someone to start soon.”</dt><dd>“Would it help to look at contract coverage while you interview for the permanent hire?” Ask which work needs covering first.</dd></div>
+          <div><dt>“We’re handling it ourselves.”</dt><dd>“Got it. Is there any part of the search you’d hand off, or are you covered?” If they’re covered, thank them and close the call.</dd></div>
+          <div><dt>“Send me something.”</dt><dd>“Sure. Would an overview of our talent pool or an example for this particular role be more useful?” Agree on how they want to follow up.</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="staffing-qualify">
+        <div class="cp-copy">
+          <h2>When is a staffing intake call worth booking?</h2>
+          <p>Confirm the job is open, the employer can use an outside firm, and the buyer wants help with a specific part of the search. Agree on who should attend and what the recruiter will cover.</p>
+        </div>
+        {% for demo in coldCallPracticeDemos %}
+          {% if demo.id == "it-staffing" %}
+          <div class="ct-buyer-player">{{ inlineWatch("Hear a recruiter check if the agency can submit candidates", demo.asset, 1920, 1080, true, "staffing-job-posting-practice") }}</div>
+          <p class="cp-fine">In this practice call, the employer’s approved agency list is closed. The recruiter thanks the buyer and logs the outcome.</p>
+          {% endif %}
+        {% endfor %}
+        <div class="cp-note">
+          <h3>Example handoff to the recruiter</h3>
+          <dl>
+            <div><dt>Role</dt><dd>Full-time help desk analyst. The IT manager still has two interviews booked.</dd></div>
+            <div><dt>Need</dt><dd>The desk needs weekday coverage in two weeks. The manager can consider a short contract and has approval to use an agency.</dd></div>
+            <div><dt>Next step</dt><dd>Thursday at 10 a.m. Eastern with the IT manager. Confirm shift hours and talk through contract start dates.</dd></div>
+          </dl>
+        </div>
+        <div class="ct-buyer-player">{{ processVideoWatch("Watch how CallTeam qualifies a buyer and hands off the meeting", "staffing-job-posting-handoff") }}</div>
+      </section>
+      <section class="cp-section" id="staffing-intake-worksheet">
+        <div class="cp-copy">
+          <h2>Copy the job posting intake worksheet</h2>
+          <p>Use one entry per opening. Pass it to your recruiter before the meeting so they can prepare for that role.</p>
+        </div>
+        <div class="ct-buyer-tool">
+          <pre id="sg-resource-text" tabindex="0" aria-label="Staffing job posting intake worksheet">Employer, role, location and posting link —
+Hiring manager and who approves agency use —
+How the search is going —
+Full-time, contract or open to either —
+Must-have skills, shift, start date and approved range —
+Can the employer accept outside candidates? —
+Option they want to see —
+Intake topic and who will join —
+Agreed next step, date and time zone —</pre>
+          <button class="cp-button" id="sg-copy-resource" type="button" hidden>Copy the intake worksheet</button>
+          <p class="ct-buyer-status" id="sg-copy-status" role="status"></p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <section class="cp-close" id="plan-staffing-outreach" aria-labelledby="staffing-posting-about">
+    <div class="cp-wrap cp-close-inner">
+      <div>
+        <h2 id="staffing-posting-about">About CallTeam</h2>
+        <p>CallTeam is a multi-award-winning B2B lead generation and appointment setting company. For staffing firms, we find employer accounts or use your list, make human-led cold calls and follow up. When an employer agrees to an intake, we pass your recruiter the role, timing and who can accept candidates.</p>
+        <p>Our outsourced SDR team works with firms in Canada and the U.S. and helps international teams sell into either market. In a related <a href="{{ caseStudy }}">HR software campaign</a>, we booked nine product demos in 90 days.</p>
+        <p>We’ve made <a href="/">650,000+ outbound calls and served 150+ clients</a>. Our awards include the <a href="/awards/">2026 International Elite 100 and 2027 Global 100</a>.</p>
+      </div>
+      <div class="cp-close-actions">
+        <p>Bring one job your agency fills well. We’ll map out which employers to call and what your recruiter needs from the first meeting.</p>
+        <a class="cp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="staffing-job-posting-guide-book">Book a staffing campaign call</a>
+        <a href="/services/staffing-agency-lead-generation/">Explore staffing agency lead generation</a>
+      </div>
+    </div>
+  </section>
+</main>
