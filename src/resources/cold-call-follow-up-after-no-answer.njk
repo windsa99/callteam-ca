@@ -1,0 +1,149 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/cold-call-follow-up-after-no-answer/"
+title: "What to Do After an Unanswered B2B Cold Call"
+seoTitle: "B2B Cold Call Follow-Up After No Answer | CallTeam"
+description: "See what CallTeam found after 24,901 dials. Learn when to try again, what to say on the next call and how to record callbacks your buyers ask for."
+canonicalUrl: "https://www.callteam.ca/resources/cold-call-follow-up-after-no-answer/"
+contentLanguage: "en"
+ogType: "article"
+modified: "2026-12-06"
+organizationAwards:
+  - International Elite 100 Global Awards 2026
+  - Global 100 · GPMG 2027 edition
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/buyer-guides.css"
+pageScripts:
+  - "/assets/js/simple-buying-guide.js"
+---
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% import "components/six-rep-research.njk" as sixRep %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set findings = sixRep.reportPath ~ "#follow-up-chart" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "mainEntityOfPage": "{{ canonicalUrl }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "inLanguage": "{{ contentLanguage }}",
+      "dateModified": "{{ modified }}",
+      "citation": ["{{ site.url }}{{ findings }}", "{{ sixRep.datasetDoiUrl }}"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumbs",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "Cold call follow-up after no answer", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="cp ct-buyer-guide" id="simple-guide">
+  <header class="cp-hero">
+    <div class="cp-wrap">
+      <nav class="cp-crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Cold call follow-up after no answer</span>
+      </nav>
+      <div class="cp-hero-grid">
+        <div>
+          <p class="cp-eyebrow">Cold call follow-up</p>
+          <h1>{{ title }}</h1>
+          <p class="cp-lead">Log the attempt. If the company still fits, try again at a different time in the buyer’s workday. If they ask you to call back, note when and what to cover.</p>
+          <div class="cp-actions">
+            <a class="cp-button" href="#follow-up-tracker">Get the callback tracker</a>
+            <a class="cp-button cp-quiet" href="#plan-call-follow-up">Plan your call follow-up</a>
+          </div>
+          <p class="cp-credit">By CallTeam · <time datetime="{{ modified }}">December 6, 2026</time></p>
+        </div>
+        <aside class="cp-proof" aria-labelledby="follow-up-evidence">
+          <p class="cp-proof-title" id="follow-up-evidence">CallTeam’s study of 24,901 outbound dials</p>
+          <div class="cp-proof-primary"><strong>20.9%</strong><span>of booking calls followed an earlier unanswered call</span></div>
+          <p class="ct-buyer-proof-detail">That’s 42 of 201 calls marked booked. We matched the earlier call to the same prospect, number and outreach sequence.</p>
+          <p class="cp-proof-source">Six reps calling U.S. prospects, October 23 to December 1, 2026. <a href="{{ findings }}">See the results and counting rules</a> · <a href="{{ sixRep.datasetDoiUrl }}">Cite the dataset</a>.</p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#log-the-call">Log the call outcome</a>
+      <a href="#second-call">Start the second call</a>
+      <a href="#follow-up-tracker">Copy the callback tracker</a>
+      <a href="#plan-call-follow-up">Plan your follow-up</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="log-the-call">
+        <div class="cp-copy">
+          <h2>When should you try the prospect again?</h2>
+          <p>If a morning call rings out, try an afternoon on another workday. Check the buyer’s time zone and confirm you have the right person and number.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>No answer</dt><dd>Log it so the next rep can see when you tried.</dd></div>
+          <div><dt>Voicemail left</dt><dd>Log the topic you mentioned so you can pick it up on your next call.</dd></div>
+          <div><dt>Buyer asked for a callback</dt><dd>Put the call on your calendar with the buyer’s time zone and topic.</dd></div>
+          <div><dt>Buyer asked you to stop</dt><dd>Record their request and close the follow-up.</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="second-call">
+        <div class="cp-copy"><h2>What do you say on the second call?</h2></div>
+        <div class="cp-call">
+          <p class="cp-label">Second call opener</p>
+          <blockquote>“Hey, [Name]? It’s [Rep] from [Company]. I tried you Monday. Are you the person who handles [work]?”</blockquote>
+          <p>“Do you handle that in-house or through a provider?”</p>
+        </div>
+        <dl class="cp-rows ct-buyer-objections">
+          <div><dt>“Send me something.”</dt><dd>“Sure. What would help more, [option A] or [option B]?”</dd></div>
+          <div><dt>“Try me Thursday.”</dt><dd>“What time works? We can pick up on [topic].”</dd></div>
+        </dl>
+        <div class="ct-buyer-player">{{ processVideoWatch("Watch how CallTeam records a requested callback", "no-answer-guide-callback") }}</div>
+      </section>
+      <section class="cp-section" id="follow-up-tracker">
+        <div class="cp-copy"><h2>Cold call follow-up tracker</h2><p>Copy these fields into your sales notes.</p></div>
+        <div class="ct-buyer-tool">
+          <pre id="sg-resource-text" tabindex="0" aria-label="Cold call follow-up tracker">Company and prospect —
+Work they handle or person to ask for —
+Last attempt and outcome —
+Reason to call again —
+Next step (redial, requested callback or close) —
+Next date, time and time zone —
+What to pick up on the call —</pre>
+          <button class="cp-button" id="sg-copy-resource" type="button" hidden>Copy the follow-up tracker</button>
+          <p class="ct-buyer-status" id="sg-copy-status" role="status"></p>
+        </div>
+        <p class="cp-links"><a href="{{ sixRep.reportPath }}">Read the full B2B cold calling report</a></p>
+      </section>
+    </div>
+  </div>
+  <section class="cp-close" id="plan-call-follow-up" aria-labelledby="follow-up-about-callteam">
+    <div class="cp-wrap cp-close-inner">
+      <div>
+        <h2 id="follow-up-about-callteam">About CallTeam</h2>
+        <p>CallTeam is a multi-award-winning B2B cold calling and appointment setting company. Our outsourced SDR team researches prospects, makes live calls and handles follow-up. When a buyer agrees to meet, your rep gets the reason and the topic.</p>
+        <p>We run lead generation for Canadian and U.S. companies and help international teams start selling into either market.</p>
+        <p>Our work has earned <a href="/awards/">International Elite 100 and Global 100 awards</a>. We’ve made <a href="/">650,000+ outbound calls and served 150+ clients</a>.</p>
+      </div>
+      <div class="cp-close-actions">
+        <p>Bring a list you want to work and tell us where follow-up gets stuck. We’ll walk through how we’d run the calls.</p>
+        <a class="cp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="no-answer-guide-book">Book a call follow-up planning session</a>
+        <a href="/services/b2b-cold-calling/">Explore human-led cold calling</a>
+      </div>
+    </div>
+  </section>
+</main>
