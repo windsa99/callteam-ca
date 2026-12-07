@@ -1,0 +1,186 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/commercial-contractor-site-walk-cold-call/"
+title: "How Commercial Contractors Book a Site Walk From a Cold Call"
+seoTitle: "Commercial Contractor Cold Call for a Site Walk | CallTeam"
+description: "Open a commercial contractor cold call with a real need. Use an HVAC script and five questions to qualify a site walk, then copy the estimator checklist."
+canonicalUrl: "https://www.callteam.ca/resources/commercial-contractor-site-walk-cold-call/"
+contentLanguage: "en"
+ogType: "article"
+modified: "2026-12-06"
+organizationAwards:
+  - International Elite 100 Global Awards 2026
+  - Global 100 · GPMG 2027 edition
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/buyer-guides.css"
+pageScripts:
+  - "/assets/js/simple-buying-guide.js"
+---
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set hvacScript = "/resources/cold-call-scripts/commercial-hvac-maintenance-cold-call-script/" %}
+{% set roofingScript = "/resources/cold-call-scripts/commercial-roofing-cold-call-script-property-managers/" %}
+{% set contractorService = "/services/commercial-contractor-lead-generation/" %}
+{% set survey = "https://knowledgelibrary.ifma.org/top-3-insights-from-our-2026-ai-digitalization-in-facilities-management-report-fm-edition/" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "mainEntityOfPage": "{{ canonicalUrl }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "inLanguage": "{{ contentLanguage }}",
+      "datePublished": "{{ modified }}",
+      "dateModified": "{{ modified }}",
+      "citation": ["{{ survey }}"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumbs",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "Commercial contractor site walk", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="cp ct-buyer-guide" id="simple-guide">
+  <header class="cp-hero">
+    <div class="cp-wrap">
+      <nav class="cp-crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Commercial contractor site walk</span>
+      </nav>
+      <div class="cp-hero-grid">
+        <div>
+          <p class="cp-eyebrow">Outbound sales for commercial trades</p>
+          <h1>{{ title }}</h1>
+          <p class="cp-lead">Open with a repair that keeps coming back or a job the building team needs to plan. Find out what they want your estimator to help them decide.</p>
+          <div class="cp-actions">
+            <a class="cp-button" href="#contractor-cold-call-script">Read the call script</a>
+            <a class="cp-button cp-quiet" href="#site-walk-checklist">Get the site walk checklist</a>
+          </div>
+          <p class="cp-credit">By CallTeam · <time datetime="{{ modified }}">December 6, 2026</time></p>
+        </div>
+        <aside class="cp-proof" aria-labelledby="site-walk-survey">
+          <p class="cp-proof-title" id="site-walk-survey">What facilities managers faced in 2026</p>
+          <div class="cp-proof-primary"><strong>20%</strong><span>cited budget limits when asked what most threatened equipment uptime.</span></div>
+          <p class="ct-buyer-proof-detail">Another 18% pointed to ageing infrastructure. The survey covered 260 U.S. facilities managers.</p>
+          <p class="cp-proof-source"><a href="{{ survey }}">Read the 2026 facilities survey</a></p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#find-a-reason">Find a reason to call</a>
+      <a href="#contractor-cold-call-script">Use the HVAC script</a>
+      <a href="#qualify-site-walk">Ask five questions</a>
+      <a href="#ask-for-the-site-walk">Book the walkthrough</a>
+      <a href="#site-walk-checklist">Copy the checklist</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="find-a-reason">
+        <div class="cp-copy">
+          <h2>What gives you a reason to call a facilities manager?</h2>
+          <p>Pick a property you can serve and a job your crew can take on. If you reach the main line, ask who handles building maintenance at that address.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>A problem that keeps coming back</dt><dd>Tenant complaints or repeat work orders can turn a routine repair into something the manager needs to review.</dd></div>
+          <div><dt>A contract coming up for renewal</dt><dd>The buyer may need a quote that covers work the current agreement leaves out, such as after-hours service.</dd></div>
+          <div><dt>Work they need to budget for</dt><dd>A roof inspection, equipment replacement or newly managed building can give the owner a reason to get a second set of eyes on the site.</dd></div>
+        </dl>
+        <p>If funds are tight, ask what has to get done this year. Keep the conversation on the work the buyer can move forward.</p>
+      </section>
+      <section class="cp-section" id="contractor-cold-call-script">
+        <div class="cp-copy">
+          <h2>What do you say on a commercial HVAC cold call?</h2>
+          <p>Start with “Hi [Name], [Rep] with [Company]. We work on commercial HVAC in [Area].” Then ask one question and let them answer.</p>
+        </div>
+        <div class="cp-call">
+          <p class="cp-label">Open on a service problem</p>
+          <blockquote>“Is there any equipment at [Property] that keeps needing a service call?”</blockquote>
+          <p>If they bring up a repeat issue, ask “When it happens, what gets disrupted?”</p>
+        </div>
+        <div class="cp-call">
+          <p class="cp-label">Open on planned work</p>
+          <blockquote>“Is the HVAC maintenance agreement at [Property] coming up for review?”</blockquote>
+          <p>If it is, ask “What would you want the next quote to cover?”</p>
+        </div>
+        <p class="cp-links"><a href="{{ hvacScript }}">Read the full HVAC maintenance script</a> <a href="{{ roofingScript }}">See the commercial roofing version</a></p>
+      </section>
+      <section class="cp-section" id="qualify-site-walk">
+        <div class="cp-copy">
+          <h2>Five questions to qualify a commercial site walk</h2>
+          <p>Ask what you still need to know. If the buyer mentions a spending limit or formal bid, find out what they can share and flag it for your estimator.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>Decision</dt><dd>“What are you hoping to decide after we’ve seen it?”</dd></div>
+          <div><dt>Scope</dt><dd>“Which building and equipment should we look at?”</dd></div>
+          <div><dt>Timing</dt><dd>“When do you need the scope or price back?”</dd></div>
+          <div><dt>People</dt><dd>“Who should walk it with us, and who signs off on the work?”</dd></div>
+          <div><dt>Access</dt><dd>“What should we arrange ahead of time to get in and work around tenants or shifts?”</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="ask-for-the-site-walk">
+        <div class="cp-copy">
+          <h2>How do you ask for the walkthrough?</h2>
+          <p>Offer a specific time once the buyer has a purpose for the visit and can arrange access. Explain what they’ll get afterwards.</p>
+        </div>
+        <div class="cp-call">
+          <p class="cp-label">Ask for the visit</p>
+          <blockquote>“Would Tuesday at ten work for our service manager to look at the two rooftop units? We’ll send you a maintenance scope you can compare before your renewal.”</blockquote>
+        </div>
+        <dl class="cp-rows ct-buyer-objections">
+          <div><dt>Review is months away</dt><dd>Ask when they start collecting quotes and agree on a callback near that date.</dd></div>
+          <div><dt>The current provider has it covered</dt><dd>Thank them for their time and record the outcome.</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="site-walk-checklist">
+        <div class="cp-copy">
+          <h2>Copy the site walk checklist for your estimator</h2>
+          <p>Fill this in while the details are fresh. Send it before the visit so the estimator can bring the right people and prepare for that property.</p>
+        </div>
+        <div class="ct-buyer-tool">
+          <pre id="sg-resource-text" tabindex="0" aria-label="Commercial site walk checklist">Property and site address —
+Site contact and best number —
+Work under review and why now —
+Attendees and who approves the work —
+Visit date, time and time zone —
+Check-in, access and work-hour restrictions —
+What the buyer expects back and by when —</pre>
+          <button class="cp-button" id="sg-copy-resource" type="button" hidden>Copy the site walk checklist</button>
+          <p class="ct-buyer-status" id="sg-copy-status" role="status"></p>
+        </div>
+        <div class="ct-buyer-player">{{ processVideoWatch("Watch how CallTeam qualifies and hands off a meeting", "commercial-site-walk-handoff") }}</div>
+      </section>
+    </div>
+  </div>
+  <section class="cp-close" id="plan-a-contractor-campaign" aria-labelledby="site-walk-about">
+    <div class="cp-wrap cp-close-inner">
+      <div>
+        <h2 id="site-walk-about">About CallTeam</h2>
+        <p>CallTeam is a global B2B lead generation and appointment setting company serving Canadian and U.S. businesses. We find properties your crew can serve or work from your list. Our reps make live cold calls, leave personal voicemails or approved voicemail drops, and follow up.</p>
+        <p>If a facilities manager wants pricing for one building first, we pass that site and the quote deadline to your estimator so they can prepare for the right job.</p>
+      </div>
+      <div class="cp-close-actions">
+        <p>Bring one trade and service area. We’ll talk through who we’d call and what your team needs before accepting a site visit.</p>
+        <a class="cp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="commercial-site-walk-guide-book">Book a contractor campaign call</a>
+        <a href="{{ contractorService }}">Explore commercial contractor lead generation</a>
+      </div>
+    </div>
+  </section>
+</main>
