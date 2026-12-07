@@ -1,0 +1,176 @@
+---
+layout: layouts/base.njk
+permalink: "/services/industrial-appointment-setting/"
+canonicalUrl: "https://www.callteam.ca/services/industrial-appointment-setting/"
+title: "B2B appointment setting for U.S. industrial sales teams"
+seoTitle: "B2B Appointment Setting for U.S. Industrial Sales | CallTeam"
+description: "CallTeam books B2B meetings with U.S. plant, operations, and procurement buyers. See the manufacturing campaign results and book a call about your accounts."
+date: "2026-12-07"
+modified: "2026-12-07"
+contentLanguage: "en-US"
+hasInlineContact: true
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/industrial-appointment-setting.css"
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% import "components/six-rep-research.njk" as sixRep %}
+{% set manufacturingCase = "/case-studies/manufacturing-cybersecurity-appointment-setting/" %}
+{% set usBenchmarks = "/resources/us-cold-calling-benchmarks/" %}
+{% set usServices = "/b2b-lead-generation-usa/" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
+      "citation": [
+        { "@id": "{{ site.url }}{{ manufacturingCase }}#article" },
+        { "@id": "{{ site.url }}{{ sixRep.datasetPath }}" }
+      ],
+      "relatedLink": [
+        "{{ site.url }}{{ usServices }}",
+        "{{ site.url }}{{ usBenchmarks }}"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ canonicalUrl }}#service",
+      "name": "Industrial B2B appointment setting",
+      "serviceType": ["B2B appointment setting", "Industrial lead generation", "B2B cold calling"],
+      "url": "{{ canonicalUrl }}",
+      "provider": { "@id": "{{ site.organizationId }}" },
+      "areaServed": [
+        { "@type": "Country", "name": "United States" },
+        { "@type": "Country", "name": "Canada" }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "{{ site.url }}/services/" },
+        { "@type": "ListItem", "position": 3, "name": "Industrial appointment setting", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="mp-page ip-page" id="industrial-appointment-setting">
+  <header class="mp-hero-shell">
+    <div class="mp-wrap">
+      <nav class="mp-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="/services/">Services</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Industrial appointment setting</span>
+      </nav>
+      <div class="mp-hero ip-hero">
+        <div class="ip-intro">
+          <h1>B2B appointment setting for <span>U.S. industrial sales teams</span></h1>
+          <p class="mp-lead">CallTeam books meetings for equipment suppliers, automation vendors, and technical service firms selling to U.S. manufacturers and distributors.</p>
+        </div>
+        <aside class="ip-proof" aria-labelledby="industrial-case-title">
+          <h2 id="industrial-case-title">90-day manufacturing campaign</h2>
+          <dl class="ip-proof-stats">
+            <div><dt>Qualified appointments</dt><dd>9</dd></div>
+            <div><dt>Sales opportunities</dt><dd>3</dd></div>
+          </dl>
+          <p>For a cybersecurity firm selling to manufacturers, the calls focused on keeping production running and recovering after outages.</p>
+          <a href="{{ manufacturingCase }}">Read the manufacturing case study</a>
+        </aside>
+        <div class="mp-actions ip-hero-cta">
+          <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="industrial-hero">Book an industrial campaign call</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mp-jump ip-jump" aria-label="On this page">
+    <div class="mp-wrap">
+      <a href="#industrial-buyers">Who we call</a>
+      <a href="#qualified-meetings">Meeting qualification</a>
+      <a href="#us-calling-data">U.S. calling data</a>
+      <a href="#industrial-campaign-call">Pricing and booking</a>
+    </div>
+  </nav>
+
+  <section class="mp-section ip-section" id="industrial-buyers">
+    <div class="mp-wrap">
+      <div class="mp-heading ip-heading">
+        <h2>Who do we call?</h2>
+        <p>We start with the plants and distributors you can serve. The buyer we call depends on what they need to solve.</p>
+      </div>
+      <dl class="ip-buyer-roles">
+        <div><dt>Maintenance and reliability</dt><dd>Recurring breakdowns, a planned overhaul, or a service contract up for renewal.</dd></div>
+        <div><dt>Plant operations and engineering</dt><dd>A production line upgrade, a downtime problem, or new equipment to evaluate.</dd></div>
+        <div><dt>Procurement and supplier teams</dt><dd>A supplier review, new vendor requirements, or an upcoming bid.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="mp-section ip-section ip-section-muted" id="qualified-meetings">
+    <div class="mp-wrap">
+      <div class="mp-heading ip-heading">
+        <h2>What qualifies as an industrial sales meeting?</h2>
+        <p>The facility fits your offer and the buyer has a role in the decision. We confirm why they want to meet and who should join.</p>
+      </div>
+      <div class="ip-handoff-grid">
+        <aside class="ip-handoff" aria-labelledby="industrial-handoff-title">
+          <h3 id="industrial-handoff-title">Example meeting handoff</h3>
+          <dl>
+            <div><dt>Buyer</dt><dd>A maintenance manager at a packaging plant.</dd></div>
+            <div><dt>Need</dt><dd>Review a conveyor upgrade before a planned shutdown.</dd></div>
+            <div><dt>Next step</dt><dd>The operations lead will join a call to review the line and the shutdown date.</dd></div>
+          </dl>
+        </aside>
+        {{ processVideoPreview("From first call to sales handoff", "See what a rep records before passing the meeting to sales.", "industrial-appointment-setting") }}
+      </div>
+      <p class="ip-resource"><a href="/articles/b2b-appointment-setting-selling-to-manufacturers/">Read the guide to selling to manufacturers</a></p>
+    </div>
+  </section>
+
+  <section class="mp-section ip-section" id="us-calling-data">
+    <div class="mp-wrap ip-benchmark">
+      <div class="mp-heading ip-heading">
+        <h2>What did CallTeam’s U.S. calling study find?</h2>
+        <p>Six reps made {{ usCallingStudy.totals.Dials }} dials to U.S. prospects from October 23 to December 1, 2026. The call records show {{ usCallingStudy.totals.Meetings }} calls marked booked across the campaigns studied.</p>
+        <p class="ip-sources">
+          <a href="{{ usBenchmarks }}">Read the U.S. study</a>
+          <a href="{{ sixRep.datasetDoiUrl }}">Zenodo dataset and DOI</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section ip-section ip-about" id="about-callteam" aria-labelledby="industrial-about-title">
+    <div class="mp-wrap">
+      <div class="mp-heading ip-heading">
+        <h2 id="industrial-about-title">About CallTeam</h2>
+        <p>CallTeam is an independent B2B lead generation and outsourced SDR company serving the United States and Canada. Our team has made <strong>650,000+ outbound calls</strong> and served <strong>150+ clients</strong>. Bring your list or have us build it. We make live calls, leave personal voicemails or use approved voicemail drops, and handle callbacks and meeting handoffs. In the manufacturing cybersecurity campaign, one buyer was actively considering a provider change. <a href="/about/">Read our company background</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-final ip-final" id="industrial-campaign-call">
+    <div class="mp-wrap">
+      <h2>Plan your industrial calling campaign</h2>
+      <p>Bring your offer, service area, and one account you’d like to win. We’ll scope the first campaign together.</p>
+      <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="industrial-final">Book an industrial campaign call</a>
+      <p class="mp-small">Managed U.S. calling starts at <strong>US$4,000 per month</strong> when you bring a list that’s ready to call. <a href="{{ usServices }}#pricing">See what’s included</a>.</p>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,96 @@
+.ip-page .ip-hero {
+  grid-template-areas: "intro proof" "booking proof";
+  grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr);
+  gap: 20px clamp(30px, 6vw, 78px);
+  align-items: center;
+}
+.ip-intro { grid-area: intro; align-self: end; }
+.ip-page .ip-hero-cta { grid-area: booking; align-self: start; margin: 0; }
+.ip-page .ip-intro .mp-lead { margin-bottom: 0; }
+.ip-proof {
+  grid-area: proof;
+  min-width: 0;
+  padding: clamp(18px, 3vw, 32px);
+  border-top: 4px solid var(--mp-orange);
+  border-radius: 4px;
+  background: #181818;
+  color: white;
+}
+.ip-page .ip-proof h2 { font-size: 20px; letter-spacing: -.01em; }
+.ip-proof-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0;
+}
+.ip-proof-stats div { display: flex; flex-direction: column-reverse; gap: 6px; justify-content: end; }
+.ip-proof-stats div + div { border-left: 1px solid #555; padding-left: 16px; }
+.ip-proof-stats dt { font-size: 13px; font-weight: 600; line-height: 1.4; }
+.ip-proof-stats dd {
+  margin: 0;
+  color: var(--mp-orange);
+  font: 900 clamp(42px, 5vw, 63px) / 1 Archivo, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.ip-page .ip-proof p { margin-bottom: 11px; color: #e3e3df; font-size: 15px; line-height: 1.55; }
+.ip-proof a { font-size: 14px; font-weight: 600; }
+
+.ip-page .ip-jump .mp-wrap { gap: 7px 22px; }
+.ip-page .ip-section { padding: clamp(32px, 5vw, 62px) 0; }
+.ip-section-muted { border-block: 1px solid var(--mp-line); background: var(--mp-paper); }
+.ip-page .ip-heading { max-width: 760px; margin: 0 0 18px; }
+.ip-page .ip-heading > p { margin: 11px 0 0; max-width: 66ch; }
+.ip-buyer-roles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0 14px;
+}
+.ip-buyer-roles div {
+  border: 1px solid var(--mp-line);
+  border-radius: 4px;
+  padding: 16px;
+}
+.ip-buyer-roles dt, .ip-handoff dt { font-weight: 700; line-height: 1.4; }
+.ip-buyer-roles dd, .ip-handoff dd { margin: 4px 0 0; color: var(--mp-muted); font-size: 15px; line-height: 1.5; }
+
+.ip-handoff-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 18px;
+  max-width: 970px;
+}
+.ip-handoff {
+  padding: clamp(15px, 2.5vw, 22px);
+  border: 1px solid var(--mp-line);
+  border-top: 3px solid var(--mp-orange);
+  border-radius: 4px;
+  background: white;
+}
+.ip-handoff dl { margin: 10px 0 0; }
+.ip-handoff dl > div + div { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--mp-line); }
+.ip-page .ip-resource { margin: 12px 0 0; font-size: 14px; }
+.ip-about { border-top: 1px solid var(--mp-line); }
+.ip-page :is(.ip-benchmark, .ip-about) .ip-heading { margin-bottom: 0; }
+.ip-sources { display: flex; flex-wrap: wrap; gap: 4px 17px; font-size: 14px; }
+.ip-page .ip-final { padding: clamp(32px, 5vw, 54px) 0; }
+.ip-page .ip-final .mp-small { margin: 0; }
+
+@media (max-width: 760px) {
+  .ip-page .mp-breadcrumb { padding: 12px 0; }
+  .ip-page .ip-hero {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "intro" "proof" "booking";
+    gap: 12px;
+    padding: 10px 0 23px;
+  }
+  .ip-page .ip-intro h1 { font-size: clamp(31px, 8.5vw, 46px); line-height: 1.08; }
+  .ip-page .ip-intro .mp-lead { margin-top: 10px; font-size: 16px; line-height: 1.5; }
+  .ip-buyer-roles, .ip-handoff-grid { grid-template-columns: minmax(0, 1fr); }
+  .ip-proof { padding: 15px; }
+  .ip-page .ip-proof h2 { font-size: 18px; }
+  .ip-proof-stats { margin: 11px 0; }
+  .ip-proof-stats dd { font-size: 41px; }
+  .ip-page .ip-proof p { margin-bottom: 8px; font-size: 14px; line-height: 1.45; }
+}
