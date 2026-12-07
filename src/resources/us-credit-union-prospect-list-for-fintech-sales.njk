@@ -1,0 +1,201 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/us-credit-union-prospect-list-for-fintech-sales/"
+title: "How to Build a U.S. Credit Union Prospect List for Fintech Sales"
+seoTitle: "U.S. Credit Union Prospect List for Fintech Sales | CallTeam"
+description: "Build a credit union prospect list from NCUA data. See a worked Colorado example, a short cold call for lending teams and what earns a qualified demo."
+canonicalUrl: "https://www.callteam.ca/resources/us-credit-union-prospect-list-for-fintech-sales/"
+contentLanguage: "en"
+ogType: "article"
+modified: "2026-12-06"
+organizationAwards:
+  - International Elite 100 Global Awards 2026
+  - Global 100 · GPMG 2027 edition
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/buyer-guides.css"
+pageScripts:
+  - "/assets/js/simple-buying-guide.js"
+---
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set ncua = "https://ncua.gov/analysis/credit-union-corporate-call-report-data" %}
+{% set ncuaSnapshot = "https://ncua.gov/files/publications/analysis/federally-insured-credit-union-list-june-2026.zip" %}
+{% set caseStudy = "/case-studies/credit-union-income-verification-appointment-setting/" %}
+{% set script = "/resources/cold-call-scripts/income-verification-software-cold-call-script-credit-unions/" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "mainEntityOfPage": "{{ canonicalUrl }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "inLanguage": "{{ contentLanguage }}",
+      "dateModified": "{{ modified }}",
+      "citation": ["{{ ncua }}", "{{ ncuaSnapshot }}", "{{ site.url }}{{ caseStudy }}"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumbs",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "U.S. credit union prospect list", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="cp ct-buyer-guide" id="simple-guide">
+  <header class="cp-hero">
+    <div class="cp-wrap">
+      <nav class="cp-crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">U.S. credit union prospect list</span>
+      </nav>
+      <div class="cp-hero-grid">
+        <div>
+          <p class="cp-eyebrow">Fintech sales to credit unions</p>
+          <h1>{{ title }}</h1>
+          <p class="cp-lead">Use public credit union data to find lenders your product can serve. Pick a state and filter by assets and total loans. Then find out who runs the lending process you improve.</p>
+          <div class="cp-actions">
+            <a class="cp-button" href="#colorado-shortlist">See the Colorado shortlist</a>
+            <a class="cp-button cp-quiet" href="#credit-union-worksheet">Get the prospect worksheet</a>
+          </div>
+          <p class="cp-credit">By CallTeam · <time datetime="{{ modified }}">December 6, 2026</time></p>
+        </div>
+        <aside class="cp-proof" aria-labelledby="credit-union-proof">
+          <p class="cp-proof-title" id="credit-union-proof">CallTeam lending software campaign</p>
+          <div class="cp-proof-primary"><strong>8</strong><span>qualified meetings booked</span></div>
+          <dl>
+            <div><dt>New customers signed</dt><dd>2</dd></div>
+            <div><dt>Campaign period</dt><dd>90 days</dd></div>
+          </dl>
+          <p class="cp-proof-source"><a href="{{ caseStudy }}">Read the credit union case study</a></p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#filter-credit-unions">Filter the public list</a>
+      <a href="#colorado-shortlist">See six Colorado matches</a>
+      <a href="#credit-union-opener">Find and call the buyer</a>
+      <a href="#qualify-the-demo">Qualify the demo</a>
+      <a href="#credit-union-worksheet">Copy the worksheet</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="filter-credit-unions">
+        <div class="cp-copy">
+          <h2>What should go on a credit union prospect list?</h2>
+          <p>Download the National Credit Union Administration’s list of active federally insured credit unions. Start with one market and one loan product, such as auto loans or personal loans.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>Mailing state</dt><dd>Choose a state your team can serve. Keep the charter number so you can match records if names change.</dd></div>
+          <div><dt>Total assets</dt><dd>Set a size range based on the institutions your product can support. Use the same range across the list.</dd></div>
+          <div><dt>Total loans</dt><dd>Use outstanding loan balances as a first screen for scale. Then check the credit union’s website for the exact loan product you support.</dd></div>
+        </dl>
+        <p class="cp-links"><a href="{{ ncua }}">Open the NCUA credit union data</a></p>
+      </section>
+      <section class="cp-section" id="colorado-shortlist">
+        <div class="cp-copy">
+          <h2>How did 62 Colorado records become six prospects to check?</h2>
+          <p>In the June 2026 NCUA file, 62 credit unions had a Colorado mailing address. Seven had $250 million to $750 million in assets. Six of those had at least $200 million in total loans.</p>
+        </div>
+        <div class="cp-ledger">
+          <table>
+            <caption>Colorado matches in the June 30, 2026 snapshot</caption>
+            <thead><tr><th scope="col">Credit union and mailing city</th><th scope="col">Assets</th><th scope="col">Total loans</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Partner Colorado<br><small>Arvada</small></th><td>$644M</td><td>$446M</td></tr>
+              <tr><th scope="row">Colorado Credit Union<br><small>Littleton</small></th><td>$442M</td><td>$341M</td></tr>
+              <tr><th scope="row">On Tap<br><small>Golden</small></th><td>$474M</td><td>$306M</td></tr>
+              <tr><th scope="row">Red Rocks<br><small>Littleton</small></th><td>$344M</td><td>$285M</td></tr>
+              <tr><th scope="row">Zing<br><small>Denver</small></th><td>$406M</td><td>$275M</td></tr>
+              <tr><th scope="row">Affidian<br><small>Denver</small></th><td>$360M</td><td>$239M</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cp-fine">Amounts are rounded to the nearest million. Use the <a href="{{ ncuaSnapshot }}">June 2026 NCUA workbook (ZIP)</a> to reproduce the screen.</p>
+        <div class="cp-copy">
+          <p>Check the credit union’s website before you call. If your tool supports auto lending, look for an auto loan application and note how borrowers start it.</p>
+        </div>
+      </section>
+      <section class="cp-section" id="credit-union-opener">
+        <div class="cp-copy">
+          <h2>Who should a fintech sales rep call at a credit union?</h2>
+          <p>Start with the head of consumer lending or the person running lending operations. If you reach the main line, ask who looks after applications for the type of loan you support.</p>
+        </div>
+        <div class="cp-call">
+          <p class="cp-label">Income verification opener</p>
+          <blockquote>“Hey, [Name]? It’s [Rep] from [Company]. Are you the person who handles income verification for consumer loans?”</blockquote>
+          <p>Then ask “Do borrowers send documents, or does your team use a verification tool?”</p>
+        </div>
+        <dl class="cp-rows ct-buyer-objections">
+          <div><dt>“We already use a tool.”</dt><dd>“What happens when it can’t verify someone’s income?”</dd></div>
+          <div><dt>“Someone else handles that.”</dt><dd>“Who looks after that step for personal loans?”</dd></div>
+          <div><dt>“Send me something.”</dt><dd>“Sure. Would an example for auto loans or personal loans be more useful?”</dd></div>
+        </dl>
+        <p class="cp-links"><a href="{{ script }}">Read the full credit union income verification script</a></p>
+      </section>
+      <section class="cp-section" id="qualify-the-demo">
+        <div class="cp-copy">
+          <h2>What makes a credit union software demo qualified?</h2>
+          <p>Confirm who owns the loan process, what they use today and which step they want to improve. Ask what they’d like to see and who should join. Book once they agree on an agenda and time. A brochure request goes on the follow-up list.</p>
+        </div>
+        <div class="cp-note">
+          <h3>Example demo handoff</h3>
+          <dl>
+            <div><dt>Buyer</dt><dd>The lending operations lead owns income verification for personal loans.</dd></div>
+            <div><dt>Reason</dt><dd>The team chases pay stubs when its tool can’t verify income. They want to see how those cases would be handled.</dd></div>
+            <div><dt>Demo</dt><dd>Thursday at 11 a.m. Mountain with lending operations and underwriting. Show the workflow using a sample application.</dd></div>
+          </dl>
+        </div>
+        <div class="ct-buyer-player">{{ processVideoWatch("Watch how CallTeam qualifies a buyer and hands off a meeting", "credit-union-prospect-list-handoff") }}</div>
+      </section>
+      <section class="cp-section" id="credit-union-worksheet">
+        <div class="cp-copy">
+          <h2>Copy the credit union prospect worksheet</h2>
+          <p>Use one entry per credit union. Update it with what you learn on the call so your product specialist can prepare.</p>
+        </div>
+        <div class="ct-buyer-tool">
+          <pre id="sg-resource-text" tabindex="0" aria-label="Credit union prospect worksheet">Credit union, charter number, state and NCUA quarter —
+Assets and total loans —
+Loan product and public source —
+Buyer name, title and who owns the workflow —
+How they handle the work today —
+What the buyer wants to improve —
+Agreed next step, date and time zone —
+Demo agenda and who will attend —</pre>
+          <button class="cp-button" id="sg-copy-resource" type="button" hidden>Copy the prospect worksheet</button>
+          <p class="ct-buyer-status" id="sg-copy-status" role="status"></p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <section class="cp-close" id="plan-credit-union-outreach" aria-labelledby="credit-union-about">
+    <div class="cp-wrap cp-close-inner">
+      <div>
+        <h2 id="credit-union-about">About CallTeam</h2>
+        <p>CallTeam is a multi-award-winning global B2B lead generation and appointment setting company. For fintech teams, we build prospect lists or work from yours. Our reps use human-led cold calling and follow-up to find the right lending buyer and learn what they need to see in a demo.</p>
+        <p>We run outsourced SDR campaigns in the U.S. and Canada and help international software companies reach buyers in either market. Your sales team gets the buyer’s loan product, current process and agreed agenda.</p>
+        <p>We’ve served <a href="/">150+ clients and made 650,000+ outbound calls</a>. Our work has earned recognition from <a href="/awards/">Global 100 (2027) and International Elite 100 (2026)</a>.</p>
+      </div>
+      <div class="cp-close-actions">
+        <p>Tell us what your lending software changes and where you want to sell it. We’ll work through which credit unions to call first.</p>
+        <a class="cp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="credit-union-prospect-list-book">Book a fintech campaign call</a>
+        <a href="/services/fintech-lead-generation/">Explore fintech lead generation</a>
+      </div>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,190 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/how-to-test-a-b2b-appointment-setting-company/"
+title: "How to Test a B2B Appointment Setting Company for U.S. Sales"
+seoTitle: "How to Test a B2B Appointment Setting Company for U.S. Sales"
+description: "Vet a B2B appointment setting company with a five-minute role-play. Hear a practice call, score the caller and see what sales should get before a meeting."
+canonicalUrl: "https://www.callteam.ca/resources/how-to-test-a-b2b-appointment-setting-company/"
+contentLanguage: "en"
+ogType: "article"
+modified: "2026-12-06"
+organizationAwards:
+  - International Elite 100 Global Awards 2026
+  - Global 100 · GPMG 2027 edition
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/buyer-guides.css"
+pageScripts:
+  - "/assets/js/simple-buying-guide.js"
+---
+{% from "components/inline-video.njk" import inlineWatch %}
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% import "components/six-rep-research.njk" as sixRep %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set demoSource = "/resources/cold-call-audio-examples/#cybersecurity" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "mainEntityOfPage": "{{ canonicalUrl }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "inLanguage": "{{ contentLanguage }}",
+      "dateModified": "{{ modified }}",
+      "citation": ["{{ site.url }}{{ sixRep.reportPath }}", "{{ sixRep.datasetDoiUrl }}", "{{ site.url }}{{ demoSource }}"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumbs",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "Test an appointment setting company", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="cp ct-buyer-guide" id="simple-guide">
+  <header class="cp-hero">
+    <div class="cp-wrap">
+      <nav class="cp-crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Test an appointment setting company</span>
+      </nav>
+      <div class="cp-hero-grid">
+        <div>
+          <p class="cp-eyebrow">Hiring for U.S. sales</p>
+          <h1>{{ title }}</h1>
+          <p class="cp-lead">Give the rep who’ll make your calls one U.S. account and five minutes. Play the buyer. Hear how they check who owns the work, handle an objection and agree on a next step.</p>
+          <div class="cp-actions">
+            <a class="cp-button" href="#test-scorecard">Get the test call scorecard</a>
+            <a class="cp-button cp-quiet" href="#hear-a-test-call">Hear a practice call</a>
+          </div>
+          <p class="cp-credit">By CallTeam · <time datetime="{{ modified }}">December 6, 2026</time></p>
+        </div>
+        <aside class="cp-proof" aria-labelledby="us-test-proof">
+          <p class="cp-proof-title" id="us-test-proof">CallTeam’s U.S. cold calling research</p>
+          <div class="cp-proof-primary"><strong>24,901</strong><span>dials to U.S. prospects</span></div>
+          <p class="ct-buyer-proof-detail">Six reps recorded 201 booking calls from October 23 through December 1, 2026.</p>
+          <p class="cp-proof-source"><a href="{{ sixRep.reportPath }}">See how we counted calls and bookings</a> · <a href="{{ sixRep.datasetDoiUrl }}">Cite the dataset</a></p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#run-the-test">Run the five-minute test</a>
+      <a href="#hear-a-test-call">Hear a practice call</a>
+      <a href="#review-the-handoff">Check the handoff</a>
+      <a href="#test-scorecard">Copy the scorecard</a>
+      <a href="#before-you-start">Set the pilot terms</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="run-the-test">
+        <div class="cp-copy">
+          <h2>How do you run a five-minute appointment setting test?</h2>
+          <p>Give each agency the same brief. Include one target company, the buyer’s title, what you sell and one reason the buyer might care. Use the objection you hear on most calls.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>Minute 1</dt><dd>Hand over the brief. Tell the caller which buyer you’ll play and what would make a meeting useful to your sales rep.</dd></div>
+          <div><dt>Minutes 2–4</dt><dd>Run the call. Try “We already have a provider” or use your own objection. Share details as the rep asks for them.</dd></div>
+          <div><dt>Minute 5</dt><dd>Ask them to write the note they’d put in your CRM. Read it as if you were about to take the meeting.</dd></div>
+        </dl>
+        <div class="cp-call">
+          <p class="cp-label">Start with the role check</p>
+          <blockquote>“Hey, [Name]? It’s [Rep] from [Company]. Are you the person who handles [work]?”</blockquote>
+          <p>Once they confirm, ask “Do you handle that in-house or through a provider?”</p>
+        </div>
+      </section>
+      <section class="cp-section" id="hear-a-test-call">
+        <div class="cp-copy">
+          <h2>How should the caller respond to “We have a provider”?</h2>
+          <p>Ask what the provider covered last time. In this scripted practice call, the IT lead says the team still needs to test its incident response plan.</p>
+        </div>
+        {% for demo in coldCallPracticeDemos %}
+          {% if demo.id == "cybersecurity" %}
+          <div class="ct-buyer-player">{{ inlineWatch("Play the 34-second practice call", demo.asset, 1920, 1080, true, "us-appointment-test-practice") }}</div>
+          <details class="cp-video">
+            <summary>Read the practice call transcript</summary>
+            <dl class="cp-rows">
+              {% for turn in demo.turns %}<div><dt>{{ turn.speaker }}</dt><dd>{{ turn.line }}</dd></div>{% endfor %}
+            </dl>
+          </details>
+          {% endif %}
+        {% endfor %}
+      </section>
+      <section class="cp-section" id="review-the-handoff">
+        <div class="cp-copy">
+          <h2>What should sales know before the meeting?</h2>
+          <p>CallTeam records who owns the work, why the buyer agreed to meet and what they want to cover.</p>
+        </div>
+        <div class="cp-note">
+          <h3>Handoff from the practice call</h3>
+          <dl>
+            <div><dt>Buyer</dt><dd>The IT lead owns the exercise and will bring the operations lead.</dd></div>
+            <div><dt>Reason</dt><dd>The provider checked their tools. The team still needs to test its incident response plan.</dd></div>
+            <div><dt>Next step</dt><dd>Tuesday at 10 a.m. Eastern for 15 minutes to see what an independent review would cover.</dd></div>
+          </dl>
+        </div>
+        <div class="ct-buyer-player">{{ processVideoWatch("Watch how CallTeam qualifies and hands off a meeting", "us-appointment-test-handoff") }}</div>
+      </section>
+      <section class="cp-section" id="test-scorecard">
+        <div class="cp-copy">
+          <h2>Copy the appointment setting test scorecard</h2>
+          <p>Give one point for each yes. If the caller misses a step, give them feedback and ask them to try again.</p>
+        </div>
+        <div class="ct-buyer-tool">
+          <pre id="sg-resource-text" tabindex="0" aria-label="Appointment setting test scorecard">Agency and assigned caller —
+Target account, buyer and offer —
+1. Did they confirm who owns the work? Yes / No
+2. Did they ask how the buyer handles it today? Yes / No
+3. Did they uncover a reason to keep talking? Yes / No
+4. Did they agree on a next step that fit the answer? Yes / No
+5. Did the handoff capture the buyer, reason and next step? Yes / No
+Buyer’s words to include in the handoff —
+Score out of 5 and any item to retest —</pre>
+          <button class="cp-button" id="sg-copy-resource" type="button" hidden>Copy the scorecard</button>
+          <p class="ct-buyer-status" id="sg-copy-status" role="status"></p>
+        </div>
+      </section>
+      <section class="cp-section" id="before-you-start">
+        <div class="cp-copy">
+          <h2>What should you agree on before the first week?</h2>
+          <p>Set the pilot terms before anyone calls.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>Caller and coverage</dt><dd>Confirm who will call, who covers absences and which U.S. time zones they’ll reach. Ask for the hours in the buyer’s local time.</dd></div>
+          <div><dt>List and follow-up</dt><dd>Decide who supplies contacts and handles unanswered calls, personal voicemails and promised callbacks.</dd></div>
+          <div><dt>Meeting quality</dt><dd>Ask the agency to report bookings, attendance and which meetings your sales team accepted. Decide who follows up after a no-show.</dd></div>
+        </dl>
+        <p class="cp-links"><a href="/b2b-lead-generation-usa/">See CallTeam’s U.S. B2B lead generation services</a></p>
+      </section>
+    </div>
+  </div>
+  <section class="cp-close" id="plan-us-appointments" aria-labelledby="us-test-about">
+    <div class="cp-wrap cp-close-inner">
+      <div>
+        <h2 id="us-test-about">About CallTeam</h2>
+        <p>CallTeam is a multi-award-winning B2B lead generation and appointment setting company. Our outsourced SDR team can research target accounts or use your list. We make human-led cold calls, leave personal voicemails and follow up with buyers.</p>
+        <p>We work with companies in the U.S. and Canada and help international teams enter either market. When a buyer agrees to meet, we share why they’re taking the call so your rep can prepare.</p>
+        <p>CallTeam has made <a href="/">650,000+ outbound calls and served 150+ clients</a>. Our wins include the <a href="/awards/">2026 International Elite 100 and 2027 Global 100</a>.</p>
+      </div>
+      <div class="cp-close-actions">
+        <p>Bring one U.S. account and the buyer you want to reach. We’ll talk through how we’d start the call.</p>
+        <a class="cp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="us-appointment-company-test-book">Book a U.S. campaign call</a>
+        <a href="/b2b-appointment-setting-quote/">Request a B2B appointment setting quote</a>
+      </div>
+    </div>
+  </section>
+</main>
