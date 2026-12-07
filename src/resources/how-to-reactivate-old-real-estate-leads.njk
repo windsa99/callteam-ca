@@ -1,0 +1,184 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/how-to-reactivate-old-real-estate-leads/"
+title: "How to Turn Old Real Estate Leads Into Follow-Up Appointments"
+seoTitle: "How to Reactivate Old Real Estate Leads | CallTeam"
+description: "Call old real estate leads with scripts for paused buyers and sellers. See when to book an appointment, set a callback and pass the lead to an agent."
+canonicalUrl: "https://www.callteam.ca/resources/how-to-reactivate-old-real-estate-leads/"
+contentLanguage: "en"
+ogType: "article"
+modified: "2026-12-07"
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/buyer-guides.css"
+pageScripts:
+  - "/assets/js/simple-buying-guide.js"
+---
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set caseStudy = "/case-studies/homelife-realty-lead-reactivation/" %}
+{% set buyerScript = "/resources/cold-call-scripts/real-estate-buyer-lead-follow-up-script/" %}
+{% set service = "/services/lead-reactivation/" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "mainEntityOfPage": "{{ canonicalUrl }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "inLanguage": "{{ contentLanguage }}",
+      "dateModified": "{{ modified }}",
+      "citation": ["{{ site.url }}{{ caseStudy }}"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumbs",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "Reactivate old real estate leads", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="cp ct-buyer-guide" id="simple-guide">
+  <header class="cp-hero">
+    <div class="cp-wrap">
+      <nav class="cp-crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Reactivate old real estate leads</span>
+      </nav>
+      <div class="cp-hero-grid">
+        <div>
+          <p class="cp-eyebrow">Real estate lead reactivation</p>
+          <h1>{{ title }}</h1>
+          <p class="cp-lead">Pick up where the last conversation ended. Ask what changed after they put the move on hold. Offer time with an agent when they have a property question they want to work through.</p>
+          <div class="cp-actions">
+            <a class="cp-button" href="#real-estate-reactivation-script">Read the call scripts</a>
+            <a class="cp-button cp-quiet" href="#reactivation-handoff">Get the handoff checklist</a>
+          </div>
+          <p class="cp-credit">By CallTeam · <time datetime="{{ modified }}">December 7, 2026</time></p>
+        </div>
+        <aside class="cp-proof" aria-labelledby="reactivation-proof">
+          <p class="cp-proof-title" id="reactivation-proof">CallTeam’s HomeLife Realty campaign</p>
+          <div class="cp-proof-primary"><strong>18</strong><span>follow-up appointments booked</span></div>
+          <dl>
+            <div><dt>Webinar registrations</dt><dd>36</dd></div>
+            <div><dt>Campaign period</dt><dd>6 months</dd></div>
+          </dl>
+          <p class="ct-buyer-proof-detail">We called older residential and commercial leads. A market webinar gave people a reason to reconnect.</p>
+          <p class="cp-proof-source"><a href="{{ caseStudy }}">Read the HomeLife Realty case study</a></p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#prioritise-real-estate-leads">Choose who to call</a>
+      <a href="#real-estate-reactivation-script">Use the buyer and seller scripts</a>
+      <a href="#qualify-real-estate-follow-up">Qualify the appointment</a>
+      <a href="#record-reactivation-outcome">Log the outcome</a>
+      <a href="#reactivation-handoff">Copy the handoff checklist</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="prioritise-real-estate-leads">
+        <div class="cp-copy">
+          <h2>Which real estate leads should you call first?</h2>
+          <p>Start with contacts your brokerage has cleared for outreach. Read the last note and check who owns the relationship before you open the dialler.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>They asked you to call back</dt><dd>Start with people whose agreed follow-up date has arrived. Mention what they wanted to revisit.</dd></div>
+          <div><dt>They put the move on hold</dt><dd>Look for a reason they shared, like a lease, a job move or work to finish before listing. Ask where things stand now.</dd></div>
+          <div><dt>They made an enquiry and went quiet</dt><dd>Use the area or property type they gave you. Send thin records back for review when you cannot tell why they reached out.</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="real-estate-reactivation-script">
+        <div class="cp-copy">
+          <h2>What do you say when you call an old real estate lead?</h2>
+          <p>Introduce yourself and the brokerage. Use one detail from the original conversation, then pause for the answer.</p>
+        </div>
+        <div class="cp-call">
+          <p class="cp-label">A buyer who paused the search</p>
+          <blockquote>“Hi [Name], [Rep] with [Brokerage]. You were looking at townhomes in [Area] and wanted to wait until you knew about your job transfer. Where did that leave your plans?”</blockquote>
+          <p>If the transfer happened, ask which areas fit the new commute.</p>
+        </div>
+        <div class="cp-call">
+          <p class="cp-label">A seller who planned to wait</p>
+          <blockquote>“Hi [Name], [Rep] with [Brokerage]. We spoke about selling after the work on your place was done. Is a sale still on your mind?”</blockquote>
+          <p>If it is, ask what they need to figure out first, such as timing or what comparable homes sold for.</p>
+        </div>
+        <p class="cp-links"><a href="{{ buyerScript }}">Use the buyer follow-up script for a new online enquiry</a></p>
+      </section>
+      <section class="cp-section" id="qualify-real-estate-follow-up">
+        <div class="cp-copy">
+          <h2>When is a follow-up appointment worth booking?</h2>
+          <p>Book when the person wants an agent’s help with a decision and agrees to a time. Get enough detail so the agent can prepare.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>What they want to do</dt><dd>Ask buyers what they’re looking for now. Confirm which property a seller wants to discuss.</dd></div>
+          <div><dt>What could affect the timing</dt><dd>“Is there something that has to happen before you can move?”</dd></div>
+          <div><dt>What the agent should cover</dt><dd>“What would you like to get out of that conversation?”</dd></div>
+        </dl>
+        <div class="cp-note">
+          <p>“Would 15 minutes with our agent on Thursday help you compare those two areas before you renew your lease?”</p>
+        </div>
+      </section>
+      <section class="cp-section" id="record-reactivation-outcome">
+        <div class="cp-copy">
+          <h2>What should you record after the call?</h2>
+          <p>Use an outcome that tells the next person what to do. Keep the webinar and appointment totals separate in your reporting.</p>
+        </div>
+        <dl class="cp-rows ct-buyer-objections">
+          <div><dt>Appointment booked</dt><dd>Confirm the time, time zone, who will join and the question the agent should cover.</dd></div>
+          <div><dt>Callback agreed</dt><dd>Set a date and record what the lead expects to know by then.</dd></div>
+          <div><dt>Information requested</dt><dd>Send the market update, replay or property details they asked for. Record exactly what you sent.</dd></div>
+          <div><dt>Plans changed</dt><dd>Close the enquiry if they bought, sold or are already working with an agent.</dd></div>
+          <div><dt>No more contact</dt><dd>Update their contact preference so the record comes off the calling list.</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="reactivation-handoff">
+        <div class="cp-copy">
+          <h2>Copy the real estate reactivation handoff checklist</h2>
+          <p>Quote the prospect’s question in the notes so the agent knows how to open the meeting.</p>
+        </div>
+        <div class="ct-buyer-tool">
+          <pre id="sg-resource-text" tabindex="0" aria-label="Real estate reactivation handoff checklist">Original enquiry and date —
+What changed since then —
+Current property need and area —
+What the lead wants help deciding —
+Agreed action and due date —
+Appointment or callback time and time zone —
+Agent or rep who owns the next step —</pre>
+          <button class="cp-button" id="sg-copy-resource" type="button" hidden>Copy the handoff checklist</button>
+          <p class="ct-buyer-status" id="sg-copy-status" role="status"></p>
+        </div>
+        <div class="ct-buyer-player">{{ processVideoWatch("Watch what CallTeam puts in a meeting handoff", "real-estate-reactivation-handoff") }}</div>
+      </section>
+    </div>
+  </div>
+  <section class="cp-close" id="plan-real-estate-reactivation" aria-labelledby="reactivation-about">
+    <div class="cp-wrap cp-close-inner">
+      <div>
+        <h2 id="reactivation-about">About CallTeam</h2>
+        <p>CallTeam is a Calgary-based B2B lead generation agency serving teams in Canada and the U.S. We’ve made <a href="/b2b-lead-generation-canada/">650,000+ outbound calls and served 150+ clients</a>. CallTeam earned the <a href="/awards/">2026 International Elite 100 for B2B outbound calling and appointment setting</a>.</p>
+        <p>For real estate brokerages, we run CRM lead reactivation campaigns. Our reps review past enquiries, make live follow-up calls and leave personal voicemails or approved voicemail drops. When a buyer or seller wants to speak with an agent, we book the conversation and pass along their property needs and timing.</p>
+      </div>
+      <div class="cp-close-actions">
+        <p>Bring one batch of past enquiries. We’ll help you choose a first group to call based on the history in your CRM.</p>
+        <a class="cp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="real-estate-reactivation-guide-book">Book a lead reactivation call</a>
+        <a href="{{ service }}">Explore lead reactivation services</a>
+      </div>
+    </div>
+  </section>
+</main>

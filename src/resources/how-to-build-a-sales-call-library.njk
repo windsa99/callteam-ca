@@ -1,0 +1,169 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/how-to-build-a-sales-call-library/"
+title: "How to Build a Sales Call Library for SDR Coaching"
+seoTitle: "How to Build a Sales Call Library for SDR Coaching | CallTeam"
+description: "Build a sales call library with three SDR coaching clips for openers, objections and handoffs. Copy the catalog template and try a 10-minute drill."
+canonicalUrl: "https://www.callteam.ca/resources/how-to-build-a-sales-call-library/"
+contentLanguage: "en"
+ogType: "article"
+modified: "2026-12-07"
+pageStyles:
+  - "/assets/css/canada-appointment-playbook.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/buyer-guides.css"
+pageScripts:
+  - "/assets/js/simple-buying-guide.js"
+---
+{% from "components/inline-video.njk" import inlineWatch %}
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set audioExamples = "/resources/cold-call-audio-examples/" %}
+{% set handoffDemo = "/videos/callteam-process-demo/#transcript" %}
+{% set training = "/services/sdr-training/" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "mainEntityOfPage": "{{ canonicalUrl }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "inLanguage": "{{ contentLanguage }}",
+      "dateModified": "{{ modified }}",
+      "citation": ["{{ site.url }}{{ audioExamples }}", "{{ site.url }}{{ handoffDemo }}"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumbs",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "Sales call library for SDR coaching", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+<main class="cp ct-buyer-guide" id="simple-guide">
+  <header class="cp-hero">
+    <div class="cp-wrap">
+      <nav class="cp-crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Sales call library for SDR coaching</span>
+      </nav>
+      <div class="cp-hero-grid">
+        <div>
+          <p class="cp-eyebrow">Coaching for sales development reps</p>
+          <h1>{{ title }}</h1>
+          <p class="cp-lead">Give reps a place to find an example before their next call block. Save the moments that show what to ask, what to listen for and what to pass to sales.</p>
+          <div class="cp-actions">
+            <a class="cp-button" href="#sales-call-coaching-clips">Watch the three examples</a>
+            <a class="cp-button cp-quiet" href="#sales-call-library-template">Get the clip template</a>
+          </div>
+          <p class="cp-credit">By CallTeam · <time datetime="{{ modified }}">December 7, 2026</time></p>
+        </div>
+        <aside class="cp-proof" aria-labelledby="call-library-start">
+          <p class="cp-proof-title" id="call-library-start">When the follow-up stalls</p>
+          <blockquote class="ct-buyer-call-line">“They asked for info. I sent the deck and never heard back.”</blockquote>
+          <p class="ct-buyer-proof-detail">Replay the buyer’s request. Have the rep try one question that would tell them what to send.</p>
+          <p class="cp-proof-source"><a href="#coach-the-objection">See the coaching example</a></p>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <div class="cp-wrap cp-guide">
+    <nav class="cp-index" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#organise-sales-call-library">Organise your clips</a>
+      <a href="#sales-call-coaching-clips">Watch the examples</a>
+      <a href="#sdr-coaching-drill">Run a coaching drill</a>
+      <a href="#sales-call-library-template">Copy the template</a>
+    </nav>
+    <div class="cp-body">
+      <section class="cp-section" id="organise-sales-call-library">
+        <div class="cp-copy">
+          <h2>How do you organise a sales call library?</h2>
+          <p>Start with a shared sheet and links your team already has permission to use. Include the buyer’s reply so reps can hear what happened next.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>Pick the moment</dt><dd>Choose a short exchange where a rep’s choice gives the team something to discuss.</dd></div>
+          <div><dt>Name what happened</dt><dd>Use a name someone would search for, like “Asking who owns the first call.” Add the start and end timestamps.</dd></div>
+          <div><dt>Tag the skill</dt><dd>Use a few consistent labels, such as opener, objection and handoff. Add the buyer role if it changes how you’d handle the call.</dd></div>
+          <div><dt>Give someone ownership</dt><dd>Assign one person to check access, remove outdated examples and add clips from the situations reps hear now.</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="sales-call-coaching-clips">
+        <div class="cp-copy">
+          <h2>Three sales call clips to start coaching with</h2>
+        </div>
+        <div class="cp-note cp-copy" id="coach-the-opener">
+          <h3>1. An opener that gets the buyer talking</h3>
+          <p>At 0:07, the rep asks who makes the first call when there’s an account the company wants to win. Listen for the pause. Have the rep adapt that question to a task their buyer owns.</p>
+          <div class="ct-buyer-player">{{ inlineWatch("Watch the 35-second opener lesson", callingLessons.opener.asset, 720, 1280, true, "call-library-opener") }}</div>
+        </div>
+        <div class="cp-note cp-copy" id="coach-the-objection" style="scroll-margin-top: 92px;">
+          <h3>2. A reply to “Send me information”</h3>
+          <p>At 0:03, the rep asks the buyer to choose which information would help. Practise offering two things your team can actually send. Ask the rep to write down which one the buyer picked.</p>
+          <div class="ct-buyer-player">{{ inlineWatch("Watch the 35-second objection lesson", callingLessons.information.asset, 720, 1280, true, "call-library-objection") }}</div>
+        </div>
+        <div class="cp-note cp-copy" id="coach-the-handoff">
+          <h3>3. A handoff that helps sales prepare</h3>
+          <p>At 0:49 in the process demo, the handoff covers the buyer’s situation, call notes, open questions and agreed next step. Give the rep a sample booking and have them write the note the seller should get.</p>
+          <div class="ct-buyer-player">{{ processVideoWatch("Watch the CallTeam handoff demo", "call-library-handoff") }}</div>
+          <p class="cp-links"><a href="{{ handoffDemo }}">Read the process video transcript</a></p>
+        </div>
+        <p class="cp-links"><a href="{{ audioExamples }}">Browse more cold call practice examples</a></p>
+      </section>
+      <section class="cp-section" id="sdr-coaching-drill">
+        <div class="cp-copy">
+          <h2>How do you use a clip in a 10-minute SDR coaching drill?</h2>
+          <p>Pick something the rep wants to handle better this week.</p>
+        </div>
+        <dl class="cp-rows">
+          <div><dt>Two minutes to listen</dt><dd>Play the clip and have the rep point to the moment that changed the conversation.</dd></div>
+          <div><dt>Five minutes to practise</dt><dd>Role-play the same situation with a buyer they actually call. Rerun it with a different buyer answer.</dd></div>
+          <div><dt>Three minutes to agree what to try</dt><dd>Write down one change. Pick the next live call you’ll review together to see how it landed.</dd></div>
+        </dl>
+      </section>
+      <section class="cp-section" id="sales-call-library-template">
+        <div class="cp-copy">
+          <h2>Copy the sales call library template</h2>
+          <p>Use one row per clip. A new rep should be able to find the example and know what to practise without asking the manager.</p>
+        </div>
+        <div class="ct-buyer-tool">
+          <pre id="sg-resource-text" tabindex="0" aria-label="Sales call library template">Clip title —
+Stage or skill tag —
+Link and time range —
+Buyer role and situation —
+What to listen for —
+What the rep should practise —
+Owner and last review date —</pre>
+          <button class="cp-button" id="sg-copy-resource" type="button" hidden>Copy the clip template</button>
+          <p class="ct-buyer-status" id="sg-copy-status" role="status"></p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <section class="cp-close" id="coach-your-sdr-team" aria-labelledby="call-library-about">
+    <div class="cp-wrap cp-close-inner">
+      <div>
+        <h2 id="call-library-about">About CallTeam</h2>
+        <p>CallTeam provides SDR training and cold call coaching for B2B sales teams in Canada and the U.S. We review recordings, practise objection handling and use a scorecard to work on lead qualification. The team behind CallTeam has coached <a href="/awards/">1,000+ sellers</a>.</p>
+        <p>Our <a href="/services/outsourced-sdr/">outsourced SDR services</a> bring that experience to managed B2B lead generation. We research target accounts, make human-led cold calls, follow up and book qualified sales appointments. Your salesperson gets the buyer’s reason for meeting and what they want to discuss.</p>
+      </div>
+      <div class="cp-close-actions">
+        <p>Bring a call your team could learn from. We’ll help you pick the skill to coach and what to look for on the next call.</p>
+        <a class="cp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="sales-call-library-guide-book">Talk about SDR coaching</a>
+        <a href="{{ training }}">Explore CallTeam’s SDR training</a>
+      </div>
+    </div>
+  </section>
+</main>
