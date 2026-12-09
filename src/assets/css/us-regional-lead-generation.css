@@ -14,6 +14,12 @@
 .region-proof dl div { display: flex; flex-direction: column; }
 .region-proof dd { order: -1; color: var(--orange); margin: 0 0 7px; font: 900 clamp(33px, 4.7vw, 66px)/1 Archivo, sans-serif; letter-spacing: -.05em; }
 .region-proof dt { font-size: 14px; line-height: 1.4; }
+#houston-lead-generation .region-proof { container-type: inline-size; }
+#houston-lead-generation .region-proof dl { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+#houston-lead-generation .region-proof dd {
+  font-size: 31px;
+  font-size: clamp(26px, 13cqi, 58px);
+}
 .region-page .region-proof p { color: #dfdfdd; margin-bottom: 10px; }
 .region-page .mp-jump a, .region-proof a { font-weight: 600; font-size: 14px; }
 .region-page .mp-jump .mp-wrap { gap: 10px 25px; }
