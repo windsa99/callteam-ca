@@ -1,0 +1,198 @@
+---
+layout: layouts/base.njk
+permalink: "/b2b-lead-generation-eastern-ontario/"
+canonicalUrl: "https://www.callteam.ca/b2b-lead-generation-eastern-ontario/"
+title: "B2B lead generation in Eastern Ontario"
+seoTitle: "Eastern Ontario B2B Lead Generation | CallTeam"
+description: "Reach buyers in Ottawa, Kingston, Brockville and Cornwall with CallTeam’s B2B lead generation, cold calling and appointment setting services."
+date: "2026-12-09"
+modified: "2026-12-09"
+contentLanguage: "en-CA"
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/us-regional-lead-generation.css"
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set national = "/b2b-lead-generation-canada/" %}
+{% set caseStudy = "/case-studies/maxsold-partnership-outreach/" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
+      "citation": ["{{ site.url }}{{ caseStudy }}"]
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ canonicalUrl }}#service",
+      "url": "{{ canonicalUrl }}",
+      "name": "Eastern Ontario B2B lead generation and appointment setting",
+      "description": {{ description | json | safe }},
+      "serviceType": ["B2B lead generation", "B2B cold calling", "B2B appointment setting", "Outsourced SDR services"],
+      "provider": { "@id": "{{ site.organizationId }}" },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Eastern Ontario",
+        "containedInPlace": { "@type": "AdministrativeArea", "name": "Ontario, Canada" }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Canadian lead generation", "item": "{{ site.url }}{{ national }}" },
+        { "@type": "ListItem", "position": 3, "name": "Eastern Ontario", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+
+<main class="mp-page region-page" id="eastern-ontario-lead-generation">
+  <header class="mp-hero-shell region-hero-shell">
+    <div class="mp-wrap">
+      <nav class="mp-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ national }}">Canadian lead generation</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Eastern Ontario</span>
+      </nav>
+      <div class="mp-hero region-hero">
+        <div class="region-intro">
+          <h1>B2B lead generation <span>in Eastern Ontario</span></h1>
+          <p class="mp-lead">Reach business buyers in Ottawa, Kingston, Brockville and Cornwall. CallTeam researches accounts, makes live cold calls and books qualified sales meetings.</p>
+          <div class="region-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="eastern-ontario-hero">Book a free strategy call</a>
+            <a href="#eastern-ontario-buyers">See who we’d call</a>
+          </div>
+        </div>
+        <aside class="region-proof" aria-labelledby="eastern-ontario-proof-title">
+          <h2 id="eastern-ontario-proof-title">MaxSold outbound results</h2>
+          <dl>
+            <div><dt>Estate referral partnerships</dt><dd>5+</dd></div>
+            <div><dt>Auctioneer sign-ups in six months</dt><dd>17+</dd></div>
+          </dl>
+          <p>MaxSold, an auction platform with Kingston roots, used outbound calling to build its partner network.</p>
+          <a href="{{ caseStudy }}">Read the MaxSold case study</a>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mp-jump" aria-label="On this page"><div class="mp-wrap">
+    <a href="#eastern-ontario-buyers">Who we call</a>
+    <a href="#eastern-ontario-handoff">Meeting handoff</a>
+    <a href="#eastern-ontario-services">Services and pricing</a>
+    <a href="#eastern-ontario-questions">FAQs</a>
+  </div></nav>
+
+  <section class="mp-section" id="eastern-ontario-buyers" aria-labelledby="eastern-ontario-buyers-title">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="eastern-ontario-buyers-title">Who should you call in Eastern Ontario?</h2>
+        <p>The right contact depends on what you sell. We check which site needs your service and who can approve the purchase.</p>
+      </div>
+      <div class="region-checks">
+        <article>
+          <h3>Ottawa and Kanata</h3>
+          <p>For IT, cybersecurity or professional services, we call the person who runs technology or operations and find out when they plan to review their current provider.</p>
+          <a href="https://www.investottawa.ca/work-in-ottawa/tech-scene/">Explore Ottawa’s technology sector</a>
+        </article>
+        <article>
+          <h3>Kingston and Brockville</h3>
+          <p>For equipment, plant services or repairs, we speak with the site’s operations or maintenance manager about upcoming work and how they approve outside suppliers.</p>
+          <a href="https://www.investkingston.ca/sustainablemanufacturing/">See Kingston’s manufacturing profile</a>
+        </article>
+        <article>
+          <h3>Cornwall and the Highway 401 corridor</h3>
+          <p>For fleet and warehouse services, we check where the equipment is used and whether the site manager or a central purchasing team chooses suppliers.</p>
+          <a href="https://choosecornwall.ca/business/business-landscape/">See Cornwall’s logistics and distribution sector</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="eastern-ontario-handoff" aria-labelledby="eastern-ontario-handoff-title">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="eastern-ontario-handoff-title">What does a qualified meeting look like?</h2>
+        <p>Your rep gets the buyer’s role, worksite and reason for meeting, plus any timing or approval steps the buyer shared.</p>
+      </div>
+      <div class="region-split">
+        <div class="region-example">
+          <h3>Example meeting handoff for a fleet repair provider</h3>
+          <dl>
+            <div><dt>Who agreed to meet</dt><dd>A Cornwall fleet manager who helps choose where vehicles are repaired.</dd></div>
+            <div><dt>Why now</dt><dd>Some vans are spending too long out of service. The manager wants a second repair option near the depot.</dd></div>
+            <div><dt>What to bring</dt><dd>Your service radius, typical turnaround and the vehicle types you handle. Ask who needs to approve a trial job.</dd></div>
+          </dl>
+        </div>
+        {{ processVideoPreview("See how CallTeam hands off a meeting", "Watch what goes into the notes your salesperson gets before the call.", "eastern-ontario-lead-generation") }}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section" id="eastern-ontario-services" aria-labelledby="eastern-ontario-services-title">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="eastern-ontario-services-title">What does CallTeam handle?</h2>
+        <p>We agree on your territory, the roles to call and the criteria your sales team uses to accept a meeting.</p>
+      </div>
+      <div class="region-split">
+        <ul class="region-scope">
+          <li><a href="/services/b2b-lead-generation/">B2B lead generation</a> builds a list of businesses that fit your offer and service area.</li>
+          <li><a href="/services/b2b-cold-calling/">B2B cold calling</a> reaches buyers by phone and records what they tell us.</li>
+          <li><a href="/services/b2b-appointment-setting/">B2B appointment setting</a> confirms who will attend and puts the meeting on your calendar.</li>
+          <li><a href="/services/outsourced-sdr/">Outsourced SDR services</a> cover ongoing prospecting, callbacks, CRM updates and reporting by territory.</li>
+        </ul>
+        <aside class="region-example region-booking" aria-labelledby="eastern-ontario-booking-title">
+          <h3 id="eastern-ontario-booking-title">Plan your Eastern Ontario campaign</h3>
+          <p>Bring one account you want to win to a free 30-minute call. We’ll work through who to ask for and what would earn a meeting.</p>
+          <p>Monthly pricing depends on call volume, list research and the markets you want to cover. Your proposal shows the fee and billing currency.</p>
+          <div class="region-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="eastern-ontario-pricing">Book a free strategy call</a>
+            <a href="/pricing/">See CallTeam’s pricing</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="eastern-ontario-questions" aria-labelledby="eastern-ontario-questions-title">
+    <div class="mp-wrap">
+      <div class="mp-heading"><h2 id="eastern-ontario-questions-title">Eastern Ontario lead generation FAQs</h2></div>
+      <div class="mp-faqs">
+        <details open><summary>Can we start with just Ottawa or Kingston?</summary><p>Yes. Pick a city, a set of postal codes or a service radius. We can add nearby markets once you see where buyers respond.</p></details>
+        <details><summary>Can you call Eastern Ontario buyers for a company based elsewhere?</summary><p>Yes. We work within the area you can serve and follow the account assignments you set for your sales team.</p></details>
+        <details><summary>Do you track meetings held as well as booked?</summary><p>We report how many meetings we book and how many take place. When your reps share the outcomes, we can also track which meetings become sales opportunities.</p></details>
+        <details><summary>What happens when a buyer asks us to call back?</summary><p>We note the reason, agree on a time to call again and assign a rep to follow up.</p></details>
+        <details><summary>Can you run a campaign focused on Toronto and the GTA?</summary><p>Yes. See our <a href="/b2b-lead-generation-toronto/">Toronto and GTA lead generation service</a> for outreach within that market.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section region-about" aria-labelledby="eastern-ontario-about-title">
+    <div class="mp-wrap">
+      <h2 id="eastern-ontario-about-title">About CallTeam</h2>
+      <p>CallTeam is a Canadian B2B lead generation company based in Calgary, Alberta. We help companies in Canada and the U.S. with B2B outbound calling, appointment setting and outsourced sales development.</p>
+      <p>Our reps research prospects or work from your list. They make live cold calls, leave personal voicemails or use approved voicemail drops, follow up and qualify buyers. When they book a meeting, your salesperson gets the call notes and an agreed next step.</p>
+      <p>For MaxSold, we called estate law firms and trust companies to find referral partners. Our team has made 650,000+ outbound calls and supported 150+ companies.</p>
+      <a href="/about/">Meet the team behind the calls</a>
+    </div>
+  </section>
+</main>
