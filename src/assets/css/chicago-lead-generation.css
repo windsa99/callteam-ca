@@ -1,0 +1,507 @@
+.chi-page {
+  --mp-orange: var(--orange);
+  --chi-ink: #17191b;
+  --chi-muted: #535758;
+  --chi-paper: #f5f5f2;
+  --chi-line: #dedfd9;
+  color: var(--chi-ink);
+}
+
+.chi-page .mp-wrap {
+  width: min(1180px, calc(100% - 64px));
+}
+
+.chi-hero-shell {
+  background: linear-gradient(90deg, #fff 0 63%, var(--chi-paper) 63% 100%);
+  border-bottom: 1px solid var(--chi-line);
+}
+
+.chi-page .chi-breadcrumb {
+  padding: 22px 0 0;
+  font-size: 13px;
+}
+
+.chi-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr);
+  gap: clamp(28px, 5vw, 74px);
+  align-items: center;
+  padding: clamp(32px, 5vw, 66px) 0 48px;
+}
+
+.chi-page .chi-hero h1 {
+  font-size: clamp(48px, 5.3vw, 72px);
+  line-height: 1.01;
+}
+
+.chi-hero h1 span {
+  display: block;
+}
+
+.chi-page .chi-lead {
+  max-width: 590px;
+  margin: 25px 0 0;
+  color: var(--chi-muted);
+  font-size: clamp(17px, 1.65vw, 21px);
+  line-height: 1.57;
+}
+
+.chi-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 13px 21px;
+  margin-top: 25px;
+}
+
+.chi-page .mp-button {
+  min-height: 52px;
+  font-size: 15px;
+}
+
+.chi-text-link,
+.chi-proof a,
+.chi-track-record a,
+.chi-services a,
+.chi-territory-list a,
+.chi-source-links a {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.chi-proof {
+  border-top: 5px solid var(--orange);
+  border-radius: 4px;
+  padding: clamp(23px, 3.1vw, 40px);
+  background: #191b1d;
+  color: #fff;
+}
+
+.chi-page .chi-proof h2 {
+  max-width: 360px;
+  color: #fff;
+  font-size: clamp(24px, 3vw, 34px);
+}
+
+.chi-page .chi-proof p {
+  color: #dbdcd9;
+  font-size: 16px;
+}
+
+.chi-page .chi-proof .chi-proof-period {
+  margin: 8px 0 18px;
+  font-size: 14px;
+}
+
+.chi-proof-stats,
+.chi-research-stats {
+  display: grid;
+  margin: 0;
+}
+
+.chi-proof-stats {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding: 18px 0;
+  margin-bottom: 18px;
+  border-block: 1px solid #4b4e4f;
+}
+
+.chi-proof-stats div,
+.chi-research-stats div {
+  display: flex;
+  flex-direction: column;
+}
+
+.chi-proof-stats dd,
+.chi-research-stats dd {
+  order: -1;
+  margin: 0;
+  font-family: Archivo, sans-serif;
+  font-weight: 900;
+  letter-spacing: -.045em;
+  line-height: 1;
+}
+
+.chi-proof-stats dd {
+  color: var(--orange);
+  font-size: clamp(52px, 6.5vw, 82px);
+}
+
+.chi-proof-stats dt,
+.chi-research-stats dt {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.chi-track-record {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 29px;
+  padding: 17px 0 19px;
+  border-top: 1px solid var(--chi-line);
+  font-size: 14px;
+}
+
+.chi-track-record strong {
+  font-size: 16px;
+}
+
+.chi-page .chi-jump {
+  border-color: var(--chi-line);
+}
+
+.chi-page .chi-jump .mp-wrap {
+  column-gap: 26px;
+  row-gap: 10px;
+  padding-block: 17px;
+}
+
+.chi-page .chi-jump a {
+  font-size: 14px;
+}
+
+.chi-jump a:hover {
+  text-decoration: underline;
+}
+
+.chi-section {
+  padding: clamp(52px, 6.4vw, 86px) 0;
+}
+
+.chi-section-soft {
+  border-block: 1px solid var(--chi-line);
+  background: var(--chi-paper);
+}
+
+.chi-heading {
+  max-width: 790px;
+  margin-bottom: 29px;
+}
+
+.chi-page h2 {
+  font-size: clamp(32px, 4vw, 50px);
+}
+
+.chi-page h3 {
+  font-size: clamp(22px, 2.1vw, 28px);
+}
+
+.chi-page .chi-heading p {
+  max-width: 700px;
+  margin: 15px 0 0;
+  color: var(--chi-muted);
+  font-size: 17px;
+}
+
+.chi-services {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.chi-services article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 25px 21px 23px;
+  border: 1px solid var(--chi-line);
+  border-top: 3px solid var(--orange);
+  background: #fff;
+}
+
+.chi-page .chi-services article p {
+  margin: 13px 0 19px;
+  color: var(--chi-muted);
+  font-size: 16px;
+}
+
+.chi-services article a {
+  margin-top: auto;
+}
+
+.chi-territory,
+.chi-handoff,
+.chi-pricing,
+.chi-research-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(24px, 4.15vw, 60px);
+  align-items: start;
+}
+
+.chi-territory-list article {
+  padding: 17px 0 21px;
+  border-top: 1px solid var(--chi-line);
+}
+
+.chi-page .chi-territory-list article p {
+  margin: 9px 0 11px;
+}
+
+.chi-territory-photo {
+  margin: 0;
+}
+
+.chi-territory-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.chi-territory-photo figcaption {
+  margin-top: 9px;
+  color: var(--chi-muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.chi-note,
+.chi-booking {
+  padding: clamp(20px, 3.15vw, 36px);
+  border: 1px solid var(--chi-line);
+  border-top: 3px solid var(--orange);
+  background: #fff;
+}
+
+.chi-note dl {
+  margin: 18px 0 0;
+}
+
+.chi-note dl div {
+  display: grid;
+  grid-template-columns: minmax(100px, .37fr) minmax(0, 1fr);
+  gap: 15px;
+  padding: 12px 0;
+  border-top: 1px solid var(--chi-line);
+}
+
+.chi-note dt {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.chi-note dd {
+  margin: 0;
+}
+
+.chi-handoff .ct-process-preview {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.chi-research {
+  background: #191b1d;
+  color: #fff;
+}
+
+.chi-research-grid {
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  align-items: center;
+}
+
+.chi-page .chi-research p {
+  margin: 14px 0 18px;
+  color: #dbdcd9;
+}
+
+.chi-source-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 20px;
+}
+
+.chi-research-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+  padding: 20px 0;
+  border-block: 1px solid #4b4e4f;
+}
+
+.chi-research-stats dd {
+  color: var(--orange);
+  font-size: clamp(28px, 3.6vw, 52px);
+}
+
+.chi-page .chi-pricing p {
+  margin: 14px 0 19px;
+}
+
+.chi-page .chi-pricing .chi-rate {
+  margin: 14px 0 7px;
+  font-family: Archivo, sans-serif;
+  font-size: clamp(21px, 3.3vw, 37px);
+  font-weight: 700;
+  letter-spacing: -.025em;
+  line-height: 1.22;
+}
+
+.chi-rate strong {
+  font-weight: 900;
+}
+
+.chi-faq,
+.chi-about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 61px);
+}
+
+.chi-faq-list details {
+  padding: 13px 0;
+  border-top: 1px solid var(--chi-line);
+}
+
+.chi-faq-list details:last-child {
+  border-bottom: 1px solid var(--chi-line);
+}
+
+.chi-faq-list summary {
+  padding: 5px 0;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.chi-page .chi-faq-list p {
+  margin: 9px 0 4px;
+  color: var(--chi-muted);
+}
+
+.chi-about {
+  padding: clamp(34px, 5vw, 60px) 0;
+  background: var(--chi-paper);
+  border-block: 1px solid var(--chi-line);
+}
+
+.chi-about h2 {
+  font-size: clamp(30px, 3.1vw, 40px);
+}
+
+@media (max-width: 1020px) {
+  .chi-services {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .chi-page .mp-wrap {
+    width: calc(100% - 40px);
+  }
+
+  .chi-hero-shell {
+    background: #fff;
+  }
+
+  .chi-page .chi-breadcrumb {
+    gap: 8px;
+    padding-top: 16px;
+  }
+
+  .chi-hero,
+  .chi-territory,
+  .chi-handoff,
+  .chi-pricing,
+  .chi-research-grid,
+  .chi-faq,
+  .chi-about-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .chi-hero {
+    gap: 22px;
+    padding: 26px 0 20px;
+  }
+
+  .chi-page .chi-hero h1 {
+    font-size: clamp(34px, 8.4vw, 58px);
+  }
+
+  .chi-page .chi-lead {
+    margin-top: 15px;
+  }
+
+  .chi-actions {
+    margin-top: 18px;
+  }
+
+  .chi-proof {
+    padding: 18px;
+  }
+
+  .chi-proof-stats {
+    padding: 13px 0;
+    margin-bottom: 13px;
+  }
+
+  .chi-page .chi-proof .chi-proof-period {
+    margin-bottom: 13px;
+  }
+
+  .chi-track-record {
+    gap: 8px 16px;
+  }
+}
+
+@media (max-width: 460px) {
+  .chi-page .mp-wrap {
+    width: calc(100% - 32px);
+  }
+
+  .chi-hero {
+    gap: 17px;
+    padding-top: 19px;
+  }
+
+  .chi-page .chi-hero h1 {
+    font-size: clamp(31px, 8.6vw, 36px);
+  }
+
+  .chi-page .chi-lead {
+    margin-top: 13px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .chi-actions {
+    gap: 8px;
+    margin-top: 15px;
+  }
+
+  .chi-page .chi-proof h2 {
+    font-size: 22px;
+  }
+
+  .chi-proof-stats {
+    padding-block: 10px;
+  }
+
+  .chi-actions .mp-button,
+  .chi-booking .mp-button {
+    width: 100%;
+  }
+
+  .chi-services,
+  .chi-note dl div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .chi-note dl div {
+    gap: 2px;
+  }
+
+  .chi-research-stats {
+    gap: 7px;
+  }
+
+  .chi-research-stats dd {
+    font-size: clamp(25px, 7.4vw, 34px);
+  }
+}

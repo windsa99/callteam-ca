@@ -1,0 +1,282 @@
+---
+layout: layouts/base.njk
+permalink: "/b2b-lead-generation-chicago/"
+canonicalUrl: "https://www.callteam.ca/b2b-lead-generation-chicago/"
+title: "Chicago B2B lead generation for industrial suppliers"
+seoTitle: "Chicago B2B Lead Generation for Industrial Suppliers | CallTeam"
+description: "Reach Chicago manufacturers and distributors with B2B cold calling, appointment setting, and outsourced SDR services. See results and book a campaign call."
+date: "2026-12-09"
+modified: "2026-12-09"
+contentLanguage: "en-US"
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/chicago-lead-generation.css"
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% import "components/six-rep-research.njk" as sixRep %}
+{% set manufacturingCase = "/case-studies/manufacturing-cybersecurity-appointment-setting/" %}
+{% set usBenchmarks = "/resources/us-cold-calling-benchmarks/" %}
+{% set usServices = "/b2b-lead-generation-usa/" %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set startingRate = leadGenerationPricingReport.costs.callTeamMonthly | replace("/month", "") %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
+      "citation": [
+        { "@id": "{{ site.url }}{{ manufacturingCase }}#article" },
+        { "@id": "{{ site.url }}{{ sixRep.datasetPath }}" }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ canonicalUrl }}#service",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "serviceType": ["B2B lead generation", "B2B cold calling", "B2B appointment setting", "Outsourced SDR services"],
+      "provider": { "@id": "{{ site.organizationId }}" },
+      "areaServed": [
+        { "@type": "City", "name": "Chicago", "containedInPlace": { "@type": "State", "name": "Illinois" } },
+        { "@type": "Place", "name": "Chicago metropolitan area" },
+        { "@type": "Country", "name": "United States" }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "url": "{{ canonicalUrl }}#chicago-pricing",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": {{ leadGenerationPricingReport.monthlyUsd }},
+          "priceCurrency": "USD",
+          "unitText": "month"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "U.S. lead generation", "item": "{{ site.url }}{{ usServices }}" },
+        { "@type": "ListItem", "position": 3, "name": "Chicago", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+
+<main class="mp-page chi-page" id="chicago-lead-generation">
+  <header class="chi-hero-shell">
+    <div class="mp-wrap">
+      <nav class="mp-breadcrumb chi-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ usServices }}">U.S. lead generation</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Chicago</span>
+      </nav>
+      <div class="chi-hero">
+        <div class="chi-intro">
+          <h1>Chicago B2B lead generation <span>for industrial suppliers</span></h1>
+          <p class="chi-lead">CallTeam helps industrial suppliers reach plant managers, procurement teams, and warehouse operators across Chicagoland. We research accounts, make live cold calls, and book qualified meetings.</p>
+          <div class="chi-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="chicago-hero">Book a Chicago campaign call</a>
+            <a class="chi-text-link" href="#chicago-pricing">See pricing in USD</a>
+          </div>
+        </div>
+        <aside class="chi-proof" aria-labelledby="chicago-case-title">
+          <h2 id="chicago-case-title">Manufacturing campaign</h2>
+          <p class="chi-proof-period">First 90 days</p>
+          <dl class="chi-proof-stats">
+            <div><dt>Qualified appointments</dt><dd>9</dd></div>
+            <div><dt>Sales opportunities</dt><dd>3</dd></div>
+          </dl>
+          <p>For a cybersecurity firm selling to manufacturers, we called buyers to talk about how their plants could stay running and recover after an outage.</p>
+          <a href="{{ manufacturingCase }}">Read the manufacturing case study</a>
+        </aside>
+      </div>
+      <div class="chi-track-record" aria-label="CallTeam track record">
+        <span><strong>650,000+</strong> outbound calls made</span>
+        <span><strong>150+</strong> clients served</span>
+        <a href="/awards/global-excellence-2027/">2027 Global Excellence Award winner</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mp-jump chi-jump" aria-label="On this page">
+    <div class="mp-wrap">
+      <a href="#chicago-services">Services</a>
+      <a href="#chicago-buyers">Chicago buyers</a>
+      <a href="#chicago-handoff">Meeting handoff</a>
+      <a href="#chicago-research">U.S. calling data</a>
+      <a href="#chicago-pricing">Pricing</a>
+      <a href="#chicago-faq">FAQs</a>
+    </div>
+  </nav>
+
+  <section class="chi-section" id="chicago-services" aria-labelledby="chicago-services-title">
+    <div class="mp-wrap">
+      <div class="chi-heading">
+        <h2 id="chicago-services-title">What part of outbound do you need covered?</h2>
+        <p>Use one service to support your sales reps, or let CallTeam run your full B2B outbound calling program.</p>
+      </div>
+      <div class="chi-services">
+        <article>
+          <h3>B2B lead generation</h3>
+          <p>Build an account list around the facilities you can serve. We research the sites, verify relevant contacts, and plan who to approach first.</p>
+          <a href="/services/b2b-lead-generation/">Explore B2B lead generation</a>
+        </article>
+        <article>
+          <h3>B2B cold calling</h3>
+          <p>Our reps call on your behalf. They can leave a personal voicemail or an approved voicemail drop and call back when the buyer asks.</p>
+          <a href="/services/b2b-cold-calling/">Explore B2B cold calling</a>
+        </article>
+        <article>
+          <h3>B2B appointment setting</h3>
+          <p>Book meetings your sales team can act on. We confirm who should join, why they agreed to meet, and what they want to discuss.</p>
+          <a href="/services/b2b-appointment-setting/">Explore appointment setting</a>
+        </article>
+        <article>
+          <h3>Outsourced SDR services</h3>
+          <p>Hand off day-to-day prospecting. Your campaign team handles research, calls, follow-up, CRM updates, and reporting on what buyers say.</p>
+          <a href="/services/outsourced-sdr/">Explore outsourced SDR services</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="chi-section chi-section-soft" id="chicago-buyers" aria-labelledby="chicago-buyers-title">
+    <div class="mp-wrap">
+      <div class="chi-heading">
+        <h2 id="chicago-buyers-title">Who do we call in Chicagoland?</h2>
+        <p>Start with the plant, warehouse, or distribution center that would use your product. Then find the person who owns the decision for that site.</p>
+      </div>
+      <div class="chi-territory">
+        <div class="chi-territory-list">
+          <article>
+            <h3>Elk Grove Village and the O’Hare corridor</h3>
+            <p>For an automation or equipment supplier, start with manufacturers that run the equipment you support. Ask the plant manager or maintenance lead what needs replacing and who approves a shutdown.</p>
+            <a href="https://elkgrovebusiness.org/about-us">See the Elk Grove Village industrial area</a>
+          </article>
+          <article>
+            <h3>Joliet and the southwest suburbs</h3>
+            <p>For warehouse services or material handling equipment, start with distribution sites in your service radius. Ask the operations director or facilities manager who handles upgrades and when the site can take downtime.</p>
+            <a href="https://www.joliet.gov/Business/Economic-Development/Choose-Joliet">See Joliet’s logistics and manufacturing profile</a>
+          </article>
+        </div>
+        <figure class="chi-territory-photo">
+          <img src="/assets/images/elk-grove-village-industrial-park.webp" width="1250" height="801" loading="lazy" decoding="async" alt="Aerial view of warehouses and industrial buildings in Elk Grove Village, Illinois">
+          <figcaption>Elk Grove Village industrial park. <a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_warehouses_in_Elk_Grove_Village,_IL.jpg">Photo by SounderBruce</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized and cropped).</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chi-section" id="chicago-handoff" aria-labelledby="chicago-handoff-title">
+    <div class="mp-wrap">
+      <div class="chi-heading">
+        <h2 id="chicago-handoff-title">What earns a meeting on your calendar?</h2>
+        <p>We book when the facility fits your offer, the buyer has a role in the decision, and there’s a clear reason to meet. Your sales team gets the contact, timing, and agreed next step.</p>
+      </div>
+      <div class="chi-handoff">
+        <aside class="chi-note" aria-labelledby="chicago-note-title">
+          <h3 id="chicago-note-title">Example meeting handoff</h3>
+          <dl>
+            <div><dt>Buyer</dt><dd>Operations manager at a southwest-suburban distribution center.</dd></div>
+            <div><dt>Reason to meet</dt><dd>Recurring conveyor stoppages are slowing afternoon shipments.</dd></div>
+            <div><dt>Agreed next step</dt><dd>Review the line layout and installation timing with maintenance on the call.</dd></div>
+          </dl>
+        </aside>
+        {{ processVideoPreview("See what your rep gets before the meeting", "Watch how CallTeam takes a first conversation through qualification and handoff.", "chicago-lead-generation") }}
+      </div>
+    </div>
+  </section>
+
+  <section class="chi-section chi-research" id="chicago-research" aria-labelledby="chicago-research-title">
+    <div class="mp-wrap chi-research-grid">
+      <div>
+        <h2 id="chicago-research-title">The data behind our U.S. calling</h2>
+        <p>Six CallTeam reps logged these results across U.S. campaigns from October 23 to December 1, 2026.</p>
+        <div class="chi-source-links">
+          <a href="{{ usBenchmarks }}">Read the U.S. cold calling study</a>
+          <a href="{{ sixRep.datasetDoiUrl }}">View the dataset on Zenodo</a>
+        </div>
+      </div>
+      <dl class="chi-research-stats">
+        <div><dt>Outbound dials</dt><dd>{{ usCallingStudy.totals.Dials }}</dd></div>
+        <div><dt>Calls marked booked</dt><dd>{{ usCallingStudy.totals.Meetings }}</dd></div>
+        <div><dt>Dials per booking</dt><dd>{{ usCallingStudy.perBooking }}</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="chi-section chi-section-soft" id="chicago-pricing" aria-labelledby="chicago-pricing-title">
+    <div class="mp-wrap chi-pricing">
+      <div>
+        <h2 id="chicago-pricing-title">What does Chicago B2B lead generation cost?</h2>
+        <p class="chi-rate">From <strong>{{ startingRate }}</strong> per month</p>
+        <p>The starting rate covers managed calling and appointment setting for a campaign with a ready-to-call list, a defined offer, and a sales rep who can take meetings. Prospect research, licensed contact data, or additional territories are scoped into your written quote.</p>
+        <a class="chi-text-link" href="/pricing/">See U.S. pricing and terms</a>
+      </div>
+      <aside class="chi-booking" aria-labelledby="chicago-booking-title">
+        <h3 id="chicago-booking-title">Plan your Chicago campaign</h3>
+        <p>Bring a product or service you sell, one account you want to win, and the territory you can cover. We’ll talk through who to call and how to qualify the first meeting.</p>
+        <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="chicago-pricing">Book a Chicago campaign call</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="chi-section" id="chicago-faq" aria-labelledby="chicago-faq-title">
+    <div class="mp-wrap chi-faq">
+      <h2 id="chicago-faq-title">Chicago campaign questions</h2>
+      <div class="chi-faq-list">
+        <details open>
+          <summary>Can you use our existing prospect list?</summary>
+          <p>Yes. We can work from your CRM or target-account list, confirm which contacts own the decision, and exclude current customers or open opportunities where you already have a relationship.</p>
+        </details>
+        <details>
+          <summary>How do you handle companies with multiple locations?</summary>
+          <p>We check where the decision sits before calling. If the Chicago plant buys its own maintenance services, we start there. If purchasing is centralized, we find the person who owns the budget and the site leader who will use the service.</p>
+        </details>
+        <details>
+          <summary>Can you run campaigns in Dallas–Fort Worth too?</summary>
+          <p>Yes. We help companies in Chicago, Dallas–Fort Worth, and other U.S. markets. If your campaign covers multiple metros, we can separate the account lists and track results by territory.</p>
+        </details>
+        <details>
+          <summary>What do you report after the calls?</summary>
+          <p>We track attempts, buyer conversations, callbacks, booked appointments, and confirmed held meetings separately. When your sales team reports an opportunity, we can connect it to the original handoff.</p>
+        </details>
+        <details>
+          <summary>Can your callers work in our CRM?</summary>
+          <p>Yes, when access and fields are agreed before launch. Your team can also use a separate handoff report if that fits your workflow better.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="chi-about" aria-labelledby="chicago-about-title">
+    <div class="mp-wrap chi-about-grid">
+      <h2 id="chicago-about-title">About CallTeam</h2>
+      <div>
+        <p>CallTeam is a B2B lead generation agency helping U.S. and Canadian companies with human-led cold calling, appointment setting, and outsourced SDR services. Acquisition International named CallTeam Best Global B2B Outbound Sales Execution Company in its 2027 Global Excellence Awards.</p>
+        <div class="chi-source-links">
+          <a href="/about/">Meet CallTeam</a>
+          <a href="{{ usServices }}">See U.S. campaign services</a>
+          <a href="/awards/">See awards and recognition</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
