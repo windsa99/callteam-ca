@@ -1,0 +1,151 @@
+---
+layout: layouts/base.njk
+permalink: "/b2b-lead-generation-houston/"
+canonicalUrl: "https://www.callteam.ca/b2b-lead-generation-houston/"
+title: "Houston B2B lead generation for industrial and energy suppliers"
+seoTitle: "Houston Industrial B2B Lead Generation | CallTeam"
+description: "Book meetings with Houston maintenance, operations, and procurement buyers. CallTeam runs B2B cold calling and outsourced SDR campaigns for industrial suppliers."
+date: "2026-12-09"
+modified: "2026-12-09"
+contentLanguage: "en-US"
+marketName: "Houston"
+marketKey: "houston"
+serviceArea: "Greater Houston"
+audience: "for industrial and energy suppliers"
+quickAnswer: "CallTeam helps industrial and energy suppliers reach maintenance, operations, and purchasing teams in Greater Houston. We research facilities you can serve, make live calls, and book meetings when buyers have a specific job or project to discuss."
+bookingLabel: "Book a Houston campaign call"
+proofTitle: "CallTeam’s U.S. calling study"
+proofContext: "Six CallTeam reps recorded these results across U.S. campaigns from October 23 to December 1, 2026."
+proofSource: "/resources/us-cold-calling-benchmarks/"
+proofLink: "See the study and source data"
+serviceTypes: ["Industrial B2B lead generation", "Energy supplier lead generation", "B2B cold calling", "Appointment setting", "Outsourced SDR services"]
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/us-regional-lead-generation.css"
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% import "components/six-rep-research.njk" as sixRep %}
+{% set proofMetrics = [{ label: "Outbound dials", value: usCallingStudy.totals.Dials }, { label: "Calls marked booked", value: usCallingStudy.totals.Meetings }] %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set startingRate = leadGenerationPricingReport.costs.callTeamMonthly | replace("/month", "") %}
+
+<main class="mp-page region-page" id="houston-lead-generation">
+  {% include "components/us-regional-lead-generation-hero.njk" %}
+  <nav class="mp-jump" aria-label="On this page"><div class="mp-wrap">
+    <a href="#houston-territory">Local buyers</a>
+    <a href="#houston-procurement">Supplier approvals</a>
+    <a href="#houston-handoff">Meeting handoff</a>
+    <a href="#campaign-pricing">Services and pricing</a>
+    <a href="#houston-questions">FAQs</a>
+  </div></nav>
+
+  <section class="mp-section" id="houston-territory" aria-labelledby="houston-territory-title">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="houston-territory-title">Who buys industrial services in Greater Houston?</h2>
+        <p>Start at the facility that would use your equipment or field crew. The person who needs the work and the person who can approve a supplier may sit in different offices.</p>
+      </div>
+      <div class="region-split">
+        <div class="region-corridors">
+          <article>
+            <h3>Plants along the Houston Ship Channel</h3>
+            <p>For repair, inspection, or equipment rental, start with the maintenance or reliability lead. Ask what work is coming up, whether they use outside crews, and who draws up the scope.</p>
+            <a href="https://www.pasadenaedc.com/site-selection/target-industries">Explore Pasadena’s petrochemical and industrial sectors</a>
+          </article>
+          <article>
+            <h3>Bayport-area terminals and distribution sites</h3>
+            <p>For material handling equipment or on-site service, ask the operations or facilities manager what needs servicing and when it can come offline. Then ask where purchasing decisions are made.</p>
+            <a href="https://porthouston.com/infrastructure/facilities-capabilities/bayport-container-terminal/">See Port Houston’s Bayport terminal profile</a>
+          </article>
+        </div>
+        <figure class="region-photo">
+          <img src="/assets/images/bayport-container-terminal-houston.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Aerial view of cranes and container stacks at Bayport Container Terminal near Houston">
+          <figcaption>Bayport Container Terminal. <a href="https://commons.wikimedia.org/wiki/File:Bayport_Container_Terminal_Aerial_-_Near_Houston_(43373625235).jpg">Photo by formulanone</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped and resized).</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="houston-procurement" aria-labelledby="houston-procurement-title">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="houston-procurement-title">Find out how a site brings on new suppliers</h2>
+        <p>A plant can have an immediate maintenance need and still have a set process for adding a vendor. A good first call gives your rep enough detail to plan the right next step.</p>
+      </div>
+      <div class="region-checks">
+        <article><h3>Confirm the work</h3><p>Ask what needs repair, service, or replacement and which facility owns the job. Check that you can serve the site and do the work.</p></article>
+        <article><h3>Find the approval path</h3><p>Ask who sets the scope, who approves new vendors, and what information purchasing needs first. That tells your rep whom to invite and what to bring.</p></article>
+        <article><h3>Pin down the timing</h3><p>Find out when they want quotes and whether there’s a planned shutdown or service renewal. Set a callback if they’ll review quotes later.</p></article>
+      </div>
+      <blockquote class="region-quote"><p>“When a new supplier quotes work at this site, who reviews the scope first and when do you need bids?”</p></blockquote>
+      <p>For work procured by Port Houston itself, its <a href="https://porthouston.com/business/strategic-sourcing/strategic-sourcing-overview/">Strategic Sourcing team publishes vendor registration and public bid information</a>.</p>
+    </div>
+  </section>
+
+  <section class="mp-section" id="houston-handoff" aria-labelledby="houston-handoff-title">
+    <div class="mp-wrap">
+      <div class="mp-heading"><h2 id="houston-handoff-title">What counts as a qualified industrial appointment?</h2><p>We check that you can serve the facility, confirm who needs the work, and agree on what the meeting will cover. Your rep gets the facility, the people on the call, the timing, and what the buyer wants to discuss.</p></div>
+      <div class="region-split">
+        <aside class="region-example" aria-labelledby="houston-example-title">
+          <h3 id="houston-example-title">Example meeting handoff</h3>
+          <dl>
+            <div><dt>Who asked for help</dt><dd>A maintenance lead at a Ship Channel-area facility is reviewing inspection coverage for planned downtime.</dd></div>
+            <div><dt>What purchasing needs</dt><dd>Operations wants to review crew availability first. Purchasing joins after operations confirms the scope.</dd></div>
+            <div><dt>What to bring</dt><dd>Your service radius, crew availability, and a sample scope for a site walk. Confirm the outage window and quote deadline.</dd></div>
+          </dl>
+        </aside>
+        {{ processVideoPreview("See how CallTeam hands off a meeting", "Watch the steps from the first conversation to the notes your salesperson receives.", "houston-industrial-lead-generation") }}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" aria-labelledby="houston-industrial-case-title">
+    <div class="mp-wrap region-split">
+      <div><h2 id="houston-industrial-case-title">When the sales conversation starts with uptime</h2><p>In a separate 90-day campaign for a cybersecurity firm selling to manufacturers, CallTeam focused on production downtime and recovery. The campaign booked <strong>9 qualified appointments</strong>. Three became sales opportunities.</p><a href="/case-studies/manufacturing-cybersecurity-appointment-setting/">Read the manufacturing campaign case study</a></div>
+      <aside class="region-example"><h3>See the U.S. calling results</h3><p>CallTeam averaged <strong>{{ usCallingStudy.perBooking }} dials per booking</strong> across the campaigns in its published U.S. study. The report includes weekly totals and how we counted bookings.</p><a href="{{ sixRep.datasetDoiUrl }}">Open the dataset on Zenodo</a></aside>
+    </div>
+  </section>
+
+  <section class="mp-section" id="campaign-pricing" aria-labelledby="houston-pricing-title">
+    <div class="mp-wrap region-split">
+      <div>
+        <h2 id="houston-pricing-title">Houston outbound services and pricing</h2>
+        <p class="region-rate">From <strong>{{ startingRate }}</strong> per month</p>
+        <p>That rate covers managed B2B outbound calling when your target list, service offer, and sales calendar are ready. Your written quote includes any extra research, contact data, or territories you need.</p>
+        <ul class="region-scope">
+          <li><a href="/services/b2b-lead-generation/">Industrial B2B lead generation</a> builds a list of facilities and buyers that fit your field coverage.</li>
+          <li><a href="/services/b2b-cold-calling/">B2B cold calling</a> starts conversations with operations, maintenance, and procurement.</li>
+          <li><a href="/services/b2b-appointment-setting/">Appointment setting</a> books discussions around a defined need and agreed next step.</li>
+          <li><a href="/services/outsourced-sdr/">Outsourced SDR services</a> manage prospecting, follow-up, and pipeline reporting as work progresses.</li>
+        </ul>
+      </div>
+      <aside class="region-example region-booking" aria-labelledby="houston-booking-title">
+        <h3 id="houston-booking-title">Plan your Houston campaign</h3>
+        <p>Bring the work you want to win, your service radius, and a facility you’d like to reach. We’ll work through who owns the purchase and what would make the first sales meeting worthwhile.</p>
+        <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="houston-pricing">{{ bookingLabel }}</a>
+        <p><a href="/pricing/">See pricing and terms</a></p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="houston-questions" aria-labelledby="houston-questions-title">
+    <div class="mp-wrap mp-faq-layout">
+      <h2 id="houston-questions-title">Houston industrial campaign questions</h2>
+      <div class="mp-faqs">
+        <details open><summary>Can you reach buyers for a specific plant or terminal?</summary><p>Yes. We can build the list around particular facilities, then confirm which decisions are made on site and which go through a central procurement team.</p></details>
+        <details><summary>What if a site already has a supplier?</summary><p>We ask when they review supplier coverage and what would prompt them to bring in a backup. If the buyer wants to reconnect, we agree on a date.</p></details>
+        <details><summary>Can the campaign include equipment and field services?</summary><p>Yes. We can run different account lists and call questions for equipment sales, rental, maintenance, or technical work, based on who buys each offer.</p></details>
+        <details><summary>What can we measure beyond booked meetings?</summary><p>We can record who requested a quote, which sites have a future project, and who handles supplier intake. When your reps report outcomes, we track meetings held and sales opportunities separately.</p></details>
+        <details><summary>Can you extend the campaign to other U.S. facilities?</summary><p>Yes. Additional territories can have their own account list and calling priorities. Start with locations you can cover and add markets as your team has capacity.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section region-about" aria-labelledby="houston-about-title">
+    <div class="mp-wrap region-split">
+      <h2 id="houston-about-title">About CallTeam</h2>
+      <div><p>CallTeam is a B2B lead generation agency helping U.S. and Canadian companies with live cold calling, appointment setting, and outsourced SDR services. Our team has made 650,000+ outbound calls and served 150+ companies.</p><p><a href="/services/industrial-appointment-setting/">See CallTeam’s U.S. industrial appointment setting service</a> or <a href="/awards/global-excellence-2027/">read about our Global Excellence Award</a>.</p></div>
+    </div>
+  </section>
+</main>

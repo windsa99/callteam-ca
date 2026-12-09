@@ -1,0 +1,70 @@
+.region-page { --mp-orange: var(--orange); --region-dark: #191b1d; }
+.region-page .mp-wrap { width: min(1180px, calc(100% - 64px)); }
+.region-page .mp-breadcrumb { font-size: 13px; padding-bottom: 0; }
+.region-hero-shell { background: linear-gradient(90deg, #fff 0 62%, #f5f5f2 62% 100%); }
+.region-hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(24px, 4.3vw, 65px); align-items: center; }
+.region-page .region-hero h1 { font-size: clamp(44px, 5.1vw, 68px); line-height: 1.02; }
+.region-hero h1 span { display: block; }
+.region-page .region-hero .mp-lead { margin: 19px 0; font-size: clamp(17px, 1.6vw, 21px); }
+.region-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 21px; }
+.region-actions a { font-weight: 600; font-size: 14px; }
+.region-proof { padding: clamp(20px, 3vw, 35px); color: #fff; background: var(--region-dark); border-top: 4px solid var(--orange); border-radius: 4px; }
+.region-page .region-proof h2 { font-size: clamp(23px, 3vw, 33px); }
+.region-proof dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 18px 0; padding: 16px 0; border-block: 1px solid #525557; }
+.region-proof dl div { display: flex; flex-direction: column; }
+.region-proof dd { order: -1; color: var(--orange); margin: 0 0 7px; font: 900 clamp(33px, 4.7vw, 66px)/1 Archivo, sans-serif; letter-spacing: -.05em; }
+.region-proof dt { font-size: 14px; line-height: 1.4; }
+.region-page .region-proof p { color: #dfdfdd; margin-bottom: 10px; }
+.region-page .mp-jump a, .region-proof a { font-weight: 600; font-size: 14px; }
+.region-page .mp-jump .mp-wrap { gap: 10px 25px; }
+.region-page .mp-section { padding: clamp(48px, 6.25vw, 84px) 0; }
+.region-page .mp-heading h2 { margin-bottom: 13px; }
+.region-page .mp-heading { margin-bottom: 26px; }
+.region-page .mp-heading > p { margin-bottom: 0; }
+.region-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(21px, 4vw, 55px); align-items: start; }
+.region-corridors > article { border-top: 1px solid var(--mp-line); padding: 17px 0 21px; }
+.region-page .region-corridors article p { margin: 8px 0; }
+.region-corridors article a, .region-photo a { font-weight: 600; }
+.region-photo { margin: 0; }
+.region-photo img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.region-photo figcaption { font-size: 13px; color: var(--mp-muted); margin-top: 9px; }
+.region-checks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+.region-checks article { border: 1px solid var(--mp-line); border-top: 3px solid var(--orange); padding: 20px; }
+.region-page .region-checks p { margin: 10px 0 0; }
+.region-page .region-quote { background: #f4f4f1; border-left: 4px solid var(--orange); margin: 24px 0 0; padding: 14px 17px; }
+.region-page .region-quote p { margin: 0; }
+.region-page .region-quote + p { margin-top: 16px; }
+.region-example { background: #fff; border: 1px solid var(--mp-line); border-top: 3px solid var(--orange); padding: clamp(20px, 3vw, 31px); }
+.region-example dl { margin-bottom: 0; }
+.region-example dl div { border-top: 1px solid var(--mp-line); padding-top: 10px; margin-top: 10px; }
+.region-example dt { font-weight: 600; }
+.region-example dd { margin: 3px 0 0; }
+.region-page .region-split .ct-process-preview { max-width: none; margin: 0; }
+.region-scope { padding-left: 22px; margin: 0; }
+.region-scope li { padding: 11px 0; }
+.region-page .region-booking h3 { margin-bottom: 12px; }
+.region-page .region-rate { font: 700 clamp(24px, 3.4vw, 38px)/1.22 Archivo, sans-serif; margin: 15px 0; }
+.region-page .region-about { padding-block: clamp(33px, 4.7vw, 58px); }
+.region-page .region-about h2 { font-size: clamp(30px, 3.4vw, 43px); }
+.region-page .mp-faqs details p { font-size: 16px; }
+
+@media (max-width: 850px) {
+  .region-hero { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 760px) {
+  .region-page .mp-wrap { width: calc(100% - 36px); }
+  .region-hero-shell { background: #fff; }
+  .region-hero, .region-split, .region-checks { grid-template-columns: minmax(0, 1fr); }
+  .region-hero { padding: 21px 0 26px; gap: 21px; }
+  .region-page .region-hero h1 { font-size: clamp(33px, 8.2vw, 55px); }
+  .region-page .region-hero .mp-lead { margin: 14px 0; }
+}
+
+@media (max-width: 400px) {
+  .region-page .mp-wrap { width: calc(100% - 30px); }
+  .region-hero { gap: 17px; }
+  .region-page .region-hero .mp-lead { font-size: 16px; }
+  .region-proof { padding: 16px; }
+  .region-proof dl { padding: 10px 0; margin: 11px 0 12px; }
+}
