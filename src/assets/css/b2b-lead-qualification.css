@@ -1,0 +1,163 @@
+.lq-page .lq-proof-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin: 17px 0;
+  padding: 14px 0 16px;
+  border-block: 1px solid #525557;
+}
+
+.lq-proof-result strong {
+  color: var(--orange);
+  font: 900 clamp(52px, 6.2vw, 82px)/.95 Archivo, sans-serif;
+  letter-spacing: -.06em;
+}
+
+.lq-proof-result span {
+  flex: 1 1 140px;
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.lq-criteria article {
+  border-top: 3px solid var(--orange);
+}
+
+.lq-page .lq-criteria p:last-child {
+  margin-bottom: 0;
+}
+
+.lq-intake {
+  margin: 22px 0 0;
+}
+
+.lq-intake ul {
+  padding-left: 22px;
+  margin: 10px 0 0;
+}
+
+.lq-intake li + li {
+  margin-top: 8px;
+}
+
+.lq-page .lq-record {
+  padding: clamp(18px, 3vw, 29px);
+}
+
+.lq-page .lq-record h3 {
+  margin-bottom: 13px;
+}
+
+.lq-page .lq-record-status {
+  margin-bottom: 10px;
+  padding: 9px 11px;
+  background: var(--mp-paper);
+  font-size: 14px;
+}
+
+.lq-record-status strong {
+  margin-left: 8px;
+}
+
+.lq-record dl {
+  margin: 0;
+}
+
+.lq-record dl > div {
+  grid-template-columns: 104px minmax(0, 1fr);
+  padding: 11px 0;
+}
+
+.lq-record dl > div:last-child {
+  padding-bottom: 0;
+}
+
+.lq-page .lq-crm-link {
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+
+.lq-outcomes {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.lq-outcomes th,
+.lq-outcomes td {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--mp-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.lq-outcomes thead th {
+  color: #fff;
+  background: var(--region-dark);
+}
+
+.lq-outcomes tbody th {
+  width: 29%;
+}
+
+.lq-measurement {
+  margin-top: clamp(40px, 6vw, 65px);
+}
+
+.lq-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 18px;
+}
+
+.lq-metrics > div {
+  padding: 14px 16px;
+  background: var(--mp-paper);
+  border-top: 3px solid var(--orange);
+}
+
+.lq-metrics dt {
+  font-weight: 600;
+}
+
+.lq-metrics dd {
+  margin: 4px 0 0;
+}
+
+.lq-measurement > p {
+  max-width: 810px;
+}
+
+@media (min-width: 761px) {
+  .lq-page .region-hero h1 {
+    font-size: clamp(42px, 4.15vw, 60px);
+  }
+}
+
+@media (max-width: 620px) {
+  .lq-metrics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lq-record dl > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3px;
+  }
+
+  .lq-outcomes {
+    font-size: 14px;
+  }
+
+  .lq-outcomes th,
+  .lq-outcomes td {
+    padding: 10px;
+  }
+
+  .lq-outcomes tbody th {
+    width: 34%;
+  }
+}
