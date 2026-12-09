@@ -159,6 +159,8 @@ Hire CallTeam when your sales team can take meetings and needs someone to do the
 
 In November 2026, CallTeam booked **30 meetings** for an Alberta commercial services company. The tracker confirmed **14 meetings took place** by month-end. Read the [Canadian cold calling report](/resources/canadian-b2b-cold-calling-report/#meetings) for the results or [compare booking rates across six reps](/resources/b2b-cold-calling-report/#benchmarks).
 
+See what earned a meeting and what the salesperson received in the [B2B lead generation campaign examples](/resources/b2b-lead-generation-campaign-examples/).
+
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 <div class="canada-comparison-video">
 {{ processVideoPreview("Watch how CallTeam works", "See what the caller checks before booking and what your seller gets in the CRM.", "canada-provider-comparison") }}

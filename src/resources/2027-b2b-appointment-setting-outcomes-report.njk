@@ -1,0 +1,215 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/2027-b2b-appointment-setting-outcomes-report/"
+canonicalUrl: "https://www.callteam.ca/resources/2027-b2b-appointment-setting-outcomes-report/"
+title: "2027 B2B Appointment Setting Outcomes Report"
+seoTitle: "2027 B2B Appointment Setting Outcomes Report | CallTeam"
+description: "Follow B2B appointments from booking to attendance and sales outcomes. See what one Alberta campaign confirmed, how the counts work, and download the data."
+contentLanguage: "en-CA"
+ogType: "article"
+date: "2026-12-09"
+modified: "2026-12-09"
+pageStyles:
+  - "/assets/css/outbound-pillars.css"
+---
+{% from "components/outbound-pillar.njk" import breadcrumbs, breadcrumbSchema, book %}
+{% set report = appointmentOutcomes %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set usStudy = "/resources/us-cold-calling-benchmarks/" %}
+{% set examples = "/resources/b2b-lead-generation-campaign-examples/" %}
+{% set guide = "/resources/cold-calling-vs-appointment-setting-vs-outsourced-sdr/" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#report" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" }
+    },
+    {
+      "@type": "Report",
+      "@id": "{{ canonicalUrl }}#report",
+      "url": "{{ canonicalUrl }}",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "image": "{{ site.url }}/assets/images/callteam-social-preview.jpg",
+      "mainEntityOfPage": { "@id": "{{ canonicalUrl }}#webpage" },
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "inLanguage": "{{ contentLanguage }}",
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "temporalCoverage": "{{ report.start }}/{{ report.latest.cutoff }}",
+      "spatialCoverage": { "@type": "Place", "name": "Alberta, Canada" },
+      "hasPart": { "@id": "{{ canonicalUrl }}#dataset" },
+      "citation": ["{{ site.url }}{{ report.snapshots[0].source }}", "{{ site.url }}{{ report.latest.source }}", "{{ site.url }}{{ usStudy }}"]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "{{ canonicalUrl }}#dataset",
+      "url": "{{ canonicalUrl }}#download-data",
+      "name": "Alberta B2B appointment setting outcomes, November and December 2026 snapshots",
+      "description": "Two cumulative snapshots from one Alberta fleet repair campaign. The latest shows 35 booked meetings and 14 confirmed held by December 3, 2026. Sales acceptance and opportunities lack a verified meeting-level match.",
+      "creator": { "@id": "{{ site.organizationId }}" },
+      "temporalCoverage": "{{ report.start }}/{{ report.latest.cutoff }}",
+      "spatialCoverage": { "@type": "Place", "name": "Alberta, Canada" },
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "measurementTechnique": "Distinct meetings booked and attendance confirmed in the published tracker by each cutoff.",
+      "variableMeasured": ["Distinct meetings booked", "Meetings confirmed held", "Share of bookings confirmed held by the cutoff"],
+      "isBasedOn": ["{{ site.url }}{{ report.snapshots[0].source }}", "{{ site.url }}{{ report.latest.source }}"],
+      "distribution": { "@type": "DataDownload", "name": "Verified appointment setting outcomes (CSV)", "encodingFormat": "text/csv", "contentUrl": "{{ site.url }}{{ report.downloadPath }}" }
+    },
+    {{ breadcrumbSchema(site.url, canonicalUrl, "Outbound Sales Library", library, "2027 appointment setting outcomes") }}
+  ]
+}
+</script>
+
+<main class="op-page" id="appointment-outcomes-report">
+  <header class="op-hero">
+    <div class="op-wrap">
+      {{ breadcrumbs("Outbound Sales Library", library, "2027 appointment setting outcomes") }}
+      <div class="op-hero-grid">
+        <div>
+          <h1>2027 B2B appointment setting <span>outcomes report</span></h1>
+          <p class="op-intro">What happens after a meeting is booked? This early edition follows one Alberta B2B campaign from booking to confirmed attendance and shows what sales needs to record to measure the next two stages.</p>
+          <div class="op-actions"><a class="op-button" href="#results-by-cutoff">See the results</a><a href="{{ report.downloadPath }}" download="2027-b2b-appointment-setting-outcomes.csv">Download the data (CSV)</a></div>
+          <p class="op-credit">Research by <a href="/about/">CallTeam</a> · Published <time datetime="{{ modified }}">December 9, 2026</time></p>
+        </div>
+        <aside class="op-panel op-panel--dark" aria-labelledby="fleet-snapshot-title">
+          <h2 id="fleet-snapshot-title">Alberta fleet repair campaign</h2>
+          <dl class="op-metrics">
+            <div><dt>Meetings booked</dt><dd>{{ report.latest.booked }}</dd></div>
+            <div><dt>Confirmed held</dt><dd>{{ report.latest.held }}</dd></div>
+          </dl>
+          <p class="op-source-note">Cumulative through <time datetime="{{ report.latest.cutoff }}">{{ report.latest.cutoff | readableDate }}</time>. The bookings include inbound responses. <a href="{{ report.latest.source }}">View the tracker summary</a>.</p>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="op-jump" aria-label="On this page"><div class="op-wrap">
+    <a href="#results-by-cutoff">Confirmed outcomes</a>
+    <a href="#stage-definitions">Stage definitions</a>
+    <a href="#matching-method">How to match records</a>
+    <a href="#us-calling-study">U.S. booking data</a>
+    <a href="#download-data">Download and cite</a>
+    <a href="#about-callteam">About CallTeam</a>
+  </div></nav>
+
+  <section class="op-section" id="results-by-cutoff" aria-labelledby="results-by-cutoff-title">
+    <div class="op-wrap">
+      <div class="op-heading">
+        <h2 id="results-by-cutoff-title">How many booked meetings were confirmed held?</h2>
+        <p>The tracker confirmed 14 meetings held at both cutoffs. The December snapshot includes the November bookings. Some meetings were scheduled for after the cutoff.</p>
+      </div>
+      <table class="op-table op-table--compare" role="table">
+        <caption>One Alberta campaign, booked from November 2, 2026</caption>
+        <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Reporting cutoff</th><th scope="col" role="columnheader">Booked</th><th scope="col" role="columnheader">Confirmed held</th><th scope="col" role="columnheader">Share confirmed by cutoff</th></tr></thead>
+        <tbody role="rowgroup">
+        {% for snapshot in report.snapshots %}
+          <tr role="row">
+            <th scope="row" role="rowheader"><a href="{{ snapshot.source }}"><time datetime="{{ snapshot.cutoff }}">{{ snapshot.cutoff | readableDate }}</time></a></th>
+            <td role="cell" class="op-number" data-label="Booked">{{ snapshot.booked }}</td>
+            <td role="cell" class="op-number" data-label="Confirmed held">{{ snapshot.held }}</td>
+            <td role="cell" class="op-number" data-label="Share confirmed by cutoff">{{ snapshot.confirmedShare }}%</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p class="op-small">The share uses all bookings on the tracker, including future appointments. Calculate a completed show rate after each appointment has a recorded outcome.</p>
+      <div class="op-note"><p><strong>Sales acceptance and opportunities.</strong> The published campaign records support booked and held totals. A verified link from each meeting to a salesperson’s acceptance and an opportunity record is needed for the later stages.</p></div>
+    </div>
+  </section>
+
+  <section class="op-section op-alt" id="stage-definitions" aria-labelledby="stage-definitions-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="stage-definitions-title">What counts at each appointment stage?</h2>
+        <p>Start with meetings booked in one date window. Follow those same records through attendance, sales acceptance and opportunity creation. Keep bookings scheduled for a future date visible in the report.</p>
+        <p>Use <a href="/b2b-meeting-quality-check/">the B2B meeting quality calculator</a> to compare the stages for your own campaign. For a cost per held meeting, divide the agreed campaign cost by the confirmed held meetings from the same group of bookings.</p>
+      </div>
+      <div class="op-panel">
+        <dl class="op-fields">
+          <div><dt>Booked</dt><dd>The buyer agreed to a time and purpose. Count each meeting once when the invite moves.</dd></div>
+          <div><dt>Held</dt><dd>The rep or attendance record confirms the buyer took the meeting.</dd></div>
+          <div><dt>Accepted by sales</dt><dd>The seller confirms a held meeting met the agreed account, buyer and business-need criteria.</dd></div>
+          <div><dt>Opportunity</dt><dd>Sales opens an opportunity in the CRM and links it to the meeting that led to it.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="op-section" id="matching-method" aria-labelledby="matching-method-title">
+    <div class="op-wrap">
+      <div class="op-heading">
+        <h2 id="matching-method-title">How do you match meetings to sales outcomes?</h2>
+        <p>Use one meeting reference across the calling tracker, calendar and CRM. Record when the meeting was booked and when you reviewed the result.</p>
+      </div>
+      <div class="op-grid">
+        <article><h3>Keep the original booking reference</h3><p>When a buyer reschedules, update the same record. Confirm the account, contact, appointment time and sales owner.</p></article>
+        <article><h3>Confirm what took place</h3><p>Have the seller mark attended, no-show, cancelled or rescheduled. Use an open status until the outcome is known.</p></article>
+        <article><h3>Capture the seller’s decision</h3><p>Record whether the held meeting met the criteria. Add the opportunity reference and creation date when sales opens a deal.</p></article>
+      </div>
+      <div class="op-note"><p>For sales acceptance, show the number accepted and how many held meetings still need a sales review. Once every held meeting is reviewed, divide accepted meetings by held meetings. For a meeting-to-opportunity rate, give the full group the same follow-up window and count each held meeting that created an opportunity once.</p></div>
+    </div>
+  </section>
+
+  <section class="op-section op-alt" id="us-calling-study" aria-labelledby="us-calling-study-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="us-calling-study-title">What can the U.S. dial study tell us?</h2>
+        <p>Six CallTeam reps made <strong>{{ usCallingStudy.totals.Dials }} outbound dials</strong> to U.S. prospects from October 23 to December 1, 2026. Reps marked <strong>{{ usCallingStudy.totals.Meetings }} calls as booked</strong>, or about 124 dials for every call marked booked.</p>
+        <p>Those records help estimate calling volume. To measure attendance, match the booking on each call to a calendar event with a confirmed outcome.</p>
+        <div class="op-link-row"><a href="{{ usStudy }}">Read the U.S. cold calling benchmarks</a></div>
+      </div>
+      <aside class="op-panel" aria-labelledby="example-opportunity-title">
+        <h3 id="example-opportunity-title">An example with a recorded opportunity outcome</h3>
+        <p>A separate manufacturing cybersecurity campaign recorded nine qualified appointments and three sales opportunities over 90 days. The campaign had its own accounts and qualification criteria.</p>
+        <a href="/case-studies/manufacturing-cybersecurity-appointment-setting/">Read the manufacturing case study</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="op-section" id="download-data" aria-labelledby="download-data-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="download-data-title">Download and cite the report</h2>
+        <p>The file contains two cumulative snapshots from one Alberta campaign, with booked and confirmed-held counts, dates and links to both published sources. It records the later stages as unlinked.</p>
+        <p>CallTeam (2026). <cite>2027 B2B Appointment Setting Outcomes Report</cite>. Early edition, December 9, 2026. Alberta campaign records through {{ report.latest.cutoff | readableDate }}.</p>
+        <div class="op-actions"><a class="op-button" href="{{ report.downloadPath }}" download="2027-b2b-appointment-setting-outcomes.csv">Download the aggregate CSV</a></div>
+      </div>
+      <aside class="op-panel" aria-labelledby="report-sources-title">
+        <h3 id="report-sources-title">Source records</h3>
+        <ul class="op-list">
+          <li><a href="{{ report.snapshots[0].source }}">November Canadian cold calling report</a></li>
+          <li><a href="{{ report.latest.source }}">December 3 Alberta campaign update</a></li>
+          <li><a href="{{ albertaFleetUpdate.csvPath }}" download>Original Alberta campaign data (CSV)</a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="op-section op-close" id="about-callteam" aria-labelledby="appointment-outcomes-about-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="appointment-outcomes-about-title">About CallTeam</h2>
+        <p><a href="/about/">CallTeam</a> runs B2B lead generation and <a href="/services/b2b-appointment-setting/">appointment setting</a> campaigns in Canada and the U.S. Our reps make live calls from your list or research prospects first. When they reach voicemail, they can leave a personal message during the call or use a prerecorded voicemail drop you’ve approved.</p>
+        <p>We follow up and check that buyers meet your criteria before booking. In the Alberta fleet repair campaign, a buyer might want to discuss an estimate or line up a backup shop. We record the buyer’s reason and the agreed next step in your CRM. After the meeting, sales can record whether it went ahead and what it led to.</p>
+      </div>
+      <aside class="op-panel" aria-labelledby="outcomes-next-title">
+        <h3 id="outcomes-next-title">Decide what your next campaign will measure</h3>
+        <p>We’ll agree on what qualifies a buyer and what sales needs to record after the meeting.</p>
+        <div class="op-actions">{{ book("Talk through your campaign", "appointment-outcomes-close") }}<a href="{{ examples }}">See campaign examples</a><a href="{{ guide }}">Compare outbound services</a></div>
+      </aside>
+    </div>
+  </section>
+</main>

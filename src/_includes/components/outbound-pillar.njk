@@ -1,0 +1,23 @@
+{% macro breadcrumbs(parent, parentPath, label) %}
+<nav class="op-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true">/</span>
+  <a href="{{ parentPath }}">{{ parent }}</a><span aria-hidden="true">/</span>
+  <span aria-current="page">{{ label }}</span>
+</nav>
+{% endmacro %}
+
+{% macro breadcrumbSchema(siteUrl, canonicalUrl, parent, parentPath, label) %}
+{
+  "@type": "BreadcrumbList",
+  "@id": "{{ canonicalUrl }}#breadcrumb",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ siteUrl }}/" },
+    { "@type": "ListItem", "position": 2, "name": {{ parent | json | safe }}, "item": "{{ siteUrl }}{{ parentPath }}" },
+    { "@type": "ListItem", "position": 3, "name": {{ label | json | safe }}, "item": "{{ canonicalUrl }}" }
+  ]
+}
+{% endmacro %}
+
+{% macro book(label, placement) %}
+<a class="op-button" href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="{{ placement }}" target="_blank" rel="noopener">{{ label }}</a>
+{% endmacro %}

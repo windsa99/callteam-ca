@@ -1,0 +1,212 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/b2b-lead-generation-campaign-examples/"
+canonicalUrl: "https://www.callteam.ca/resources/b2b-lead-generation-campaign-examples/"
+title: "B2B Lead Generation Campaign Examples and Results"
+seoTitle: "B2B Lead Generation Campaign Examples & Results | CallTeam"
+description: "See how B2B calling booked 9 qualified appointments and created 3 sales opportunities. Explore campaign examples, qualification criteria and a sample CRM handoff."
+contentLanguage: "en-CA"
+ogType: "article"
+date: "2026-12-09"
+modified: "2026-12-09"
+pageStyles:
+  - "/assets/css/outbound-pillars.css"
+  - "/assets/css/process-video-preview.css"
+---
+{% from "components/outbound-pillar.njk" import breadcrumbs, breadcrumbSchema, book %}
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set caseHub = "/case-studies/" %}
+{% set cyber = "/case-studies/manufacturing-cybersecurity-appointment-setting/" %}
+{% set homeLife = "/case-studies/homelife-realty-lead-reactivation/" %}
+{% set saas = "/case-studies/saas-demo-appointment-setting/" %}
+{% set choosing = "/resources/cold-calling-vs-appointment-setting-vs-outsourced-sdr/" %}
+{% set outcomes = "/resources/2027-b2b-appointment-setting-outcomes-report/" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#article" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" }
+    },
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "url": "{{ canonicalUrl }}",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "image": "{{ site.url }}/assets/images/callteam-social-preview.jpg",
+      "mainEntityOfPage": { "@id": "{{ canonicalUrl }}#webpage" },
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "inLanguage": "{{ contentLanguage }}",
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "citation": ["{{ site.url }}{{ cyber }}", "{{ site.url }}{{ homeLife }}", "{{ site.url }}{{ saas }}"]
+    },
+    {{ breadcrumbSchema(site.url, canonicalUrl, "Case studies", caseHub, "Campaign examples and results") }}
+  ]
+}
+</script>
+
+<main class="op-page" id="campaign-examples">
+  <header class="op-hero">
+    <div class="op-wrap">
+      {{ breadcrumbs("Case studies", caseHub, "Campaign examples and results") }}
+      <div class="op-hero-grid">
+        <div>
+          <h1>B2B lead generation <span>campaign examples and results</span></h1>
+          <p class="op-intro">From a factory recovery assessment to a software demo, see who CallTeam called, what earned a meeting and what sales needed for the next conversation.</p>
+          <div class="op-actions">
+            {{ book("Book an outbound strategy call", "campaign-examples-hero") }}
+            <a href="#sample-crm-handoff">See a sample CRM handoff</a>
+          </div>
+          <p class="op-credit">By <a href="/about/">CallTeam</a> · <time datetime="{{ modified }}">December 9, 2026</time></p>
+        </div>
+        <aside class="op-panel op-panel--dark" aria-labelledby="campaign-results-title">
+          <h2 id="campaign-results-title">Campaign results</h2>
+          <div class="op-proof-group">
+            <h3><a href="#manufacturing-cybersecurity">Manufacturing cybersecurity</a></h3>
+            <dl class="op-metrics">
+              <div><dt>Qualified appointments</dt><dd>9</dd></div>
+              <div><dt>Sales opportunities</dt><dd>3</dd></div>
+            </dl>
+          </div>
+          <div class="op-proof-group">
+            <h3><a href="#homelife">HomeLife Realty</a></h3>
+            <dl class="op-metrics">
+              <div><dt>Follow-up appointments</dt><dd>18</dd></div>
+              <div><dt>Webinar registrations</dt><dd>36</dd></div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="op-jump" aria-label="On this page"><div class="op-wrap">
+    <a href="#manufacturing-cybersecurity">Manufacturing</a>
+    <a href="#homelife">Lead reactivation</a>
+    <a href="#saas-demos">SaaS demos</a>
+    <a href="#sample-crm-handoff">CRM handoff</a>
+    <a href="#how-to-compare">How to compare results</a>
+    <a href="#about-callteam">About CallTeam</a>
+  </div></nav>
+
+  <section class="op-section" id="manufacturing-cybersecurity" aria-labelledby="manufacturing-cybersecurity-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="manufacturing-cybersecurity-title">Booking cybersecurity meetings with manufacturers</h2>
+        <p class="op-lead">A cybersecurity provider wanted to reach the people responsible for keeping factories running.</p>
+        <p>CallTeam contacted CIOs, IT directors and security leads at manufacturers with connected equipment, multiple plants or reliance on supplier access. Callers asked how the plant would keep production moving during an outage and which systems needed to come back first.</p>
+        <p>Over 90 days, the campaign booked nine qualified appointments. Three advanced to sales opportunities. One prospect entered near-term discussions about changing providers, and two needed longer follow-up.</p>
+        <div class="op-link-row"><a href="{{ cyber }}">Read the manufacturing cybersecurity case study</a></div>
+      </div>
+      <aside class="op-panel" aria-labelledby="manufacturing-criteria-title">
+        <h3 id="manufacturing-criteria-title">What earned a meeting</h3>
+        <dl class="op-fields">
+          <div><dt>Account</dt><dd>A manufacturer with an operating environment the security firm could support.</dd></div>
+          <div><dt>Buyer</dt><dd>A security, technology or operations leader with a role in the decision.</dd></div>
+          <div><dt>Reason</dt><dd>A credible concern about downtime, supplier access or recovery.</dd></div>
+          <div><dt>Commitment</dt><dd>The buyer agreed to discuss their current approach with the client team.</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="op-section op-alt" id="homelife" aria-labelledby="homelife-campaign-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="homelife-campaign-title">Reconnecting with HomeLife Realty’s past leads</h2>
+        <p class="op-lead">HomeLife had older residential and commercial leads. A property-market webinar gave callers a reason to reach out and ask whether those plans were still active.</p>
+        <p>Callers offered the webinar to people who wanted a market update. When someone had a specific property question and wanted to talk it through, the caller booked a one-to-one follow-up with HomeLife.</p>
+        <p>Over six months, the team recorded 36 webinar registrations and booked 18 follow-up appointments.</p>
+        <div class="op-link-row"><a href="{{ homeLife }}">Read the HomeLife Realty case study and opener</a></div>
+      </div>
+      <aside class="op-panel" aria-labelledby="reactivation-routing-title">
+        <h3 id="reactivation-routing-title">How to route a reactivated lead</h3>
+        <dl class="op-fields">
+          <div><dt>Event interest</dt><dd>Record the registration and send the event details.</dd></div>
+          <div><dt>Active question</dt><dd>Note what the person wants to decide and who will follow up.</dd></div>
+          <div><dt>Later timing</dt><dd>Keep the lead’s context and agree on a callback if they want one.</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="op-section" id="saas-demos" aria-labelledby="saas-demos-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="saas-demos-title">Qualifying demos for a location intelligence SaaS company</h2>
+        <p>Commercial real estate brokers, developers and site-selection teams needed to bring property and market data together. Callers asked where that research was taking time and found a specific job the buyer could try in a demo.</p>
+        <p>The campaign booked <strong>11 qualified product demos in 90 days</strong>. The case study documents four opportunities and two customers within six months.</p>
+        <div class="op-link-row"><a href="{{ saas }}">Read the SaaS demo appointment setting case study</a></div>
+      </div>
+      <aside class="op-panel" aria-labelledby="saas-handoff-title">
+        <h3 id="saas-handoff-title">What the demo team needed</h3>
+        <p>The buyer’s use case, how they did the research today and what they wanted to see in the product. With that context, the rep could demonstrate the market or property decision the buyer worked on.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="op-section op-alt" id="sample-crm-handoff" aria-labelledby="sample-crm-handoff-title">
+    <div class="op-wrap">
+      <div class="op-heading">
+        <h2 id="sample-crm-handoff-title">What does the salesperson see in the CRM?</h2>
+        <p>A good handoff gives sales enough context to pick up the conversation. Here’s a sample based on the factory recovery campaign.</p>
+      </div>
+      <div class="op-split">
+        <article class="op-panel" aria-labelledby="sample-record-title">
+          <h3 id="sample-record-title">Sample CRM note</h3>
+          <dl class="op-fields">
+            <div><dt>Buyer</dt><dd>IT director at a manufacturer with two plants.</dd></div>
+            <div><dt>Reason to meet</dt><dd>The team is reviewing which systems have to come back first after an outage.</dd></div>
+            <div><dt>Current approach</dt><dd>Backups are managed internally. Operations needs a recovery plan for shared equipment.</dd></div>
+            <div><dt>Agreed agenda</dt><dd>Review restoration priorities and decide whether a recovery assessment would help.</dd></div>
+            <div><dt>Owner and next step</dt><dd>The client’s account executive owns the meeting. The caller confirms the invite and asks whether the operations lead should join.</dd></div>
+          </dl>
+          <p class="op-small">Illustrative record based on the campaign’s qualification criteria.</p>
+        </article>
+        {{ processVideoPreview("How CallTeam prepares a sales handoff", "Watch how the caller connects account research, the buyer’s reason to meet and the notes the salesperson receives.", "campaign-examples-handoff") }}
+      </div>
+    </div>
+  </section>
+
+  <section class="op-section" id="how-to-compare" aria-labelledby="compare-campaign-results-title">
+    <div class="op-wrap">
+      <div class="op-heading">
+        <h2 id="compare-campaign-results-title">What should you look for in a lead generation case study?</h2>
+        <p>A useful comparison starts with a similar offer, buyer and sales cycle. Ask how the list was sourced, what counted as qualified, and how long the team tracked results.</p>
+      </div>
+      <div class="op-grid">
+        <article><h3>Fit for your offer</h3><p>Check whether the buyers had a problem you solve and whether your sales team can handle the next step.</p></article>
+        <article><h3>Evidence of attendance</h3><p>Ask for the count of held meetings and the date the tracker was checked. Some booked meetings take place in the next reporting period.</p></article>
+        <article><h3>Evidence of pipeline</h3><p>Ask which meetings sales accepted and which led to an opportunity in the CRM.</p></article>
+      </div>
+      <div class="op-actions"><a href="{{ outcomes }}">Read the appointment setting outcomes report</a><a href="{{ choosing }}">Compare cold calling, appointment setting and outsourced SDR</a></div>
+    </div>
+  </section>
+
+  <section class="op-section op-close" id="about-callteam" aria-labelledby="campaign-examples-about-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="campaign-examples-about-title">About CallTeam</h2>
+        <p><a href="/about/">CallTeam</a> is a Calgary-based B2B lead generation agency serving companies in <a href="/b2b-lead-generation-canada/">Canada</a> and the <a href="/b2b-lead-generation-usa/">U.S.</a> We can research new prospects, work from your account list or call past leads who have a reason to hear from you again.</p>
+        <p>Our reps make live cold calls. If a buyer doesn’t answer, the rep can leave a personal voicemail during the call or use a prerecorded voicemail drop you’ve approved. We follow up, qualify interest and book appointments. The CRM note for a recovery assessment tells sales what the buyer is concerned about and wants to cover.</p>
+      </div>
+      <aside class="op-panel" aria-labelledby="campaign-examples-next-title">
+        <h3 id="campaign-examples-next-title">Plan your outbound campaign</h3>
+        <p>Bring one buyer group you want to reach and the outcome you want from the calls.</p>
+        <div class="op-actions">{{ book("Book an outbound strategy call", "campaign-examples-close") }}<a href="{{ caseHub }}">Browse all CallTeam case studies</a></div>
+      </aside>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,209 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/cold-calling-vs-appointment-setting-vs-outsourced-sdr/"
+canonicalUrl: "https://www.callteam.ca/resources/cold-calling-vs-appointment-setting-vs-outsourced-sdr/"
+title: "Cold Calling vs. Appointment Setting vs. Outsourced SDR"
+seoTitle: "Cold Calling vs. Appointment Setting vs. Outsourced SDR"
+description: "Compare what cold calling, B2B appointment setting and outsourced SDR services cover. Choose the right scope for your U.S. or Canadian sales team."
+contentLanguage: "en-CA"
+ogType: "article"
+date: "2026-12-09"
+modified: "2026-12-09"
+pageStyles:
+  - "/assets/css/outbound-pillars.css"
+  - "/assets/css/process-video-preview.css"
+---
+{% from "components/outbound-pillar.njk" import breadcrumbs, breadcrumbSchema, book %}
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set calling = "/services/b2b-cold-calling/" %}
+{% set meetings = "/services/b2b-appointment-setting/" %}
+{% set sdr = "/services/outsourced-sdr/" %}
+{% set canadianReport = "/resources/canadian-b2b-cold-calling-report/" %}
+{% set manufacturing = "/case-studies/manufacturing-cybersecurity-appointment-setting/" %}
+{% set saas = "/case-studies/saas-demo-appointment-setting/" %}
+{% set examples = "/resources/b2b-lead-generation-campaign-examples/" %}
+{% set outcomes = "/resources/2027-b2b-appointment-setting-outcomes-report/" %}
+{% set pricingSource = "https://storchak.eu/blog/outbound-agency-pricing-report-2026.html" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#article" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" }
+    },
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "url": "{{ canonicalUrl }}",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "image": "{{ site.url }}/assets/images/callteam-social-preview.jpg",
+      "mainEntityOfPage": { "@id": "{{ canonicalUrl }}#webpage" },
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "inLanguage": "{{ contentLanguage }}",
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "citation": ["{{ site.url }}{{ canadianReport }}", "{{ site.url }}{{ manufacturing }}", "{{ site.url }}{{ saas }}", "{{ pricingSource }}"]
+    },
+    {{ breadcrumbSchema(site.url, canonicalUrl, "Services", "/services/", "Compare outbound services") }}
+  ]
+}
+</script>
+
+<main class="op-page" id="outbound-service-comparison">
+  <header class="op-hero">
+    <div class="op-wrap">
+      {{ breadcrumbs("Services", "/services/", "Compare outbound services") }}
+      <div class="op-hero-grid">
+        <div>
+          <h1>Cold calling vs. appointment setting vs. <span>outsourced SDR</span></h1>
+          <p class="op-intro">Have a prospect list? Use cold calling to reach the people on it. Choose appointment setting to put qualified buyers on your sales calendar. Hire outsourced SDRs to manage research, outreach and follow-up together.</p>
+          <div class="op-actions">
+            {{ book("Talk through your outbound plan", "outbound-service-guide-hero") }}
+            <a href="#service-comparison">Compare the scope</a>
+          </div>
+          <p class="op-credit">By <a href="/about/">CallTeam</a> · <time datetime="{{ modified }}">December 9, 2026</time></p>
+        </div>
+        <aside class="op-panel" aria-labelledby="service-start-title">
+          <h2 id="service-start-title">Where does your team need help?</h2>
+          <dl class="op-options">
+            <div><dt>We know who to call</dt><dd><a href="#cold-calling">Reach buyers on my list</a></dd></div>
+            <div><dt>Our sellers need a fuller calendar</dt><dd><a href="#appointment-setting">Book meetings that meet our criteria</a></dd></div>
+            <div><dt>We need someone to run prospecting</dt><dd><a href="#outsourced-sdr">Manage our outbound campaign</a></dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="op-jump" aria-label="On this page"><div class="op-wrap">
+    <a href="#service-comparison">Compare scope</a>
+    <a href="#cold-calling">Cold calling</a>
+    <a href="#appointment-setting">Appointment setting</a>
+    <a href="#outsourced-sdr">Outsourced SDR</a>
+    <a href="#us-canada-pricing">U.S. and Canadian pricing</a>
+    <a href="#before-signing">What to ask</a>
+    <a href="#about-callteam">About CallTeam</a>
+  </div></nav>
+
+  <section class="op-section" id="service-comparison" aria-labelledby="service-comparison-title">
+    <div class="op-wrap">
+      <div class="op-heading">
+        <h2 id="service-comparison-title">What does each outbound service cover?</h2>
+        <p>Start with the job you want the provider to own. Then agree on what your team needs to supply and what it gets back.</p>
+      </div>
+      <table class="op-table op-table--compare" role="table">
+        <caption>Typical scope for three B2B outbound services</caption>
+        <thead role="rowgroup"><tr role="row">
+          <th scope="col" role="columnheader">Service</th><th scope="col" role="columnheader">Provider owns</th><th scope="col" role="columnheader">Your team provides</th><th scope="col" role="columnheader">Review first</th>
+        </tr></thead>
+        <tbody role="rowgroup">
+          <tr role="row"><th scope="row" role="rowheader">Cold calling</th><td role="cell" data-label="Provider owns">Live calls, voicemail and recording outcomes.</td><td role="cell" data-label="Your team provides">A usable account or contact list, offer and callback rules.</td><td role="cell" data-label="Review first">Live conversations, useful callbacks and list issues.</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Appointment setting</th><td role="cell" data-label="Provider owns">Outreach, qualification, calendar booking and meeting notes.</td><td role="cell" data-label="Your team provides">Who qualifies, calendar availability and a rep to take meetings.</td><td role="cell" data-label="Review first">Held meetings, buyer fit and confirmed next steps.</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Outsourced SDR</th><td role="cell" data-label="Provider owns">Research, ongoing outreach and follow-up, reporting and handoffs.</td><td role="cell" data-label="Your team provides">Offer, buyer feedback, exclusions and sales ownership.</td><td role="cell" data-label="Review first">Account coverage, meeting quality and pipeline progress.</td></tr>
+        </tbody>
+      </table>
+      <p class="op-small">If your priority is building a prospect list, start with the <a href="/services/b2b-lead-generation/">B2B lead generation service</a>. For leads already coming in through forms, events or referrals, start with <a href="/services/b2b-lead-qualification/">lead qualification</a>.</p>
+    </div>
+  </section>
+
+  <section class="op-section op-alt" id="cold-calling" aria-labelledby="when-to-hire-calling">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="when-to-hire-calling">Hire a cold calling service when your list is ready</h2>
+        <p class="op-lead">Use outsourced B2B cold calling when you already know which companies and roles you want to reach and need a team to make the calls.</p>
+        <p>Agree on the opener, which messages the caller can leave and who handles callbacks.</p>
+        <p>Read the call outcomes alongside the dial count. They tell you which roles pick up, which accounts need a new contact and which buyers gave a reason to follow up.</p>
+        <div class="op-link-row"><a href="{{ calling }}">See B2B cold calling services</a></div>
+      </div>
+      <aside class="op-panel" aria-labelledby="calling-proof-heading">
+        <h3 id="calling-proof-heading">An Alberta fleet repair campaign</h3>
+        <p>The team logged <strong>158 confirmed live conversations in 1,013 outbound attempts</strong> during November 2026. The campaign used those conversations to identify fleet contacts who wanted an estimate or a backup repair option.</p>
+        <a href="{{ canadianReport }}#results">Read the Canadian calling results</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="op-section" id="appointment-setting" aria-labelledby="when-to-hire-appointment-setting">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="when-to-hire-appointment-setting">Hire appointment setting when sales needs qualified meetings</h2>
+        <p class="op-lead">Specify the account, buyer role and reason to meet. A caller confirms those details before arranging a time and purpose with the buyer.</p>
+        <p>The handoff includes the buyer’s stated need, who should be on the call and what your rep should prepare. Agree who confirms the meeting, handles reschedules and records whether it took place.</p>
+        <aside class="op-note" aria-label="Appointment setting example"><p><strong>Manufacturing cybersecurity.</strong> A 90-day campaign produced nine qualified appointments and three sales opportunities. <a href="{{ manufacturing }}">See what made a meeting worth booking</a>.</p></aside>
+        <div class="op-link-row"><a href="{{ meetings }}">See B2B appointment setting services</a></div>
+      </div>
+      {{ processVideoPreview("See what the caller hands to sales", "Watch CallTeam’s process from prospect research and calls to the record your salesperson uses before the meeting.", "outbound-service-guide-handoff") }}
+    </div>
+  </section>
+
+  <section class="op-section op-alt" id="outsourced-sdr" aria-labelledby="when-to-hire-sdr">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="when-to-hire-sdr">Hire outsourced SDRs when you need the whole outbound campaign managed</h2>
+        <p class="op-lead">An outsourced sales development representative handles the work before the sales conversation. A managed team can research accounts, find the right contacts, call, follow up and qualify interest.</p>
+        <p>Give the team an offer and a list of accounts to exclude. In the weekly review, look at what buyers said and agree on which accounts to call next.</p>
+        <div class="op-link-row"><a href="{{ sdr }}">See outsourced SDR services</a><a href="{{ examples }}">See campaign examples and CRM notes</a></div>
+      </div>
+      <aside class="op-panel" aria-labelledby="sdr-proof-heading">
+        <h3 id="sdr-proof-heading">A location intelligence SaaS campaign</h3>
+        <p>Account research, live calls and use-case qualification helped book <strong>11 qualified product demos in 90 days</strong>. The salesperson could prepare a demo around the buyer’s property or market research work.</p>
+        <a href="{{ saas }}">Read the SaaS demo case study</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="op-section" id="us-canada-pricing" aria-labelledby="outbound-service-pricing-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="outbound-service-pricing-title">How should U.S. and Canadian buyers budget?</h2>
+        <p>Compare quotes for the same campaign length, list size and meeting standard. Ask what list research and extra markets cost and how the provider handles no-shows.</p>
+        <p>The <a href="{{ pricingSource }}">Storchak 2026 report</a> lists CallTeam’s published U.S. starting rate alongside other outbound providers. Compare the price with the work included in your quote.</p>
+      </div>
+      <div class="op-panel" aria-labelledby="outbound-budget-options-title">
+        <h3 id="outbound-budget-options-title">Budget by market</h3>
+        <dl class="op-fields">
+          <div><dt>U.S. teams</dt><dd>Managed outbound starts at <strong>US$4,000 per month</strong> for a campaign with a defined offer and target accounts or contacts ready to activate. <a href="/pricing/">See USD pricing and scope</a>.</dd></div>
+          <div><dt>Canadian teams</dt><dd>Estimate a 90-day budget in Canadian dollars using your list, set-up needs and planned activity. <a href="/b2b-lead-generation-canada/#canadian-budget-planner">Open the CAD budget planner</a>.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="op-section op-alt" id="before-signing" aria-labelledby="outbound-before-signing-title">
+    <div class="op-wrap">
+      <div class="op-heading"><h2 id="outbound-before-signing-title">What should you agree on before the first call?</h2></div>
+      <div class="op-qa">
+        <article><h3>Who owns the list and the next step?</h3><p>Name who approves accounts, corrects bad contact data and follows up after a useful conversation. Agree on one record your sales and calling teams can both use.</p></article>
+        <article><h3>What counts as a qualified appointment?</h3><p>Give the provider a buyer role, a problem you solve and the action the buyer should agree to. Ask for an example of a meeting your team would accept.</p></article>
+        <article><h3>How do you review the first month?</h3><p>Review which buyers answered, the objections that came up, meetings booked and which meetings took place. Use <a href="{{ outcomes }}">the meeting outcomes report</a> to define each stage.</p></article>
+        <article><h3>Can you start with one service and expand?</h3><p>Yes. A campaign with an existing list can start with live calls. Add qualification, booking or new account research when you know which part needs more capacity.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="op-section op-close" id="about-callteam" aria-labelledby="outbound-service-guide-about-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="outbound-service-guide-about-title">About CallTeam</h2>
+        <p><a href="/about/">CallTeam</a> helps companies in Canada and the U.S. with B2B lead generation, live cold calling and appointment setting. You can bring a list for us to call or use our <a href="{{ sdr }}">outsourced SDR services</a> to handle research, outreach and follow-up.</p>
+        <p>We log calls so your team can see who answered and who needs a callback. If the buyer doesn’t pick up, the caller can leave a personal voicemail or use a prerecorded voicemail drop you approved for that campaign. When we book a SaaS demo, the handoff tells sales what the buyer wants to see the product do.</p>
+      </div>
+      <aside class="op-panel" aria-labelledby="choose-outbound-next-title">
+        <h3 id="choose-outbound-next-title">Choose what your team needs help with</h3>
+        <p>Tell us who you sell to and which parts of outreach your team already handles.</p>
+        <div class="op-actions">{{ book("Talk through your outbound plan", "outbound-service-guide-close") }}<a href="/lead-generation-proposal-comparison/">Compare lead generation proposals</a></div>
+      </aside>
+    </div>
+  </section>
+</main>
