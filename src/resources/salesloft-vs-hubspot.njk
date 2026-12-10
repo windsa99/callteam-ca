@@ -1,0 +1,287 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/salesloft-vs-hubspot/"
+canonicalUrl: "https://www.callteam.ca/resources/salesloft-vs-hubspot/"
+title: "Salesloft vs. HubSpot Sales Hub for Outbound Sales"
+seoTitle: "Salesloft vs HubSpot for Outbound Sales (2027) | CallTeam"
+description: "Compare Salesloft and HubSpot Sales Hub for outbound sales. See five-rep pricing, sequences, calling, voicemail drops, CRM sync and what to test."
+contentLanguage: "en-CA"
+ogType: "article"
+date: "2026-12-10"
+modified: "2026-12-10"
+pageStyles:
+  - "/assets/css/outbound-pillars.css"
+  - "/assets/css/process-video-preview.css"
+---
+{% from "components/outbound-pillar.njk" import breadcrumbs, breadcrumbSchema, book %}
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set guide = salesloftHubspotGuide %}
+{% set s = guide.sources %}
+{% set crmGuide = "/resources/best-crm-for-outbound-sales/" %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set proof = "/resources/us-cold-calling-benchmarks/" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#article" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" }
+    },
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "url": "{{ canonicalUrl }}",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "image": "{{ site.url }}/assets/images/callteam-social-preview.jpg",
+      "mainEntityOfPage": { "@id": "{{ canonicalUrl }}#webpage" },
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "inLanguage": "{{ contentLanguage }}",
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "about": [
+        { "@type": "Thing", "name": "Salesloft" },
+        { "@type": "Thing", "name": "HubSpot Sales Hub" },
+        { "@type": "Thing", "name": "B2B outbound sales" }
+      ],
+      "citation": ["{{ s.hubspotPricing | safe }}", "{{ s.hubspotCatalogue }}", "{{ s.hubspotDrops }}", "{{ s.salesloftPricing }}", "{{ s.salesloftPackages }}", "{{ s.salesloftHubspotSync }}", "{{ site.url }}{{ proof }}"]
+    },
+    {{ breadcrumbSchema(site.url, canonicalUrl, "Outbound Sales Library", library, "Salesloft vs. HubSpot") }}
+  ]
+}
+</script>
+
+<main class="op-page" id="salesloft-vs-hubspot">
+  <header class="op-hero">
+    <div class="op-wrap">
+      {{ breadcrumbs("Outbound Sales Library", library, "Salesloft vs. HubSpot") }}
+      <div class="op-hero-grid">
+        <div>
+          <h1>Salesloft vs. HubSpot <span>for outbound sales</span></h1>
+          <p class="op-intro"><strong>Stay with HubSpot Sales Hub Professional</strong> if reps can run sequences, make calls and track callbacks in the CRM. <strong>Add Salesloft</strong> if reps need a dedicated queue for shared cadences. In the demo, check that each call lands on the right CRM record.</p>
+          <div class="op-actions"><a class="op-button" href="#five-rep-pricing">Compare five-rep pricing</a><a href="#same-task-test">See the demo task</a></div>
+          <p class="op-credit">2027 buying guide by <a href="/about/">CallTeam</a> · Sources checked <time datetime="{{ modified }}">December 10, 2026</time></p>
+        </div>
+        <aside class="op-panel op-panel--dark" aria-labelledby="salesloft-hubspot-price-title">
+          <h2 id="salesloft-hubspot-price-title">What should five reps budget?</h2>
+          <div class="op-proof-group">
+            <h3>HubSpot Sales Hub Professional</h3>
+            <dl class="op-metrics" style="grid-template-columns: minmax(0, 1fr)"><div><dt>First year with annual payment</dt><dd>{{ guide.hubspotPlans[0].firstYear }}</dd></div></dl>
+            <p class="op-source-note">Five Sales Seats and required onboarding at published USD rates. <a href="{{ s.hubspotPricing }}">See HubSpot pricing</a>.</p>
+          </div>
+          <div class="op-proof-group">
+            <h3>Salesloft</h3>
+            <p class="op-source-note">Quote required for five users and the Dialer add-on. <a href="{{ s.salesloftPricing }}">See Salesloft pricing</a>.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="op-jump" aria-label="On this page"><div class="op-wrap">
+    <a href="#feature-comparison">Features</a>
+    <a href="#five-rep-pricing">Five-rep pricing</a>
+    <a href="#same-task-test">Demo task</a>
+    <a href="#crm-sync">Using both</a>
+    <a href="#when-to-buy">When to buy</a>
+    <a href="#about-callteam">About CallTeam</a>
+  </div></nav>
+
+  <section class="op-section" id="feature-comparison" aria-labelledby="sales-feature-comparison-title">
+    <div class="op-wrap">
+      <div class="op-heading">
+        <h2 id="sales-feature-comparison-title">What do Salesloft and HubSpot cover?</h2>
+        <p>HubSpot combines a CRM with sales tools. Salesloft runs outbound work in cadences and syncs activity back to your CRM.</p>
+      </div>
+      <table class="op-table op-table--compare" role="table">
+        <caption>Calling, follow-up and CRM features by plan</caption>
+        <thead role="rowgroup"><tr role="row">
+          <th scope="col" role="columnheader">Rep task</th><th scope="col" role="columnheader">HubSpot Sales Hub</th><th scope="col" role="columnheader">Salesloft</th>
+        </tr></thead>
+        <tbody role="rowgroup">
+          <tr role="row">
+            <th scope="row" role="rowheader">Set up a sequence</th>
+            <td role="cell" data-label="HubSpot"><div>Professional and Enterprise Sales Seats include sequences with timed emails and tasks. <a href="{{ s.hubspotSequences }}">HubSpot sequence requirements</a></div></td>
+            <td role="cell" data-label="Salesloft"><div>Advanced and Elite include Cadence for email, phone and other steps. <a href="{{ s.salesloftPackages }}">Salesloft package guide</a></div></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Call a contact live</th>
+            <td role="cell" data-label="HubSpot"><div>Starter, Professional and Enterprise support browser calls after setup. <a href="{{ s.hubspotCalling }}">HubSpot browser calling</a></div></td>
+            <td role="cell" data-label="Salesloft"><div>The Dialer add-on lets reps call directly from a cadence. <a href="{{ s.salesloftPackages }}">Dialer availability</a></div></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Leave a voicemail</th>
+            <td role="cell" data-label="HubSpot"><div>Reps can leave a personal voicemail during a call. Built-in prerecorded drops require the Enterprise power dialer and a HubSpot-provided number. <a href="{{ s.hubspotDrops }}">HubSpot voicemail drops</a></div></td>
+            <td role="cell" data-label="Salesloft"><div>With the Dialer, reps can leave a personal message or drop a saved recording after reaching voicemail. <a href="{{ s.salesloftDrops }}">Salesloft voicemail settings</a></div></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Log the call and next step</th>
+            <td role="cell" data-label="HubSpot"><div>Save the call outcome and assign the callback from the CRM record. <a href="{{ s.hubspotCalling }}">HubSpot call notes</a></div></td>
+            <td role="cell" data-label="Salesloft"><div>Save the call in Salesloft. The CRM integration logs supported activities back to HubSpot. <a href="{{ s.salesloftHubspotSync }}">Salesloft’s HubSpot sync guide</a></div></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Handle a reply or booked meeting</th>
+            <td role="cell" data-label="HubSpot"><div>A reply or meeting booking stops the sequence by default. <a href="{{ s.hubspotSequences }}">HubSpot unenrolment rules</a></div></td>
+            <td role="cell" data-label="Salesloft"><div>Set cadence rules to remove contacts after a reply or booked meeting. <a href="{{ s.salesloftRules }}">Salesloft removal rules</a></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="op-section op-alt" id="five-rep-pricing" aria-labelledby="sales-five-rep-pricing-title">
+    <div class="op-wrap">
+      <div class="op-heading">
+        <h2 id="sales-five-rep-pricing-title">What does each setup cost for five reps?</h2>
+        <p>The HubSpot totals cover five paid reps for 12 months and include required onboarding at published rates.</p>
+      </div>
+      <table class="op-table op-table--compare" role="table">
+        <caption>Five-rep software costs in U.S. dollars</caption>
+        <thead role="rowgroup"><tr role="row">
+          <th scope="col" role="columnheader">Setup</th><th scope="col" role="columnheader">Per rep / month</th><th scope="col" role="columnheader">Five reps / month</th><th scope="col" role="columnheader">Onboarding</th><th scope="col" role="columnheader">First year and source</th>
+        </tr></thead>
+        <tbody role="rowgroup">
+          {% for plan in guide.hubspotPlans %}
+          <tr role="row">
+            <th scope="row" role="rowheader">{{ plan.name }}<br><span class="op-small" style="color: inherit">{{ plan.term }}</span></th>
+            <td role="cell" class="op-number" data-label="Per rep / month"><div>{{ plan.seatPrice }}</div></td>
+            <td role="cell" class="op-number" data-label="Five reps / month"><div>{{ plan.monthly }}</div></td>
+            <td role="cell" class="op-number" data-label="Onboarding"><div>{{ plan.onboarding }}</div></td>
+            <td role="cell" data-label="First year and source"><div><strong class="op-number">{{ plan.firstYear }}</strong><br>{{ plan.subscription }} subscription + {{ plan.onboarding }} onboarding<br><a href="{{ s.hubspotPricing }}">HubSpot U.S. price</a></div></td>
+          </tr>
+          {% endfor %}
+          <tr role="row">
+            <th scope="row" role="rowheader">Salesloft with your CRM</th>
+            <td role="cell" data-label="Per rep / month"><div>Quote per user</div></td>
+            <td role="cell" data-label="Five reps / month"><div>Core seats + Dialer + usage</div></td>
+            <td role="cell" data-label="Onboarding"><div>Ask for implementation and migration fees</div></td>
+            <td role="cell" data-label="First year and source"><div><strong>Written quote + CRM bill</strong><br><a href="{{ s.salesloftPricing }}">Salesloft pricing</a> · <a href="{{ s.salesloftPhonePlans }}">Calling plans</a></div></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="op-small">Monthly figures show the cost per month under each billing term. Taxes and extra calling charges are separate. <a href="{{ s.hubspotBilling }}">HubSpot billing terms</a></p>
+      <div class="op-note"><p><strong>Calling minutes are shared.</strong> HubSpot Professional includes 3,000 minutes a month across the account, or about 600 each for five reps. Enterprise includes 12,000. <a href="{{ s.hubspotCatalogue }}">HubSpot calling limits</a> · <a href="{{ s.salesloftPhonePlans }}">Salesloft calling terms</a></p></div>
+      <div class="op-split">
+        <div class="op-copy">
+          <h3>What goes on the Salesloft quote?</h3>
+          <p>Ask for five seats with Cadence, CRM sync and the Dialer. Confirm included numbers and minutes, seat minimums, setup fees and renewal terms.</p>
+        </div>
+        <div class="op-copy">
+          <h3>Already paying for HubSpot?</h3>
+          <p>Use your renewal price and confirm any onboarding charge for an upgrade. If you add Salesloft, include the HubSpot fees you’ll still pay.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="op-section" id="same-task-test" aria-labelledby="sales-same-task-title">
+    <div class="op-wrap">
+      <div class="op-heading">
+        <h2 id="sales-same-task-title">How does the same calling task work in both?</h2>
+        <p>Use the same test contact, inbox and phone number in both demos. Have one rep make the call and another take the callback.</p>
+      </div>
+      <table class="op-table op-table--compare" role="table">
+        <caption>Demo steps based on vendor documentation</caption>
+        <thead role="rowgroup"><tr role="row">
+          <th scope="col" role="columnheader">Test step</th><th scope="col" role="columnheader">In HubSpot</th><th scope="col" role="columnheader">In Salesloft</th>
+        </tr></thead>
+        <tbody role="rowgroup">
+          <tr role="row">
+            <th scope="row" role="rowheader">1. Queue a call and an email</th>
+            <td role="cell" data-label="HubSpot"><div>Enrol the contact in a sequence with a call task followed by a scheduled email. <a href="{{ s.hubspotSequences }}">Build a sequence</a></div></td>
+            <td role="cell" data-label="Salesloft"><div>Add the person to a cadence with a phone step and an email step in the same order. <a href="{{ s.salesloftCadence }}">Build a cadence</a></div></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">2. Leave the message and log it</th>
+            <td role="cell" data-label="HubSpot"><div>Call from the contact record. Leave a message and save the outcome. <a href="{{ s.hubspotCalling }}">Call from a record</a></div></td>
+            <td role="cell" data-label="Salesloft"><div>Call from the cadence with the Dialer. Leave a message and log the outcome. <a href="{{ s.salesloftDialer }}">Run the Dialer step</a></div></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">3. Reply and stop future outreach</th>
+            <td role="cell" data-label="HubSpot"><div>Reply to the sequence email and ask for a callback. Check that the next send stops. <a href="{{ s.hubspotSequences }}">Sequence reply behaviour</a></div></td>
+            <td role="cell" data-label="Salesloft"><div>Send the same reply to the cadence email. Check that the collection rule cancels the next step. <a href="{{ s.salesloftRules }}">Cadence collection settings</a></div></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">4. Hand off the callback</th>
+            <td role="cell" data-label="HubSpot"><div>Assign rep two a callback in HubSpot. They should find it on the contact record.</div></td>
+            <td role="cell" data-label="Salesloft"><div>Assign rep two a callback in the tool they’ll use. Check that the first call appears in the HubSpot contact timeline. <a href="{{ s.salesloftHubspotSync }}">Check HubSpot activity sync</a></div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="op-note"><p><strong>The demo passes</strong> when rep two finds the call note, the reason for the callback and one task with an owner, date and time zone. If you need prerecorded drops, test them on the quoted plan.</p></div>
+      <div class="op-actions"><a class="op-button" href="{{ guide.downloadPath }}" download>Download the five-rep demo and quote worksheet (CSV)</a></div>
+    </div>
+  </section>
+
+  <section class="op-section op-alt" id="crm-sync" aria-labelledby="sales-crm-sync-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="sales-crm-sync-title">Can you use Salesloft with HubSpot?</h2>
+        <p>Yes. Keep contacts, companies and pipeline in HubSpot. Run cadences in Salesloft and sync supported activities back to HubSpot. Salesloft documents team and individual rep connections. <a href="{{ s.salesloftHubspotAdmin }}">Integration admin guide</a> · <a href="{{ s.salesloftHubspotSync }}">Rep setup guide</a></p>
+        <p>Test a few records before rollout. Decide which tool controls contact ownership and status. Keep each contact in one active cadence or sequence to avoid duplicate outreach.</p>
+      </div>
+      <aside class="op-panel" aria-labelledby="sales-sync-checklist-title">
+        <h3 id="sales-sync-checklist-title">What should the CRM show?</h3>
+        <dl class="op-fields">
+          <div><dt>Identity</dt><dd>The same contact and company, with the right rep assigned.</dd></div>
+          <div><dt>Activity</dt><dd>The call date, outcome and buyer’s reply attached to that contact.</dd></div>
+          <div><dt>Next action</dt><dd>A callback, meeting or decision to stop outreach, visible to the person who owns it.</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="op-section" id="when-to-buy" aria-labelledby="sales-when-to-buy-title">
+    <div class="op-wrap">
+      <div class="op-heading"><h2 id="sales-when-to-buy-title">Which setup fits your sales team?</h2></div>
+      <div class="op-grid">
+        <article><h3>Keep HubSpot Sales Hub</h3><p>Your reps already work their pipeline in HubSpot. Use a week of call logs to see if the pooled minutes will cover them.</p></article>
+        <article><h3>Add Salesloft to your CRM</h3><p>Several reps need to work the same playbook. Ask two reps to run the demo and show you where it saves them time.</p></article>
+        <article><h3>Get help making the calls</h3><p>Your leads are ready and your reps are busy closing deals. A calling team can work the list and bring qualified meetings back to sales.</p></article>
+      </div>
+      <div class="op-actions">
+        <a href="{{ crmGuide }}">Compare outbound sales CRMs</a>
+        <a href="/resources/outreach-vs-salesloft/">Compare Outreach and Salesloft</a>
+        <a href="/resources/best-cold-calling-dialers/">Compare dedicated cold-calling dialers</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="op-section op-close" id="about-callteam" aria-labelledby="sales-about-title">
+    <div class="op-wrap">
+      <div class="op-heading"><h2 id="sales-about-title">About CallTeam</h2></div>
+      <div class="op-split">
+        <div class="op-copy">
+          <p><a href="/about/">CallTeam</a> is a B2B lead generation agency serving companies in Canada and the U.S. Already have leads in HubSpot or Salesloft? We work your approved list and agree where to log the results.</p>
+          <p>Our reps make <a href="/services/b2b-cold-calling/">live cold calls</a> and leave personal voicemails or approved prerecorded drops. We qualify buyers and <a href="/services/b2b-appointment-setting/">book appointments</a>. Your sales team gets who to meet, why they’re interested and what to do next. Our <a href="/services/outsourced-sdr/">outsourced SDR services</a> also cover list research and follow-up.</p>
+          <p>Six CallTeam reps logged <strong>24,901 outbound dials</strong> and marked <strong>201 calls as booked</strong> in a U.S. study from October 23 to December 1, 2026. <a href="{{ proof }}">See the results and how we counted</a>.</p>
+          <p>Managed calling starts at <strong>US$4,000 per month</strong> when you provide the list. <a href="/pricing/">See what’s included</a>.</p>
+          <div class="op-actions">{{ book("Book a calling strategy call", "salesloft-hubspot-calling") }}</div>
+        </div>
+        {{ processVideoPreview("See the sales handoff", "See how we research accounts and hand meetings to sales.", "salesloft-hubspot-handoff") }}
+      </div>
+    </div>
+  </section>
+
+  <section class="op-section" id="common-questions" aria-labelledby="sales-common-questions-title">
+    <div class="op-wrap">
+      <div class="op-heading"><h2 id="sales-common-questions-title">Before you commit to either platform</h2></div>
+      <div class="op-qa">
+        <article><h3>Do managers need a paid seat?</h3><p>List managers separately from callers. Confirm what access they need to coach reps, view reports or edit cadences. <a href="{{ s.hubspotCatalogue }}">HubSpot seat types</a> · <a href="{{ s.salesloftPricing }}">Salesloft per-user pricing</a>.</p></article>
+        <article><h3>Can you use your existing calling number?</h3><p>HubSpot supports registered numbers for outbound browser calls. Ask Salesloft which number buyers see and where return calls go. <a href="{{ s.hubspotCalling }}">HubSpot number options</a> · <a href="{{ s.salesloftDrops }}">Salesloft calling settings</a>.</p></article>
+        <article><h3>Will your old sequences transfer?</h3><p>Have the vendor move one sequence first. Check its templates, delays, owner and reply rules before moving the rest.</p></article>
+        <article><h3>Who follows up after a meeting is booked?</h3><p>Name one owner for each meeting. Use the <a href="/articles/appointment-setting-crm-integration/">appointment setting CRM handoff guide</a> to decide what the caller logs before sales takes over.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
