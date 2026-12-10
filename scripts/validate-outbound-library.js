@@ -4,6 +4,7 @@ const vm = require("vm");
 const matter = require("gray-matter");
 const outboundLibrary = require("../src/_data/outboundLibrary");
 const callScripts = require("../src/_data/callScripts.js");
+const { articles: publishedArticles } = require("./data/article-tool-cta-legacy.json");
 
 const root = path.resolve(__dirname, "..");
 const output = path.join(root, "_site");
@@ -122,7 +123,10 @@ const articleFiles = walk(path.join(root, "src/articles"), ".md").filter((file) 
   const tags = matter(read(file)).data.tags;
   return Array.isArray(tags) ? tags.includes("articles") : tags === "articles";
 });
-if (articleFiles.length !== 138) fail(`Expected 138 article files, found ${articleFiles.length}.`);
+const libraryArticlePaths = new Set(articleFiles.map((file) => path.relative(root, file).split(path.sep).join("/")));
+for (const { path: publishedPath } of publishedArticles) {
+  if (!libraryArticlePaths.has(publishedPath)) fail(`Published article is missing from the library: ${publishedPath}`);
+}
 for (const file of articleFiles) {
   const slug = path.basename(file, ".md");
   const section = outboundLibrary.primarySectionFor(slug);
