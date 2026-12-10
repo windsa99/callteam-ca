@@ -91,6 +91,7 @@ pageStyles:
             <div><dt>Confirmed held</dt><dd>{{ report.latest.held }}</dd></div>
           </dl>
           <p class="op-source-note">Cumulative through <time datetime="{{ report.latest.cutoff }}">{{ report.latest.cutoff | readableDate }}</time>. The bookings include inbound responses. <a href="{{ report.latest.source }}">View the tracker summary</a>.</p>
+          <div class="op-actions"><a class="op-button" href="/b2b-meeting-quality-check/">Check your own meeting results</a></div>
         </aside>
       </div>
     </div>
@@ -135,7 +136,7 @@ pageStyles:
       <div class="op-copy">
         <h2 id="stage-definitions-title">What counts at each appointment stage?</h2>
         <p>Start with meetings booked in one date window. Follow those same records through attendance, sales acceptance and opportunity creation. Keep bookings scheduled for a future date visible in the report.</p>
-        <p>Use <a href="/b2b-meeting-quality-check/">the B2B meeting quality calculator</a> to compare the stages for your own campaign. For a cost per held meeting, divide the agreed campaign cost by the confirmed held meetings from the same group of bookings.</p>
+        <p>For a cost per held meeting, divide the agreed campaign cost by the confirmed held meetings from the same group of bookings.</p>
       </div>
       <div class="op-panel">
         <dl class="op-fields">
