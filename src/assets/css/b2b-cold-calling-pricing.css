@@ -1,0 +1,354 @@
+.cold-pricing {
+  --mp-orange: var(--orange);
+}
+
+.cold-pricing .ccp-hero {
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(28px, 5.5vw, 80px);
+  padding-block: 38px 54px;
+}
+
+.cold-pricing .ccp-hero h1 {
+  font-size: clamp(43px, 5.1vw, 74px);
+}
+
+.cold-pricing .ccp-hero h1 span {
+  display: block;
+}
+
+.cold-pricing .ccp-starting {
+  max-width: 550px;
+}
+
+.cold-pricing .ccp-actions {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.ccp-proof {
+  container-type: inline-size;
+  background: #181818;
+  color: white;
+  border-top: 4px solid var(--orange);
+  border-radius: 6px;
+  padding: clamp(22px, 3vw, 36px);
+}
+
+.cold-pricing .ccp-proof h2 {
+  font-size: clamp(25px, 2.55vw, 36px);
+}
+
+.ccp-stat-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  gap: clamp(12px, 4cqw, 22px);
+  border-block: 1px solid #ffffff38;
+  padding-block: 18px;
+  margin: 22px 0 18px;
+}
+
+.ccp-stat-grid > div {
+  display: grid;
+  grid-template-areas: "number" "label";
+  grid-template-rows: auto 1fr;
+  gap: 7px;
+}
+
+.ccp-stat-grid > div + div {
+  border-left: 1px solid #ffffff38;
+  padding-left: clamp(12px, 4cqw, 20px);
+}
+
+.ccp-stat-grid dt {
+  grid-area: label;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.ccp-stat-grid dd {
+  grid-area: number;
+  font: 900 30px/1 Archivo, sans-serif;
+  font-size: clamp(28px, 13cqw, 58px);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.025em;
+  color: var(--orange);
+  margin: 0;
+}
+
+.cold-pricing .ccp-proof p {
+  color: #e0e0da;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 11px;
+}
+
+.ccp-proof a {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cold-pricing .mp-section {
+  padding-block: clamp(48px, 5.5vw, 78px);
+}
+
+.cold-pricing .mp-heading {
+  margin-bottom: 26px;
+}
+
+.ccp-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--mp-line);
+  border-radius: 6px;
+  background: white;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.ccp-table th,
+.ccp-table td {
+  padding: 17px 19px;
+  vertical-align: top;
+}
+
+.ccp-table thead th {
+  background: #181818;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ccp-table thead th:first-child {
+  border-top-left-radius: 5px;
+}
+
+.ccp-table thead th:last-child {
+  border-top-right-radius: 5px;
+}
+
+.ccp-table tbody tr + tr > * {
+  border-top: 1px solid var(--mp-line);
+}
+
+.ccp-table tbody th {
+  width: 20%;
+  font: 700 17px/1.4 Archivo, sans-serif;
+}
+
+.ccp-rate-model {
+  display: block;
+  margin-top: 4px;
+  color: var(--mp-muted);
+  font: 500 12px/1.4 Inter, sans-serif;
+}
+
+.ccp-table tbody td:nth-child(2) {
+  width: 27%;
+}
+
+.ccp-table tbody td:last-child {
+  width: 18%;
+}
+
+.ccp-table .ccp-callteam-rate > * {
+  background: #fff4ed;
+}
+
+.ccp-table .ccp-callteam-rate th {
+  box-shadow: inset 3px 0 var(--orange);
+}
+
+.ccp-callteam-fit {
+  margin-top: 24px;
+}
+
+.cold-pricing .ccp-callteam-fit h3 {
+  margin-bottom: 9px;
+}
+
+.cold-pricing .ccp-callteam-fit p {
+  max-width: 87ch;
+}
+
+.ccp-buying,
+.ccp-outcomes {
+  margin-top: 35px;
+}
+
+.ccp-buying > h3,
+.ccp-outcomes h3 {
+  margin-bottom: 16px;
+}
+
+.ccp-buying .mp-scope-grid article {
+  border-top: 2px solid var(--orange);
+}
+
+.ccp-buying h4 {
+  font: 700 21px/1.2 Archivo, sans-serif;
+  margin: 0 0 10px;
+}
+
+.ccp-buying article p,
+.ccp-outcomes aside p {
+  margin-bottom: 0;
+}
+
+.cold-pricing .ccp-related {
+  margin: 15px 0 0;
+  font-size: 14px;
+}
+
+.cold-pricing .ccp-example-intro {
+  max-width: 75ch;
+  font-size: 15px;
+}
+
+.ccp-example tbody td:nth-child(2) {
+  width: 42%;
+}
+
+.ccp-outcomes a {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ccp-outcomes aside a {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.cold-pricing .ccp-brief-layout {
+  grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr);
+}
+
+.ccp-brief h3 {
+  margin-bottom: 14px;
+}
+
+.ccp-brief p,
+.ccp-brief li {
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.ccp-brief ol {
+  padding-left: 22px;
+  margin-bottom: 24px;
+}
+
+.ccp-brief li + li {
+  margin-top: 9px;
+}
+
+.ccp-copy {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.ccp-copy span {
+  font-size: 13px;
+}
+
+.cold-pricing .ccp-copy button[hidden] {
+  display: none;
+}
+
+.cold-pricing .ccp-copy button:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 4px;
+}
+
+.cold-pricing .ccp-about {
+  align-items: center;
+}
+
+@media (max-width: 760px) {
+  .cold-pricing .ccp-hero,
+  .cold-pricing .ccp-brief-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cold-pricing .ccp-hero {
+    padding-block: 21px 35px;
+  }
+
+  .cold-pricing .ccp-hero h1 {
+    font-size: clamp(34px, 8.8vw, 55px);
+  }
+
+  .cold-pricing .ccp-hero .mp-lead {
+    font-size: 18px;
+    margin-block: 18px 14px;
+  }
+
+  .cold-pricing .ccp-actions {
+    gap: 12px;
+    align-items: start;
+    flex-direction: column;
+    margin-top: 21px;
+  }
+
+  .ccp-table,
+  .ccp-table tbody,
+  .ccp-table tbody tr,
+  .ccp-table tbody th,
+  .ccp-table tbody td {
+    display: block;
+    width: 100%;
+  }
+
+  .ccp-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .ccp-table tbody tr {
+    padding: 16px;
+  }
+
+  .ccp-table tbody tr + tr {
+    border-top: 1px solid var(--mp-line);
+  }
+
+  .ccp-table tbody th,
+  .ccp-table tbody td,
+  .ccp-table tbody td:nth-child(2),
+  .ccp-table tbody td:last-child {
+    width: 100%;
+    padding: 4px 0;
+  }
+
+  .ccp-table tbody tr + tr > * {
+    border-top: 0;
+  }
+
+  .ccp-table td::before {
+    display: block;
+    content: attr(data-label);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--mp-muted);
+  }
+
+  .ccp-table .ccp-callteam-rate th {
+    box-shadow: none;
+  }
+
+  .ccp-table .ccp-callteam-rate {
+    background: #fff4ed;
+    box-shadow: inset 3px 0 var(--orange);
+  }
+}

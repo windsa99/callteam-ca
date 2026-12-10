@@ -1,0 +1,322 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/b2b-cold-calling-pricing/"
+canonicalUrl: "https://www.callteam.ca/resources/b2b-cold-calling-pricing/"
+title: "B2B Cold Calling Pricing by Call, Hour and Month"
+seoTitle: "B2B Cold Calling Pricing by Call, Hour and Month | CallTeam"
+description: "Compare B2B cold calling rates by call, hour and month. See how CallTeam handles live voicemails, callbacks and qualified meetings, and copy a 90-day quote brief."
+contentLanguage: "en-CA"
+ogType: "article"
+date: "2026-12-10"
+modified: "2026-12-10"
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/b2b-cold-calling-pricing.css"
+pageScripts:
+  - "/assets/js/calling-lessons.js"
+pricingQuestions:
+  - q: "How much does 1,000 cold calls cost?"
+    a: "At US$1 per call, 1,000 billable attempts cost US$1,000 before extras such as list sourcing or managed follow-up."
+  - q: "What should I check on a per-minute quote?"
+    a: "Ask when billing starts, whether ringing and voicemail count, and how the provider rounds partial minutes."
+  - q: "What should I budget when I need a prospect list?"
+    a: "Ask providers to price the same target roles, markets and number of records. Require a separate estimate for research, licensed data and number validation."
+  - q: "What happens when a buyer misses a meeting?"
+    a: "Agree who follows up and whether a missed meeting is billed or replaced. Track any reschedule against the original booking so the meeting is counted once."
+  - q: "Can Canadian companies get a quote in CAD?"
+    a: "Tell us if you prefer CAD. CallTeam publishes its starting rate in U.S. dollars and confirms the billing currency and taxes in your written proposal."
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set pricing = "/pricing/" %}
+{% set calling = "/services/b2b-cold-calling/" %}
+{% set usStudy = "/resources/us-cold-calling-benchmarks/" %}
+{% set canadaStudy = "/resources/canadian-b2b-cold-calling-report/" %}
+{% set priceReport = "/resources/b2b-lead-generation-pricing-report/" %}
+{% set proposalTool = "/lead-generation-proposal-comparison/" %}
+{% set processVideo = "/videos/callteam-process-demo/" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "en-CA",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#article" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" }
+    },
+    {
+      "@type": "Article",
+      "@id": "{{ canonicalUrl }}#article",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "inLanguage": "en-CA",
+      "mainEntityOfPage": { "@id": "{{ canonicalUrl }}#webpage" },
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "image": "{{ site.url }}/assets/images/callteam-social-preview.jpg",
+      "about": [
+        { "@type": "Thing", "name": "B2B cold calling services pricing" },
+        { "@type": "Thing", "name": "Cost per held, qualified meeting" }
+      ],
+      "citation": [
+        "{{ site.url }}{{ usStudy }}",
+        "{{ site.url }}{{ canadaStudy }}",
+        "https://coldcalls.ca/faq/vendor-faq",
+        "https://quickcoldcalls.com/product/starter-package/",
+        "https://coldcallkillers.io/",
+        "https://superhumanprospecting.com/pricing/",
+        "https://saleshive.com/cold-calling/",
+        "{{ site.url }}{{ pricing }}"
+      ],
+      "video": { "@id": "{{ site.url }}{{ processVideo }}#video" }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "{{ site.url }}{{ processVideo }}#video",
+      "name": "How CallTeam Works: From Prospect to Qualified Meeting",
+      "description": "A 78-second illustrative demonstration of CallTeam’s B2B prospect research, human calling, follow-up, qualification and meeting handoff.",
+      "thumbnailUrl": ["{{ site.url }}/assets/video/callteam-process-demo-poster.jpg"],
+      "contentUrl": "{{ site.url }}/assets/video/callteam-process-demo.mp4",
+      "uploadDate": "2026-11-11T20:29:49+00:00",
+      "duration": "PT1M17.5S",
+      "inLanguage": "en",
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntityOfPage": { "@id": "{{ site.url }}{{ processVideo }}#webpage" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Outbound Sales Library", "item": "{{ site.url }}{{ library }}" },
+        { "@type": "ListItem", "position": 3, "name": "Cold calling pricing", "item": "{{ canonicalUrl }}" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "{{ canonicalUrl }}#questions",
+      "isPartOf": { "@id": "{{ canonicalUrl }}#webpage" },
+      "mainEntity": [
+        {% for question in pricingQuestions %}
+        { "@type": "Question", "name": {{ question.q | json | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ question.a | json | safe }} } }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>
+
+<main class="mp-page cold-pricing" id="cold-calling-pricing">
+  <header class="mp-hero-shell">
+    <div class="mp-wrap">
+      <nav class="mp-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ library }}">Outbound Sales Library</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Cold calling pricing</span>
+      </nav>
+      <div class="mp-hero ccp-hero">
+        <div>
+          <h1>B2B cold calling <span>pricing</span></h1>
+          <p class="mp-lead">Buy dial attempts by the call, caller time by the hour, or a managed campaign by the month.</p>
+          <p class="ccp-starting"><strong>CallTeam starts at US$4,000 per month</strong> when your target accounts, CRM and calendar are ready.</p>
+          <div class="mp-actions ccp-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="cold-calling-pricing-hero">Book a campaign pricing call</a>
+            <a class="mp-text-link" href="#published-rates">Compare published rates</a>
+          </div>
+        </div>
+        <aside class="ccp-proof" aria-labelledby="calling-study-heading">
+          <h2 id="calling-study-heading">CallTeam’s U.S. calling study</h2>
+          <dl class="ccp-stat-grid">
+            <div><dt>Outbound dials</dt><dd>24,901</dd></div>
+            <div><dt>Calls marked booked</dt><dd>201</dd></div>
+          </dl>
+          <p>Six CallTeam reps logged these results from October 23 to December 1, 2026.</p>
+          <a href="{{ usStudy }}">See the study and source data</a>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mp-jump" aria-label="On this page">
+    <div class="mp-wrap">
+      <a href="#published-rates">Published rates</a>
+      <a href="#compare-quotes">Worked comparison</a>
+      <a href="#quote-brief">Copy the quote brief</a>
+      <a href="#about-callteam">About CallTeam</a>
+      <a href="#questions">FAQs</a>
+    </div>
+  </nav>
+
+  <section class="mp-section" id="published-rates" aria-labelledby="rates-heading">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="rates-heading">How much do cold calling services cost?</h2>
+        <p>Published rates for specific offers, checked <time datetime="{{ modified }}">December 10, 2026</time>. Confirm billing currency and fees in your quote.</p>
+      </div>
+      <table class="ccp-table" role="table">
+        <caption class="sr-only">Published cold calling rates by billing unit</caption>
+        <thead><tr role="row"><th scope="col" role="columnheader">Provider and model</th><th scope="col" role="columnheader">Published price</th><th scope="col" role="columnheader">What the price covers</th><th scope="col" role="columnheader">Price source</th></tr></thead>
+        <tbody>
+          <tr role="row">
+            <th scope="row" role="rowheader">ColdCalls.ca <span class="ccp-rate-model">Per call</span></th>
+            <td role="cell" data-label="Published price"><strong>US$1 per call</strong> on the recurring plan or US$1.50 pay as you go</td>
+            <td role="cell" data-label="What it covers">Self-serve credits for 1,000 calls or more. Managed coverage and list sourcing are separate offers.</td>
+            <td role="cell" data-label="Price source"><a href="https://coldcalls.ca/faq/vendor-faq" aria-label="ColdCalls.ca call credit rates">Call credit rates</a></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Quick Cold Calls <span class="ccp-rate-model">Call bundle</span></th>
+            <td role="cell" data-label="Published price"><strong>US$695 per month</strong> for 250 call activities. Equivalent to US$2.78 per activity at full use.</td>
+            <td role="cell" data-label="What it covers">Starter package with scripting, reporting and appointment confirmations. You provide the contact list.</td>
+            <td role="cell" data-label="Price source"><a href="https://quickcoldcalls.com/product/starter-package/" aria-label="Quick Cold Calls Starter pricing">Starter pricing</a></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Cold Call Killers <span class="ccp-rate-model">Per hour</span></th>
+            <td role="cell" data-label="Published price"><strong>US$25 per hour</strong> for SDR calling or US$33 for advanced calling</td>
+            <td role="cell" data-label="What it covers">Hourly SDR rates. The provider caps cold calling at 20 hours per caller each week and lists analytics separately.</td>
+            <td role="cell" data-label="Price source"><a href="https://coldcallkillers.io/" aria-label="Cold Call Killers hourly rates">Hourly rates</a></td>
+          </tr>
+          <tr class="ccp-callteam-rate" role="row">
+            <th scope="row" role="rowheader">CallTeam <span class="ccp-rate-model">Managed monthly</span></th>
+            <td role="cell" data-label="Published price"><strong>From US$4,000 per month</strong></td>
+            <td role="cell" data-label="What it covers">Live calls, voicemail follow-up, appointment setting and CRM notes for a ready list. Most programs start with three months. List research and extra markets affect the quote.</td>
+            <td role="cell" data-label="Price source"><a href="{{ pricing }}">CallTeam pricing</a></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Superhuman Prospecting <span class="ccp-rate-model">Monthly Flex</span></th>
+            <td role="cell" data-label="Published price"><strong>From $1,998 per month</strong></td>
+            <td role="cell" data-label="What it covers">Phone-only outreach with U.S.-based callers. Supply or buy the list. CRM integration costs extra and a setup fee may apply.</td>
+            <td role="cell" data-label="Price source"><a href="https://superhumanprospecting.com/pricing/" aria-label="Superhuman Prospecting Flex pricing">Flex pricing</a></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">SalesHive <span class="ccp-rate-model">Managed monthly</span></th>
+            <td role="cell" data-label="Published price"><strong>From $7,000 per month</strong> with U.S.-based callers or $4,500 with Philippines-based callers</td>
+            <td role="cell" data-label="What it covers">Dedicated outreach team, strategist, prospect data and platform. Final pricing depends on the coverage you choose.</td>
+            <td role="cell" data-label="Price source"><a href="https://saleshive.com/cold-calling/" aria-label="SalesHive cold calling rates">Cold calling rates</a></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <aside class="mp-fit-note ccp-callteam-fit" aria-labelledby="calling-fit-heading">
+        <h3 id="calling-fit-heading">Why hire CallTeam for cold calling?</h3>
+        <p>Choose CallTeam when you know the accounts you want to win and need qualified meetings. We agree up front on who qualifies and what they need to confirm. Your rep gets the buyer’s reason for meeting, who plans to join and what to prepare.</p>
+      </aside>
+
+      <div class="ccp-buying" aria-labelledby="choose-model-heading">
+        <h3 id="choose-model-heading">Which billing model fits your team?</h3>
+        <div class="mp-scope-grid">
+          <article>
+            <h4>Per call</h4>
+            <p>You have a clean list and want to test a set number of attempts against one market.</p>
+          </article>
+          <article>
+            <h4>Per hour</h4>
+            <p>You can manage the caller and adjust the hours week to week. Check how much time goes to live calls.</p>
+          </article>
+          <article>
+            <h4>Per month</h4>
+            <p>Your sales team can take the meetings and wants the calling program managed for them.</p>
+          </article>
+        </div>
+        <p class="ccp-related">For more comparisons, see the <a href="/articles/b2b-appointment-setting-cost/">appointment setting cost guide</a> and the <a href="{{ priceReport }}">ten-agency pricing report</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="compare-quotes" aria-labelledby="compare-quotes-heading">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="compare-quotes-heading">Compare three quotes for the same work</h2>
+        <p>Use one billing period and currency. Include the cost of any work your team keeps.</p>
+      </div>
+      <p class="ccp-example-intro" id="quote-example-description"><strong>Illustrative 30-day campaign.</strong> One buyer segment, an existing contact list, live calls, callbacks and a CRM handoff. Example prices are in U.S. dollars before tax.</p>
+      <table class="ccp-table ccp-example" role="table" aria-describedby="quote-example-description">
+        <caption class="sr-only">Illustrative 30-day cold calling quotes in U.S. dollars before tax</caption>
+        <thead><tr role="row"><th scope="col" role="columnheader">Quote</th><th scope="col" role="columnheader">Illustrative costs</th><th scope="col" role="columnheader">30-day cost</th><th scope="col" role="columnheader">Meetings needed at US$300 each</th></tr></thead>
+        <tbody>
+          <tr role="row"><th scope="row" role="rowheader">Per call</th><td role="cell" data-label="Illustrative costs">1,000 attempts × US$2.20 + US$500 for tools and callbacks</td><td role="cell" data-label="30-day cost"><strong>US$2,700</strong></td><td role="cell" data-label="Meetings at US$300 each">9</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Per hour</th><td role="cell" data-label="Illustrative costs">50 hours × US$50 + US$500 for supervision and tools</td><td role="cell" data-label="30-day cost"><strong>US$3,000</strong></td><td role="cell" data-label="Meetings at US$300 each">10</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Managed monthly</th><td role="cell" data-label="Illustrative costs">US$4,200 flat fee with the agreed work included</td><td role="cell" data-label="30-day cost"><strong>US$4,200</strong></td><td role="cell" data-label="Meetings at US$300 each">14</td></tr>
+        </tbody>
+      </table>
+      <div class="mp-split ccp-outcomes">
+        <div>
+          <h3>Use meetings that took place and qualified</h3>
+          <p>Divide total spend by meetings that took place and met your criteria. Nine qualifying meetings from the US$2,700 quote cost <strong>US$300 each</strong>.</p>
+          <a href="{{ proposalTool }}">Enter your own quotes in the comparison tool</a>
+        </div>
+        <aside class="mp-fit-note" aria-labelledby="alberta-attendance-heading">
+          <h3 id="alberta-attendance-heading">What the booking count leaves open</h3>
+          <p>One Alberta fleet repair campaign booked 30 meetings in November 2026, including inbound responses. The team confirmed 14 had taken place by month-end.</p>
+          <a href="{{ canadaStudy }}#meetings">Read the Canadian campaign results</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section" id="quote-brief" aria-labelledby="quote-brief-heading">
+    <div class="mp-wrap mp-split ccp-brief-layout">
+      <div>
+        <h2 id="quote-brief-heading">Send every provider the same quote brief</h2>
+        <p class="mp-section-lead">Copy the template and fill in your market, buyers and list before requesting bids.</p>
+      </div>
+      <div class="mp-note ccp-brief">
+        <div id="cold-calling-quote-template">
+          <h3>B2B cold calling quote for [company]</h3>
+          <p>We sell [offer] to [buyer roles] at [account types] in [market]. We have [list status] and can take [number] meetings per week. Please quote a 90-day campaign.</p>
+          <ol>
+            <li><strong>Total cost.</strong> State the billing unit, currency, first invoice and total for 90 days. Include setup fees, extras, minimum commitment and cancellation terms.</li>
+            <li><strong>Calling capacity.</strong> Confirm the included attempts or hours. Explain how retries, voicemail, unanswered calls and unused credits are billed.</li>
+            <li><strong>Outreach and follow-up.</strong> Say who owns the list, talk track and CRM updates. Include live calls, live voicemails, approved voicemail drops and callback timing.</li>
+            <li><strong>What qualifies.</strong> Agree on account fit, buyer role and a business reason to meet. Explain how you handle reschedules, no-shows and meetings your sales team declines.</li>
+            <li><strong>What sales receives.</strong> Show a sample CRM note with the buyer’s role, stated need and agreed next step. Include weekly reporting on attempts, conversations, bookings and attendance.</li>
+          </ol>
+        </div>
+        <div class="ccp-copy">
+          <button class="mp-button" type="button" data-copy-target="cold-calling-quote-template" hidden>Copy the quote brief</button>
+          <span role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="about-callteam" aria-labelledby="about-callteam-heading">
+    <div class="mp-wrap mp-split ccp-about">
+      <div>
+        <h2 id="about-callteam-heading">About CallTeam’s cold calling services</h2>
+        <p>CallTeam is a <a href="/services/b2b-lead-generation/">B2B lead generation agency</a> based in Calgary, Alberta. We help companies in Canada and the U.S. with <a href="{{ calling }}">live cold calling</a>, <a href="/services/b2b-appointment-setting/">B2B appointment setting</a> and <a href="/services/outsourced-sdr/">outsourced SDR services</a>.</p>
+        <p>We work from your list or research new accounts. When a live call reaches voicemail, your rep can leave a personal <strong>live voicemail</strong> or play a prerecorded <strong>voicemail drop</strong> you approved. We log the message and handle the next callback.</p>
+      </div>
+      {{ processVideoPreview("See what your salesperson gets", "Watch how CallTeam qualifies the buyer and records the next step in the CRM.", "cold-calling-pricing-handoff") }}
+    </div>
+  </section>
+
+  <section class="mp-section" id="questions" aria-labelledby="pricing-questions-heading">
+    <div class="mp-wrap mp-faq-layout">
+      <div><h2 id="pricing-questions-heading">Cold calling pricing FAQs</h2></div>
+      <div class="mp-faqs">
+        {% for question in pricingQuestions %}
+        <details><summary>{{ question.q }}</summary><p>{{ question.a }}</p></details>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-final" aria-labelledby="pricing-booking-heading">
+    <div class="mp-wrap">
+      <h2 id="pricing-booking-heading">Get a quote for your market</h2>
+      <p>Bring your offer and target list. We’ll show what the campaign can cover and what it costs.</p>
+      <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="cold-calling-pricing-final">Book a campaign pricing call</a>
+    </div>
+  </section>
+</main>
