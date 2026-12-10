@@ -1,0 +1,304 @@
+---
+layout: layouts/base.njk
+permalink: "/services/merchant-services-lead-generation/"
+title: "Merchant Services Lead Generation"
+seoTitle: "Merchant Services Lead Generation for Payment Processors"
+description: "CallTeam books qualified demos for payment processors and ISOs in Canada and the U.S. See results from a 90-day payments campaign and a sample CRM handoff."
+canonicalUrl: "https://www.callteam.ca/services/merchant-services-lead-generation/"
+contentLanguage: "en-CA"
+date: "2026-12-10"
+modified: "2026-12-10"
+socialImage: "https://www.callteam.ca/assets/images/merchant-payment-terminal.jpg"
+socialImageWidth: 1200
+socialImageHeight: 630
+socialImageAlt: "Shopper tapping a phone on a café payment terminal"
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/merchant-services-lead-generation.css"
+pageScripts:
+  - "/assets/js/calling-lessons.js"
+merchantQuestions:
+  - q: "Which payment products can you help sell?"
+    a: "We build campaigns around the merchants your product supports, whether you sell card processing, a payment gateway, or a recurring billing platform. We agree on the right buyers for each offer."
+  - q: "Can you call merchants from our existing list?"
+    a: "Yes. We use your approved account list and exclusions. If you need more prospects, we can research merchants that match your location, business type, and payment requirements."
+  - q: "What happens if a merchant is staying with its current processor?"
+    a: "If the merchant wants to revisit the decision later, we agree on a callback and record the reason and timing in the CRM."
+  - q: "Who explains fees and technical requirements?"
+    a: "Your payments specialist explains fees, answers technical questions, and handles the proposal."
+  - q: "Can you run separate campaigns in Canada and the U.S.?"
+    a: "Yes. We agree on the merchants, supported payment channels, and sales coverage for each market before calling."
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set caseStudy = "/case-studies/fintech-payment-platform-appointment-setting/" %}
+{% set paymentsGuide = "/articles/sell-payment-processing-differentiate/" %}
+{% set paymentsScript = "/resources/cold-call-scripts/payment-processing-cold-call-script/" %}
+{% set processVideo = "/videos/callteam-process-demo/" %}
+{% set photoSource = "https://www.pexels.com/photo/a-person-tapping-the-phone-on-a-payment-terminal-6612717/" %}
+{% set photoLicense = "https://www.pexels.com/license/" %}
+{% set photoCredit = "Pavel Danilyuk" %}
+{% set service = { faq: merchantQuestions } %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ seoTitle | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "en-CA",
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
+      "primaryImageOfPage": { "@id": "{{ canonicalUrl }}#photo" },
+      "video": { "@id": "{{ site.url }}{{ processVideo }}#video" },
+      "citation": {
+        "@type": "Article",
+        "@id": "{{ site.url }}{{ caseStudy }}#article",
+        "url": "{{ site.url }}{{ caseStudy }}",
+        "name": "FinTech Payment Platform Appointment Setting Case Study"
+      },
+      "relatedLink": ["{{ site.url }}{{ paymentsGuide }}", "{{ site.url }}{{ paymentsScript }}"]
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ canonicalUrl }}#service",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "serviceType": ["Merchant services lead generation", "B2B cold calling", "Payment processing appointment setting"],
+      "description": {{ description | json | safe }},
+      "provider": { "@id": "{{ site.organizationId }}" },
+      "audience": { "@type": "BusinessAudience", "audienceType": "Payment processors, independent sales organizations, and payments software companies" },
+      "areaServed": [{ "@type": "Country", "name": "Canada" }, { "@type": "Country", "name": "United States" }],
+      "subjectOf": { "@id": "{{ site.url }}{{ caseStudy }}#article" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "{{ site.url }}/services/" },
+        { "@type": "ListItem", "position": 3, "name": {{ title | json | safe }}, "item": "{{ canonicalUrl }}" }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "{{ canonicalUrl }}#photo",
+      "contentUrl": "{{ socialImage }}",
+      "width": {{ socialImageWidth }},
+      "height": {{ socialImageHeight }},
+      "description": {{ socialImageAlt | json | safe }},
+      "creditText": "{{ photoCredit }} / Pexels",
+      "creator": { "@type": "Person", "name": "{{ photoCredit }}" },
+      "license": "{{ photoLicense }}",
+      "acquireLicensePage": "{{ photoSource }}"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "{{ site.url }}{{ processVideo }}#video",
+      "name": "How CallTeam Works: From Prospect to Qualified Meeting",
+      "description": "A demonstration of CallTeam’s B2B prospect research, live calling, follow-up, qualification and meeting handoff.",
+      "thumbnailUrl": ["{{ site.url }}/assets/video/callteam-process-demo-poster.jpg"],
+      "contentUrl": "{{ site.url }}/assets/video/callteam-process-demo.mp4",
+      "uploadDate": "2026-11-11T20:29:49+00:00",
+      "duration": "PT1M17.5S",
+      "inLanguage": "en",
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntityOfPage": { "@id": "{{ site.url }}{{ processVideo }}#webpage" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "{{ canonicalUrl }}#questions",
+      "isPartOf": { "@id": "{{ canonicalUrl }}#webpage" },
+      "mainEntity": [
+        {% for question in merchantQuestions %}
+        { "@type": "Question", "name": {{ question.q | json | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ question.a | json | safe }} } }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>
+
+<main class="mp-page merchant-page" id="merchant-services-lead-generation">
+  <header class="mp-hero-shell">
+    <div class="mp-wrap">
+      <nav class="mp-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="/services/">Services</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Merchant services lead generation</span>
+      </nav>
+      <div class="mp-hero merchant-hero">
+        <div>
+          <h1>Merchant services <span>lead generation</span></h1>
+          <p class="mp-lead">CallTeam books qualified demos for payment processors, independent sales organizations (ISOs), and payments software companies in Canada and the U.S. We call the people who own payments and confirm what they want to review.</p>
+          <div class="mp-actions merchant-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="merchant-services-hero">Book a payments outreach call</a>
+            <a class="mp-text-link" href="#crm-handoff">See a sample CRM handoff</a>
+          </div>
+        </div>
+        <aside class="merchant-proof" aria-labelledby="payments-proof-heading">
+          <figure>
+            <img src="/assets/images/merchant-payment-terminal.jpg" alt="{{ socialImageAlt }}" width="{{ socialImageWidth }}" height="{{ socialImageHeight }}" fetchpriority="high">
+            <figcaption>Illustrative photo by <a href="{{ photoSource }}">{{ photoCredit }}</a></figcaption>
+          </figure>
+          <div class="merchant-proof-body">
+            <h2 id="payments-proof-heading">Payments platform campaign</h2>
+            <dl class="merchant-results">
+              <div><dt>Qualified demos</dt><dd>15</dd></div>
+              <div><dt>Closed deals</dt><dd>3</dd></div>
+            </dl>
+            <p>One 90-day campaign targeting ecommerce and multi-location merchants. <a href="{{ caseStudy }}">Read the payments case study.</a></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mp-jump" aria-label="On this page">
+    <div class="mp-wrap">
+      <a href="#who-we-call">Who we call</a>
+      <a href="#crm-handoff">CRM handoff</a>
+      <a href="#calling-approach">Calling approach</a>
+      <a href="#services-and-pricing">Services and pricing</a>
+      <a href="#questions">FAQs</a>
+    </div>
+  </nav>
+
+  <section class="mp-section" id="who-we-call" aria-labelledby="merchant-buyer-heading">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="merchant-buyer-heading">Who we call for payment processors</h2>
+      </div>
+      <div class="mp-scope-grid merchant-buyers">
+        <article>
+          <h3>Multi-location retailers</h3>
+          <p>Finance directors and retail operations leaders. Ask who owns the terminals and how finance matches deposits across stores.</p>
+        </article>
+        <article>
+          <h3>Ecommerce merchants</h3>
+          <p>Heads of ecommerce and payments managers. Ask where checkout is creating work and who would evaluate a new integration.</p>
+        </article>
+        <article>
+          <h3>Subscription businesses</h3>
+          <p>Billing and finance leaders. Check how they handle failed recurring payments and when they plan to review that workflow.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="crm-handoff" aria-labelledby="payments-qualification-heading">
+    <div class="mp-wrap mp-split">
+      <div>
+        <h2 id="payments-qualification-heading">What makes a payments demo qualified?</h2>
+        <ul class="mp-checks">
+          <li><strong>Merchant fit.</strong> The business type, market, and payment setup are a match for your product.</li>
+          <li><strong>Buyer involvement.</strong> The contact owns the review or can bring in the person who does.</li>
+          <li><strong>Reason to meet.</strong> The buyer confirms a payment issue, upcoming change, or provider review.</li>
+          <li><strong>Agreed next step.</strong> The buyer accepts a time and knows what your salesperson will show.</li>
+        </ul>
+      </div>
+      <div class="mp-note merchant-record">
+        <div id="merchant-handoff-example">
+          <p class="mp-label">Illustrative CRM handoff</p>
+          <h3>A retailer wants one view of settlements</h3>
+          <dl>
+            <div><dt>Account</dt><dd>Retailer with 12 stores and an online shop.</dd></div>
+            <div><dt>Buyer</dt><dd>Finance director owns reconciliation. Retail operations reviews any change to store checkout.</dd></div>
+            <div><dt>Current setup</dt><dd>Store and online reports are separate. Finance matches deposits in a spreadsheet.</dd></div>
+            <div><dt>Timing</dt><dd>Two stores are opening next quarter. Finance wants to review reporting before then.</dd></div>
+            <div><dt>Meeting</dt><dd>Qualified demo booked for Tuesday, January 12, 2027, at 11:00 a.m. ET. Show how online and store deposits can be matched.</dd></div>
+            <div><dt>Next owner</dt><dd>Payments specialist to confirm point-of-sale and ecommerce compatibility. Buyer will invite retail operations.</dd></div>
+          </dl>
+        </div>
+        <div class="merchant-copy">
+          <button class="mp-button" type="button" data-copy-target="merchant-handoff-example" hidden>Copy the CRM handoff</button>
+          <span role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section" id="calling-approach" aria-labelledby="payment-opener-heading">
+    <div class="mp-wrap mp-split">
+      <div>
+        <h2 id="payment-opener-heading">How we open a merchant call</h2>
+        <blockquote class="merchant-opener">“Hi [name], this is [rep] calling for [provider]. Do your store and online payments land in one report, or does finance have to match them separately?”</blockquote>
+        <p>If finance matches reports manually, ask which step takes the most time. Give your specialist that workflow to show in the demo.</p>
+        <ul class="merchant-guide-links">
+          <li><a href="{{ paymentsScript }}">Read the payment processing cold call script</a></li>
+          <li><a href="{{ paymentsGuide }}">Read the payment processing sales guide</a></li>
+        </ul>
+      </div>
+      <div>
+        {{ processVideoPreview("Watch the 78-second campaign walkthrough", "See what we check before handing a meeting to sales.", "merchant-services-process") }}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="services-and-pricing" aria-labelledby="payments-scope-heading">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="payments-scope-heading">Merchant services campaign scope and pricing</h2>
+      </div>
+      <div class="mp-scope-grid merchant-buyers">
+        <article>
+          <h3><a href="/services/b2b-cold-calling/">B2B cold calling</a></h3>
+          <p>We call your approved list and log buyer responses and callback dates.</p>
+        </article>
+        <article>
+          <h3><a href="/services/b2b-appointment-setting/">Appointment setting</a></h3>
+          <p>We book qualified merchants with your payments specialist and record the agreed demo agenda.</p>
+        </article>
+        <article>
+          <h3><a href="/services/outsourced-sdr/">Outsourced SDR services</a></h3>
+          <p>We manage account research, outreach, follow-up, and weekly reporting.</p>
+        </article>
+      </div>
+      <div class="mp-tool-band merchant-price">
+        <div>
+          <h3>Managed outbound starts at US$4,000 per month</h3>
+          <p>The published rate applies when your target accounts are ready. We confirm the markets, list research, and billing currency when we scope your campaign.</p>
+        </div>
+        <a class="mp-text-link" href="/pricing/">See CallTeam pricing <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  {% set faqHeading = "Merchant services lead generation FAQs" %}
+  {% set faqIntro = "Check what you supply and what your sales team handles after the call." %}
+  {% include "commercial/faq.njk" %}
+
+  <section class="mp-section merchant-about" id="about-callteam" aria-labelledby="merchant-about-heading">
+    <div class="mp-wrap mp-split">
+      <div>
+        <h2 id="merchant-about-heading">About CallTeam</h2>
+        <p><a href="/about/">CallTeam</a> is a B2B lead generation agency based in Calgary, Alberta. We provide live cold calling, B2B appointment setting, and outsourced SDR services for companies in Canada and the U.S.</p>
+        <p>We research merchant accounts or work from your list. Our callers leave personal voicemails or use approved prerecorded voicemail drops and handle follow-up. In the payments campaign, they documented reconciliation and reporting issues so the sales team could prepare the demo.</p>
+      </div>
+      <div>
+        <h3>Explore payments and fintech outreach</h3>
+        <ul class="merchant-guide-links">
+          <li><a href="/services/fintech-lead-generation/">Lead generation for fintech companies</a></li>
+          <li><a href="/articles/appointment-setting-crm-integration/">How appointment setting works in your CRM</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-final" aria-labelledby="merchant-final-heading">
+    <div class="mp-wrap">
+      <h2 id="merchant-final-heading">Which merchants do you want to reach?</h2>
+      <p>Bring one example of a merchant you want to win. We’ll discuss who to call first and what would make a demo worth your team’s time.</p>
+      <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="merchant-services-final">Book a payments outreach call</a>
+    </div>
+  </section>
+</main>
