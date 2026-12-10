@@ -8,15 +8,25 @@ description: "Reach Edmonton fleet and industrial buyers with CallTeam’s B2B l
 contentLanguage: "en-CA"
 date: "2026-12-10"
 modified: "2026-12-10"
+socialImage: "https://www.callteam.ca/assets/images/edmonton-skyline.jpg"
+socialImageWidth: 1200
+socialImageHeight: 630
+socialImageAlt: "Downtown Edmonton’s skyline above the autumn river valley."
 pageStyles:
   - "/assets/css/commercial-services.css"
   - "/assets/css/process-video-preview.css"
   - "/assets/css/us-regional-lead-generation.css"
+  - "/assets/css/edmonton-lead-generation.css"
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
+{% from "components/inline-video.njk" import inlineWatch %}
 {% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
 {% set national = "/b2b-lead-generation-canada/" %}
 {% set outcomes = "/resources/2027-b2b-appointment-setting-outcomes-report/" %}
+{% set customerReport = "/resources/canadian-b2b-cold-calling-report/#meetings" %}
+{% set skyline = "/assets/images/edmonton-skyline.jpg" %}
+{% set photoSource = "https://commons.wikimedia.org/wiki/File:Edmonton,_AB.jpg" %}
+{% set photoLicence = "https://creativecommons.org/licenses/by/4.0/" %}
 {% set snapshot = appointmentOutcomes.latest %}
 {% set edmontonSource = "https://www.edmonton.ca/sites/default/files/public-files/Industrial-Investment-Action-Plan.pdf?cb=1720578490#page=88" %}
 {% set achesonSource = "https://www.parklandcounty.com/media/kxdnya3k/acheson-zone-5-sw-33-52-26-w4m-conceptual-scheme-final.pdf#page=5" %}
@@ -39,8 +49,21 @@ pageStyles:
       "publisher": { "@id": "{{ site.organizationId }}" },
       "isPartOf": { "@id": "{{ site.websiteId }}" },
       "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
+      "primaryImageOfPage": { "@id": "{{ canonicalUrl }}#edmonton-photo" },
       "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
-      "citation": {{ [site.url + outcomes, edmontonSource, achesonSource, niskuSource, site.url + "/pricing/"] | json | safe }}
+      "citation": {{ [site.url + outcomes, site.url + customerReport, edmontonSource, achesonSource, niskuSource, site.url + "/pricing/"] | json | safe }}
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "{{ canonicalUrl }}#edmonton-photo",
+      "contentUrl": "{{ site.url }}{{ skyline }}",
+      "caption": {{ socialImageAlt | json | safe }},
+      "width": 1200,
+      "height": 630,
+      "creator": { "@type": "Person", "name": "Quintin Soloviev" },
+      "creditText": "Quintin Soloviev via Wikimedia Commons",
+      "license": "{{ photoLicence }}",
+      "acquireLicensePage": "{{ photoSource }}"
     },
     {
       "@type": "Service",
@@ -87,21 +110,29 @@ pageStyles:
             <a href="#edmonton-buyers">See who we’d call</a>
           </div>
         </div>
-        <aside class="region-proof" aria-labelledby="edmonton-proof-title">
-          <h2 id="edmonton-proof-title">Alberta fleet repair campaign</h2>
-          <dl>
-            <div><dt>Meetings booked</dt><dd>{{ snapshot.booked }}</dd></div>
-            <div><dt>Confirmed held</dt><dd>{{ snapshot.held }}</dd></div>
-          </dl>
-          <p>Through <time datetime="{{ snapshot.cutoff }}">{{ snapshot.cutoff | readableDate }}</time>. The booking total includes inbound responses.</p>
-          <a href="{{ outcomes }}#results-by-cutoff">See the results and how we counted</a>
-        </aside>
+        <div class="edmonton-hero-evidence">
+          <figure class="edmonton-skyline">
+            <img src="{{ skyline }}" width="1200" height="630" alt="{{ socialImageAlt }}" fetchpriority="high" decoding="async">
+            <figcaption>Photo by <a href="{{ photoSource }}">Quintin Soloviev</a> · <a href="{{ photoLicence }}">CC BY 4.0</a> · Cropped</figcaption>
+          </figure>
+          <aside class="region-proof" aria-labelledby="edmonton-proof-title">
+            <h2 id="edmonton-proof-title">Alberta fleet repair campaign</h2>
+            <dl>
+              <div><dt>Meetings booked</dt><dd>{{ snapshot.booked }}</dd></div>
+              <div><dt>Confirmed held</dt><dd>{{ snapshot.held }}</dd></div>
+            </dl>
+            <p>Through <time datetime="{{ snapshot.cutoff }}">{{ snapshot.cutoff | readableDate }}</time>. Bookings include inbound responses.</p>
+            <p>The campaign lead later reported <a href="{{ customerReport }}"><strong>two new customers</strong></a>.</p>
+            <a href="{{ outcomes }}#results-by-cutoff">See how we counted the meetings</a>
+          </aside>
+        </div>
       </div>
     </div>
   </header>
 
   <nav class="mp-jump" aria-label="On this page"><div class="mp-wrap">
     <a href="#edmonton-buyers">Local buyers</a>
+    <a href="#edmonton-practice-call">Sample call</a>
     <a href="#edmonton-handoff">Meeting handoff</a>
     <a href="#edmonton-services">Services and pricing</a>
     <a href="#edmonton-questions">FAQs</a>
@@ -132,7 +163,23 @@ pageStyles:
     </div>
   </section>
 
-  <section class="mp-section mp-paper" id="edmonton-handoff" aria-labelledby="edmonton-handoff-title">
+  <section class="mp-section mp-paper" id="edmonton-practice-call" aria-labelledby="edmonton-practice-title">
+    <div class="mp-wrap region-split">
+      <div>
+        <h2 id="edmonton-practice-title">How would we start a fleet call?</h2>
+        <blockquote class="region-quote"><p>“Hi, I’m calling from a fleet repair shop in the Edmonton area. Who decides where your vans go when they need body work?”</p></blockquote>
+        <p>If the depot already has a repair shop, ask when it can use a backup. Find out who would approve the first job.</p>
+      </div>
+      <aside class="region-example" aria-labelledby="edmonton-practice-video-title">
+        <h3 id="edmonton-practice-video-title">Hear a fleet practice call</h3>
+        <p>Listen to how the caller handles a buyer who already has a shop.</p>
+        <div class="edmonton-practice-player">{{ inlineWatch("Play the fleet practice call", "callteam-fleet-repair-cold-call-demo", 1920, 1080, true, "edmonton-fleet-practice") }}</div>
+        <a href="/resources/cold-call-audio-examples/#cae-fleet-words">Read the practice transcript</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="mp-section" id="edmonton-handoff" aria-labelledby="edmonton-handoff-title">
     <div class="mp-wrap">
       <div class="mp-heading">
         <h2 id="edmonton-handoff-title">What makes an Edmonton meeting worth taking?</h2>

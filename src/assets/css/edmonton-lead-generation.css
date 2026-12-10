@@ -1,0 +1,46 @@
+#edmonton-lead-generation .edmonton-hero-evidence {
+  overflow: hidden;
+  background: var(--region-dark);
+  border-top: 4px solid var(--orange);
+  border-radius: 4px;
+}
+
+#edmonton-lead-generation .edmonton-skyline {
+  margin: 0;
+}
+
+#edmonton-lead-generation .edmonton-skyline img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+  object-position: center 43%;
+}
+
+#edmonton-lead-generation .edmonton-skyline figcaption {
+  padding: 6px 14px;
+  color: #ecebe7;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+#edmonton-lead-generation .edmonton-skyline figcaption a {
+  color: inherit;
+}
+
+#edmonton-lead-generation .edmonton-hero-evidence .region-proof {
+  border: 0;
+  border-radius: 0;
+  padding-top: 16px;
+}
+
+#edmonton-lead-generation .edmonton-practice-player {
+  margin: 14px 0;
+}
+
+@media (max-width: 760px) {
+  #edmonton-lead-generation .edmonton-skyline img {
+    aspect-ratio: 16 / 7;
+  }
+}
