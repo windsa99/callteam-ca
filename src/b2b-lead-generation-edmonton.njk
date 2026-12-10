@@ -1,0 +1,202 @@
+---
+layout: layouts/base.njk
+permalink: "/b2b-lead-generation-edmonton/"
+canonicalUrl: "https://www.callteam.ca/b2b-lead-generation-edmonton/"
+title: "B2B lead generation in Edmonton"
+seoTitle: "Edmonton B2B Lead Generation & Appointment Setting | CallTeam"
+description: "Reach Edmonton fleet and industrial buyers with CallTeam’s B2B lead generation, live cold calling and appointment setting. See Alberta campaign results."
+contentLanguage: "en-CA"
+date: "2026-12-10"
+modified: "2026-12-10"
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/us-regional-lead-generation.css"
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set national = "/b2b-lead-generation-canada/" %}
+{% set outcomes = "/resources/2027-b2b-appointment-setting-outcomes-report/" %}
+{% set snapshot = appointmentOutcomes.latest %}
+{% set edmontonSource = "https://www.edmonton.ca/sites/default/files/public-files/Industrial-Investment-Action-Plan.pdf?cb=1720578490#page=88" %}
+{% set achesonSource = "https://www.parklandcounty.com/media/kxdnya3k/acheson-zone-5-sw-33-52-26-w4m-conceptual-scheme-final.pdf#page=5" %}
+{% set niskuSource = "https://www.leduccountybusiness.com/sectors-and-strategies/key-economic-drivers/" %}
+{% set price = leadGenerationPricingReport.costs.callTeamMonthly | replace("/month", "") %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
+      "citation": {{ [site.url + outcomes, edmontonSource, achesonSource, niskuSource, site.url + "/pricing/"] | json | safe }}
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ canonicalUrl }}#service",
+      "url": "{{ canonicalUrl }}",
+      "name": "Edmonton B2B lead generation and appointment setting",
+      "description": {{ description | json | safe }},
+      "serviceType": ["B2B lead generation", "B2B cold calling", "B2B appointment setting", "Outsourced SDR services"],
+      "provider": { "@id": "{{ site.organizationId }}" },
+      "areaServed": [
+        { "@type": "City", "name": "Edmonton", "containedInPlace": { "@type": "AdministrativeArea", "name": "Alberta, Canada" } },
+        { "@type": "Place", "name": "Acheson, Alberta" },
+        { "@type": "Place", "name": "Nisku, Alberta" },
+        { "@type": "City", "name": "Leduc, Alberta" }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Canadian lead generation", "item": "{{ site.url }}{{ national }}" },
+        { "@type": "ListItem", "position": 3, "name": "Edmonton", "item": "{{ canonicalUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+
+<main class="mp-page region-page" id="edmonton-lead-generation">
+  <header class="mp-hero-shell region-hero-shell">
+    <div class="mp-wrap">
+      <nav class="mp-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="{{ national }}">Canadian lead generation</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Edmonton</span>
+      </nav>
+      <div class="mp-hero region-hero">
+        <div class="region-intro">
+          <h1>B2B lead generation <span>in Edmonton</span></h1>
+          <p class="mp-lead">CallTeam books qualified meetings with Edmonton-area buyers for fleet, industrial and field service suppliers. We find accounts within your service area and call the people who approve the work.</p>
+          <div class="region-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="edmonton-hero">Book an Edmonton campaign call</a>
+            <a href="#edmonton-buyers">See who we’d call</a>
+          </div>
+        </div>
+        <aside class="region-proof" aria-labelledby="edmonton-proof-title">
+          <h2 id="edmonton-proof-title">Alberta fleet repair campaign</h2>
+          <dl>
+            <div><dt>Meetings booked</dt><dd>{{ snapshot.booked }}</dd></div>
+            <div><dt>Confirmed held</dt><dd>{{ snapshot.held }}</dd></div>
+          </dl>
+          <p>Through <time datetime="{{ snapshot.cutoff }}">{{ snapshot.cutoff | readableDate }}</time>. The booking total includes inbound responses.</p>
+          <a href="{{ outcomes }}#results-by-cutoff">See the results and how we counted</a>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mp-jump" aria-label="On this page"><div class="mp-wrap">
+    <a href="#edmonton-buyers">Local buyers</a>
+    <a href="#edmonton-handoff">Meeting handoff</a>
+    <a href="#edmonton-services">Services and pricing</a>
+    <a href="#edmonton-questions">FAQs</a>
+  </div></nav>
+
+  <section class="mp-section" id="edmonton-buyers" aria-labelledby="edmonton-buyers-title">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="edmonton-buyers-title">Who should you call around Edmonton?</h2>
+      </div>
+      <div class="region-checks">
+        <article>
+          <h3>Northwest Edmonton</h3>
+          <p>Call fleet and shop managers at carriers or distributors. Check which vehicles they run and who can send work to a second shop when the usual one is full.</p>
+          <p><a href="{{ edmontonSource }}">See Edmonton’s industrial district profile</a></p>
+        </article>
+        <article>
+          <h3>Acheson</h3>
+          <p>For equipment service, start with yard managers at warehouses and contractors. Check which sites need pickup or on-site repairs.</p>
+          <p><a href="{{ achesonSource }}">Read Parkland County’s Acheson plan</a></p>
+        </article>
+        <article>
+          <h3>Nisku and Leduc</h3>
+          <p>Ask service managers which jobs they send to outside contractors. Find out who issues the work order.</p>
+          <p><a href="{{ niskuSource }}">See Leduc County’s industry profile</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="edmonton-handoff" aria-labelledby="edmonton-handoff-title">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="edmonton-handoff-title">What makes an Edmonton meeting worth taking?</h2>
+        <p>We book when the buyer has work you can take on and agrees to talk it through. If they ask for a rate card, we log the request and agree on a follow-up.</p>
+      </div>
+      <div class="region-split">
+        <div class="region-example">
+          <h3>Example CRM note for a repair supplier</h3>
+          <dl>
+            <div><dt>Account and buyer</dt><dd>A contractor’s fleet supervisor routes repairs for the Acheson depot.</dd></div>
+            <div><dt>Reason for meeting</dt><dd>The depot needs a backup for high-roof vans when the usual shop is at capacity.</dd></div>
+            <div><dt>Next step</dt><dd>Thursday at 10:30 a.m. Mountain time. Confirm the tallest van your shop can handle and where you can collect it. Ask who approves a trial job.</dd></div>
+          </dl>
+        </div>
+        {{ processVideoPreview("See what reaches your sales team", "Watch how CallTeam qualifies a buyer and hands a meeting to sales.", "edmonton-lead-generation") }}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section" id="edmonton-services" aria-labelledby="edmonton-services-title">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="edmonton-services-title">Edmonton outbound services and pricing</h2>
+      </div>
+      <div class="region-split">
+        <ul class="region-scope">
+          <li><a href="/services/b2b-lead-generation/">B2B lead generation</a> builds a prospect list around your territory, offer and buyer roles.</li>
+          <li><a href="/services/b2b-cold-calling/">B2B cold calling</a> gets a live rep on the phone to hear objections and arrange callbacks.</li>
+          <li><a href="/services/b2b-appointment-setting/">B2B appointment setting</a> confirms a time with the buyer and updates your calendar if plans change.</li>
+          <li><a href="/services/outsourced-sdr/">Outsourced SDR services</a> cover ongoing research, callbacks, CRM updates and campaign reporting.</li>
+        </ul>
+        <aside class="region-example region-booking" aria-labelledby="edmonton-booking-title">
+          <h3 id="edmonton-booking-title">Plan your Edmonton campaign</h3>
+          <p class="region-rate">From {{ price }} per month</p>
+          <p>The starting rate assumes a defined offer and accounts ready to call. Your proposal shows the billing currency and the cost of any new list research.</p>
+          <div class="region-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="edmonton-pricing">Book a free strategy call</a>
+            <a href="/pricing/">See pricing and scope</a>
+            <a href="{{ national }}#canadian-budget-planner">Plan a budget in CAD</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="edmonton-questions" aria-labelledby="edmonton-questions-title">
+    <div class="mp-wrap">
+      <div class="mp-heading"><h2 id="edmonton-questions-title">Edmonton lead generation FAQs</h2></div>
+      <div class="mp-faqs">
+        <details open><summary>Can we start with one service area?</summary><p>Yes. Start with the neighbourhoods or postal codes you can serve. Add the towns or industrial parks where you can meet the same turnaround time.</p></details>
+        <details><summary>Can you use the Edmonton leads we already have?</summary><p>Yes. Share your approved CRM list or spreadsheet. We check the contact and location, then flag existing customers and open opportunities before calling.</p></details>
+        <details><summary>What if our prospects already have a supplier?</summary><p>We ask whether the site can use a backup and when it reviews suppliers. We record the approval route or arrange a callback if the buyer gives us a time.</p></details>
+        <details><summary>How do you report meeting attendance?</summary><p>We record bookings and confirmed attendance separately. Your rep can also tell us which held meetings opened a sales opportunity.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section region-about" aria-labelledby="edmonton-about-title">
+    <div class="mp-wrap">
+      <h2 id="edmonton-about-title">About CallTeam</h2>
+      <p>CallTeam is a B2B lead generation agency based in Calgary, Alberta. We serve Edmonton and work with companies across Canada and the U.S.</p>
+      <p>Our reps research accounts or work your existing list. They make live cold calls, leave personal voicemails or use approved voicemail drops, and follow up. Your sales team gets the buyer’s reason for meeting and the agreed next step.</p>
+      <p>For the Alberta campaign, we called businesses with fleets and asked who decides where vehicles go for repairs. <a href="/services/fleet-lead-generation/">See how we run fleet outreach</a>.</p>
+      <a href="/about/">Meet our team</a>
+    </div>
+  </section>
+</main>
