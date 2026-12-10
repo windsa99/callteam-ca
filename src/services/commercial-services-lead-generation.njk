@@ -1,0 +1,255 @@
+---
+layout: layouts/base.njk
+permalink: "/services/commercial-services-lead-generation/"
+title: "Done-for-You B2B Lead Generation for Commercial Service Businesses"
+seoTitle: "Done-for-You Lead Generation for Commercial Services | CallTeam"
+description: "Hire CallTeam for B2B cold calling and appointment setting for fleet repair, facilities maintenance and commercial trades. See results and copy the 30-day brief."
+canonicalUrl: "https://www.callteam.ca/services/commercial-services-lead-generation/"
+contentLanguage: "en-CA"
+date: "2026-12-10"
+modified: "2026-12-10"
+socialImage: "https://www.callteam.ca/assets/images/commercial-fleet-trucks.jpg"
+socialImageWidth: 1200
+socialImageHeight: 630
+socialImageAlt: "Row of commercial trucks parked in a wet lot"
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/commercial-services-lead-generation.css"
+pageScripts:
+  - "/assets/js/calling-lessons.js"
+commercialQuestions:
+  - q: "Can we work from our own prospect list?"
+    a: "Yes. We review it with you, remove accounts you already serve or want excluded, and confirm the right contacts. If you need a list, we can research companies within the territory you approve."
+  - q: "What if a buyer already has a vendor?"
+    a: "We ask about their backup-vendor process or the next contract review. If they share a date or a registration step, we log it and agree on who will follow up."
+  - q: "Can you book a site walkthrough or a quote review?"
+    a: "Yes, when the buyer can arrange it and the work fits your scope. We confirm the site and purpose, then book with the person on your team who can handle the visit or quote."
+  - q: "Can we run the campaign in Canada and the U.S.?"
+    a: "Yes. Give us the service area for each branch. We build the account list and calling schedule around the locations each crew can cover."
+  - q: "Who owns the relationship after the handoff?"
+    a: "Your salesperson, service manager or estimator owns the meeting, pricing and proposal. We maintain the calling notes and handle the callbacks you assign to us."
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set outcomes = "/resources/2027-b2b-appointment-setting-outcomes-report/#results-by-cutoff" %}
+{% set customerReport = "/resources/canadian-b2b-cold-calling-report/#meetings" %}
+{% set fleetPhoto = "https://www.pexels.com/photo/parked-trucks-under-clouds-2348359/" %}
+{% set service = {
+  name: title,
+  serviceType: "Managed B2B lead generation for commercial service businesses",
+  summary: description,
+  countries: ["Canada", "United States"],
+  faq: commercialQuestions
+} %}
+{% include "commercial/market-schema.njk" %}
+
+<main class="mp-page cs-page" id="commercial-services-lead-generation">
+  <header class="mp-hero-shell">
+    <div class="mp-wrap">
+      <nav class="mp-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="/services/">Services</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Commercial services lead generation</span>
+      </nav>
+      <div class="mp-hero cs-hero">
+        <div>
+          <h1>Done-for-you B2B lead generation <span>for commercial service businesses</span></h1>
+          <p class="mp-lead">CallTeam books qualified meetings for fleet repair, facilities maintenance and commercial trades in Canada and the U.S. We research buyers, make live cold calls and log the next step in your CRM.</p>
+          <div class="mp-actions cs-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="commercial-services-hero">Book a commercial outreach call</a>
+            <a class="mp-text-link" href="#campaign-brief">See the 30-day campaign brief</a>
+          </div>
+        </div>
+        <aside class="cs-proof" aria-labelledby="commercial-proof-title">
+          <figure>
+            <img src="/assets/images/commercial-fleet-trucks.jpg" alt="{{ socialImageAlt }}" width="1200" height="630" fetchpriority="high">
+            <figcaption>Illustrative photo by <a href="{{ fleetPhoto }}">Kevin Bidwell</a></figcaption>
+          </figure>
+          <div class="cs-proof-body">
+            <h2 id="commercial-proof-title">Alberta fleet repair campaign</h2>
+            <dl class="cs-results">
+              <div><dt>Meetings booked</dt><dd>35</dd></div>
+              <div><dt>Confirmed held</dt><dd>14</dd></div>
+            </dl>
+            <p>Through December 3, 2026. Bookings include inbound responses. <a href="{{ outcomes }}">See the meeting tracker.</a></p>
+            <p>The campaign lead later reported <a href="{{ customerReport }}">two new customers</a>.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mp-jump cs-jump" aria-label="On this page">
+    <div class="mp-wrap">
+      <a href="#buyers">Who we call</a>
+      <a href="#campaign-brief">30-day brief</a>
+      <a href="#reporting">Meeting outcomes</a>
+      <a href="#services-and-price">Services and pricing</a>
+      <a href="#questions">FAQs</a>
+    </div>
+  </nav>
+
+  <section class="mp-section" id="buyers" aria-labelledby="commercial-buyers-title">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="commercial-buyers-title">Who we call for each type of work</h2>
+        <p>Start with one service, a territory your crews can cover and the person who can approve the next step.</p>
+      </div>
+      <div class="mp-scope-grid cs-buyers">
+        <article>
+          <h3>Fleet repair</h3>
+          <p>Fleet managers, depot supervisors and maintenance directors. We check vehicle classes, where the fleet sends repairs and who can send a first job or approve a backup shop.</p>
+          <a class="mp-text-link" href="/services/fleet-lead-generation/">Fleet lead generation <span aria-hidden="true">→</span></a>
+        </article>
+        <article>
+          <h3>Facilities maintenance</h3>
+          <p>Facilities and property managers who oversee building services. We find out which sites they manage, when their contract is up for review and who can arrange a walkthrough.</p>
+          <a class="mp-text-link" href="/articles/facilities-services-lead-generation-playbook/">Facilities lead generation playbook <span aria-hidden="true">→</span></a>
+        </article>
+        <article>
+          <h3>Commercial trades</h3>
+          <p>General contractors, estimators and property operations teams. We ask which projects are coming up, who manages bids and what it takes to get on the quote list.</p>
+          <a class="mp-text-link" href="/services/commercial-contractor-lead-generation/">Lead generation for commercial contractors <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="campaign-brief" aria-labelledby="commercial-brief-title">
+    <div class="mp-wrap">
+      <div class="cs-brief-header">
+        <div class="mp-heading">
+          <h2 id="commercial-brief-title">Copy the 30-day outbound campaign brief</h2>
+          <p>Use this example to brief your team. The sample is for a fleet repair shop. Replace the service, territory and buyer details for your business.</p>
+        </div>
+        <div class="cs-copy-actions">
+          <button class="mp-button" type="button" data-copy-target="commercial-brief-copy" hidden>Copy the campaign brief</button>
+          <span class="cs-copy-status" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="cs-brief" id="commercial-brief-copy">
+        <p class="cs-brief-intake"><strong>Before launch</strong> Record your service and territory, the accounts and job types to exclude, who can take meetings, and how many requests they can handle each week.</p>
+
+        <ol class="cs-weeks">
+          <li><h3>Days 1–5</h3><strong>Approve the accounts</strong><p>Map depots within your service area. Verify the maintenance contact, remove existing customers and agree on the opener and booking criteria.</p></li>
+          <li><h3>Days 6–14</h3><strong>Make the first calls</strong><p>Ask about repair overflow or backup coverage. Log who owns the decision, when to call back and what buyers say about the offer.</p></li>
+          <li><h3>Days 15–23</h3><strong>Follow up and book</strong><p>Make the agreed callbacks. Confirm fit and send an invite with the buyer’s reason to meet and the item your estimator should prepare.</p></li>
+          <li><h3>Days 24–30</h3><strong>Review what happened</strong><p>Match invites to CRM records. Review held meetings, reschedules and any quote requests that came out of them. Decide which accounts to call next.</p></li>
+        </ol>
+
+        <div class="cs-brief-pair" id="scripts">
+          <div class="cs-example">
+            <h3>Live cold-call opener</h3>
+            <blockquote>“Hi [name], this is [rep] calling for [shop]. We repair commercial vans near your [city] depot. When your usual shop is booked, who decides where the vans go?”</blockquote>
+            <p><strong>If they choose the shop</strong> Ask what work they send out, what the vehicles are and when they’d consider a backup shop.</p>
+          </div>
+          <div class="cs-example">
+            <h3>Personal voicemail</h3>
+            <blockquote>“Hi [name], [rep] calling for [shop]. We handle commercial van repairs in [area]. I’m calling to see who looks after backup repair at your [city] depot. I’m at [phone]. Thanks, [name].”</blockquote>
+            <p>Record the voicemail and set a callback date.</p>
+          </div>
+        </div>
+
+        <div class="cs-brief-pair cs-handoff" id="sample-handoff">
+          <section class="cs-example" aria-labelledby="commercial-booking-criteria">
+            <h3 id="commercial-booking-criteria">What qualifies for a meeting?</h3>
+            <ul class="mp-checks">
+              <li><strong>Service fit.</strong> The site is in range and your team can do the work.</li>
+              <li><strong>Buyer fit.</strong> The contact can request a quote, arrange a site visit or bring in the person who can.</li>
+              <li><strong>Reason to meet.</strong> There is a job, a contract review or an agreed need for backup coverage.</li>
+              <li><strong>Confirmed next step.</strong> The buyer agrees to the purpose, time and time zone.</li>
+            </ul>
+            <p>Log requests for information with a follow-up date. Update the record when the buyer agrees to meet.</p>
+          </section>
+          <section class="mp-note cs-record" aria-labelledby="commercial-record-title">
+            <p class="mp-label">Fictional CRM example</p>
+            <h3 id="commercial-record-title">Backup repair for a 24-van depot</h3>
+            <dl>
+              <div><dt>Buyer</dt><dd>Depot supervisor can request an estimate. Purchasing approves new shops.</dd></div>
+              <div><dt>Need</dt><dd>Overflow repairs for high-roof vans at the west depot. Verify bay clearance before quoting.</dd></div>
+              <div><dt>Meeting</dt><dd>Tuesday, January 12, 2027, at 10:30 a.m. MT. Buyer agreed to discuss one van with an open repair request.</dd></div>
+              <div><dt>Owner</dt><dd>Estimator to confirm clearance and request photos. Caller to confirm attendance the day before.</dd></div>
+            </dl>
+          </section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section" id="reporting" aria-labelledby="commercial-reporting-title">
+    <div class="mp-wrap mp-split">
+      <div>
+        <h2 id="commercial-reporting-title">How we count a booked or held meeting</h2>
+        <dl class="cs-stages">
+          <div><dt>Booked</dt><dd>The buyer agrees to a time and purpose. Keep the same meeting record if they reschedule.</dd></div>
+          <div><dt>Held</dt><dd>The salesperson or attendance record confirms the buyer took the meeting.</dd></div>
+          <div><dt>Accepted by sales</dt><dd>The salesperson confirms the meeting met the agreed account, buyer and service criteria.</dd></div>
+          <div><dt>Opportunity</dt><dd>Sales opens an opportunity in the CRM and links it to the meeting.</dd></div>
+        </dl>
+        <p>For the Alberta figures above, both meeting counts use the same tracker cutoff. The campaign lead reported customer wins separately. <a href="{{ outcomes }}">Read the published figures and method.</a></p>
+      </div>
+      <div>
+        {{ processVideoPreview("Watch how the handoff works", "See how CallTeam chooses accounts, qualifies buyers and prepares the notes for sales in 78 seconds.", "commercial-services-process") }}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="services-and-price" aria-labelledby="commercial-scope-title">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="commercial-scope-title">Choose how much of the outreach we run</h2>
+      </div>
+      <div class="mp-scope-grid cs-buyers">
+        <article>
+          <h3><a href="/services/b2b-cold-calling/">B2B cold calling</a></h3>
+          <p>Start with an approved account list. We make live calls, leave personal voicemails or agreed prerecorded voicemail drops, and log replies.</p>
+        </article>
+        <article>
+          <h3><a href="/services/b2b-appointment-setting/">B2B appointment setting</a></h3>
+          <p>Give us your booking criteria and calendar access. We qualify the work, confirm the buyer’s next step and send the meeting notes to sales.</p>
+        </article>
+        <article>
+          <h3><a href="/services/outsourced-sdr/">Outsourced SDR services</a></h3>
+          <p>Give one team responsibility for prospect research, calling, scheduled follow-ups, CRM updates and weekly reporting.</p>
+        </article>
+      </div>
+      <div class="mp-tool-band cs-price">
+        <div>
+          <h3>Managed outbound starts at US$4,000 per month</h3>
+          <p>The published starting rate is for a campaign-ready list. We confirm the scope, any list research and the billing currency in your quote.</p>
+        </div>
+        <a class="mp-text-link" href="/pricing/">Review CallTeam pricing <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  {% set faqHeading = "Questions about commercial lead generation" %}
+  {% set faqIntro = "What to expect when you hand over a list, book a site visit or launch in a new service area." %}
+  {% include "commercial/faq.njk" %}
+
+  <section class="mp-section cs-about" id="about-callteam" aria-labelledby="commercial-about-title">
+    <div class="mp-wrap mp-split">
+      <div>
+        <h2 id="commercial-about-title">About CallTeam</h2>
+        <p><a href="/about/">CallTeam</a> is a B2B lead generation agency that helps companies in Canada and the U.S. We research prospects or use your approved list, make live outbound calls and handle follow-up. When a depot supervisor asks about a backup repair shop, we record the vehicles they run, who approves vendors and what your estimator needs before the call.</p>
+      </div>
+      <div>
+        <h3>Where we can run your campaign</h3>
+        <ul class="mp-checks">
+          <li><a href="/b2b-lead-generation-canada/">B2B lead generation in Canada</a></li>
+          <li><a href="/b2b-lead-generation-usa/">B2B lead generation in the U.S.</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-final" aria-labelledby="commercial-final-title">
+    <div class="mp-wrap">
+      <h2 id="commercial-final-title">Which jobs can your team take on next month?</h2>
+      <p>Bring one service you want to sell and the area your crew can cover. We’ll discuss who to call and when a buyer is ready for your team.</p>
+      <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="commercial-services-final">Book a commercial outreach call</a>
+    </div>
+  </section>
+</main>

@@ -135,6 +135,8 @@ Services are useful when:
 
 The service should still be evaluated carefully. The [B2B lead generation services guide](/articles/b2b-lead-generation-services/) covers qualification, pricing, pilot design, and warning signs.
 
+If your team sells fleet repair, facilities maintenance or trade work, see our [done-for-you lead generation for commercial service businesses](/services/commercial-services-lead-generation/). You can copy the 30-day campaign brief and see what gets passed to your estimator.
+
 ## Diagnose four different constraints
 
 ### Capability
