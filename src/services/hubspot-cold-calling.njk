@@ -1,0 +1,338 @@
+---
+layout: layouts/base.njk
+permalink: "/services/hubspot-cold-calling/"
+canonicalUrl: "https://www.callteam.ca/services/hubspot-cold-calling/"
+title: "Outsourced Cold Calling and Appointment Setting for HubSpot Teams"
+seoTitle: "Outsourced Cold Calling for HubSpot Teams | CallTeam"
+description: "CallTeam calls your HubSpot leads, qualifies buyers and books meetings. See a SaaS campaign, sample call scripts, a CRM handoff and monthly pricing."
+contentLanguage: "en-CA"
+date: "2026-12-10"
+modified: "2026-12-10"
+socialImage: "https://www.callteam.ca/assets/video/callteam-process-demo-poster.jpg"
+socialImageWidth: 1920
+socialImageHeight: 1080
+socialImageAlt: "CallTeam’s example sales handoff with the buyer, reason to meet, open questions and next step."
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/hubspot-cold-calling.css"
+pageScripts:
+  - "/assets/js/calling-lessons.js"
+questions:
+  - q: "Can we share a list export instead of giving CRM access?"
+    a: "Yes. Agree on the fields and exclusions before sharing the list. Include HubSpot record IDs so your team can match the call outcomes and meeting notes to the right contacts."
+  - q: "Do we need HubSpot Sales Hub Professional?"
+    a: "HubSpot supports basic activity logging across plans, subject to plan limits. Creating custom call and meeting outcomes requires Sales Hub or Service Hub Professional or Enterprise and the right account permissions."
+  - q: "Do you have to use the HubSpot dialler?"
+    a: "We agree on the calling setup before launch. Calls made outside HubSpot can be logged on the contact record with the date, outcome and notes."
+  - q: "What if a buyer asks for information before booking?"
+    a: "We record the buyer’s question, send material you’ve approved and set a callback when the buyer agrees to one."
+  - q: "Who updates the deal after the meeting?"
+    a: "Your sales team owns the deal. Agree up front on who marks each meeting held and who confirms that it has become an opportunity."
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set caseStudy = "/case-studies/saas-demo-appointment-setting/" %}
+{% set reactivationGuide = "/articles/reactivate-old-b2b-leads-problem-led-call/" %}
+{% set voicemailGuide = "/articles/b2b-cold-call-voicemail-scripts-that-create-a-reason-to-call-back/" %}
+{% set handoffGuide = "/articles/appointment-setting-crm-integration/" %}
+{% set processVideo = "/videos/callteam-process-demo/" %}
+{% set pricing = "/pricing/" %}
+{% set logActivities = "https://knowledge.hubspot.com/records/manually-log-activities-on-records" %}
+{% set meetingOutcomes = "https://knowledge.hubspot.com/meetings-tool/schedule-a-meeting-on-a-record" %}
+{% set customOutcomes = "https://knowledge.hubspot.com/calling/create-custom-call-and-meeting-outcomes" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
+      "primaryImageOfPage": { "@id": "{{ canonicalUrl }}#cover" },
+      "video": { "@id": "{{ site.url }}{{ processVideo }}#video" },
+      "citation": [
+        { "@id": "{{ site.url }}{{ caseStudy }}#article", "@type": "Article", "url": "{{ site.url }}{{ caseStudy }}", "name": "SaaS Demo Appointment Setting Case Study" },
+        "{{ logActivities }}",
+        "{{ meetingOutcomes }}",
+        "{{ customOutcomes }}"
+      ],
+      "relatedLink": ["{{ site.url }}{{ reactivationGuide }}", "{{ site.url }}{{ voicemailGuide }}", "{{ site.url }}{{ handoffGuide }}"]
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ canonicalUrl }}#service",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": "CallTeam works approved HubSpot lists for B2B sales teams. Callers make live outbound calls, follow up, qualify buyers, book meetings and hand the notes to sales.",
+      "serviceType": ["B2B cold calling", "B2B appointment setting", "Lead reactivation"],
+      "provider": { "@id": "{{ site.organizationId }}" },
+      "audience": { "@type": "BusinessAudience", "audienceType": "B2B sales teams using HubSpot" },
+      "areaServed": [{ "@type": "Country", "name": "Canada" }, { "@type": "Country", "name": "United States" }],
+      "subjectOf": { "@id": "{{ site.url }}{{ caseStudy }}#article" },
+      "offers": { "@id": "{{ canonicalUrl }}#offer" }
+    },
+    {
+      "@type": "Offer",
+      "@id": "{{ canonicalUrl }}#offer",
+      "url": "{{ site.url }}{{ pricing }}",
+      "name": "Managed calling and appointment setting starting rate",
+      "seller": { "@id": "{{ site.organizationId }}" },
+      "itemOffered": { "@id": "{{ canonicalUrl }}#service" },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "minPrice": 4000,
+        "priceCurrency": "USD",
+        "unitCode": "MON",
+        "unitText": "month",
+        "description": "Starting rate when you have a defined offer, target list, CRM and calendar access, and a sales team ready for meetings."
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "{{ site.url }}/services/" },
+        { "@type": "ListItem", "position": 3, "name": "HubSpot cold calling", "item": "{{ canonicalUrl }}" }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "{{ canonicalUrl }}#cover",
+      "contentUrl": {{ socialImage | json | safe }},
+      "width": {{ socialImageWidth }},
+      "height": {{ socialImageHeight }},
+      "description": {{ socialImageAlt | json | safe }}
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "{{ site.url }}{{ processVideo }}#video",
+      "name": "How CallTeam Works: From Prospect to Qualified Meeting",
+      "description": "A 78-second illustrative demonstration of CallTeam’s B2B prospect research, live calling, follow-up, qualification and meeting handoff.",
+      "thumbnailUrl": [{{ socialImage | json | safe }}],
+      "contentUrl": "{{ site.url }}/assets/video/callteam-process-demo.mp4",
+      "uploadDate": "2026-11-11T20:29:49+00:00",
+      "duration": "PT1M17.5S",
+      "inLanguage": "en",
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntityOfPage": { "@id": "{{ site.url }}{{ processVideo }}#webpage" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "{{ canonicalUrl }}#questions",
+      "isPartOf": { "@id": "{{ canonicalUrl }}#webpage" },
+      "mainEntity": [
+        {% for question in questions %}
+        { "@type": "Question", "name": {{ question.q | json | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ question.a | json | safe }} } }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>
+
+<main class="mp-page hct-page" id="hubspot-cold-calling">
+  <header class="mp-hero-shell">
+    <div class="mp-wrap">
+      <nav class="mp-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="/services/">Services</a><span aria-hidden="true">/</span>
+        <span aria-current="page">HubSpot cold calling</span>
+      </nav>
+      <div class="mp-hero hct-hero">
+        <div>
+          <h1>Outsourced cold calling <span>for HubSpot teams</span></h1>
+          <p class="mp-lead">CallTeam calls your HubSpot leads, qualifies buyers and books B2B appointments. Your reps get the reason for meeting and what to cover.</p>
+          <div class="mp-actions hct-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="hubspot-service-hero">Book a HubSpot campaign call</a>
+            <a class="mp-text-link" href="#crm-handoff">See the HubSpot handoff</a>
+          </div>
+        </div>
+        <aside class="hct-proof" aria-labelledby="hubspot-proof-heading">
+          <h2 id="hubspot-proof-heading">Location intelligence SaaS campaign</h2>
+          <dl>
+            <div><dt>Qualified demos</dt><dd>11</dd></div>
+            <div><dt>Sales opportunities</dt><dd>4</dd></div>
+            <div><dt>Signed customers</dt><dd>2</dd></div>
+          </dl>
+          <p>The 90-day campaign reached commercial real estate and site selection teams. Both customers signed within six months.</p>
+          <a href="{{ caseStudy }}">Read the SaaS campaign case study</a>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mp-jump" aria-label="On this page">
+    <div class="mp-wrap">
+      <a href="#lead-lists">Which leads to call</a>
+      <a href="#call-scripts">Call scripts</a>
+      <a href="#crm-handoff">CRM handoff</a>
+      <a href="#pricing">Services and pricing</a>
+      <a href="#questions">FAQs</a>
+    </div>
+  </nav>
+
+  <section class="mp-section" id="lead-lists" aria-labelledby="hubspot-leads-heading">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="hubspot-leads-heading">Which HubSpot leads should we call first?</h2>
+        <p>Start with one list and a reason to call. Agree on who to exclude, including opt-outs and accounts your reps are already working.</p>
+      </div>
+      <div class="mp-scope-grid hct-lists">
+        <article>
+          <h3>Recent enquiries</h3>
+          <p>Start with people who asked for a demo or a quote. Confirm what they’re trying to solve and get the right person on the calendar.</p>
+        </article>
+        <article>
+          <h3>Stalled evaluations</h3>
+          <p>Read the old notes and ask what’s changed. A new project, renewal or owner gives your caller a specific reason to reconnect.</p>
+        </article>
+        <article>
+          <h3>New target accounts</h3>
+          <p>Choose companies you can serve and verify who owns the work. Give the caller one business problem to ask about.</p>
+        </article>
+      </div>
+      <p class="hct-follow-link"><a href="{{ reactivationGuide }}">Read the playbook for reactivating old B2B leads</a></p>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="call-scripts" aria-labelledby="hubspot-scripts-heading">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="hubspot-scripts-heading">What our callers say</h2>
+        <p>In the SaaS campaign, CallTeam asked how buyers pieced together property and market data. These sample lines use the same approach.</p>
+      </div>
+      <div class="mp-split hct-scripts">
+        <article class="mp-note hct-script">
+          <h3>Live cold call opener</h3>
+          <blockquote id="hubspot-opener">“Hi [first name], [caller] with [company]. Quick question. When you’re comparing two sites, where do you get the property and market data today?”</blockquote>
+          <div class="hct-copy">
+            <button class="mp-button" type="button" data-copy-target="hubspot-opener" hidden>Copy the opener</button>
+            <span role="status" aria-live="polite"></span>
+          </div>
+        </article>
+        <article class="mp-note hct-script">
+          <h3>Personal voicemail</h3>
+          <blockquote id="hubspot-voicemail">“Hi [first name], [caller] with [company]. I’m calling about how your team compares sites when the numbers live in different places. I’ll try you Thursday. You can reach me at [number].”</blockquote>
+          <div class="hct-copy">
+            <button class="mp-button" type="button" data-copy-target="hubspot-voicemail" hidden>Copy the voicemail</button>
+            <span role="status" aria-live="polite"></span>
+          </div>
+        </article>
+      </div>
+      <p class="hct-follow-link">For approved campaigns, the caller can also use a prerecorded voicemail drop after reaching voicemail. <a href="{{ voicemailGuide }}">See more voicemail scripts</a>.</p>
+    </div>
+  </section>
+
+  <section class="mp-section" id="crm-handoff" aria-labelledby="hubspot-handoff-heading">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="hubspot-handoff-heading">What goes back into HubSpot?</h2>
+        <p>A qualified meeting has the right buyer, a specific reason to talk and an agreed agenda. Log the call and assign the follow-up to one person.</p>
+      </div>
+      <table class="hct-activity" id="hubspot-activity-examples" role="table">
+        <caption>What a caller would record for three fictional contacts</caption>
+        <thead>
+          <tr role="row">
+            <th scope="col" role="columnheader">What happened</th>
+            <th scope="col" role="columnheader">What to record</th>
+            <th scope="col" role="columnheader">Who acts next</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr role="row">
+            <th scope="row" role="rowheader">Voicemail for a market analyst</th>
+            <td role="cell" data-label="What to record">Log an outbound call as <strong>Left voicemail</strong>. Note that the message was about comparing sites.</td>
+            <td role="cell" data-label="Who acts next">Caller creates a callback task for Thursday.</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Demo booked with a research director</th>
+            <td role="cell" data-label="What to record">Log the connected call and add the meeting as <strong>Scheduled</strong>. Attach the buyer brief to the contact.</td>
+            <td role="cell" data-label="Who acts next">Account executive prepares the two-site demo.</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Site selection lead misses a demo</th>
+            <td role="cell" data-label="What to record">Set the meeting outcome to <strong>No show</strong>. Keep the booking in the report and leave it out of the held count.</td>
+            <td role="cell" data-label="Who acts next">Caller owns one task to offer a new time.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="hct-follow-link"><a href="{{ logActivities }}">HubSpot’s activity logging guide</a> and <a href="{{ meetingOutcomes }}">meeting outcome instructions</a>.</p>
+      <div class="hct-copy hct-copy-activity">
+        <button class="mp-button" type="button" data-copy-target="hubspot-activity-examples" hidden>Copy the activity examples</button>
+        <span role="status" aria-live="polite"></span>
+      </div>
+
+      <div class="mp-split hct-handoff">
+        <article class="mp-note">
+          <div id="hubspot-buyer-brief">
+            <h3>Sample sales handoff</h3>
+            <dl>
+              <div><dt>Buyer</dt><dd>Research director at a commercial real estate brokerage. Their senior analyst expects to join.</dd></div>
+              <div><dt>Current process</dt><dd>The team pulls property sales and demographic data from separate sources before shortlisting sites.</dd></div>
+              <div><dt>Reason to meet</dt><dd>Two site searches are coming up. The director wants to compare trade areas in one view.</dd></div>
+              <div><dt>Demo agenda</dt><dd>January 13, 2027, at 2 p.m. ET. Compare two sites and show what the team can export.</dd></div>
+              <div><dt>Next owner</dt><dd>Account executive. Bring two sample sites and confirm which export the analyst needs.</dd></div>
+            </dl>
+          </div>
+          <div class="hct-copy">
+            <button class="mp-button" type="button" data-copy-target="hubspot-buyer-brief" hidden>Copy the sales handoff</button>
+            <span role="status" aria-live="polite"></span>
+          </div>
+        </article>
+        <div>
+          {{ processVideoPreview("See how CallTeam hands off a meeting", "A 78-second walkthrough of the call, qualification and notes your rep receives.", "hubspot-service-handoff") }}
+          <p class="hct-follow-link"><a href="{{ handoffGuide }}">See the appointment setting CRM integration guide</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="pricing" aria-labelledby="hubspot-pricing-heading">
+    <div class="mp-wrap mp-split">
+      <div>
+        <h2 id="hubspot-pricing-heading">About CallTeam</h2>
+        <p>CallTeam is a <a href="/services/b2b-lead-generation/">B2B lead generation agency</a>. We run outbound for U.S. SaaS teams and help Canadian, Indian and other international companies <a href="/services/us-market-entry-sales/">reach U.S. buyers</a> or <a href="/services/canada-market-entry-sales/">grow sales in Canada</a>.</p>
+        <p>We make <a href="/services/b2b-cold-calling/">live cold calls</a> and <a href="/services/b2b-appointment-setting/">book qualified B2B appointments</a>. Our <a href="/services/outsourced-sdr/">outsourced SDR services</a> also cover prospect research, follow-up and reporting.</p>
+      </div>
+      <aside class="mp-fit-note" aria-labelledby="hubspot-rate-heading">
+        <h3 id="hubspot-rate-heading">How much does managed calling cost?</h3>
+        <p><strong>From US$4,000 per month</strong> when your offer, target list, CRM access and calendar are ready. New list research is scoped when we quote the campaign.</p>
+        <a href="{{ pricing }}">See what the starting price covers</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="mp-section" id="questions" aria-labelledby="hubspot-faq-heading">
+    <div class="mp-wrap mp-faq-layout">
+      <div>
+        <h2 id="hubspot-faq-heading">HubSpot calling FAQs</h2>
+        <p>Review <a href="{{ customOutcomes }}">HubSpot’s plan requirements for custom call and meeting outcomes</a>.</p>
+      </div>
+      <div class="mp-faqs">
+        {% for question in questions %}
+        <details><summary>{{ question.q }}</summary><p>{{ question.a }}</p></details>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-final" aria-labelledby="hubspot-booking-heading">
+    <div class="mp-wrap">
+      <h2 id="hubspot-booking-heading">Have a HubSpot list ready to call?</h2>
+      <p>Bring one segment and the result you want. We’ll map the first call and what your sales team should receive afterward.</p>
+      <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="hubspot-service-final">Book a HubSpot campaign call</a>
+    </div>
+  </section>
+</main>
