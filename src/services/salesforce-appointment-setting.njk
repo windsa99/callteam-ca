@@ -1,0 +1,336 @@
+---
+layout: layouts/base.njk
+permalink: "/services/salesforce-appointment-setting/"
+canonicalUrl: "https://www.callteam.ca/services/salesforce-appointment-setting/"
+title: "B2B Appointment Setting for Salesforce Teams"
+seoTitle: "B2B Appointment Setting for Salesforce Teams | CallTeam"
+description: "CallTeam calls your Salesforce leads and books qualified B2B appointments. See campaign results, a copyable CRM handoff and managed calling prices."
+contentLanguage: "en-CA"
+date: "2026-12-10"
+modified: "2026-12-10"
+socialImage: "https://www.callteam.ca/assets/video/callteam-process-demo-poster.jpg"
+socialImageWidth: 1920
+socialImageHeight: 1080
+socialImageAlt: "Example CallTeam sales handoff showing the buyer, reason to meet, open questions and next step."
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/salesforce-appointment-setting.css"
+pageScripts:
+  - "/assets/js/calling-lessons.js"
+salesforceQuestions:
+  - q: "Can you work from a Salesforce report export?"
+    a: "Yes. Include the Salesforce record IDs and tell us who owns the records and who to skip. We return call outcomes and meeting details in the agreed format so your team can match them to the right records."
+  - q: "Do you need Salesforce administrator access?"
+    a: "Your administrator can grant access to the agreed Leads, Contacts and activity actions. We confirm what callers can read and update before launch."
+  - q: "Can you follow up with Salesforce Campaign Members after a trade show?"
+    a: "Yes. Share the approved Campaign Member list and any notes from the event. We use those notes to give each call a specific reason."
+  - q: "How do you route meetings across sales territories?"
+    a: "Tell us which rep covers each territory and share the booking rules for their calendar. We send the meeting brief to the rep responsible for the buyer."
+  - q: "Does booking a meeting create a Salesforce Opportunity?"
+    a: "We record the appointment through your agreed workflow. Your sales team decides when to convert a Lead or create an Opportunity based on your sales criteria."
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set caseStudy = "/case-studies/manufacturing-cybersecurity-appointment-setting/" %}
+{% set crmGuide = "/articles/appointment-setting-crm-integration/" %}
+{% set alternatives = "/resources/salesforce-alternatives/" %}
+{% set callingStudy = "/resources/us-cold-calling-benchmarks/" %}
+{% set tradeShow = "/services/trade-show-lead-follow-up/" %}
+{% set reactivation = "/services/lead-reactivation/" %}
+{% set processVideo = "/videos/callteam-process-demo/" %}
+{% set pricing = "/pricing/" %}
+{% set activityFields = "https://help.salesforce.com/s/articleView?id=platform.default_actions_fields.htm&language=en_US&type=5" %}
+{% set leadWorkflow = "https://trailhead.salesforce.com/content/learn/modules/prospect-tracking-with-salesforce-leads-quick-look/track-prospects-with-salesforce-leads" %}
+{% set campaignFields = "https://help.salesforce.com/s/articleView?id=sales.campaigns_members_fields.htm&language=en_US" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
+      "primaryImageOfPage": { "@id": "{{ canonicalUrl }}#cover" },
+      "video": { "@id": "{{ site.url }}{{ processVideo }}#video" },
+      "citation": [
+        { "@id": "{{ site.url }}{{ caseStudy }}#article", "@type": "Article", "url": "{{ site.url }}{{ caseStudy }}", "name": "Manufacturing Cybersecurity Appointment Setting Case Study" },
+        {{ activityFields | json | safe }},
+        {{ leadWorkflow | json | safe }},
+        {{ campaignFields | json | safe }},
+        "{{ site.url }}{{ callingStudy }}"
+      ],
+      "relatedLink": ["{{ site.url }}{{ crmGuide }}", "{{ site.url }}{{ alternatives }}", "{{ site.url }}{{ reactivation }}", "{{ site.url }}{{ tradeShow }}"]
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ canonicalUrl }}#service",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": "CallTeam makes live calls to approved Leads and Contacts, qualifies buyers, books B2B appointments and returns the call notes and meeting brief through the client's Salesforce workflow.",
+      "serviceType": ["B2B appointment setting", "Live cold calling", "B2B lead generation"],
+      "provider": { "@id": "{{ site.organizationId }}" },
+      "audience": { "@type": "BusinessAudience", "audienceType": "B2B sales teams using Salesforce" },
+      "areaServed": [{ "@type": "Country", "name": "Canada" }, { "@type": "Country", "name": "United States" }],
+      "subjectOf": { "@id": "{{ site.url }}{{ caseStudy }}#article" },
+      "offers": { "@id": "{{ canonicalUrl }}#offer" }
+    },
+    {
+      "@type": "Offer",
+      "@id": "{{ canonicalUrl }}#offer",
+      "url": "{{ site.url }}{{ pricing }}",
+      "name": "Managed calling and appointment setting starting rate",
+      "seller": { "@id": "{{ site.organizationId }}" },
+      "itemOffered": { "@id": "{{ canonicalUrl }}#service" },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "minPrice": 4000,
+        "priceCurrency": "USD",
+        "unitCode": "MON",
+        "unitText": "month",
+        "description": "Monthly starting rate when you have a clear offer, an approved target list and a sales team ready for meetings."
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "{{ site.url }}/services/" },
+        { "@type": "ListItem", "position": 3, "name": "Salesforce appointment setting", "item": "{{ canonicalUrl }}" }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "{{ canonicalUrl }}#cover",
+      "contentUrl": {{ socialImage | json | safe }},
+      "width": {{ socialImageWidth }},
+      "height": {{ socialImageHeight }},
+      "description": {{ socialImageAlt | json | safe }}
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "{{ site.url }}{{ processVideo }}#video",
+      "name": "How CallTeam Works: From Prospect to Qualified Meeting",
+      "description": "A 78-second illustrative demonstration of CallTeam’s B2B prospect research, live calling, follow-up, qualification and meeting handoff.",
+      "thumbnailUrl": [{{ socialImage | json | safe }}],
+      "contentUrl": "{{ site.url }}/assets/video/callteam-process-demo.mp4",
+      "uploadDate": "2026-11-11T20:29:49+00:00",
+      "duration": "PT1M17.5S",
+      "inLanguage": "en",
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntityOfPage": { "@id": "{{ site.url }}{{ processVideo }}#webpage" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "{{ canonicalUrl }}#questions",
+      "isPartOf": { "@id": "{{ canonicalUrl }}#webpage" },
+      "mainEntity": [
+        {% for question in salesforceQuestions %}
+        { "@type": "Question", "name": {{ question.q | json | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ question.a | json | safe }} } }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>
+
+<main class="mp-page sf-appointment" id="salesforce-appointment-setting">
+  <header class="mp-hero-shell">
+    <div class="mp-wrap">
+      <nav class="mp-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="/services/">Services</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Salesforce appointment setting</span>
+      </nav>
+      <div class="mp-hero sf-hero">
+        <div>
+          <h1>B2B appointment setting <span>for Salesforce teams</span></h1>
+          <p class="mp-lead">CallTeam calls your Salesforce leads and books qualified meetings. Your reps get the call notes and an agreed agenda.</p>
+          <div class="mp-actions sf-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="salesforce-appointment-hero">Book a Salesforce campaign call</a>
+            <a class="mp-text-link" href="#crm-handoff">See a Salesforce handoff</a>
+          </div>
+        </div>
+        <aside class="sf-proof" aria-labelledby="salesforce-proof-heading">
+          <h2 id="salesforce-proof-heading">Manufacturing cybersecurity campaign</h2>
+          <dl>
+            <div><dt>Qualified appointments</dt><dd>9</dd></div>
+            <div><dt>Sales opportunities</dt><dd>3</dd></div>
+          </dl>
+          <p>Results from the first 90 days of calling IT and security buyers at manufacturing companies.</p>
+          <a href="{{ caseStudy }}">Read the manufacturing cybersecurity case study</a>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mp-jump" aria-label="On this page">
+    <div class="mp-wrap">
+      <a href="#lead-lists">Who to call</a>
+      <a href="#call-scripts">Example scripts</a>
+      <a href="#crm-handoff">Salesforce handoff</a>
+      <a href="#pricing">Services and pricing</a>
+      <a href="#questions">FAQs</a>
+    </div>
+  </nav>
+
+  <section class="mp-section" id="lead-lists" aria-labelledby="salesforce-leads-heading">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="salesforce-leads-heading">Which Salesforce leads should we call first?</h2>
+        <p>Start with one approved report or Campaign Member list. Check the record owner, remove opt-outs and agree which accounts your reps will handle themselves.</p>
+      </div>
+      <div class="mp-scope-grid sf-lists">
+        <article>
+          <h3>Recent enquiries</h3>
+          <p>Call people who requested a demo or quote. Ask what they’re trying to solve and who else should join the meeting.</p>
+        </article>
+        <article>
+          <h3>Event contacts</h3>
+          <p>Pick up the discussion from the event notes. Start with the question the buyer asked or the project they mentioned.</p>
+        </article>
+        <article>
+          <h3>Dormant leads</h3>
+          <p>Use the last conversation to ask what changed. A new owner, project or renewal can be a reason to call again.</p>
+        </article>
+      </div>
+      <p class="sf-source"><a href="{{ tradeShow }}">Trade show follow-up</a> · <a href="{{ reactivation }}">Lead reactivation</a> · <a href="{{ campaignFields }}">Salesforce Campaign Member fields</a></p>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="call-scripts" aria-labelledby="salesforce-script-heading">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="salesforce-script-heading">Start the call with a plant problem</h2>
+        <p>These examples adapt the manufacturing campaign’s approach. Ask how the work gets done today before offering a meeting.</p>
+      </div>
+      <div class="mp-split sf-scripts">
+        <article class="mp-note sf-script">
+          <h3>Live cold call opener</h3>
+          <blockquote id="salesforce-call-opener">“Hi [first name], [caller] with [company]. Quick question. When a supplier needs remote access to a plant system, who approves it today?”</blockquote>
+          <div class="sf-copy">
+            <button class="mp-button" type="button" data-copy-target="salesforce-call-opener" hidden>Copy the opener</button>
+            <span role="status" aria-live="polite"></span>
+          </div>
+        </article>
+        <article class="mp-note sf-script">
+          <h3>Personal voicemail</h3>
+          <blockquote id="salesforce-voicemail">“Hi [first name], [caller] with [company]. I’m calling about how your plant handles supplier access. If your team’s reviewing that, reach me at [number]. I’ll try you again Thursday.”</blockquote>
+          <div class="sf-copy">
+            <button class="mp-button" type="button" data-copy-target="salesforce-voicemail" hidden>Copy the voicemail</button>
+            <span role="status" aria-live="polite"></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section" id="crm-handoff" aria-labelledby="salesforce-handoff-heading">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="salesforce-handoff-heading">What goes back into Salesforce?</h2>
+        <p>Before we book, we confirm the account fits, the buyer can bring the right people and they agree on what to discuss. We log the call on the Lead or Contact and give the assigned rep a meeting brief.</p>
+      </div>
+      <table class="sf-activity" id="salesforce-activity-examples" role="table">
+        <caption>Salesforce handoff examples using fictional records</caption>
+        <thead>
+          <tr role="row">
+            <th scope="col" role="columnheader">What happened</th>
+            <th scope="col" role="columnheader">Salesforce activity</th>
+            <th scope="col" role="columnheader">Who acts next</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr role="row">
+            <th scope="row" role="rowheader">Left a voicemail</th>
+            <td role="cell" data-label="Salesforce activity">Use <strong>Log a Call</strong> and note the reason for calling. Create a callback <strong>Task</strong> with a due date.</td>
+            <td role="cell" data-label="Who acts next">The caller tries the plant IT contact again Thursday.</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Booked a qualified meeting</th>
+            <td role="cell" data-label="Salesforce activity">Save the buyer’s notes and create a meeting <strong>Event</strong> in the agreed workflow. Include the time zone and agenda.</td>
+            <td role="cell" data-label="Who acts next">The account executive prepares for the vendor-access discussion.</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Buyer missed the meeting</th>
+            <td role="cell" data-label="Salesforce activity">Record the no-show using the client’s agreed field and create one rebooking <strong>Task</strong>.</td>
+            <td role="cell" data-label="Who acts next">The caller offers a new time. Sales records whether the rescheduled meeting took place.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="sf-source"><a href="{{ activityFields }}">Salesforce activity fields</a> and <a href="{{ leadWorkflow }}">Salesforce Lead activity and conversion guide</a>.</p>
+      <div class="sf-copy sf-copy-table">
+        <button class="mp-button" type="button" data-copy-target="salesforce-activity-examples" hidden>Copy the activity examples</button>
+        <span role="status" aria-live="polite"></span>
+      </div>
+      <div class="mp-split sf-handoff">
+        <article class="mp-note">
+          <div id="salesforce-meeting-brief">
+            <h3>Sample Salesforce meeting brief</h3>
+            <dl>
+              <div><dt>Buyer</dt><dd>Plant IT director. The operations lead will join.</dd></div>
+              <div><dt>Current process</dt><dd>Plant managers send vendor access requests to IT. IT grants access for each maintenance window.</dd></div>
+              <div><dt>Reason to meet</dt><dd>They’re reviewing how to remove a supplier’s access once its work is done.</dd></div>
+              <div><dt>Agreed agenda</dt><dd>January 14, 2027, at 2 p.m. ET. Walk through a 20-minute review of approval and access removal.</dd></div>
+              <div><dt>Next owner</dt><dd>Account executive. Bring an example that shows the approval and removal steps.</dd></div>
+            </dl>
+          </div>
+          <div class="sf-copy">
+            <button class="mp-button" type="button" data-copy-target="salesforce-meeting-brief" hidden>Copy the Salesforce handoff</button>
+            <span role="status" aria-live="polite"></span>
+          </div>
+        </article>
+        <div>
+          {{ processVideoPreview("See what your rep receives", "Watch CallTeam qualify a buyer and prepare the meeting brief.", "salesforce-appointment-handoff") }}
+          <p class="sf-source"><a href="{{ crmGuide }}">See the full CRM handoff guide</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="pricing" aria-labelledby="salesforce-about-heading">
+    <div class="mp-wrap mp-split">
+      <div>
+        <h2 id="salesforce-about-heading">About CallTeam</h2>
+        <p><a href="/about/">CallTeam</a> is a <a href="/services/b2b-lead-generation/">B2B lead generation agency</a> for companies selling in the U.S. and Canada. We research target accounts or work from an approved Salesforce list.</p>
+        <p>Our <a href="/services/outsourced-sdr/">outsourced SDR services</a> cover <a href="/services/b2b-cold-calling/">live cold calling</a>, personal voicemails, approved voicemail drops, follow-up and <a href="/services/b2b-appointment-setting/">B2B appointment setting</a>. In the manufacturing campaign, we used issues like plant downtime and recovery readiness to qualify meetings.</p>
+        <p>Six CallTeam reps logged <strong>24,901 outbound dials</strong> to U.S. prospects and marked <strong>201 calls as booked</strong> from October 23 to December 1, 2026. <a href="{{ callingStudy }}">See the weekly results, source data and how we counted bookings</a>.</p>
+      </div>
+      <aside class="mp-fit-note" aria-labelledby="salesforce-rate-heading">
+        <h3 id="salesforce-rate-heading">How much does it cost?</h3>
+        <p><strong>Managed calling starts at US$4,000 per month.</strong> That rate is for a campaign with an approved list, a clear offer, CRM and calendar access, and a rep ready for meetings. We quote new list research based on the scope.</p>
+        <a href="{{ pricing }}">See what the starting price covers</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="mp-section" id="questions" aria-labelledby="salesforce-faq-heading">
+    <div class="mp-wrap mp-faq-layout">
+      <h2 id="salesforce-faq-heading">Salesforce appointment setting FAQs</h2>
+      <div class="mp-faqs">
+        {% for question in salesforceQuestions %}
+        <details><summary>{{ question.q }}</summary><p>{{ question.a }}</p></details>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-final" aria-labelledby="salesforce-booking-heading">
+    <div class="mp-wrap">
+      <h2 id="salesforce-booking-heading">Plan your first Salesforce calling campaign</h2>
+      <p>Bring one report and your meeting criteria. We’ll map who to call, what to ask and who gets the handoff.</p>
+      <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="salesforce-appointment-final">Book a Salesforce campaign call</a>
+    </div>
+  </section>
+</main>
