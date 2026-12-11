@@ -1,23 +1,20 @@
 /* Used by Eleventy for the worked example and by the browser for custom budgets. */
 (function () {
-  function estimate(monthlyUsd, extras, extrasCurrency, cadPerUsd, held) {
-    const recurringUsd = Math.round(monthlyUsd * 100) * 3;
+  function estimate(monthlyCad, extras, extrasCurrency, cadPerUsd, held) {
+    const recurringCadCents = Math.round(monthlyCad * 100) * 3;
     const extrasCents = Math.round(extras * 100);
-    const feesInUsd = extrasCurrency === 'USD';
-    const cadCents = feesInUsd
-      ? Math.round((recurringUsd + extrasCents) * cadPerUsd)
-      : Math.round(recurringUsd * cadPerUsd) + extrasCents;
-    const usdCents = recurringUsd + (feesInUsd ? extrasCents : Math.round(extrasCents / cadPerUsd));
+    const extrasCadCents = extrasCurrency === 'USD' ? Math.round(extrasCents * cadPerUsd) : extrasCents;
+    const cadCents = recurringCadCents + extrasCadCents;
     return {
       cad: cadCents / 100,
-      usd: usdCents / 100,
+      usd: Math.round(cadCents / cadPerUsd) / 100,
       perMeeting: held > 0 ? Math.round(cadCents / held) / 100 : null
     };
   }
 
   const dollars = new Intl.NumberFormat('en-CA', { maximumFractionDigits: 2, minimumFractionDigits: 2 });
   function money(value, currency) {
-    return (currency === 'USD' ? 'US$' : 'CA$') + dollars.format(value);
+    return (currency === 'USD' ? 'US$' : 'C$') + dollars.format(value);
   }
 
   if (typeof module !== 'undefined' && module.exports) {

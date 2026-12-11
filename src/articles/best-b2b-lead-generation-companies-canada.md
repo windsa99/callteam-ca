@@ -14,7 +14,7 @@ title: "6 B2B Lead Generation Companies in Canada Compared"
 seoTitle: "6 B2B Lead Generation Companies in Canada Compared"
 description: "Compare six Canadian B2B lead generation companies by service, English and French coverage, and pricing. See when to hire CallTeam."
 date: "2026-08-27"
-modified: "2026-12-03"
+modified: "2026-12-10"
 reviewedBy: "CallTeam Editorial Review"
 category: "Agency comparison"
 permalink: "/articles/best-b2b-lead-generation-companies-canada/"
@@ -69,7 +69,7 @@ faqs:
   - question: "Which Canadian lead generation company can support French outreach?"
     answer: "Purple Sales explicitly lists English and French. DMT lists multilingual outreach on its Custom package. Ask who will make your French calls, send follow-ups and record notes for sales."
   - question: "How much does outsourced B2B lead generation cost in Canada?"
-    answer: "CallTeam starts at US$4,000 per month for campaign-ready firms. Use a written quote for the other five providers. Ask for taxes, billing currency, setup fees and data charges before comparing totals."
+    answer: "CallTeam starts at C$4,500 per month. Get written quotes from the other providers so you can compare currency, setup, data fees and taxes."
   - question: "Does DMT include cold calling?"
     answer: "DMT lists email and LinkedIn in Starter. Standard offers an additional channel such as cold calling. Ask for the selected channel and call responsibilities in the quote."
   - question: "What does Lead Generators International guarantee?"
@@ -145,7 +145,7 @@ Shortlist The Sales Factory when you need managed sales development reps to test
 
 Use the [Canadian campaign budget planner](/b2b-lead-generation-canada/#canadian-budget-planner) to set your 90-day budget in CAD. Ask each provider to quote setup, monthly fees, licensed data and meeting charges in the same currency. Get the minimum term and cancellation notice in writing.
 
-An illustrative US$12,000 campaign with 20 bookings costs US$600 per booking. If 12 meetings take place, each held meeting costs US$1,000. If eight of those qualify, you paid US$1,500 per held, qualified meeting.
+An illustrative C$13,500 campaign with 20 bookings costs C$675 per booking. If 12 meetings take place, each held meeting costs C$1,125. If eight of those qualify, the cost is C$1,687.50 per held, qualified meeting.
 
 ## How should an agency cover Canada and Quebec?
 

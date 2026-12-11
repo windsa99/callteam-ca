@@ -1,15 +1,15 @@
 <section class="mp-section" id="canada-pricing" aria-labelledby="budget-title">
   <div class="mp-wrap" id="canadian-budget-planner">
     <h2 id="budget-title">What does B2B lead generation cost in Canada?</h2>
-    <p class="budget-intro">CallTeam’s managed appointment setting starts at <strong>US$4,000 per month</strong> with a usable prospect list. Budget <strong>US$12,000 for three months</strong> before tax, list research or other extras. Your proposal confirms the scope and billing currency.</p>
+    <p class="budget-intro">CallTeam’s managed calling, follow-up and appointment setting start at <strong>{{ canadianBudget.monthlyLabel }} per month</strong>. The starting rate applies when you provide a prospect list that’s ready to call. Budget <strong>{{ canadianBudget.threeMonthLabel }} for three months</strong> before tax and extras.</p>
     <div class="budget-sheet">
       <div class="budget-inputs">
         <h3>90-day campaign budget planner</h3>
         <p>Enter your monthly fee once. Count only meetings you expect buyers to attend.</p>
         <fieldset class="budget-controls" hidden aria-label="Canadian campaign budget assumptions">
           <div class="budget-fields">
-            <div><label for="budget-monthly">Monthly calling fee (USD)</label>
-              <input id="budget-monthly" name="monthly" type="number" inputmode="decimal" min="0" max="999999999" step="0.01" value="{{ canadianBudget.monthlyUsd }}" required aria-describedby="budget-monthly-error">
+            <div><label for="budget-monthly">Monthly calling fee (CAD)</label>
+              <input id="budget-monthly" name="monthly" type="number" inputmode="decimal" min="0" max="999999999" step="0.01" value="{{ canadianBudget.monthlyCad }}" required aria-describedby="budget-monthly-error">
               <small hidden id="budget-monthly-error">Enter 0 to 999,999,999 with up to two decimal places.</small>
             </div>
             <div><label for="budget-held">Meetings you expect to hold</label>
@@ -38,15 +38,14 @@
         </dl>
       </div>
     </div>
-    <p class="budget-source">On <time datetime="{{ canadianBudget.rateDate }}">{{ canadianBudget.rateLabel }}</time>, US$1 was worth CA${{ canadianBudget.rate }}. You can enter your bank’s rate. <a href="{{ canadianBudget.rateSource }}">Bank of Canada rate record</a></p>
+    <p class="budget-source">On <time datetime="{{ canadianBudget.rateDate }}">{{ canadianBudget.rateLabel }}</time>, US$1 was worth C${{ canadianBudget.rate }}. The exchange rate applies to one-time fees in USD and the USD equivalent. <a href="{{ canadianBudget.rateSource }}">Bank of Canada rate record</a></p>
     <details class="budget-example">
       <summary>How the estimate works</summary>
-      <p>With no extras, US$12,000 × {{ canadianBudget.rate }} = {{ canadianBudget.exampleCad }}. Divide by {{ canadianBudget.held }} held meetings in this example to get {{ canadianBudget.examplePerMeeting }} per meeting.</p>
+      <p>At {{ canadianBudget.monthlyLabel }} per month, three months cost {{ canadianBudget.threeMonthLabel }} before extras. Divide by {{ canadianBudget.held }} held meetings in this example to get {{ canadianBudget.examplePerMeeting }} per meeting.</p>
       <p>Enter setup and list research under one-time fees. Add recurring charges to the monthly fee. <a href="/resources/canadian-b2b-cold-calling-report/">See how we tracked booked and held meetings in Alberta.</a></p>
     </details>
     <div class="mp-actions budget-actions">
       <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="canadian-budget-review" target="_blank" rel="noopener">Review my Canadian campaign budget</a>
-      <a class="mp-text-link" href="/pricing/">See what the fee covers</a>
     </div>
     <p class="budget-roi">Have a revenue target? <a href="/b2b-lead-generation-roi-calculator/">Calculate how many clients would cover your costs.</a></p>
   </div>

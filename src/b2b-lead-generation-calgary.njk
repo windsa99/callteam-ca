@@ -4,10 +4,10 @@ permalink: "/b2b-lead-generation-calgary/"
 canonicalUrl: "https://www.callteam.ca/b2b-lead-generation-calgary/"
 title: "B2B lead generation and appointment setting in Calgary"
 seoTitle: "Calgary B2B Lead Generation & Appointment Setting | CallTeam"
-description: "Hire a Calgary B2B lead generation team for live cold calling and appointment setting. See a local employer campaign, Alberta results and pricing from US$4,000."
+description: "Hire a Calgary B2B lead generation team for live cold calling and appointment setting from C$4,500 per month. See our Alberta campaign results."
 contentLanguage: "en-CA"
 date: "2026-12-05"
-modified: "2026-12-05"
+modified: "2026-12-10"
 socialImage: "https://www.callteam.ca/assets/images/calgary-skyline.jpg"
 socialImageWidth: 1200
 socialImageHeight: 630
@@ -20,7 +20,6 @@ pageScripts: ["/assets/js/calgary-account-check.js"]
 {% set report = "/resources/canadian-b2b-cold-calling-report/" %}
 {% set quote = "/b2b-appointment-setting-quote/#quote-builder" %}
 {% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
-{% set price = leadGenerationPricingReport.costs.callTeamMonthly | replace("/month", "") %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
   {"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"inLanguage":"en-CA","datePublished":"{{ date | sitemapDate }}","dateModified":"{{ modified | sitemapDate }}","isPartOf":{"@id":"{{ site.websiteId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"mainEntity":{"@id":"{{ canonicalUrl }}#service"},"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"},"citation":["{{ site.url }}{{ anytimeFeedback.permalink }}","{{ site.url }}{{ report }}","{{ site.url }}/pricing/"]},
@@ -92,9 +91,8 @@ pageScripts: ["/assets/js/calgary-account-check.js"]
   </section></div>
 
   <section class="tlg-section tlg-shell tlg-split" id="pricing">
-    <div><h2>What does a Calgary lead generation campaign cost?</h2><p class="tlg-price">From <strong>{{ price }}</strong> per month</p>
-      <p>You supply the offer, a ready-to-call list, and access to your CRM and calendar. We run the calling campaign. If you need list research, your quote shows the extra cost.</p>
-      <div class="tlg-links"><a href="/pricing/">See pricing and scope</a><a href="{{ canada }}#canadian-budget-planner">Plan a 90-day budget in Canadian dollars</a></div>
+    <div><h2>What does a Calgary lead generation campaign cost?</h2><p class="tlg-price">From <strong>{{ canadianBudget.monthlyLabel }}</strong> per month</p>
+      <div class="tlg-links"><a href="{{ canada }}#canada-pricing">See what’s included</a></div>
     </div>
     <div class="tlg-book"><h3>Bring one Calgary account you want to win</h3><p>In 30 minutes, we’ll work out who to call and what to ask first.</p><div class="tlg-actions"><a class="tlg-btn" href="{{ booking }}" data-booking-placement="calgary-pricing">Book my campaign call</a><a href="{{ quote }}">Request a written quote</a></div></div>
   </section>

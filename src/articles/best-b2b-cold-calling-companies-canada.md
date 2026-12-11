@@ -6,7 +6,7 @@ title: "B2B Cold Calling Companies in Canada: 5 Services Compared"
 seoTitle: "5 B2B Cold Calling Companies in Canada Compared | CallTeam"
 description: "Compare five B2B cold calling companies serving Canada by human calling, French support, campaign scope and proposal terms. Find the right fit for your team."
 date: "2026-10-09"
-modified: "2026-10-26"
+modified: "2026-12-10"
 category: "Canadian B2B Cold Calling Comparison"
 permalink: "/articles/best-b2b-cold-calling-companies-canada/"
 canonicalUrl: "https://www.callteam.ca/articles/best-b2b-cold-calling-companies-canada/"
@@ -69,7 +69,7 @@ faqs:
   - question: "When does CallTeam suit a Canadian calling campaign?"
     answer: "CallTeam suits established B2B offers that need preparation, human calls, follow-up, qualification and a useful sales handoff. Confirm the language, caller-location and account-data requirements when discussing the scope."
   - question: "How much does CallTeam's managed calling program start at?"
-    answer: "The campaign-ready offer starts at US$4,000 monthly, typically with an initial three-month engagement. The starting assumptions include an established offer, defined market, target contacts, CRM access and sales readiness, with added data or resources scoped before launch."
+    answer: "CallTeam’s managed cold calling starts at C$4,500 per month. Most engagements start with three months. Your written quote covers any additional work."
 sources:
   - name: "Cold Calling Co.: project scope, callers and list provision"
     url: "https://coldcallingco.com/cold-calling-services/"
@@ -162,7 +162,7 @@ CallTeam is worth considering when your sales team needs an organized program fo
 
 For example, a technical software seller may need to establish the buyer's workflow before a demo is relevant. A services company may need to identify the person responsible for an operating problem. CallTeam's [outsourced SDR work](/services/outsourced-sdr/) can manage those conversations within a defined campaign.
 
-The current [US$4,000 monthly starting offer](/pricing/) applies to a campaign-ready company with an established offer, defined market, target accounts or contacts, CRM access and sales capacity. Most engagements start with three months; new data development or broader resources are quoted into the scope.
+Managed cold calling [starts at {{ canadianBudget.monthlyLabel }} per month](/b2b-lead-generation-canada/#canada-pricing). We quote any extra prospect research or territory coverage before launch.
 
 Bring language, caller-location and ownership requirements to the initial discussion so the proposed team can be confirmed. A written qualification standard should also state which prospects belong in follow-up instead of being booked immediately.
 

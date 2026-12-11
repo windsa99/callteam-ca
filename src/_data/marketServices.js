@@ -37,7 +37,7 @@ module.exports = {
       {q: 'Can a campaign focus on just one city or province?', a: 'Yes. We can start with specific cities, one province or a national list. Tell us where your business can deliver and who you need to reach.'},
       {q: 'Can you follow up with existing or older leads?', a: 'Yes. Tell us how the lead came in, when you last spoke and what was discussed. That gives the caller a starting point for the conversation.'},
       {q: 'Can you make French-language cold calls?', a: 'English is our standard. If you need French, we confirm caller availability and the language of follow-up and meeting notes before launch.'},
-      {q: 'Are Canadian campaigns quoted in CAD or USD?', a: 'We publish our starting fee in U.S. dollars. Check your proposal for the billing currency, applicable taxes and any extras.'},
+      {q: 'Are Canadian campaigns quoted in CAD or USD?', a: 'The Canadian starting rate is in Canadian dollars. Your written quote shows the fee, applicable taxes and any extra work.'},
       {q: 'What counts as a qualified appointment?', a: 'We agree on the right role, account fit and reason for meeting before calling. Reporting tracks bookings, attendance and which conversations your sales team accepts.'}
     ]
   }

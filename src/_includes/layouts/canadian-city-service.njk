@@ -4,7 +4,6 @@ layout: layouts/base.njk
 {% set canada = "/b2b-lead-generation-canada/" %}
 {% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
 {% set quote = "/b2b-appointment-setting-quote/#quote-builder" %}
-{% set price = leadGenerationPricingReport.costs.callTeamMonthly | replace("/month", "") %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
   {"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"inLanguage":"en-CA","isPartOf":{"@id":"{{ site.websiteId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"mainEntity":{"@id":"{{ canonicalUrl }}#service"},"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"},"citation":{{ citySources | json | safe }}},
@@ -33,8 +32,8 @@ layout: layouts/base.njk
   <nav class="tlg-jump" aria-label="On this page"><div class="tlg-shell"><a href="#campaign-proof">Client results</a><a href="#call-examples">{{ examplesLabel }}</a><a href="#sales-handoff">Meeting handoff</a><a href="#pricing">Pricing</a></div></nav>
   {{ content | safe }}
   <section class="tlg-section tlg-shell tlg-split" id="pricing">
-    <div><h2>{{ priceHeading }}</h2><p class="tlg-price">From <strong>{{ price }}</strong> per month</p><p>{{ priceScope }}</p>
-      <div class="tlg-links"><a href="/pricing/">See pricing and scope</a><a href="{{ canada }}#canadian-budget-planner">Plan your budget in Canadian dollars</a></div>
+    <div><h2>{{ priceHeading }}</h2><p class="tlg-price">From <strong>{{ canadianBudget.monthlyLabel }}</strong> per month</p><p>{{ priceScope }}</p>
+      <div class="tlg-links"><a href="{{ canada }}#canada-pricing">See what’s included</a></div>
     </div>
     <div class="tlg-book"><h3>{{ bookingHeading }}</h3><p>{{ bookingLead }}</p>
       <div class="tlg-actions"><a class="tlg-btn" href="{{ booking }}" data-booking-placement="{{ citySlug }}-pricing">{{ bookingLabel }}</a><a href="{{ quote }}">Request a written quote</a></div>

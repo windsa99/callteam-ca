@@ -31,7 +31,6 @@ pageStyles:
 {% set edmontonSource = "https://www.edmonton.ca/sites/default/files/public-files/Industrial-Investment-Action-Plan.pdf?cb=1720578490#page=88" %}
 {% set achesonSource = "https://www.parklandcounty.com/media/kxdnya3k/acheson-zone-5-sw-33-52-26-w4m-conceptual-scheme-final.pdf#page=5" %}
 {% set niskuSource = "https://www.leduccountybusiness.com/sectors-and-strategies/key-economic-drivers/" %}
-{% set price = leadGenerationPricingReport.costs.callTeamMonthly | replace("/month", "") %}
 
 <script type="application/ld+json">
 {
@@ -51,7 +50,7 @@ pageStyles:
       "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
       "primaryImageOfPage": { "@id": "{{ canonicalUrl }}#edmonton-photo" },
       "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
-      "citation": {{ [site.url + outcomes, site.url + customerReport, edmontonSource, achesonSource, niskuSource, site.url + "/pricing/"] | json | safe }}
+      "citation": {{ [site.url + outcomes, site.url + customerReport, edmontonSource, achesonSource, niskuSource, site.url + national + "#canada-pricing"] | json | safe }}
     },
     {
       "@type": "ImageObject",
@@ -213,12 +212,10 @@ pageStyles:
         </ul>
         <aside class="region-example region-booking" aria-labelledby="edmonton-booking-title">
           <h3 id="edmonton-booking-title">Plan your Edmonton campaign</h3>
-          <p class="region-rate">From {{ price }} per month</p>
-          <p>The starting rate assumes a defined offer and accounts ready to call. Your proposal shows the billing currency and the cost of any new list research.</p>
+          <p class="region-rate">From {{ canadianBudget.monthlyLabel }} per month</p>
           <div class="region-actions">
             <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="edmonton-pricing">Book a free strategy call</a>
-            <a href="/pricing/">See pricing and scope</a>
-            <a href="{{ national }}#canadian-budget-planner">Plan a budget in CAD</a>
+            <a href="{{ national }}#canada-pricing">See what’s included</a>
           </div>
         </aside>
       </div>
