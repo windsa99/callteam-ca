@@ -25,7 +25,7 @@ pricingQuestions:
   - q: "What happens when a buyer misses a meeting?"
     a: "Agree who follows up and whether a missed meeting is billed or replaced. Track any reschedule against the original booking so the meeting is counted once."
   - q: "Can Canadian companies get a quote in CAD?"
-    a: "Tell us if you prefer CAD. CallTeam publishes its starting rate in U.S. dollars and confirms the billing currency and taxes in your written proposal."
+    a: 'Yes. See <a href="/b2b-lead-generation-canada/#canada-pricing">our Canadian pricing</a> for the monthly starting rate in CAD. Your written quote confirms the scope and applicable taxes.'
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
@@ -306,7 +306,7 @@ pricingQuestions:
       <div><h2 id="pricing-questions-heading">Cold calling pricing FAQs</h2></div>
       <div class="mp-faqs">
         {% for question in pricingQuestions %}
-        <details><summary>{{ question.q }}</summary><p>{{ question.a }}</p></details>
+        <details><summary>{{ question.q }}</summary><p>{{ question.a | safe }}</p></details>
         {% endfor %}
       </div>
     </div>
