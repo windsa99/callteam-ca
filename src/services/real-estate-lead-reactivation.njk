@@ -1,0 +1,252 @@
+---
+layout: layouts/base.njk
+permalink: "/services/real-estate-lead-reactivation/"
+canonicalUrl: "https://www.callteam.ca/services/real-estate-lead-reactivation/"
+title: "Real Estate Lead Reactivation Services"
+seoTitle: "Real Estate Lead Reactivation Services | CallTeam"
+description: "CallTeam calls old real estate leads for Canadian brokerages and books appointments with agents. See HomeLife’s results and a 30-day calling plan."
+socialDescription: "See how CallTeam books follow-up appointments for brokerages, with the HomeLife Realty case, a 30-day plan and a sample CRM handoff."
+socialImage: "https://www.callteam.ca/assets/video/callteam-process-demo-poster.jpg"
+socialImageWidth: 1920
+socialImageHeight: 1080
+socialImageAlt: "CallTeam’s example sales handoff with the buyer’s question and the next agreed step."
+contentLanguage: "en-CA"
+date: "2026-12-11"
+modified: "2026-12-11"
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/real-estate-lead-reactivation.css"
+pageScripts:
+  - "/assets/js/calling-lessons.js"
+brokerageQuestions:
+  - q: "Can you work from our existing CRM?"
+    a: "Yes. Start with an approved CRM list or export. We agree on the fields your agents need, who owns each lead and how you want the notes returned."
+  - q: "Can you reactivate residential and commercial leads?"
+    a: "Yes. For a residential lead, we might ask whether their buying or selling plans have changed. For a commercial enquiry, we ask about the space they need, timing and who makes the decision."
+  - q: "What if someone only wants a market update?"
+    a: "We record what they asked for and send the information you approve. If they want a callback, we confirm when. Your report counts these actions separately from appointments."
+  - q: "Can you focus on one city or province?"
+    a: "Yes. We work the territories your agents cover. We agree on local calling hours, agent assignments and any language requirements before starting."
+  - q: "What does my brokerage need to have ready?"
+    a: "Bring past enquiries with a phone number, the original lead source and any notes you have. Tell us which records to exclude and name the agent who will take the appointments."
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set caseStudy = "/case-studies/homelife-realty-lead-reactivation/" %}
+{% set maxwellCase = "/case-studies/maxwell-realty-canada-appointment-setting/" %}
+{% set guide = "/resources/how-to-reactivate-old-real-estate-leads/" %}
+{% set canadaPricing = "/b2b-lead-generation-canada/#canada-pricing" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
+      "citation": ["{{ site.url }}{{ caseStudy }}", "{{ site.url }}{{ maxwellCase }}"],
+      "relatedLink": ["{{ site.url }}{{ guide }}", "{{ site.url }}/services/lead-reactivation/"]
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ canonicalUrl }}#service",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": "CallTeam calls past real estate enquiries, follows up and books appointments for Canadian brokerages.",
+      "provider": { "@id": "{{ site.organizationId }}" },
+      "serviceType": ["Real estate CRM lead reactivation", "Live follow-up calling", "Appointment setting"],
+      "audience": { "@type": "BusinessAudience", "audienceType": "Real estate brokerages and agent teams" },
+      "areaServed": { "@type": "Country", "name": "Canada" },
+      "offers": {
+        "@type": "Offer",
+        "url": "{{ site.url }}{{ canadaPricing }}",
+        "eligibleRegion": { "@type": "Country", "name": "Canada" },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": {{ canadianBudget.monthlyCad }},
+          "priceCurrency": "CAD",
+          "unitCode": "MON",
+          "unitText": "month",
+          "description": "Canadian monthly starting rate for managed calling when you provide a call-ready list."
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "{{ site.url }}/services/" },
+        { "@type": "ListItem", "position": 3, "name": "Real estate lead reactivation", "item": "{{ canonicalUrl }}" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "{{ canonicalUrl }}#questions",
+      "isPartOf": { "@id": "{{ canonicalUrl }}#webpage" },
+      "mainEntity": [
+        {% for question in brokerageQuestions %}
+        { "@type": "Question", "name": {{ question.q | json | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ question.a | json | safe }} } }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>
+
+<main class="mp-page brokerage-page" id="real-estate-lead-reactivation">
+  <header class="mp-hero-shell">
+    <div class="mp-wrap">
+      <nav class="mp-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="/services/">Services</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Real estate lead reactivation</span>
+      </nav>
+      <div class="mp-hero brokerage-hero">
+        <div>
+          <h1>Real estate <span>lead reactivation</span></h1>
+          <p class="mp-lead">CallTeam follows up with older leads for Canadian real estate brokerages. We call buyers and sellers, book time with the right agent and log what they want to discuss.</p>
+          <div class="mp-actions brokerage-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="real-estate-reactivation-hero">Book a brokerage reactivation call</a>
+            <a class="mp-text-link" href="#first-30-days">See the first 30 days</a>
+          </div>
+        </div>
+        <aside class="brokerage-proof" aria-labelledby="brokerage-proof-title">
+          <div class="brokerage-proof-heading">
+            <h2 id="brokerage-proof-title">HomeLife Realty results</h2>
+            <img src="/assets/images/experience/homelife.jpg" width="1000" height="391" alt="">
+          </div>
+          <dl>
+            <div><dt>Follow-up appointments</dt><dd>18</dd></div>
+            <div><dt>Webinar registrations</dt><dd>36</dd></div>
+          </dl>
+          <p>Reported by the campaign team after six months of calling older residential and commercial leads.</p>
+          <a href="{{ caseStudy }}">Read the HomeLife case study</a>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mp-jump" aria-label="On this page">
+    <div class="mp-wrap">
+      <a href="#first-30-days">30-day plan</a>
+      <a href="#agent-handoff">Agent handoff</a>
+      <a href="#canadian-starting-rate">Canadian pricing</a>
+      <a href="#questions">FAQs</a>
+    </div>
+  </nav>
+
+  <section class="mp-section" id="first-30-days" aria-labelledby="brokerage-plan-title">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="brokerage-plan-title">Your first 30 days</h2>
+        <p>Start with one group of leads, such as buyers who paused their search. Give them a clear reason to talk again, like an update on the area they were considering.</p>
+      </div>
+      <ol class="brokerage-plan" id="brokerage-calling-plan">
+        <li>
+          <span>Days 1–5</span>
+          <h3>Choose the first list</h3>
+          <p>Approve the contacts to call and the records to exclude. Agree on the reason for reaching out and which agents will take the meetings.</p>
+        </li>
+        <li>
+          <span>Days 6–12</span>
+          <h3>Start live calls</h3>
+          <p>Ask what changed since the last enquiry. When appropriate, leave a personal voicemail or use a recorded drop you’ve approved.</p>
+        </li>
+        <li>
+          <span>Days 13–22</span>
+          <h3>Follow up and book</h3>
+          <p>Send requested information, make agreed callbacks and book a time for leads with a current question. Give the agent the notes before the meeting.</p>
+        </li>
+        <li>
+          <span>Days 23–30</span>
+          <h3>Review the outcomes</h3>
+          <p>Review contacts reached, appointments booked and meetings confirmed held. Track event registrations separately. Choose who gets a follow-up next.</p>
+        </li>
+      </ol>
+      <div class="brokerage-copy">
+        <button class="mp-button" type="button" data-copy-target="brokerage-calling-plan" hidden>Copy the 30-day plan</button>
+        <span role="status" aria-live="polite"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="agent-handoff" aria-labelledby="brokerage-handoff-title">
+    <div class="mp-wrap mp-split">
+      <div>
+        <h2 id="brokerage-handoff-title">What does your agent get?</h2>
+        <p>An appointment with an agreed time, the prospect’s current property need and the question they want answered. Your agent can see where to start and which follow-up they own.</p>
+        <aside class="mp-note brokerage-example" aria-labelledby="brokerage-example-title">
+          <h3 id="brokerage-example-title">Sample CRM handoff</h3>
+          <dl>
+            <div><dt>Past enquiry</dt><dd>Asked about townhomes last spring, then paused the search.</dd></div>
+            <div><dt>Current plan</dt><dd>Wants to start looking again within three months.</dd></div>
+            <div><dt>Question</dt><dd>Which neighbourhoods have townhomes close to transit?</dd></div>
+            <div><dt>Next step</dt><dd>Assigned buyer agent calls Tuesday at 2 p.m. Mountain Time.</dd></div>
+          </dl>
+        </aside>
+      </div>
+      <div>
+        {{ processVideoPreview("See how CallTeam passes a meeting to sales", "Watch how a caller checks fit and records what the next person needs.", "brokerage-reactivation-handoff") }}
+        <p class="brokerage-related">Training your own callers? Use the <a href="{{ guide }}">real estate lead follow-up guide</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section" id="canadian-campaign-pricing" aria-labelledby="brokerage-about-title">
+    <div class="mp-wrap mp-split">
+      <div>
+        <h2 id="brokerage-about-title">About CallTeam</h2>
+        <p>CallTeam is a Calgary-based <a href="/services/b2b-lead-generation/">B2B lead generation agency</a> serving businesses in Canada and the U.S. Hire us when past enquiries need attention and your agents are busy with clients.</p>
+        <p>Our <a href="/services/lead-reactivation/">CRM lead reactivation service</a> gives one team responsibility for the calling list. Your broker sets the rules for what gets booked. We handle <a href="/services/b2b-appointment-setting/">appointment setting</a> and record each call outcome so your agents know where to pick up.</p>
+        <p>To reach new commercial accounts or referral partners, our <a href="/services/outsourced-sdr/">outsourced SDR services</a> cover prospect research and live cold calling.</p>
+      </div>
+      <div>
+        <aside class="mp-note brokerage-price" id="canadian-starting-rate" aria-labelledby="brokerage-rate-title">
+          <h3 id="brokerage-rate-title">Canadian starting price</h3>
+          <p class="brokerage-price-line"><strong>{{ canadianBudget.monthlyLabel }}</strong> per month</p>
+          <p>The starting rate applies when your list is ready to call. Your quote sets out the calling scope and any list work.</p>
+          <a href="{{ canadaPricing }}">See what the Canadian rate covers</a>
+        </aside>
+        <aside class="brokerage-client-proof" aria-labelledby="brokerage-maxwell-title">
+          <h3 id="brokerage-maxwell-title">{{ maxwellTestimonial.company }}</h3>
+          <p>CallTeam booked <strong>36 appointments over six months</strong> in a campaign that included commercial prospects. <a href="{{ maxwellCase }}">Read the case study</a>.</p>
+          <figure>
+            <blockquote cite="{{ site.url }}{{ maxwellTestimonial.permalink }}">“{{ maxwellTestimonial.outcome }}”</blockquote>
+            <figcaption><a href="{{ maxwellTestimonial.permalink }}">{{ maxwellTestimonial.name }}’s client review</a></figcaption>
+          </figure>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="questions" aria-labelledby="brokerage-questions-title">
+    <div class="mp-wrap mp-faq-layout">
+      <div><h2 id="brokerage-questions-title">Real estate lead reactivation FAQs</h2></div>
+      <div class="mp-faqs">
+        {% for question in brokerageQuestions %}
+        <details><summary>{{ question.q }}</summary><p>{{ question.a }}</p></details>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-final" aria-labelledby="brokerage-booking-title">
+    <div class="mp-wrap">
+      <h2 id="brokerage-booking-title">Bring one group of past enquiries</h2>
+      <p>We’ll use the call to decide where to start, what to ask and when your agents should take over.</p>
+      <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="real-estate-reactivation-final">Book a brokerage reactivation call</a>
+    </div>
+  </section>
+</main>
