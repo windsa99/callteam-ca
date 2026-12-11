@@ -35,6 +35,11 @@ relatedCaseStudy:
 relatedResourcesLabel: "Credit union sales resources"
 relatedResourcesHeading: "Move from a broad fraud claim to a defined member service."
 relatedResources:
+  - title: "Appointment Setting for Credit Union Vendors"
+    url: "/services/credit-union-appointment-setting/"
+    text: "See who CallTeam calls at a credit union, what qualifies a meeting and what your sales team receives in the CRM."
+    label: "Managed outreach"
+    linkText: "Explore credit union appointment setting"
   - title: "Credit Union Identity Protection Cold Call Script"
     url: "/resources/cold-call-scripts/credit-union-identity-protection-cold-call-script/"
     text: "Use a permission-based opening, current-state questions, member-value discovery, objections, and a benchmark meeting request."

@@ -1,0 +1,304 @@
+---
+layout: layouts/base.njk
+permalink: "/services/credit-union-appointment-setting/"
+canonicalUrl: "https://www.callteam.ca/services/credit-union-appointment-setting/"
+title: "Appointment Setting for Credit Union Vendors"
+seoTitle: "Appointment Setting for Credit Union Vendors | CallTeam"
+description: "CallTeam books qualified credit union meetings for fintech vendors in Canada and the U.S. See a 90-day campaign, a qualification checklist and a CRM handoff."
+contentLanguage: "en-CA"
+date: "2026-12-10"
+modified: "2026-12-10"
+socialImage: "https://www.callteam.ca/assets/video/callteam-process-demo-poster.jpg"
+socialImageWidth: 1920
+socialImageHeight: 1080
+socialImageAlt: "CallTeam’s example sales handoff showing the buyer, reason to meet, open questions and next step."
+pageStyles:
+  - "/assets/css/commercial-services.css"
+  - "/assets/css/process-video-preview.css"
+  - "/assets/css/credit-union-appointment-setting.css"
+pageScripts:
+  - "/assets/js/calling-lessons.js"
+creditUnionQuestions:
+  - q: "Can you start with the credit unions in our CRM?"
+    a: "Yes. We check account fit and find the right buyer. You tell us which customers and open deals to skip."
+  - q: "What if a buyer wants to wait until their next review?"
+    a: "We record when the review is due and set a callback. If the buyer asks for more information, we send material you approved."
+  - q: "Can one campaign cover Canada and the U.S.?"
+    a: "Yes. We agree on the states and provinces you serve. We confirm any language requirements and call buyers in their local time."
+  - q: "Who handles security and vendor review questions?"
+    a: "Your product or security team handles the review. We log the documents the buyer requests and who should be involved."
+  - q: "How do you report meeting outcomes?"
+    a: "We log bookings and attendance in your CRM or campaign report. Your sales team confirms which meetings become opportunities."
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set caseStudy = "/case-studies/credit-union-income-verification-appointment-setting/" %}
+{% set prospectGuide = "/resources/us-credit-union-prospect-list-for-fintech-sales/" %}
+{% set identityGuide = "/articles/sell-identity-protection-credit-unions/" %}
+{% set pricing = "/pricing/" %}
+{% set ncua = "https://ncua.gov/analysis/credit-union-corporate-call-report-data" %}
+{% set ontarioDirectory = "https://www.fsrao.ca/consumers/credit-unions-and-deposit-insurance/find-credit-union-or-caisses-populaires-ontario" %}
+{% set processVideo = "/videos/callteam-process-demo/" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "en-CA",
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
+      "primaryImageOfPage": { "@id": "{{ canonicalUrl }}#cover" },
+      "video": { "@id": "{{ site.url }}{{ processVideo }}#video" },
+      "citation": [
+        { "@id": "{{ site.url }}{{ caseStudy }}#article", "@type": "Article", "url": "{{ site.url }}{{ caseStudy }}", "name": "Credit Union Income Verification Appointment Setting Case Study" },
+        "{{ ncua }}",
+        "{{ ontarioDirectory }}"
+      ],
+      "relatedLink": ["{{ site.url }}{{ prospectGuide }}", "{{ site.url }}{{ identityGuide }}"]
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ canonicalUrl }}#service",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": "CallTeam researches credit union accounts, makes live calls, follows up, qualifies buyers and books appointments for fintech vendors.",
+      "serviceType": ["B2B appointment setting", "Fintech lead generation", "Live cold calling"],
+      "provider": { "@id": "{{ site.organizationId }}" },
+      "audience": { "@type": "BusinessAudience", "audienceType": "Fintech and software vendors selling to credit unions" },
+      "areaServed": [{ "@type": "Country", "name": "Canada" }, { "@type": "Country", "name": "United States" }],
+      "subjectOf": { "@id": "{{ site.url }}{{ caseStudy }}#article" },
+      "offers": { "@id": "{{ canonicalUrl }}#offer" }
+    },
+    {
+      "@type": "Offer",
+      "@id": "{{ canonicalUrl }}#offer",
+      "url": "{{ site.url }}{{ pricing }}",
+      "name": "Managed credit union outreach starting rate",
+      "seller": { "@id": "{{ site.organizationId }}" },
+      "itemOffered": { "@id": "{{ canonicalUrl }}#service" },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "minPrice": 4000,
+        "priceCurrency": "USD",
+        "unitCode": "MON",
+        "unitText": "month",
+        "description": "Monthly starting price when your target accounts, CRM and calendar are ready."
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ canonicalUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "{{ site.url }}/services/" },
+        { "@type": "ListItem", "position": 3, "name": "Credit union appointment setting", "item": "{{ canonicalUrl }}" }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "{{ canonicalUrl }}#cover",
+      "contentUrl": {{ socialImage | json | safe }},
+      "width": {{ socialImageWidth }},
+      "height": {{ socialImageHeight }},
+      "description": {{ socialImageAlt | json | safe }}
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "{{ site.url }}{{ processVideo }}#video",
+      "name": "How CallTeam Works: From Prospect to Qualified Meeting",
+      "description": "A 78-second illustrative demonstration of CallTeam’s B2B prospect research, live calling, follow-up, qualification and meeting handoff.",
+      "thumbnailUrl": [{{ socialImage | json | safe }}],
+      "contentUrl": "{{ site.url }}/assets/video/callteam-process-demo.mp4",
+      "uploadDate": "2026-11-11T20:29:49+00:00",
+      "duration": "PT1M17.5S",
+      "inLanguage": "en",
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntityOfPage": { "@id": "{{ site.url }}{{ processVideo }}#webpage" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "{{ canonicalUrl }}#questions",
+      "isPartOf": { "@id": "{{ canonicalUrl }}#webpage" },
+      "mainEntity": [
+        {% for question in creditUnionQuestions %}
+        { "@type": "Question", "name": {{ question.q | json | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ question.a | json | safe }} } }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>
+
+<main class="mp-page cu-page" id="credit-union-appointment-setting">
+  <header class="mp-hero-shell">
+    <div class="mp-wrap">
+      <nav class="mp-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="/services/">Services</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Credit union appointment setting</span>
+      </nav>
+      <div class="mp-hero cu-hero">
+        <div>
+          <h1>Credit union <span>appointment setting</span></h1>
+          <p class="mp-lead">CallTeam helps fintech vendors book qualified meetings with credit union buyers across Canada and the U.S.</p>
+          <div class="mp-actions cu-actions">
+            <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="credit-union-hero">Book a credit union outreach call</a>
+            <a class="mp-text-link" href="#qualification">See how we qualify a meeting</a>
+          </div>
+        </div>
+        <aside class="cu-proof" aria-labelledby="credit-union-proof-heading">
+          <h2 id="credit-union-proof-heading">90-day income verification campaign</h2>
+          <dl>
+            <div><dt>Qualified meetings booked</dt><dd>8</dd></div>
+            <div><dt>Customers signed</dt><dd>2</dd></div>
+          </dl>
+          <p><strong>Two more opportunities advanced.</strong> CallTeam reached credit union and lending decision-makers.</p>
+          <a href="{{ caseStudy }}">Read the credit union case study</a>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mp-jump" aria-label="On this page">
+    <div class="mp-wrap">
+      <a href="#buyer-map">Who we call</a>
+      <a href="#qualification">Qualification checklist</a>
+      <a href="#crm-handoff">CRM handoff</a>
+      <a href="#services-and-pricing">Services and pricing</a>
+      <a href="#questions">FAQs</a>
+    </div>
+  </nav>
+
+  <section class="mp-section" id="buyer-map" aria-labelledby="buyer-map-heading">
+    <div class="mp-wrap">
+      <div class="mp-heading">
+        <h2 id="buyer-map-heading">Who should you call first at a credit union?</h2>
+        <p>Start with the person who owns the work your product changes. Ask who they bring in to evaluate it.</p>
+      </div>
+      <table class="cu-buyers" role="table">
+        <caption class="sr-only">Credit union buyer roles and opening questions by product</caption>
+        <thead><tr role="row"><th scope="col" role="columnheader">What you sell</th><th scope="col" role="columnheader">Who we call first</th><th scope="col" role="columnheader">Opening question</th><th scope="col" role="columnheader">Who can join the review</th></tr></thead>
+        <tbody>
+          <tr role="row">
+            <th scope="row" role="rowheader">Lending and income verification</th>
+            <td role="cell" data-label="Who we call first">Head of consumer lending or lending operations</td>
+            <td role="cell" data-label="Opening question">“When income documents need a second look, who reviews them?”</td>
+            <td role="cell" data-label="Who can join the review">Underwriting and the loan system owner</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Digital banking and onboarding</th>
+            <td role="cell" data-label="Who we call first">Digital banking or member experience lead</td>
+            <td role="cell" data-label="Opening question">“Where do applicants usually need help opening an account online?”</td>
+            <td role="cell" data-label="Who can join the review">Member service and digital banking IT</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Fraud and identity tools</th>
+            <td role="cell" data-label="Who we call first">Fraud operations or risk lead</td>
+            <td role="cell" data-label="Opening question">“How does your team handle an identity check that needs a manual review?”</td>
+            <td role="cell" data-label="Who can join the review">Information security and the member service owner</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="mp-split cu-regions">
+        <div>
+          <h3>United States</h3>
+          <p>Start with a state and the loan or account product you support. The <a href="{{ ncua }}">NCUA’s active credit union data</a> helps check institution size and loan balances. See the worked Colorado example in our <a href="{{ prospectGuide }}">U.S. credit union prospect-list guide</a>.</p>
+        </div>
+        <div>
+          <h3>Canada</h3>
+          <p>Choose the provinces you serve. Use a directory like <a href="{{ ontarioDirectory }}">Ontario’s credit union register</a> to verify the institution. Check its website for the products it offers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="qualification" aria-labelledby="qualification-heading">
+    <div class="mp-wrap mp-split cu-work">
+      <div>
+        <h2 id="qualification-heading">What makes a credit union meeting qualified?</h2>
+        <p class="mp-section-lead">The buyer owns the work or can bring in the person who does. They confirm a reason to meet and agree on what to cover.</p>
+        <div class="mp-note cu-checklist">
+          <div id="credit-union-qualification-checklist">
+            <h3>Credit union meeting checklist</h3>
+            <ol>
+              <li><strong>Institution fit.</strong> Do we serve this market and support the credit union’s product?</li>
+              <li><strong>Buyer ownership.</strong> Who runs this process and who should join?</li>
+              <li><strong>Current workflow.</strong> How does the team do the work today?</li>
+              <li><strong>Reason to review.</strong> What problem or upcoming decision did the buyer confirm?</li>
+              <li><strong>Agreed meeting.</strong> What did the buyer agree to discuss, and when?</li>
+            </ol>
+          </div>
+          <div class="cu-copy">
+            <button class="mp-button" type="button" data-copy-target="credit-union-qualification-checklist" hidden>Copy the checklist</button><span role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mp-note cu-crm" id="crm-handoff" aria-labelledby="credit-union-crm-heading">
+        <div id="credit-union-crm-example">
+          <p class="mp-label">Illustrative CRM handoff</p>
+          <h3 id="credit-union-crm-heading">Review the online account-opening process</h3>
+          <dl>
+            <div><dt>Buyer</dt><dd>Director of digital banking. The member service lead will join.</dd></div>
+            <div><dt>Current process</dt><dd>When applicants stop at the ID upload, a staff member follows up to help them finish.</dd></div>
+            <div><dt>Reason to meet</dt><dd>The buyer wants to review that step before launching a new savings account.</dd></div>
+            <div><dt>Agreed meeting</dt><dd>January 13, 2027, at 1 p.m. ET. Show how staff review an incomplete ID check.</dd></div>
+            <div><dt>Next owner</dt><dd>The vendor’s product specialist brings a sample application. They’ll show how the tool connects to the credit union’s account-opening system.</dd></div>
+          </dl>
+        </div>
+        <div class="cu-copy">
+          <button class="mp-button" type="button" data-copy-target="credit-union-crm-example" hidden>Copy the CRM handoff</button><span role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-section" id="services-and-pricing" aria-labelledby="credit-union-about-heading">
+    <div class="mp-wrap mp-split cu-about">
+      <div>
+        <h2 id="credit-union-about-heading">About CallTeam</h2>
+        <p>CallTeam is a <a href="/services/b2b-lead-generation/">B2B lead generation agency</a> based in Calgary, Alberta. We help companies in Canada and the U.S. with <a href="/services/b2b-cold-calling/">live cold calling</a>, <a href="/services/b2b-appointment-setting/">B2B appointment setting</a> and <a href="/services/outsourced-sdr/">outsourced SDR services</a>.</p>
+        <p>We work from your list or research new accounts. Our reps leave a personal live voicemail or use an approved prerecorded voicemail drop. We log each message, handle callbacks and send meeting notes to your CRM.</p>
+        <p>In the income verification campaign, reps asked how lenders collected proof of income and who reviewed exceptions.</p>
+      </div>
+      {{ processVideoPreview("See what your salesperson receives", "Watch how CallTeam qualifies the buyer and records the next step.", "credit-union-service-handoff") }}
+    </div>
+    <div class="mp-wrap">
+      <aside class="mp-fit-note cu-price" aria-labelledby="credit-union-price-heading">
+        <h3 id="credit-union-price-heading">How much does credit union appointment setting cost?</h3>
+        <p><strong>Managed calling starts at US$4,000 per month</strong> when your target accounts, CRM and calendar are ready. New list research and additional markets affect the quote.</p>
+        <a href="{{ pricing }}">See what CallTeam pricing includes</a>
+      </aside>
+      <p class="cu-related">See our <a href="/services/fintech-lead-generation/">fintech lead generation service</a> and the guide to <a href="{{ identityGuide }}">selling identity protection to credit unions</a>.</p>
+    </div>
+  </section>
+
+  <section class="mp-section mp-paper" id="questions" aria-labelledby="credit-union-faq-heading">
+    <div class="mp-wrap mp-faq-layout">
+      <div><h2 id="credit-union-faq-heading">Credit union appointment setting FAQs</h2></div>
+      <div class="mp-faqs">
+        {% for question in creditUnionQuestions %}
+        <details><summary>{{ question.q }}</summary><p>{{ question.a }}</p></details>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-final" aria-labelledby="credit-union-booking-heading">
+    <div class="mp-wrap">
+      <h2 id="credit-union-booking-heading">Which credit union buyers do you need to reach?</h2>
+      <p>Bring your product and target markets. We’ll map who to call first and what to qualify before a demo.</p>
+      <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="credit-union-final">Book a credit union outreach call</a>
+    </div>
+  </section>
+</main>
