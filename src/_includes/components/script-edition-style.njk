@@ -1,0 +1,51 @@
+<style>
+.script-edition .script-resource-hero-grid>*,.script-edition .script-resource-main,.script-edition .script-resource-layout>*{min-width:0}
+.script-edition .script-resource-hero{padding:42px 0 46px}
+.script-edition .script-resource-hero h1{max-width:100%;font-size:clamp(35px,4.25vw,58px);line-height:1.04;letter-spacing:-.046em;overflow-wrap:anywhere;margin:12px 0 16px}
+.script-edition .script-resource-lead{font-size:18px;line-height:1.5}
+.script-edition .script-hero-actions{margin-top:20px}
+.script-edition .script-hero-actions button{font-family:inherit;cursor:pointer;border:0;color:var(--script-navy)}
+.script-edition .script-hero-actions button:hover{background:var(--script-navy);color:white}
+.script-edition .script-hero-actions button.is-copied{background:var(--script-navy);color:white}
+.script-edition .fg-first-line{border-left:3px solid var(--orange);padding-left:15px;margin-top:18px}
+.script-edition .fg-first-line strong{font:700 13px Archivo,sans-serif}
+.script-edition .fg-first-line p{margin:4px 0 0;font-size:19px;line-height:1.45}
+.script-edition .script-proof{display:grid;grid-template-columns:1fr 1fr;margin:25px 0 18px;background:#f5f4f2;border-top:3px solid var(--orange);border-radius:8px;overflow:hidden}
+.script-edition .script-proof>div{padding:22px;min-width:0}
+.script-edition .script-proof .script-kicker{display:block;font-size:11px;line-height:1.4;color:#47525b;margin:0 0 10px}
+.script-edition .script-proof h3{font:700 21px/1.19 Archivo,sans-serif;margin:0 0 11px}
+.script-edition .script-proof p{font:400 15px/1.55 Inter,sans-serif;margin:8px 0 0}
+.script-edition .script-proof a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.script-edition .script-proof a:hover{text-decoration-color:var(--orange);text-decoration-thickness:2px}
+.script-edition .script-proof-help{background:var(--script-navy);color:white}
+.script-edition .script-proof-help :is(p,h3){color:white}
+.script-edition .script-proof-help .script-kicker{color:var(--orange)}
+.script-edition .script-proof-help a{display:inline-block;font-size:15px;margin:13px 14px 0 0;font-weight:600}
+.script-edition :is(a,button,summary):focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.script-edition :is(#complete-script,#callteam-evidence,#full-script){scroll-margin-top:98px}
+.script-edition .script-copy-block pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.script-edition .script-resource-content{padding-top:34px}
+.script-edition .script-content-section .script-trust-note{margin-top:20px}
+@media(max-width:1150px){.script-edition.script-resource-page .container-wide{padding-inline:24px}}
+@media(max-width:720px){
+ .script-edition.script-resource-page .container-wide{padding-inline:18px}
+ .script-edition .script-breadcrumb{padding-top:12px;flex-wrap:wrap;gap:6px;line-height:1.3}
+ .script-edition .script-breadcrumb>:nth-child(-n+2){display:none}
+ .script-edition .script-resource-hero{padding:24px 0 32px}
+ .script-edition .script-resource-hero .section-label{font-size:11px;line-height:1.35;margin-bottom:0}
+ .script-edition .script-resource-hero h1{font-size:clamp(29px,8.5vw,36px);margin:10px 0 12px}
+ .script-edition .script-resource-lead{font-size:16px;line-height:1.45}
+ .script-edition .fg-first-line{margin-top:14px;padding-left:12px}
+ .script-edition .fg-first-line p{font-size:17px}
+ .script-edition .script-hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+ .script-edition .script-hero-actions>*{padding:12px 4px;display:grid;place-items:center;text-align:center;font-size:13px;min-height:44px;line-height:1.25}
+ .script-edition .script-resource-hero-grid{gap:22px}
+ .script-edition .script-resource-summary{padding:20px}
+ .script-edition .script-resource-summary dl>div{padding:12px 0}
+ .script-edition .script-proof{grid-template-columns:1fr}
+ .script-edition .script-proof>div{padding:18px}
+ .script-edition .script-hero-actions #manual-script-copy{grid-column:1/-1}
+ .script-edition .script-resource-content{padding-top:20px}
+ .script-edition .script-resource-toc{gap:8px 14px;padding:16px}
+}
+</style>
