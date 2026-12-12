@@ -1,5 +1,5 @@
 {% set guide = resource.fieldGuide %}
-<nav class="container-wide script-breadcrumb" aria-label="Breadcrumb">
+{% if resource.edition %}{% include "components/script-opening.njk" %}{% else %}<nav class="container-wide script-breadcrumb" aria-label="Breadcrumb">
   <a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span aria-hidden="true">/</span>
   <a href="/resources/cold-call-scripts/">Cold-Call Scripts</a><span aria-hidden="true">/</span><span>{{ resource.category }}</span>
 </nav>
@@ -26,7 +26,7 @@
     </aside>
   </div>
 </section>
-<section class="script-resource-content">
+{% endif %}<section class="script-resource-content">
   <div class="container-wide script-resource-layout">
     <nav class="script-resource-toc" aria-label="On this page">
       <strong>On this page</strong>
@@ -40,9 +40,9 @@
         <div class="script-section-heading"><div><span>Say it out loud</span><h2>{{ guide.sectionTitle }}</h2></div></div>
         {% include "components/script-copy-actions.njk" %}
         <p>{{ guide.sectionLead }}</p>
-        {{ scriptInstall("script-copy") }}
+{% if not resource.edition %}        {{ scriptInstall("script-copy") }}{% endif %}
         <div class="script-copy-block"><pre id="full-script">{{ resource.fullScript }}</pre></div>
-        {% if guide.keyLine %}<aside {% if resource.modifiedDate %}id="why-it-works" {% endif %}class="fg-first-line" aria-label="The line to keep"><strong>The line to keep</strong><p>“{{ guide.keyLine }}”</p><p>{{ guide.keyReason }}</p></aside>{% endif %}
+        {% if guide.keyLine %}<aside {% if resource.modifiedDate %}id="why-it-works" {% endif %}class="fg-first-line" aria-label="The line to keep"><strong>The line to keep</strong><p>“{{ guide.keyLine }}”</p><p>{{ guide.keyReason }}</p></aside>{% endif %}{% if resource.edition %}{% include "components/script-proof.njk" %}{{ scriptInstall("script-copy") }}{% endif %}
         <p class="fg-next"><a href="#alternatives">Use the fill-in version for your own call</a> · <a href="#handoff">{{ guide.handoffLinkLabel or 'Copy the handoff note' }}</a></p>
       </section>
 
@@ -86,7 +86,7 @@
       <section id="about-callteam" class="script-content-section">
         <span class="script-kicker">Editorial and source notes</span><h2>How CallTeam put this script together</h2>
         <p>{{ guide.provenance }}</p>{% if guide.aboutText %}<h3>About CallTeam</h3><p>{{ guide.aboutText }}</p>{% endif %}<p class="fg-edition">Prepared by <a href="/about/">CallTeam</a> · {% if resource.modifiedDate %}Updated {% endif %}<time datetime="{{ resource.modifiedDate or resource.publishedDate }}">{{ (resource.modifiedDate or resource.publishedDate) | readableDate }}</time></p>
-        <p><a href="{{ guide.evidenceURL }}">{{ guide.evidenceLabel }}</a>. {{ guide.evidenceNote }}</p>
+        {% if not resource.edition or guide.evidenceURL != resource.edition.evidence[0] %}<p><a href="{{ guide.evidenceURL }}">{{ guide.evidenceLabel }}</a>. {{ guide.evidenceNote }}</p>{% endif %}
         <h3>References</h3><ul class="fg-links">{% for source in resource.sources %}<li><a href="{{ source.url }}">{{ source.title }}</a>. {{ source.note }}</li>{% endfor %}</ul>
         <h3{% if resource.modifiedDate %} id="supporting-guides"{% endif %}>Related calling guides</h3><ul class="fg-links">{% for item in resource.guides %}<li><a href="{{ item.url }}">{{ item.title }}</a>. {{ item.description }}</li>{% endfor %}</ul>
       </section>
