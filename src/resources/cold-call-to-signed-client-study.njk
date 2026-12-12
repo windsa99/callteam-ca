@@ -10,6 +10,7 @@ ogType: "article"
 date: "2026-12-12"
 modified: "2026-12-12"
 pageStyles:
+  - "/assets/study-visuals.css"
   - "/assets/css/outbound-pillars.css"
 ---
 {% from "components/outbound-pillar.njk" import breadcrumbs, breadcrumbSchema, book %}
@@ -78,6 +79,7 @@ pageStyles:
 }
 </script>
 
+<script src="/assets/study-visuals.js"></script>
 <main class="op-page" id="dial-to-client-study">
   <header class="op-hero">
     <div class="op-wrap">
@@ -118,6 +120,14 @@ pageStyles:
         <h2 id="dial-to-client-results-title">What did 1,000 cold dials produce?</h2>
         <p>In this sample, 1,000 dials worked out to <strong>3.52 calls marked booked, 2.82 meetings attended, and 1.41 quoted opportunities</strong>. The table uses all {{ study.dialsDisplay }} calls as the denominator for each rate.</p>
       </div>
+      <figure class="study-visual" id="chart-QFRZP">
+          <div class="chart-paper">
+            <iframe title="From ten booking calls to one signed client" aria-describedby="caption-QFRZP" data-study-chart="QFRZP" id="datawrapper-chart-QFRZP" src="https://datawrapper.dwcdn.net/QFRZP/1/" loading="lazy" height="440"></iframe>
+          </div>
+          <figcaption id="caption-QFRZP">The campaign reported eight meetings held, four quoted opportunities and one signed client by December 12, 2026.
+            <span class="chart-refs"><a href="https://datawrapper.dwcdn.net/QFRZP/1/" aria-label="Open chart — From ten booking calls to one signed client">Open chart</a><a href="https://doi.org/10.5281/zenodo.25132839" aria-label="Cite the data — From ten booking calls to one signed client">Cite the data (DOI)</a></span>
+          </figcaption>
+        </figure>
       <table class="op-table op-table--compare" role="table">
         <caption>Outcomes from the {{ study.dialsDisplay }}-dial U.S. B2B sample</caption>
         <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Stage</th><th scope="col" role="columnheader">Count</th><th scope="col" role="columnheader">Per 1,000 dials</th><th scope="col" role="columnheader">Evidence</th></tr></thead>
@@ -127,7 +137,7 @@ pageStyles:
         {% endfor %}
         </tbody>
       </table>
-      <p class="op-small">Eight of the ten bookings were reported as attended. Four of those eight meetings became qualified sales opportunities, and each received a quote or proposal. One client had signed by the reporting cutoff.</p>
+      <p class="op-small">The four qualified opportunities and the four quotes refer to the same buyers.</p>
     </div>
   </section>
 

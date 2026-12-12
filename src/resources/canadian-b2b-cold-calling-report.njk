@@ -13,7 +13,7 @@ socialImage: "https://www.callteam.ca/assets/images/canadian-b2b-cold-calling-re
 socialImageWidth: 1200
 socialImageHeight: 630
 socialImageAlt: "CallTeam Canadian Cold Calling Report. One Alberta campaign booked 30 meetings. Fourteen were confirmed held and the campaign lead reported two new customers."
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-preview.css", "/assets/css/b2b-cold-calling-report.css", "/assets/css/canadian-calling-report.css"]
+pageStyles: ["/assets/study-visuals.css", "/assets/css/lead-providers.css", "/assets/css/process-video-preview.css", "/assets/css/b2b-cold-calling-report.css", "/assets/css/canadian-calling-report.css"]
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set dataPath = "/assets/downloads/canadian-b2b-cold-calling-report-2027.csv" %}
@@ -31,6 +31,7 @@ pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-previe
   ]
 }
 </script>
+<script src="/assets/study-visuals.js"></script>
 <main class="lp-page cc-report canada-study" id="canadian-calling-report">
   <div class="lp-hero-shell"><div class="lp-wrap">
     <nav class="lp-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span aria-hidden="true">/</span><span aria-current="page">Canadian cold calling report</span></nav>
@@ -83,6 +84,14 @@ pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-previe
       <section id="interest">
         <h2>What counted as buyer interest?</h2>
         <p>A contact counted when the caller recorded interest, a request for information or a booked meeting. <strong>Of the 53 people who showed interest, 19 asked for information.</strong> A callback request alone did not qualify.</p>
+        <figure class="study-visual" id="chart-NJGF9">
+          <div class="chart-paper">
+            <iframe title="Buyer interest and booking calls in one Alberta campaign" aria-describedby="caption-NJGF9" data-study-chart="NJGF9" id="datawrapper-chart-NJGF9" src="https://datawrapper.dwcdn.net/NJGF9/1/" loading="lazy" height="440"></iframe>
+          </div>
+          <figcaption id="caption-NJGF9">In November 2026, 26 outbound calls led to bookings. The campaign total of 30 appointments also includes inbound responses.
+            <span class="chart-refs"><a href="https://datawrapper.dwcdn.net/NJGF9/1/" aria-label="Open chart — Buyer interest and booking calls in one Alberta campaign">Open chart</a><a href="https://doi.org/10.5281/zenodo.24771557" aria-label="Cite the data — Buyer interest and booking calls in one Alberta campaign">Cite the data (DOI)</a></span>
+          </figcaption>
+        </figure>
         <p>An information request gives the rep a reason to follow up. A booking gives the salesperson a meeting to prepare for. See how CallTeam handles <a href="/b2b-lead-generation-canada/#canadian-targeting">qualification and appointment setting in Canada</a>.</p>
       </section>
 

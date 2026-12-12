@@ -13,7 +13,7 @@ socialImageHeight: 630
 socialImageAlt: "CallTeam U.S. cold calling benchmarks. Six reps made 24,901 dials and recorded 201 bookings."
 date: "2026-12-05"
 modified: "2026-12-06"
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-preview.css", "/assets/css/b2b-cold-calling-report.css", "/assets/css/us-cold-calling-benchmarks.css"]
+pageStyles: ["/assets/study-visuals.css", "/assets/css/lead-providers.css", "/assets/css/process-video-preview.css", "/assets/css/b2b-cold-calling-report.css", "/assets/css/us-cold-calling-benchmarks.css"]
 pageScripts: ["/assets/js/us-cold-calling-benchmarks.js"]
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
@@ -29,6 +29,7 @@ pageScripts: ["/assets/js/us-cold-calling-benchmarks.js"]
   {"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Outbound Sales Library","item":"{{ site.url }}/resources/outbound-sales-library/"},{"@type":"ListItem","position":3,"name":{{ title | json | safe }},"item":"{{ canonicalUrl }}"}]}
 ]}
 </script>
+<script src="/assets/study-visuals.js"></script>
 <main class="lp-page cc-report" id="us-study">
   <div class="lp-hero-shell"><div class="lp-wrap">
     <nav class="lp-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span aria-hidden="true">/</span><span aria-current="page">U.S. benchmarks</span></nav>
@@ -51,13 +52,21 @@ pageScripts: ["/assets/js/us-cold-calling-benchmarks.js"]
     <div class="report-body">
       <section id="weekly-results"><h2>What did a week of U.S. cold calling produce?</h2>
         <p>Our reps booked 53 meetings from 7,066 dials the week of November 16. The next week, they booked 57 from 7,016 dials.</p>
+        <figure class="study-visual" id="chart-AdQg0">
+          <div class="chart-paper">
+            <iframe title="U.S. booking calls by week" aria-describedby="caption-AdQg0" data-study-chart="AdQg0" id="datawrapper-chart-AdQg0" src="https://datawrapper.dwcdn.net/AdQg0/1/" loading="lazy" height="460"></iframe>
+          </div>
+          <figcaption id="caption-AdQg0">The study started October 23 and ended December 1, 2026. The first and last weeks are partial.
+            <span class="chart-refs"><a href="https://datawrapper.dwcdn.net/AdQg0/1/" aria-label="Open chart — U.S. booking calls by week">Open chart</a><a href="https://doi.org/10.5281/zenodo.24895572" aria-label="Cite the data — U.S. booking calls by week">Cite the data (DOI)</a></span>
+          </figcaption>
+        </figure>
         <table class="report-table us-week-table" aria-label="Weekly U.S. outbound call results for 2026">
           <thead><tr><th scope="col">Week of</th><th scope="col">Dials</th><th scope="col">Conversations</th><th scope="col">Bookings</th><th scope="col">Dials per booking</th></tr></thead><tbody>
           {% for w in study.weeks %}<tr><th scope="row"><time datetime="{{ w.date }}">{{ w.label }}</time></th><td data-label="Dials">{{ w.dials }}</td><td data-label="Conversations">{{ w.conversations }}</td><td data-label="Bookings">{{ w.bookings }}</td><td data-label="Dials per booking">{% if w.perBooking %}{{ w.perBooking }}{% else %}No bookings{% endif %}</td></tr>{% endfor %}
           <tr class="us-total"><th scope="row">Full study</th><td data-label="Dials">{{ study.totals.Dials }}</td><td data-label="Conversations">{{ study.totals.Conversations }}</td><td data-label="Bookings">{{ study.totals.Meetings }}</td><td data-label="Dials per booking">{{ study.perBooking }}</td></tr>
           </tbody>
         </table>
-        <p class="report-note">Weeks start on Monday. The first and last rows cover partial weeks. We divided total dials by total bookings for the full-study figure and rounded to the nearest dial.</p>
+        <p class="report-note">Weeks start on Monday. We divided total dials by total bookings for the full-study figure and rounded to the nearest dial.</p>
       </section>
       <section id="plan"><h2>How many calls should you plan for five booked meetings?</h2>
         <p>At the rate we measured, plan for <strong>{{ study.defaultPlan }} dials</strong> to book five meetings. Spread across five days, that’s 124 dials a day for one rep, or 62 each for two.</p>

@@ -13,7 +13,7 @@ socialImage: "https://www.callteam.ca/assets/images/2027-cold-calling-benchmark.
 socialImageWidth: 1200
 socialImageHeight: 630
 socialImageAlt: "CallTeam’s 2027 B2B Cold Calling Report. One booking per 124 dials across 24,901 calls."
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-preview.css", "/assets/css/b2b-cold-calling-report.css"]
+pageStyles: ["/assets/study-visuals.css", "/assets/css/lead-providers.css", "/assets/css/process-video-preview.css", "/assets/css/b2b-cold-calling-report.css"]
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% import "components/six-rep-research.njk" as sixRep %}
@@ -31,6 +31,7 @@ pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-previe
 }
 </script>
 
+<script src="/assets/study-visuals.js"></script>
 <main class="lp-page cc-report" id="cold-calling-report">
   <div class="lp-hero-shell">
     <div class="lp-wrap">
@@ -82,6 +83,14 @@ pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-previe
             <tr><th scope="row">Bookings per 100 dials</th><td data-label="Result"><div>0.81</div></td><td data-label="Calculation"><div>201 bookings ÷ 24,901 dials × 100</div></td></tr>
           </tbody>
         </table>
+        <figure class="study-visual" id="chart-cmn2B">
+          <div class="chart-paper">
+            <iframe title="Call outcomes from 24,901 U.S. dials" aria-describedby="caption-cmn2B" data-study-chart="cmn2B" id="datawrapper-chart-cmn2B" src="https://datawrapper.dwcdn.net/cmn2B/1/" loading="lazy" height="440"></iframe>
+          </div>
+          <figcaption id="caption-cmn2B">Six reps logged 3,523 connects and 1,023 conversations. Of those conversations, 201 led to a booking.
+            <span class="chart-refs"><a href="https://datawrapper.dwcdn.net/cmn2B/1/" aria-label="Open chart — Call outcomes from 24,901 U.S. dials">Open chart</a><a href="https://doi.org/10.5281/zenodo.24895572" aria-label="Cite the data — Call outcomes from 24,901 U.S. dials">Cite the data (DOI)</a></span>
+          </figcaption>
+        </figure>
         <p class="report-note">For industry context, Abstrakt reports 125 dials per qualified appointment across 3.14 million calls in 15 US commercial service industries. Its team reviews bookings against its own qualification criteria. <a href="https://www.abstraktmg.com/our-process/">Abstrakt’s figures and method</a>.</p>
         <p>See how the booking and attendance counts differ in the <a href="/resources/2027-b2b-appointment-setting-outcomes-report/">2027 appointment setting outcomes report</a>. The <a href="/resources/cold-call-to-signed-client-study/">2,841-dial U.S. case study</a> follows one caller’s results through quotes and a signed client.</p>
       </section>
@@ -89,11 +98,13 @@ pageStyles: ["/assets/css/lead-providers.css", "/assets/css/process-video-previe
       <section id="follow-up">
         <h2>How many bookings followed an unanswered call?</h2>
         <p><strong>42 of 201 booking calls (20.9%)</strong> came after an earlier unanswered dial to the same prospect and number in the same outreach sequence.</p>
-        <figure class="report-chart" id="follow-up-chart">
-          <figcaption>When the booking was logged</figcaption>
-          <div class="report-split" aria-hidden="true"><span></span></div>
-          <dl><div><dt>First observed attempt</dt><dd>149 <small>(74.1%)</small></dd></div><div><dt>Second or later attempt</dt><dd>52 <small>(25.9%)</small></dd></div></dl>
-          <p class="report-chart-note">Of the 52 later-attempt bookings, 42 followed an unanswered call. That’s 20.9% of all 201 booking calls.</p>
+        <figure class="study-visual" id="follow-up-chart">
+          <div class="chart-paper">
+            <iframe title="Booking calls by attempt history" aria-describedby="caption-wjofO" data-study-chart="wjofO" id="datawrapper-chart-wjofO" src="https://datawrapper.dwcdn.net/wjofO/1/" loading="lazy" height="390"></iframe>
+          </div>
+          <figcaption id="caption-wjofO">149 bookings came on the first observed attempt (74.1%). Of the 52 later bookings (25.9%), 42 followed no answer and 10 followed other outcomes.
+            <span class="chart-refs"><a href="https://datawrapper.dwcdn.net/wjofO/1/" aria-label="Open chart — Booking calls by attempt history">Open chart</a><a href="https://doi.org/10.5281/zenodo.24895572" aria-label="Cite the data — Booking calls by attempt history">Cite the data (DOI)</a></span>
+          </figcaption>
         </figure>
         <p>For a sales manager, that’s a reason to keep unanswered prospects on the callback list and track what later attempts produce.</p>
       </section>

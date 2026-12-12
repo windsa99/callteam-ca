@@ -1,0 +1,9 @@
+.study-visual{box-sizing:border-box;width:100%;max-width:830px;margin:26px auto;clear:both;text-align:left;min-width:0}
+.study-visual .chart-paper{background:#fff;color-scheme:light;padding:clamp(10px,2vw,22px);border:1px solid #dededb;border-radius:8px;overflow:hidden}
+.study-visual iframe{display:block;width:100%;border:0;margin:0;padding:0;max-width:none}
+.study-visual figcaption{font:400 15px/1.55 Inter,system-ui,sans-serif;letter-spacing:normal;text-transform:none;padding:12px 0 0;margin:0;color:#373737}
+.study-visual .chart-refs{display:flex;flex-wrap:wrap;gap:2px 20px;margin:4px 0 0}
+.study-visual .chart-refs a{display:inline-flex;align-items:center;min-height:40px;text-decoration:underline;text-underline-offset:4px;font:600 14px/1.4 Inter,system-ui,sans-serif;color:#141414}
+.study-visual .chart-refs a:hover{color:var(--orange)}
+.study-visual a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media print{.study-visual .chart-paper{display:none}}
