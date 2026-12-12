@@ -1,0 +1,23 @@
+{% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
+{% set campaign = cases["bellwether-technologies-outbound-client-acquisition"][0].data %}
+<section class="container calgary-buying-intro toronto-buying-intro" aria-labelledby="toronto-buying-price">
+  <div class="calgary-buying-offer">
+    <h2 id="toronto-buying-price">CallTeam’s starting price</h2>
+    <p class="calgary-buying-price"><strong>{{ canadianBudget.monthlyLabel }}</strong> per month</p>
+    <p>Managed calling with your prospect list.</p>
+    <div class="calgary-buying-actions">
+      <a class="btn-primary" href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="toronto-comparison">Book a Toronto strategy call</a>
+      <a href="#provider-comparison" aria-label="Compare all seven Toronto providers">Compare</a>
+      <a href="#about-callteam-heading" aria-label="About CallTeam">About</a>
+    </div>
+  </div>
+  <aside class="calgary-buying-proof toronto-buying-proof" aria-labelledby="toronto-buying-proof-heading">
+    <h2 id="toronto-buying-proof-heading">Bellwether Technologies</h2>
+    <dl>
+      <div><dt>New clients</dt><dd>{{ campaign.caseResults[0].value }}</dd></div>
+      <div><dt>Reporting period</dt><dd>{{ campaign.caseResults[1].value }}</dd></div>
+    </dl>
+    <p>The campaign team reported the result.</p>
+    <a href="{{ campaign.permalink }}">Read the outbound campaign case study</a>
+  </aside>
+</section>

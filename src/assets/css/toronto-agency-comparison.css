@@ -1,0 +1,133 @@
+.toronto-buying-proof dl {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+}
+
+.toronto-buying-proof dd {
+  font-size: clamp(24px, 3vw, 40px);
+}
+
+.toronto-buying-intro .calgary-buying-actions > a:not(.btn-primary) {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.toronto-buying-intro .calgary-buying-actions > a:not(.btn-primary):is(:hover, :focus-visible) {
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+}
+
+#about-callteam-heading {
+  scroll-margin-top: 108px;
+}
+
+.toronto-pricing-note {
+  margin: 18px 0 22px;
+  padding: 16px 18px;
+  border-inline-start: 4px solid var(--orange);
+  border-radius: 6px;
+  background: #f5f5f3;
+}
+
+.toronto-pricing-note p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.article-page .article-content .toronto-quote-link {
+  display: block;
+  width: fit-content;
+  margin-top: 5px;
+  color: var(--black);
+  font-size: 0.92em;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.article-page .article-content .toronto-quote-link:is(:hover, :focus-visible) {
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+}
+
+.toronto-client-notes {
+  margin: 18px 0 24px;
+}
+
+.toronto-client-notes > .toronto-photo {
+  overflow: hidden;
+  padding: 0;
+}
+
+.toronto-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 160px;
+  object-fit: cover;
+}
+
+@media (max-width: 560px) {
+  .breadcrumb-trail {
+    padding-block: 10px 0;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .breadcrumb-trail span {
+    display: inline-block;
+    max-inline-size: 18ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: bottom;
+    white-space: nowrap;
+  }
+
+  .article-page .article-hero-compact h1 {
+    font-size: clamp(24px, 7vw, 29px);
+  }
+
+  .article-page .article-hero-compact .article-deck {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .article-page .article-hero-compact .article-byline {
+    gap: 2px 8px;
+    font-size: 11.5px;
+  }
+
+  .article-page .article-hero-compact .quick-answer {
+    padding-block: 8px;
+    font-size: 13.5px;
+    line-height: 1.45;
+  }
+
+  .toronto-buying-intro {
+    gap: 10px;
+  }
+
+  .toronto-buying-intro .calgary-buying-offer > p {
+    margin-bottom: 8px;
+  }
+
+  .toronto-buying-proof {
+    padding: 14px 16px;
+  }
+
+  .toronto-buying-proof dl {
+    margin-block: 8px;
+  }
+
+  .toronto-buying-intro .calgary-buying-actions {
+    gap: 6px;
+  }
+
+  .toronto-buying-intro .calgary-buying-actions .btn-primary {
+    padding-inline: 10px;
+    font-size: 13.5px;
+  }
+
+  .toronto-buying-intro .calgary-buying-actions > a:not(.btn-primary) {
+    font-size: 14px;
+  }
+}
