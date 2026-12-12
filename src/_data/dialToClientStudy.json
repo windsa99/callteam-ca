@@ -1,0 +1,73 @@
+{
+  "callStart": "2026-10-26",
+  "callEnd": "2026-12-09",
+  "outcomeCutoff": "2026-12-12",
+  "activeDays": 14,
+  "sequences": 8,
+  "dialsDisplay": "2,841",
+  "funnel": [
+    {
+      "stage": "Calls marked booked",
+      "count": 10,
+      "source": "Call log",
+      "perThousand": "3.52"
+    },
+    {
+      "stage": "Meetings attended",
+      "count": 8,
+      "source": "Campaign-reported",
+      "perThousand": "2.82"
+    },
+    {
+      "stage": "Qualified sales opportunities",
+      "count": 4,
+      "source": "Campaign-reported",
+      "perThousand": "1.41"
+    },
+    {
+      "stage": "Opportunities sent a quote or proposal",
+      "count": 4,
+      "source": "Campaign-reported",
+      "perThousand": "1.41"
+    },
+    {
+      "stage": "Signed clients by cutoff",
+      "count": 1,
+      "source": "Campaign-reported",
+      "perThousand": "0.35"
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": "1",
+      "dials": "1,408",
+      "booked": 6,
+      "afterNoAnswer": 0
+    },
+    {
+      "attempt": "2",
+      "dials": "749",
+      "booked": 2,
+      "afterNoAnswer": 2
+    },
+    {
+      "attempt": "3",
+      "dials": "415",
+      "booked": 2,
+      "afterNoAnswer": 2
+    },
+    {
+      "attempt": "4–5",
+      "dials": "269",
+      "booked": 0,
+      "afterNoAnswer": 0
+    }
+  ],
+  "archive": {
+    "doi": "10.5281/zenodo.25132839",
+    "doiUrl": "https://doi.org/10.5281/zenodo.25132839",
+    "recordUrl": "https://zenodo.org/records/25132839",
+    "funnelUrl": "https://zenodo.org/records/25132839/files/callteam-dial-to-client-funnel-v1.0.0.csv?download=1",
+    "attemptsUrl": "https://zenodo.org/records/25132839/files/callteam-dial-to-client-attempts-v1.0.0.csv?download=1"
+  }
+}

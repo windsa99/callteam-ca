@@ -1,0 +1,197 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/cold-call-to-signed-client-study/"
+canonicalUrl: "https://www.callteam.ca/resources/cold-call-to-signed-client-study/"
+title: "From 2,841 U.S. Cold Dials to One Signed Client"
+seoTitle: "B2B Cold Calling Outcomes From 2,841 U.S. Dials | CallTeam"
+description: "See what 2,841 U.S. B2B dials produced through meetings booked, attendance, quotes and a signed deal. Read CallTeam’s methods and cite the aggregate data."
+contentLanguage: "en-US"
+ogType: "article"
+date: "2026-12-12"
+modified: "2026-12-12"
+pageStyles:
+  - "/assets/css/outbound-pillars.css"
+---
+{% from "components/outbound-pillar.njk" import breadcrumbs, breadcrumbSchema %}
+{% set study = dialToClientStudy %}
+{% set library = "/resources/outbound-sales-library/" %}
+{% set largerStudy = "/resources/b2b-cold-calling-report/" %}
+{% set outcomesReport = "/resources/2027-b2b-appointment-setting-outcomes-report/" %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonicalUrl }}#webpage",
+      "url": "{{ canonicalUrl }}",
+      "name": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "inLanguage": "{{ contentLanguage }}",
+      "isPartOf": { "@id": "{{ site.websiteId }}" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#report" },
+      "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" }
+    },
+    {
+      "@type": "Report",
+      "@id": "{{ canonicalUrl }}#report",
+      "url": "{{ canonicalUrl }}",
+      "headline": {{ title | json | safe }},
+      "description": {{ description | json | safe }},
+      "image": "{{ site.url }}/assets/images/callteam-social-preview.jpg",
+      "datePublished": "{{ date | sitemapDate }}",
+      "dateModified": "{{ modified }}",
+      "inLanguage": "{{ contentLanguage }}",
+      "author": { "@id": "{{ site.organizationId }}" },
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "mainEntityOfPage": { "@id": "{{ canonicalUrl }}#webpage" },
+      "temporalCoverage": "{{ study.callStart }}/{{ study.callEnd }}",
+      "spatialCoverage": { "@type": "Country", "name": "United States" },
+      {% if study.archive %}"hasPart": { "@id": "{{ canonicalUrl }}#dataset" },{% endif %}
+      "citation": ["{{ site.url }}{{ largerStudy }}", "{{ site.url }}{{ outcomesReport }}"]
+    },
+    {% if study.archive %}
+    {
+      "@type": "Dataset",
+      "@id": "{{ canonicalUrl }}#dataset",
+      "url": "{{ canonicalUrl }}#cite-study",
+      "name": {{ title | json | safe }},
+      "description": "Aggregate dial-to-client stage counts and observed attempts from 2,841 U.S.-targeted B2B dials. Dials and bookings come from the call log. Downstream outcomes were reported by the campaign through December 12, 2026.",
+      "creator": { "@id": "{{ site.organizationId }}" },
+      "identifier": "{{ study.archive.doiUrl }}",
+      "sameAs": "{{ study.archive.recordUrl }}",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "version": "1.0.0",
+      "datePublished": "{{ date | sitemapDate }}",
+      "temporalCoverage": "{{ study.callStart }}/{{ study.callEnd }}",
+      "spatialCoverage": { "@type": "Country", "name": "United States" },
+      "variableMeasured": ["Outbound dials", "Calls marked booked", "Meetings attended", "Qualified opportunities", "Quotes or proposals sent", "Signed clients"],
+      "distribution": [
+        { "@type": "DataDownload", "name": "Dial-to-client funnel", "encodingFormat": "text/csv", "contentUrl": "{{ study.archive.funnelUrl }}" },
+        { "@type": "DataDownload", "name": "Observed attempts", "encodingFormat": "text/csv", "contentUrl": "{{ study.archive.attemptsUrl }}" }
+      ]
+    },
+    {% endif %}
+    {{ breadcrumbSchema(site.url, canonicalUrl, "Outbound Sales Library", library, "Cold dial to signed client") }}
+  ]
+}
+</script>
+
+<main class="op-page" id="dial-to-client-study">
+  <header class="op-hero">
+    <div class="op-wrap">
+      {{ breadcrumbs("Outbound Sales Library", library, "Cold dial to signed client") }}
+      <div class="op-hero-grid">
+        <div>
+          <h1>From {{ study.dialsDisplay }} U.S. cold dials to <span>one signed client</span></h1>
+          <p class="op-intro">One caller across eight B2B outreach sequences. Follow the campaign from the dialer’s booking flags to meetings attended, quotes sent and a signed client.</p>
+          <div class="op-actions"><a class="op-button" href="#results">See the results</a><a href="#cite-study">{{ 'Download and cite' if study.archive else 'Read the study methods' }}</a></div>
+          <p class="op-credit">Research by <a href="/about/">CallTeam</a> · Outcomes through <time datetime="{{ study.outcomeCutoff }}">{{ study.outcomeCutoff | readableDate }}</time></p>
+        </div>
+        <aside class="op-panel op-panel--dark" aria-labelledby="dial-to-client-summary-title">
+          <h2 id="dial-to-client-summary-title">Campaign outcomes</h2>
+          <dl class="op-metrics">
+            <div><dt>Calls marked booked</dt><dd>{{ study.funnel[0].count }}</dd></div>
+            <div><dt>Meetings attended</dt><dd>{{ study.funnel[1].count }}</dd></div>
+            <div><dt>Opportunities quoted</dt><dd>{{ study.funnel[3].count }}</dd></div>
+            <div><dt>Client signed</dt><dd>{{ study.funnel[4].count }}</dd></div>
+          </dl>
+          <p class="op-source-note">Dial and booking counts are from the call log. The campaign reported the outcomes after booking.</p>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="op-jump" aria-label="On this page"><div class="op-wrap">
+    <a href="#results">Funnel results</a>
+    <a href="#repeat-dials">Repeat dials</a>
+    <a href="#methods">Study methods</a>
+    <a href="#cite-study">Download and cite</a>
+    <a href="#campaign-measurement">Campaign measurement</a>
+  </div></nav>
+
+  <section class="op-section" id="results" aria-labelledby="dial-to-client-results-title">
+    <div class="op-wrap">
+      <div class="op-heading">
+        <h2 id="dial-to-client-results-title">What did 1,000 cold dials produce?</h2>
+        <p>In this sample, 1,000 dials worked out to <strong>3.52 calls marked booked, 2.82 meetings attended, and 1.41 quoted opportunities</strong>. The table uses all {{ study.dialsDisplay }} calls as the denominator for each rate.</p>
+      </div>
+      <table class="op-table op-table--compare" role="table">
+        <caption>Outcomes from the {{ study.dialsDisplay }}-dial U.S. B2B sample</caption>
+        <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Stage</th><th scope="col" role="columnheader">Count</th><th scope="col" role="columnheader">Per 1,000 dials</th><th scope="col" role="columnheader">Evidence</th></tr></thead>
+        <tbody role="rowgroup">
+        {% for row in study.funnel %}
+          <tr role="row"><th scope="row" role="rowheader">{{ row.stage }}</th><td class="op-number" role="cell" data-label="Count">{{ row.count }}</td><td class="op-number" role="cell" data-label="Per 1,000 dials">{{ row.perThousand }}</td><td role="cell" data-label="Evidence">{{ row.source }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p class="op-small">Eight of the ten bookings were reported as attended. Four of those eight meetings became qualified sales opportunities, and each received a quote or proposal. One client had signed by the reporting cutoff.</p>
+    </div>
+  </section>
+
+  <section class="op-section op-alt" id="repeat-dials" aria-labelledby="dial-to-client-attempts-title">
+    <div class="op-wrap">
+      <div class="op-heading">
+        <h2 id="dial-to-client-attempts-title">Which attempts produced bookings?</h2>
+        <p>Six booking flags came on the first observed dial. The other four came on a second or third dial after an earlier call to the same prospect and number in the same sequence went unanswered.</p>
+      </div>
+      <table class="op-table op-table--compare" role="table">
+        <caption>Dials and booking flags by observed attempt</caption>
+        <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Observed attempt</th><th scope="col" role="columnheader">Dials</th><th scope="col" role="columnheader">Calls marked booked</th><th scope="col" role="columnheader">After earlier no answer</th></tr></thead>
+        <tbody role="rowgroup">
+        {% for entry in study.attempts %}
+          <tr role="row"><th scope="row" role="rowheader">{{ entry.attempt }}</th><td class="op-number" role="cell" data-label="Dials">{{ entry.dials }}</td><td class="op-number" role="cell" data-label="Calls marked booked">{{ entry.booked }}</td><td class="op-number" role="cell" data-label="After earlier no answer">{{ entry.afterNoAnswer }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p class="op-small">The attempt rows trace the call logs through booking. The campaign reported attendance, quotes and the signed client for the booking group as a whole.</p>
+    </div>
+  </section>
+
+  <section class="op-section" id="methods" aria-labelledby="dial-to-client-methods-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="dial-to-client-methods-title">How CallTeam counted the results</h2>
+        <p>The call log covers {{ study.activeDays }} active calling days from <time datetime="{{ study.callStart }}">{{ study.callStart | readableDate }}</time> through <time datetime="{{ study.callEnd }}">{{ study.callEnd | readableDate }}</time>. CallTeam counted each unique call ID once. The ten calls marked as meetings represented ten distinct prospect identifiers in the export.</p>
+        <p>For the repeat-dial figures, calls were ordered by time for each prospect identifier, phone number and outreach sequence. The first attempt is the earliest call observed in the study window. The campaign supplied the attendance, opportunity, quote and signed counts through <time datetime="{{ study.outcomeCutoff }}">{{ study.outcomeCutoff | readableDate }}</time>.</p>
+      </div>
+      <aside class="op-panel" aria-labelledby="dial-to-client-benchmark-title">
+        <h3 id="dial-to-client-benchmark-title">Compare with the six-rep study</h3>
+        <p>CallTeam’s larger U.S. study recorded 201 booking flags across 24,901 outbound dials, or 8.07 per 1,000. Cite each sample with its own dates and call count. The observation windows overlap.</p>
+        <a href="{{ largerStudy }}">Read the six-rep cold calling report</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="op-section op-alt" id="cite-study" aria-labelledby="dial-to-client-citation-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="dial-to-client-citation-title">Download and cite the study</h2>
+        <p>The aggregate files cover the five outcomes after the initial dial count, plus the attempt-by-attempt booking counts. The methods note defines the reporting cohort, what counted at each stage and the date outcomes were checked.</p>
+        {% if study.archive %}
+        <p>CallTeam (2026). <cite>{{ title }}</cite>. Version 1.0.0. Zenodo. <a href="{{ study.archive.doiUrl }}">{{ study.archive.doi }}</a>.</p>
+        <div class="op-actions"><a class="op-button" href="{{ study.archive.doiUrl }}">Cite this dataset</a><a href="{{ study.archive.funnelUrl }}">Download the funnel CSV</a><a href="{{ study.archive.attemptsUrl }}">Download the attempt CSV</a></div>
+        {% endif %}
+      </div>
+      <aside class="op-panel" aria-labelledby="dial-to-client-related-title">
+        <h3 id="dial-to-client-related-title">Related CallTeam research</h3>
+        <ul class="op-list"><li><a href="{{ outcomesReport }}">2027 B2B Appointment Setting Outcomes Report</a></li><li><a href="/resources/us-cold-calling-benchmarks/">U.S. Cold Calling Benchmarks</a></li></ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="op-section op-close" id="campaign-measurement" aria-labelledby="dial-to-client-measurement-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="dial-to-client-measurement-title">Track what your sales meetings turn into</h2>
+        <p>Start with the meetings booked during a defined window. Have your sales team record attendance, accepted opportunities and the date a quote went out on those same records. Set a reporting cutoff and show the stage counts together so buyers and sellers can see where the pipeline moved.</p>
+        <p>CallTeam runs human-led outbound and passes the buyer’s reason for meeting and agreed next step to your sales team. Define what qualifies and how your team will report the outcome before the first call.</p>
+      </div>
+      <aside class="op-panel" aria-labelledby="dial-to-client-tools-title">
+        <h3 id="dial-to-client-tools-title">Review the meetings you’re getting</h3>
+        <div class="op-actions"><a class="op-button" href="/b2b-meeting-quality-check/">Check your meeting quality</a><a href="/services/b2b-appointment-setting/">Explore appointment setting</a></div>
+      </aside>
+    </div>
+  </section>
+</main>
