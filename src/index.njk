@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css", "/assets/css/home-client-highlight.css", "/assets/css/client-testimonial.css"]
+pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css", "/assets/css/home-client-highlight.css", "/assets/css/client-testimonial.css"]
 hasInlineContact: true
 title: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
 seoTitle: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
@@ -188,6 +188,7 @@ awardPlacements: true
     <div class="container-wide">
       <div id="client-testimonials" class="home-client-testimonials" role="region" aria-labelledby="home-testimonial-heading">
         <h2 id="home-testimonial-heading">Client reviews</h2>
+        {% include "components/clutch-review-proof.njk" %}
         <div class="home-testimonial-grid">
           <figure class="client-quote">
             <blockquote><p>“{{ bellwetherTestimonial.opening }}”</p></blockquote>
