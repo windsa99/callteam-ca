@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const scripts = require("../src/_data/callScripts.js");
+const scripts = require("../src/_data/scriptPages.js");
 const scriptArticleLinks = require("../src/_data/scriptArticleLinks.js");
 
 const root = path.resolve(__dirname, "..");
