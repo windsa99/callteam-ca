@@ -1,0 +1,41 @@
+.calgary-buying-proof[aria-labelledby="centres-proof"] {padding:clamp(15px,2.2vw,26px)}
+#compare-quotes,#quote-brief {scroll-margin-top:110px}
+.centre-feedback figure {display:flex; flex-direction:column}
+.centre-feedback figcaption {margin-bottom:4px}
+.centre-feedback blockquote p {margin:0;line-height:1.55}
+.centre-feedback a {margin-top:auto}
+.article-page .article-content .centre-feedback + h2 {margin-top:36px}
+.centre-grid td,.centre-grid th {overflow-wrap:break-word}
+.centre-cost {padding:clamp(15px,3vw,27px);border:1px solid #ddd;border-top:4px solid var(--orange);border-radius:8px;margin:24px 0;background:#fbfaf8}
+.article-content .centre-cost h3 {margin:0 0 12px;line-height:1.25}
+.centre-cost-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0 12px}
+.centre-cost fieldset {margin:0;padding:14px;min-width:0;border:1px solid #d5d5d5;border-radius:5px;background:white;font-size:15px}
+.centre-cost legend {padding:0 6px;font-weight:700}
+.centre-cost label {display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.centre-cost input {font:inherit;font-size:16px;text-align:right;width:47%;min-width:0;color:var(--black);background:white;border:1px solid #797979;border-radius:4px;padding:9px 5px}
+.centre-cost :is(input,button):focus-visible {outline:3px solid var(--black);outline-offset:2px}
+.centre-cost fieldset div {border-top:1px solid #ddd;padding-top:12px}
+.centre-cost strong {display:block;font:800 clamp(20px,2.8vw,27px)/1.35 Archivo,sans-serif;overflow-wrap:anywhere}
+.article-page .centre-cost p {font-size:16px;line-height:1.55}
+@media (max-width:740px){.centre-cost-pair {grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.calgary-buying-proof[aria-labelledby="centres-proof"] dl {margin:9px 0}.calgary-buying-proof[aria-labelledby="centres-proof"] h2{font-size:19px}.centre-grid tbody tr:first-child th {border-top:3px solid var(--orange)}}
+.article-page .article-hero-compact h1,.article-page .article-content h2 {text-wrap:balance}
+.article-page .article-content h2 {margin-block:36px 16px;line-height:1.24}
+.article-page .article-content h2:first-child {margin-top:0}
+#sample-note {scroll-margin-top:108px}
+@media (max-width:560px){
+  .article-page .article-hero-compact .article-byline span:last-child {display:none}
+  .article-page .article-hero-compact .article-byline {margin-top:8px}
+  .calgary-buying-proof[aria-labelledby="centres-proof"] dl {grid-template-columns:1.13fr 1fr 1fr}
+}
+/* Keep the buyer questions visible on tablets without side-scrolling. */
+@media (min-width:561px) and (max-width:800px) {
+  .centre-grid {border:0;overflow:visible}
+  .centre-grid table {min-width:0}
+  .centre-grid thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .centre-grid tbody {display:block}
+  .centre-grid tbody tr {display:grid;grid-template-columns:1fr 1fr;margin-bottom:16px;border:1px solid #dedbd7}
+  .centre-grid tbody th,.centre-grid td:last-child {grid-column:1/-1}
+  .centre-grid tbody th small {display:inline;margin-left:12px}
+  .centre-grid td::before {display:block;color:#383632;font-size:13px;font-weight:700;content:attr(data-label)}
+}

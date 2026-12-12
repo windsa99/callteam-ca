@@ -1,0 +1,17 @@
+<div class="centre-cost" role="region" aria-labelledby="compare-quotes" hidden>
+  <h3 id="compare-quotes">Compare two quotes in Canadian dollars</h3>
+  <p>Use the same job and volume for both quotes. Quote A starts at CallTeam’s outbound rate. Replace it for support bids. Include expected overages in monthly extras.</p>
+  <div class="centre-cost-pair">
+    {%- for code in ["A", "B"] %}
+    <fieldset>
+      <legend>Quote {{ code }}</legend>
+      <label>Monthly fee<input type="number" min="0" max="99999999" step="0.01" inputmode="decimal" value="{% if loop.first %}{{ canadianBudget.monthlyCad }}{% endif %}" placeholder="Enter rate" required></label>
+      <label>Monthly extras<input type="number" min="0" max="99999999" step="0.01" inputmode="decimal" value="0" required></label>
+      <label>One-time fees<input type="number" min="0" max="99999999" step="0.01" inputmode="decimal" value="0" required></label>
+      <div>Three months before tax <strong data-quote-total></strong></div>
+    </fieldset>
+    {%- endfor %}
+  </div>
+  <p role="status" aria-live="polite"></p>
+  <button type="button" class="btn-secondary">Reset quotes</button>
+</div>
