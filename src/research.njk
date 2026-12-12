@@ -12,6 +12,24 @@ pageStyles:
 ---
 {% from "components/outbound-pillar.njk" import breadcrumbs %}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "CallTeam Research", "url": "https://www.callteam.ca/research/", "publisher": {"@type": "Organization", "name": "CallTeam", "url": "https://www.callteam.ca/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "2027 B2B Cold Calling Report", "url": "https://www.callteam.ca/resources/b2b-cold-calling-report/"}, {"@type": "ListItem", "position": 2, "name": "From 2,841 U.S. Cold Dials to One Signed Client", "url": "https://www.callteam.ca/resources/cold-call-to-signed-client-study/"}, {"@type": "ListItem", "position": 3, "name": "2027 Canadian Cold Calling Report", "url": "https://www.callteam.ca/resources/canadian-b2b-cold-calling-report/"}, {"@type": "ListItem", "position": 4, "name": "Alberta fleet calling update", "url": "https://www.callteam.ca/resources/how-to-book-b2b-appointments-canada/"}, {"@type": "ListItem", "position": 5, "name": "2027 B2B Appointment Setting Outcomes Report", "url": "https://www.callteam.ca/resources/2027-b2b-appointment-setting-outcomes-report/"}, {"@type": "ListItem", "position": 6, "name": "2027 B2B Lead Generation Pricing Report", "url": "https://www.callteam.ca/resources/b2b-lead-generation-pricing-report/"}]}}</script>
+<style>
+#research-platforms{padding:0;margin:0;border-block:1px solid var(--op-line);background:#fff}
+#research-platforms .rp-line{display:grid;grid-template-columns:auto 1fr auto;align-items:start;gap:0 28px;padding-block:12px}
+#research-platforms h2{display:flex;align-items:center;gap:10px;min-height:44px;font-size:18px;letter-spacing:-.02em;line-height:1.25}
+#research-platforms h2:before{content:"";height:18px;width:4px;background:var(--orange)}
+#research-platforms .rp-links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px}
+#research-platforms a,#research-platforms summary{font-size:14px;font-weight:600;line-height:1.4}
+#research-platforms a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+#research-platforms details{margin:0;border:0}
+#research-platforms summary{cursor:pointer;padding:12px 0;list-style-position:inside}
+#research-platforms summary::marker{color:var(--orange)}
+#research-platforms details[open]{grid-column:1/-1;border-top:1px solid var(--op-line)}
+#research-platforms ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin:0;padding:0 0 6px;gap:0 24px;list-style:none}
+#research-platforms li{padding:0;margin:0}
+@media(max-width:1120px){ #research-platforms .rp-line{grid-template-columns:1fr auto;gap:0 16px}#research-platforms .rp-links{grid-row:2;grid-column:1/-1;justify-content:start}#research-platforms details[open]{grid-row:3}}
+@media(max-width:660px){ #research-platforms .rp-line{grid-template-columns:1fr;padding-block:9px}#research-platforms .rp-links{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:0 10px}#research-platforms .rp-links a{padding-block:4px}#research-platforms details{grid-row:3;border-top:1px solid var(--op-line);margin-top:6px}}
+#research-platforms a:hover{color:var(--orange)}
+</style>
 <main class="op-page" id="ct-research">
 <header class="op-hero"><div class="op-wrap">
 {{ breadcrumbs("Outbound Sales Library", "/resources/outbound-sales-library/", "Research") }}
@@ -22,6 +40,27 @@ pageStyles:
 </div><aside class="op-panel op-panel--dark"><h2>When did callers book?</h2>
 <dl class="op-metrics"><div><dt>U.S. dials</dt><dd>24,901</dd></div><div><dt>Calls marked booked</dt><dd>201</dd></div><div><dt>First observed attempt</dt><dd>149</dd></div><div><dt>Later attempts</dt><dd>52</dd></div></dl>
 <p class="op-source-note">Six reps · October 23 to December 1, 2026. The dialer records booking activity. Attendance requires separate confirmation.</p></aside></div></div></header>
+<section id="research-platforms" aria-labelledby="platform-heading">
+  <div class="op-wrap rp-line">
+    <h2 id="platform-heading">Research available on</h2>
+    <div class="rp-links">
+      <a href="https://zenodo.org/records/24895572" title="U.S. calling benchmark on Zenodo">Zenodo</a>
+      <a href="https://dataverse.harvard.edu/dataverse/callteam-research" title="CallTeam Research collection on Harvard Dataverse">Harvard Dataverse collection</a>
+      <a href="https://www.kaggle.com/datasets/callteamresearch/us-b2b-cold-calling-benchmarks-24901-dials" title="U.S. calling benchmark on Kaggle">Kaggle</a>
+      <a href="https://huggingface.co/CallTeamResearch" title="CallTeam datasets on Hugging Face">Hugging Face</a>
+    </div>
+    <details>
+      <summary>5 Datawrapper charts</summary>
+      <ul>
+        <li><a href="https://datawrapper.dwcdn.net/wjofO/1/">Bookings after an unanswered call</a></li>
+        <li><a href="https://datawrapper.dwcdn.net/QFRZP/1/">Ten bookings to one signed client</a></li>
+        <li><a href="https://datawrapper.dwcdn.net/cmn2B/1/">Outcomes from 24,901 U.S. dials</a></li>
+        <li><a href="https://datawrapper.dwcdn.net/NJGF9/1/">Results from 1,013 Alberta calls</a></li>
+        <li><a href="https://datawrapper.dwcdn.net/AdQg0/1/">U.S. booking calls by week</a></li>
+      </ul>
+    </details>
+  </div>
+</section>
 <section id="studies" class="op-section"><div class="op-wrap"><div class="op-heading"><h2>Choose a research question</h2></div>
 <div class="op-grid">
 <article><h3>Should you try again after no answer?</h3><p>42 of 201 U.S. booking calls followed an unanswered dial to the same prospect and number in the same sequence.</p><a href="/resources/b2b-cold-calling-report/">Read the six-rep study</a></article>
