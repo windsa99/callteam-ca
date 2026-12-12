@@ -1,0 +1,292 @@
+.article-page .hero.article-hero-compact {
+  padding: 22px 24px 10px;
+}
+
+.article-hero-compact .eyebrow {
+  display: none;
+}
+
+.calgary-buying-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(20px, 3.5vw, 48px);
+  align-items: center;
+  width: calc(100% - 48px);
+  max-width: 1080px;
+  padding: 8px 0 26px;
+}
+
+.calgary-buying-intro h2,
+.calgary-handoff figcaption {
+  margin: 0 0 10px;
+  font-family: Archivo, sans-serif;
+  font-size: clamp(21px, 2.6vw, 29px);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.calgary-buying-offer > p {
+  margin: 0 0 12px;
+}
+
+.calgary-buying-price strong {
+  font-family: Archivo, sans-serif;
+  font-size: clamp(29px, 4vw, 43px);
+  line-height: 1;
+}
+
+.calgary-buying-actions,
+.calgary-copy {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+}
+
+.calgary-buying-actions > a:last-child {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.calgary-buying-proof {
+  padding: clamp(16px, 2.4vw, 30px);
+  border-top: 4px solid var(--orange);
+  border-radius: 8px;
+  background: #171717;
+  color: #fff;
+}
+
+.calgary-buying-proof h2 {
+  color: inherit;
+}
+
+.calgary-buying-proof dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0 10px;
+}
+
+.calgary-buying-proof dl > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 5px;
+  padding-right: 5px;
+}
+
+.calgary-buying-proof dl > div + div {
+  padding-left: 10px;
+  border-left: 1px solid #ffffff42;
+}
+
+.calgary-buying-proof dd {
+  margin: 0;
+  color: var(--orange);
+  font: 900 clamp(24px, 3.6vw, 44px)/1.1 Archivo, sans-serif;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.calgary-buying-proof dt,
+.calgary-buying-proof p,
+.calgary-buying-proof a {
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.calgary-buying-proof p {
+  margin: 0 0 4px;
+}
+
+.calgary-buying-proof a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#provider-comparison,
+#alberta-study {
+  scroll-margin-top: 90px;
+}
+
+.article-page .article-content a:any-link:not([class]) {
+  color: var(--black);
+  text-decoration-line: underline;
+  text-underline-offset: 3px;
+}
+
+.article-page .article-content a:any-link:not([class]):is(:hover, :focus-visible) {
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+}
+
+.article-page .article-content a:any-link:not([class]):focus-visible {
+  outline: 2px solid var(--black);
+  outline-offset: 3px;
+}
+
+.calgary-provider-grid {
+  margin: 18px 0;
+}
+
+.calgary-provider-grid td,
+.calgary-provider-grid th {
+  line-height: 1.5;
+}
+
+.calgary-provider-grid small {
+  display: block;
+  margin-top: 4px;
+  color: #514e49;
+  font-weight: 400;
+}
+
+.calgary-snapshot-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.calgary-snapshot-table caption {
+  padding-bottom: 8px;
+  color: #444;
+  text-align: left;
+  font-size: 14px;
+}
+
+.calgary-snapshot-table th,
+.calgary-snapshot-table td {
+  padding: 9px 7px;
+  border-bottom: 1px solid #dddad5;
+}
+
+.calgary-snapshot-table thead {
+  background: #171717;
+  color: #fff;
+}
+
+.calgary-snapshot-table tbody tr:last-child {
+  background: #fff3eb;
+}
+
+.calgary-client-notes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.calgary-client-notes figure,
+.calgary-handoff {
+  margin: 0;
+  padding: clamp(14px, 2vw, 22px);
+  border: 1px solid #dedbd7;
+  border-top: 3px solid var(--orange);
+  border-radius: 6px;
+  background: #fbfaf8;
+}
+
+.calgary-client-notes figure {
+  line-height: 1.5;
+}
+
+.calgary-client-notes + h2 {
+  margin-top: 28px;
+}
+
+.calgary-client-notes figcaption span {
+  display: block;
+  font-size: 14px;
+}
+
+.calgary-client-notes blockquote {
+  margin: 10px 0;
+}
+
+.calgary-handoff {
+  margin: 16px 0 22px;
+}
+
+.calgary-handoff dl {
+  margin: 0 0 14px;
+}
+
+.calgary-handoff dl div {
+  display: grid;
+  grid-template-columns: minmax(82px, 20%) 1fr;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #dedbd7;
+}
+
+.calgary-handoff dt {
+  font-weight: 700;
+}
+
+.calgary-handoff dd {
+  margin: 0;
+}
+
+.calgary-copy [role="status"] {
+  font-size: 14px;
+}
+
+@media (max-width: 720px) {
+  .calgary-buying-intro,
+  .calgary-client-notes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .calgary-snapshot-table {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 560px) {
+  .article-page .hero.article-hero-compact {
+    padding: 12px 20px 8px;
+  }
+
+  .article-page .article-hero-compact h1 {
+    font-size: clamp(27px, 7.7vw, 33px);
+    line-height: 1.09;
+  }
+
+  .article-page .article-hero-compact .article-deck,
+  .article-page .article-hero-compact .article-byline,
+  .article-page .article-hero-compact .quick-answer {
+    margin-top: 10px;
+  }
+
+  .article-page .article-hero-compact .article-byline {
+    flex-direction: row;
+    gap: 4px 12px;
+    font-size: 12px;
+  }
+
+  .article-page .article-hero-compact .article-deck {
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  .article-page .article-hero-compact .quick-answer {
+    padding: 10px 12px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .calgary-buying-intro {
+    width: calc(100% - 40px);
+    gap: 14px;
+  }
+
+  .calgary-buying-actions {
+    gap: 8px 12px;
+  }
+
+  .calgary-buying-actions .btn-primary {
+    padding: 11px 16px;
+  }
+}

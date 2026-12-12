@@ -2,6 +2,8 @@
 
 User-confirmed standard, 12 November 2026: use Archivo for headings and Inter for body copy, from the shared site font import. Use the existing `--orange: #FF5A1F` token for orange headlines, smaller headings, labels, text accents and buttons. Do not introduce rust, brown-orange or other replacement shades such as #A7350D or #8E3211 in new page styles. Scope corrections to the pages authorized for the current task; do not recolor unrelated published pages. Verify the computed fonts and accent colours before publishing. Keep existing shared header, footer, layout and button conventions. A new standalone landing/watch page does not need an added Harj Singh byline unless requested.
 
+Use the site's dark, underlined comparison links with the orange hover accent. Match the spacing of the published testimonial cards in new review sections, and give the next heading a clear gap after the cards. Check the colours and spacing on desktop and mobile, including standalone previews.
+
 # Article publishing
 
 For newly created articles in `src/articles/`, include this quoted front-matter field:
@@ -70,3 +72,5 @@ User preference confirmed 8 November 2026:
 Describe CallTeam as a B2B lead generation agency that helps companies in Canada and the U.S. Name the services relevant to the page. Keep ownership qualifiers out of the company description and use the description once. Use Canadian English on Canada-focused articles and landing pages.
 
 In About sections, explain the services that fit the page: prospect research or a client-supplied list, live human cold calling, personal voicemails or approved voicemail drops, follow-up, qualification and the meeting handoff. Use plain language and one concrete example from the campaign.
+
+When a future article describes CallTeam's managed outbound service, explain the calling and reporting process in plain language. A caller leaves a live voicemail or uses an approved prerecorded voicemail drop. The client sees call activity and meetings in a reporting dashboard, then reviews buyer feedback and next steps with the campaign team in weekly meetings. Fit these details to the article's purpose and cover them once.
