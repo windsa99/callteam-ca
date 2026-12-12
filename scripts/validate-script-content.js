@@ -1,4 +1,4 @@
-const scripts = require("../src/_data/callScripts.js");
+const scripts = require("../src/_data/scriptPages.js");
 
 const failures = [];
 const waveSixIds = new Set(["CT-R031", "CT-R032", "CT-R033", "CT-R034", "CT-R035"]);
