@@ -1,0 +1,27 @@
+{% set brief = resource.edition %}
+<nav class="container-wide script-breadcrumb" aria-label="Breadcrumb">
+  <a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span aria-hidden="true">/</span>
+  <a href="/resources/cold-call-scripts/">Cold-Call Scripts</a><span aria-hidden="true">/</span><span>{{ resource.category }}</span>
+</nav>
+<section class="script-resource-hero">
+  <div class="container-wide script-resource-hero-grid">
+    <div>
+      <div class="section-label">Free B2B call script</div>
+      <h1>{{ resource.title }}</h1>
+      <p class="script-resource-lead">{{ brief.lead }}</p>
+      <div class="fg-first-line"><strong>{{ resource.fieldGuide.heroLabel or 'After you introduce yourself' }}</strong><p>“{{ brief.question }}”</p></div>
+      <div class="script-hero-actions">
+        <button type="button" class="btn-primary" data-copy-target="full-script" aria-live="polite">Copy the full script</button>
+        <a href="#complete-script" class="btn-secondary">Read the full script</a>
+      </div>
+    </div>
+    <aside id="{{ 'who-it-is-for' if resource.fieldGuide else 'call-brief' }}" class="script-resource-summary" aria-label="Call brief">
+      <span>Call brief</span>
+      <dl>
+        <div><dt>Who is calling?</dt><dd>{{ brief.audience[0] or resource.fieldGuide.forWho }}</dd></div>
+        <div><dt>Who picks up?</dt><dd>{{ brief.audience[1] or resource.fieldGuide.forBuyer }}</dd></div>
+        <div><dt>What are you asking for?</dt><dd>{{ brief.audience[2] or resource.fieldGuide.nextStep }}</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
