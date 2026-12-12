@@ -12,7 +12,7 @@ modified: "2026-12-12"
 pageStyles:
   - "/assets/css/outbound-pillars.css"
 ---
-{% from "components/outbound-pillar.njk" import breadcrumbs, breadcrumbSchema %}
+{% from "components/outbound-pillar.njk" import breadcrumbs, breadcrumbSchema, book %}
 {% set study = dialToClientStudy %}
 {% set library = "/resources/outbound-sales-library/" %}
 {% set largerStudy = "/resources/b2b-cold-calling-report/" %}
@@ -109,6 +109,7 @@ pageStyles:
     <a href="#methods">Study methods</a>
     <a href="#cite-study">Download and cite</a>
     <a href="#campaign-measurement">Campaign measurement</a>
+    <a href="#about-callteam">About CallTeam</a>
   </div></nav>
 
   <section class="op-section" id="results" aria-labelledby="dial-to-client-results-title">
@@ -181,16 +182,33 @@ pageStyles:
     </div>
   </section>
 
-  <section class="op-section op-close" id="campaign-measurement" aria-labelledby="dial-to-client-measurement-title">
+  <section class="op-section" id="campaign-measurement" aria-labelledby="dial-to-client-measurement-title">
     <div class="op-wrap op-split">
       <div class="op-copy">
         <h2 id="dial-to-client-measurement-title">Track what your sales meetings turn into</h2>
         <p>Start with the meetings booked during a defined window. Have your sales team record attendance, accepted opportunities and the date a quote went out on those same records. Set a reporting cutoff and show the stage counts together so buyers and sellers can see where the pipeline moved.</p>
-        <p>CallTeam runs human-led outbound and passes the buyer’s reason for meeting and agreed next step to your sales team. Define what qualifies and how your team will report the outcome before the first call.</p>
       </div>
       <aside class="op-panel" aria-labelledby="dial-to-client-tools-title">
         <h3 id="dial-to-client-tools-title">Review the meetings you’re getting</h3>
-        <div class="op-actions"><a class="op-button" href="/b2b-meeting-quality-check/">Check your meeting quality</a><a href="/services/b2b-appointment-setting/">Explore appointment setting</a></div>
+        <div class="op-actions"><a class="op-button" href="/b2b-meeting-quality-check/">Check your meeting quality</a></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="op-section op-close" id="about-callteam" aria-labelledby="dial-to-client-about-title">
+    <div class="op-wrap op-split">
+      <div class="op-copy">
+        <h2 id="dial-to-client-about-title">About CallTeam</h2>
+        <p>CallTeam is a Calgary-based B2B lead generation agency serving businesses in Canada and the U.S. Our <a href="/services/b2b-cold-calling/">live cold calling</a> and <a href="/services/b2b-appointment-setting/">appointment setting</a> teams work from your list or research prospects who fit your target accounts and buyer roles.</p>
+        <p>Our reps handle callbacks and follow up with buyers. When a call reaches a mailbox, a rep can leave a live, personal voicemail or play a prerecorded voicemail drop your team has approved.</p>
+      </div>
+      <aside class="op-panel" aria-labelledby="dial-to-client-handoff-title">
+        <h3 id="dial-to-client-handoff-title">CRM handoff and campaign reporting</h3>
+        <dl class="op-fields">
+          <div><dt>Qualified meetings</dt><dd>We agree on qualification before the first call. For each qualified meeting, your CRM handoff includes the buyer’s role, why they agreed to meet, and the agreed next step.</dd></div>
+          <div><dt>Dashboard and weekly reviews</dt><dd>See call activity and meetings in your dashboard. In weekly meetings, we review buyer feedback, meeting outcomes, and changes to the list or message.</dd></div>
+        </dl>
+        <div class="op-actions">{{ book("Talk through your calling campaign", "dial-to-client-about") }}<a href="/pricing/">See CallTeam’s pricing</a></div>
       </aside>
     </div>
   </section>
