@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 pagination:
-  data: callScripts
+  data: scriptPages
   size: 1
   alias: resource
 eleventyExcludeFromCollections: true
@@ -30,11 +30,11 @@ eleventyComputed:
       "author": {% if resource.authorKey %}{ "@type": "Person", "@id": {{ authors[resource.authorKey].id | json | safe }}, "name": {{ authors[resource.authorKey].name | json | safe }}, "url": {{ ("https://www.callteam.ca" + authors[resource.authorKey].url) | json | safe }} }{% else %}{ "@id": "https://www.callteam.ca/#organization" }{% endif %},
       "publisher": { "@id": "https://www.callteam.ca/#organization" },
       "isPartOf": { "@id": "https://www.callteam.ca/#website" },
-      "keywords": {{ resource.primaryKeyword | json | safe }}{% if resource.fieldGuide %},
+      "keywords": {{ resource.primaryKeyword | json | safe }}{% if resource.fieldGuide or resource.edition %},
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/{{ resource.slug }}/#article",
       "mainEntityOfPage": "https://www.callteam.ca/resources/cold-call-scripts/{{ resource.slug }}/",
       "isAccessibleForFree": true,
-      "citation": [{% for source in resource.sources %}{{ source.url | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}]{% endif %}
+      "citation": [{% if resource.edition %}{{ ("https://www.callteam.ca" + resource.edition.evidence[0]) | json | safe }}{% if resource.sources and resource.sources.length %}, {% endif %}{% endif %}{% for source in resource.sources %}{{ source.url | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}]{% endif %}
     },
     {
       "@type": "BreadcrumbList",
@@ -96,8 +96,8 @@ eleventyComputed:
 .script-resource-hero h1 { overflow-wrap: anywhere; }
 </style>
 {% endif %}
-<main class="script-resource-page{% if resource.fieldGuide %} script-field-guide{% endif %}">
-  {% if resource.fieldGuide %}{% include "components/script-field-guide.njk" %}{% else %}<nav class="container-wide script-breadcrumb" aria-label="Breadcrumb">
+{% if resource.edition %}{% include "components/script-edition-style.njk" %}{% endif %}<main class="script-resource-page{% if resource.edition %} script-edition{% endif %}{% if resource.fieldGuide %} script-field-guide{% endif %}">
+  {% if resource.fieldGuide %}{% include "components/script-field-guide.njk" %}{% else %}{% if resource.edition %}{% include "components/script-opening.njk" %}{% else %}<nav class="container-wide script-breadcrumb" aria-label="Breadcrumb">
     <a href="/resources/outbound-sales-library/">Outbound Sales Library</a>
     <span aria-hidden="true">/</span>
     <a href="/resources/cold-call-scripts/">Cold-Call Scripts</a>
@@ -140,7 +140,7 @@ eleventyComputed:
     </div>
   </aside>
 
-  <section class="script-resource-content">
+{% endif %}  <section class="script-resource-content">
     <div class="container-wide script-resource-layout">
       <aside class="script-resource-toc" aria-label="Page contents">
         <strong>On this page</strong>
@@ -158,7 +158,7 @@ eleventyComputed:
       </aside>
 
       <div class="script-resource-main">
-        {% if resource.quickAnswer %}
+{% if resource.edition %}{% else %}        {% if resource.quickAnswer %}
         <section class="script-trust-note" aria-label="Quick answer">
           <strong>Quick answer</strong>
           <p>{{ resource.quickAnswer }}</p>
@@ -175,12 +175,16 @@ eleventyComputed:
           {% endif %}
         </section>
 
-        <section id="complete-script" class="script-content-section">
+{% endif %}        <section id="complete-script" class="script-content-section">
           <div class="script-section-heading">
-            <div><span>Copy, customize and call</span><h2>The complete {{ resource.title }}</h2></div>
+            <div><span>Copy, customize and call</span><h2>{% if resource.edition %}The full conversation{% else %}The complete {{ resource.title }}{% endif %}</h2></div>
           </div>
           {% include "components/script-copy-actions.njk" %}
+{% if resource.edition %}          <p class="fg-edition">A practice call from CallTeam. Use your own details and follow the buyer’s lead.</p>
+          <div class="script-copy-block"><pre id="full-script">{{ resource.fullScript }}</pre></div>
+          {% include "components/script-proof.njk" %}
           {{ scriptInstall("script-copy") }}
+{% else %}          {{ scriptInstall("script-copy") }}
           <div class="script-copy-block"><pre id="full-script">{{ resource.fullScript }}</pre></div>
           <div class="script-inline-conversion">
             <div>
@@ -189,7 +193,7 @@ eleventyComputed:
             </div>
             <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener">Book a B2B Strategy Call</a>
           </div>
-        </section>
+{% endif %}        </section>
 
         <section id="who-it-is-for" class="script-content-section">
           <span class="script-kicker">Targeting brief</span>
@@ -392,7 +396,10 @@ eleventyComputed:
   </section>
 
   <section class="cta-band script-resource-final-cta">
-    {% if resource.fieldGuide %}<div class="section-label">Want CallTeam to run the campaign?</div>
+    {% if resource.edition %}<div class="section-label">Want CallTeam to run the campaign?</div>
+    <h2>{{ resource.edition.service[1] }}</h2>
+    <p>Tell us who you want to reach and what a useful conversation would cover.</p>
+    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book a B2B Strategy Call</a>{% elif resource.fieldGuide %}<div class="section-label">Want CallTeam to run the campaign?</div>
     <h2>{{ resource.fieldGuide.finalHeading }}</h2><p>{{ resource.fieldGuide.finalText }}</p>
     <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book a B2B Strategy Call</a>{% else %}<div class="section-label">Need a team to run the campaign?</div>
     <h2>We can customize the script, make the calls and book qualified conversations.</h2>
@@ -406,13 +413,17 @@ eleventyComputed:
   function copyText(text, button) {
     function done() {
       if (button.dataset.copyTarget === 'team-message') {
-        var status = button.parentElement.querySelector('[role="status"]');
+        {% if resource.edition %}if (typeof window.clarity === 'function') window.clarity('event', 'script_team_message_copied');
+        {% endif %}var status = button.parentElement.querySelector('[role="status"]');
         status.textContent = 'Copied. Paste into Slack or Teams.';
         clearTimeout(status.resetTimer);
         status.resetTimer = setTimeout(function () { status.textContent = ''; }, 3500);
         return;
       }
-      var original = button.dataset.originalLabel || button.textContent;
+      {% if resource.edition %}if (button.dataset.copyTarget === 'full-script' && typeof window.clarity === 'function') {
+        window.clarity('event', 'script_full_copied');
+      }
+      {% endif %}var original = button.dataset.originalLabel || button.textContent;
       button.dataset.originalLabel = original;
       button.textContent = 'Copied';
       button.classList.add('is-copied');
@@ -449,7 +460,9 @@ eleventyComputed:
     }
   }
   document.addEventListener('click', function (event) {
-    var button = event.target.closest('[data-copy-target]');
+    {% if resource.edition %}var service = event.target.closest('#callteam-evidence .script-proof-help a');
+    if (service && typeof window.clarity === 'function') window.clarity('event', service.pathname === '/b2b-appointment-setting-quote/' ? 'script_quote_click' : 'script_service_click');
+    {% endif %}var button = event.target.closest('[data-copy-target]');
     if (!button) return;
     var target = document.getElementById(button.getAttribute('data-copy-target'));
     if (target) copyText((target.content || target).textContent.trim(), button);
