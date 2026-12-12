@@ -1,0 +1,35 @@
+.vancouver-buying-proof dl {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr);
+}
+
+.vancouver-pricing-note {
+  margin: 18px 0 22px;
+  padding: 16px 18px;
+  border-inline-start: 4px solid var(--orange);
+  border-radius: 6px;
+  background: #f5f5f3;
+}
+
+.vancouver-pricing-note p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 560px) {
+  .article-page .article-hero-compact h1 {
+    font-size: clamp(24px, 7vw, 29px);
+  }
+
+  .vancouver-buying-intro .calgary-buying-actions {
+    gap: 8px;
+  }
+
+  .vancouver-buying-intro .calgary-buying-actions .btn-primary {
+    padding-inline: 12px;
+    font-size: 14px;
+  }
+
+  .vancouver-buying-intro .calgary-buying-actions > a:last-child {
+    font-size: 14px;
+  }
+}
