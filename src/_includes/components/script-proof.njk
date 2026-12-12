@@ -1,0 +1,16 @@
+{% set proof = resource.edition.evidence %}
+<aside class="script-proof" id="callteam-evidence" aria-label="Campaign evidence">
+  <div class="script-proof-note">
+    <span class="script-kicker">{{ "Separate campaign" if "/case-studies/" in proof[0] else "CallTeam research" }}</span>
+    <h3><a href="{{ proof[0] }}">{{ proof[1] }}</a></h3>
+    <p>{{ proof[2] }}</p>
+    <p>{{ proof[3] }}</p>
+  </div>
+  <div class="script-proof-help">
+    <span class="script-kicker">Want CallTeam to run the campaign?</span>
+    <h3>{{ resource.edition.service[1] }}</h3>
+    <p>{{ resource.edition.service[2] }}</p>
+    <a href="{{ resource.edition.serviceURL }}">See how it works <span aria-hidden="true">→</span></a>
+    {% if resource.edition.quote %}<a href="/b2b-appointment-setting-quote/">Request a quote <span aria-hidden="true">→</span></a>{% endif %}
+  </div>
+</aside>
