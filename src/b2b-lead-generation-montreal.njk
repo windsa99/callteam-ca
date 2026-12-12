@@ -34,7 +34,6 @@ bookingLabel: "Plan my Montréal campaign"
 aboutCopy: "CallTeam is a Canadian B2B lead generation agency serving Canadian and U.S. companies. Our team researches accounts, makes live cold calls and follows up by phone or email. Your rep gets the project brief and the buyer’s preferred meeting language."
 citySources:
   - "https://www.callteam.ca/case-studies/mainstreet-research-lead-generation/"
-  - "https://content.foodbankscanada.ca/wordpress/2022/11/TLC_HungerCount22_report-21OCT22.pdf"
   - "https://www.callteam.ca/b2b-lead-generation-canada/#coverage-language"
 cityFaq:
   - question: "Can we target Laval or Longueuil as well as Montréal?"
@@ -48,9 +47,9 @@ cityFaq:
 {% set research = (collections.namedCaseStudies | groupby("fileSlug"))["mainstreet-research-lead-generation"][0].data %}
 <section class="tlg-section tlg-shell tlg-split" id="campaign-proof">
   <div><h2>How CallTeam helped Mainstreet Research win Canadian projects</h2>
-    <p>We called agencies, businesses and nonprofits that commission research. Our team helped Mainstreet win Food Banks Canada as a client.</p>
-    <p>Food Banks Canada’s HungerCount 2022 report credits Mainstreet with surveying 4,009 Canadian adults.</p>
-    <div class="tlg-links"><a href="{{ research.permalink }}">Read the Mainstreet case study</a><a href="{{ research.publicEvidence.url }}">See the Food Banks Canada report (PDF)</a></div>
+    <p>We called agencies, businesses and nonprofits that commission research.</p>
+    <p>The campaign team reported at least four new research deals in the first 90 days.</p>
+    <div class="tlg-links"><a href="{{ research.permalink }}">Read the Mainstreet case study</a></div>
   </div>
   <figure class="tlg-review"><figcaption>Client review · Mainstreet Research</figcaption><blockquote>“{{ research.clientReview.quote }}”</blockquote><p>{{ research.clientReview.name }}, {{ research.clientReview.title }}</p><a href="{{ research.permalink }}#client-testimonial">View the original client review</a></figure>
 </section>

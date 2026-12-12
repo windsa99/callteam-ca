@@ -98,8 +98,6 @@ sources:
     url: "https://doi.org/10.5281/zenodo.24898461"
   - name: "Alberta November cold calling report and archived data"
     url: "https://doi.org/10.5281/zenodo.24771557"
-  - name: "Food Banks Canada HungerCount 2022 poll methodology"
-    url: "https://content.foodbankscanada.ca/wordpress/2025/08/TLC_HungerCount22_EN-report-03NOV22_FINAL-1.pdf#page=77"
   - name: "BitWide pricing and Start credit"
     url: "https://www.bitwide.com/pricing/"
   - name: "Resolve Business Development service model and Calgary office"
@@ -191,7 +189,7 @@ Attempts include repeat dials. Bookings come from the meeting tracker and includ
 <figure>
 <figcaption><strong>Quito Maggi</strong><span>President &amp; CEO, Mainstreet Research</span></figcaption>
 <blockquote><p>“CallTeam helped us win new research projects.”</p></blockquote>
-<p>Mainstreet’s campaign recorded four or more research deals in 90 days. Food Banks Canada documents one commissioned poll in its HungerCount 2022 report.</p>
+<p>Mainstreet’s campaign recorded four or more research deals in 90 days. The campaign team supplied the count.</p>
 <a href="/case-studies/mainstreet-research-lead-generation/#client-testimonial">Read Quito’s review and the campaign results</a>
 </figure>
 </div>

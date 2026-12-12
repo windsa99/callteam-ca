@@ -36,7 +36,6 @@ researchQuestions:
 {% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
 {% set mainstreet = cases["mainstreet-research-lead-generation"][0] %}
 {% set review = mainstreet.url + "#client-testimonial" %}
-{% set report = "https://content.foodbankscanada.ca/wordpress/2025/08/TLC_HungerCount22_EN-report-03NOV22_FINAL-1.pdf#page=77" %}
 {% set scriptGuide = "/resources/cold-call-scripts/market-research-cold-calling-script/" %}
 {% set canadaPricing = "/b2b-lead-generation-canada/#canada-pricing" %}
 
@@ -57,7 +56,7 @@ researchQuestions:
       "publisher": { "@id": "{{ site.organizationId }}" },
       "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
       "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
-      "citation": ["{{ site.url }}{{ mainstreet.url }}", "{{ report }}"],
+      "citation": ["{{ site.url }}{{ mainstreet.url }}"],
       "relatedLink": ["{{ site.url }}{{ scriptGuide }}", "{{ site.url }}/b2b-lead-generation-canada/"]
     },
     {
@@ -149,7 +148,7 @@ researchQuestions:
       <div>
         <h2 id="research-campaign-title">How we found projects for Mainstreet</h2>
         <p>We called businesses, agencies and nonprofits to learn what they wanted a study to answer and who would use the results.</p>
-        <p>Food Banks Canada commissioned a national poll from Mainstreet Research. The <a href="{{ report }}">HungerCount 2022 report</a> documents the survey of {{ mainstreet.data.publicEvidence.figure }} adults in Canada.</p>
+        <p>The campaign began in April 2024. The reported deal count covers its first 90 days.</p>
       </div>
       <figure class="mp-note research-review" aria-labelledby="research-review-title">
         <img src="{{ mainstreet.data.client.logo }}" width="1000" height="225" alt="" loading="lazy" decoding="async">
