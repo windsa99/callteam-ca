@@ -1,0 +1,16 @@
+<aside class="fn-board" id="cost-of-delay" aria-labelledby="fn-delay">
+  <p class="fn-label">Worked example · US dollars</p>
+  <h2 id="fn-delay">What does waiting cost?</h2>
+  <div class="fn-math" data-clarity-mask="true">
+    <div class="fn-fields">
+      <label>Hours per month<input type="number" min="0" max="100000" step="0.01" inputmode="decimal" value="20" id="fn-hours" disabled></label>
+      <label>US$ per hour<input type="number" min="0" max="100000" step="0.01" inputmode="decimal" value="50" id="fn-rate" disabled></label>
+      <label>Months<input type="number" min="1" max="120" step="1" inputmode="numeric" value="6" id="fn-months" disabled></label>
+    </div>
+    <output for="fn-hours fn-rate fn-months" id="fn-total" aria-live="polite">20 × US$50 × 6 = US$6,000</output>
+    <p id="fn-proposal">Over six months, the current process would use 120 hours of staff time worth US$6,000. How many of those hours could we free up?</p>
+    <button class="fn-copy" type="button" data-copy="fn-proposal" hidden>Copy proposal line</button>
+    <span class="fn-feedback" role="status"></span>
+  </div>
+  <p class="fn-fine">This estimates the value of staff time. Actual savings depend on which work disappears and what the change costs.</p>
+</aside>

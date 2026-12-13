@@ -1,0 +1,15 @@
+<aside class="fn-board fn-reply" id="timing-replies" aria-labelledby="fn-replies">
+  <p class="fn-label">On the phone · Three replies</p>
+  <h2 id="fn-replies">What can I say right now?</h2>
+  {% for item in [
+    ["They’re busy", "Of course. Would you like me to try again later today?"],
+    ["Budget is closed", "When does planning start for the next budget? Would it help if I sent costs before then?"],
+    ["It’s a clear no", "Understood. I’ll close this out. Thanks for letting me know."]
+  ] %}
+  <div class="fn-line">
+    <h3>{{ item[0] }}</h3>
+    <p id="fn-reply-{{ loop.index }}">{{ item[1] }}</p>
+    <button type="button" class="fn-copy" aria-label="Copy reply for {{ item[0] | lower }}" data-copy="fn-reply-{{ loop.index }}" hidden>Copy</button><span class="fn-feedback" role="status"></span>
+  </div>
+  {% endfor %}
+</aside>

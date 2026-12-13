@@ -1,0 +1,9 @@
+<aside class="fn-board fn-rail" aria-labelledby="markets-heading">
+  <p class="fn-label">Start with a buyer</p>
+  <h2 id="markets-heading">Pick a call to practise</h2>
+  <nav aria-label="Industry call examples">
+    {% for item in hubQuickStarts %}
+      <a href="#market-{{ loop.index }}"><span><b>{{ item.title }}</b><small>{{ item.buyer }}</small></span><span aria-hidden="true">↓</span></a>
+    {% endfor %}
+  </nav>
+</aside>

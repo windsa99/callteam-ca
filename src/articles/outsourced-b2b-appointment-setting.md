@@ -2,18 +2,18 @@
 authorKey: "harjSingh"
 layout: layouts/article.njk
 tags: ["articles"]
-title: "Outsourced B2B Appointment Setting: Costs, Models, and How to Choose"
-seoTitle: "Outsourced B2B Appointment Setting: Costs and Buyer Guide"
-description: "Compare outsourced B2B appointment setting costs, service models, in-house tradeoffs, qualification standards, and the scope to put in writing."
+title: "Outsourced B2B appointment setting costs in Canada and the U.S."
+seoTitle: "B2B Appointment Setting Costs in Canada & the U.S. | CallTeam"
+description: "Compare Canadian and U.S. monthly prices for outsourced B2B appointment setting, what the client supplies and how to calculate cost per held meeting."
 date: "2026-08-15"
-modified: "2026-08-15"
+modified: "2026-12-12"
 category: "B2B Appointment Setting"
 permalink: "/articles/outsourced-b2b-appointment-setting/"
 canonicalUrl: "https://www.callteam.ca/articles/outsourced-b2b-appointment-setting/"
 cluster: "B2B Appointment Setting"
 articleType: "Buyer guide"
 topics: ["outsourced B2B appointment setting", "appointment setting services", "appointment setting cost", "appointment setting pricing", "in-house vs outsourced appointment setting", "appointment setting service buyer guide", "qualified appointment setting"]
-quickAnswer: "Outsourced B2B appointment setting transfers some or all of the work between target-account selection and a sales-ready meeting to an external team. Compare providers by the scope they actually own, their qualification and attendance standards, their pricing incentives, the context delivered to sales, and whether outsourcing solves a real capacity or capability gap."
+quickAnswer: "Compare providers using total campaign cost divided by meetings held from the same group of bookings. Include setup, list research and management fees. Ask who confirms attendance, how reschedules are counted and which meetings your sales team can reject."
 relatedService:
   title: "B2B Appointment Setting Services"
   url: "/services/b2b-appointment-setting/"
@@ -22,23 +22,23 @@ relatedCaseStudy:
   title: "B2B SaaS Demo Appointment Setting Case Study"
   url: "/case-studies/saas-demo-appointment-setting/"
   text: "See how clearer positioning and live buyer conversations helped a complex commercial-data platform create qualified demos and closed business."
-cardsHeading: "Four decisions before you outsource."
+cardsHeading: "What to settle before signing"
 cards:
-  - title: "Define the boundary"
-    text: "Write down who owns targeting, data, scripts, calling, follow-up, qualification, scheduling, CRM work, confirmation, and reporting."
-  - title: "Compare complete cost"
-    text: "Measure the provider fee against the people, technology, data, management, ramp time, and execution risk required to build the same system internally."
-  - title: "Protect meeting quality"
-    text: "Agree on account fit, contact relevance, business evidence, buyer commitment, attendance ownership, and the information sales must receive."
-  - title: "Keep the learning loop"
-    text: "Require market feedback, rejected-meeting reasons, call review, and sales outcomes to improve the campaign instead of merely increasing activity."
+  - title: "List preparation"
+    text: "Count how many records have a usable phone number, the right territory and a current contact. Specify who fixes the rest."
+  - title: "Staffing"
+    text: "Ask who will call, how they learn the offer and who covers a rep’s absence."
+  - title: "Acceptance rules"
+    text: "Give both teams an example of a meeting you would accept and one you would return, with a reason for each."
+  - title: "Handoff"
+    text: "Agree on the fields your seller needs and how quickly the caller should enter them in your CRM."
 faqs:
   - question: "What is outsourced B2B appointment setting?"
     answer: "Outsourced B2B appointment setting uses an external team to manage defined parts of prospect research, outbound contact, qualification, scheduling, meeting confirmation, CRM updates, and sales handoff. The exact responsibilities should be documented before launch."
   - question: "What should an appointment setting service include?"
     answer: "A managed service may include campaign alignment, target-account criteria, scripts, live calling, follow-up, qualification, scheduling, confirmation, no-show recovery, CRM notes, reporting, and optimization. Data, email, LinkedIn, software, and sales follow-through may be included or separately scoped."
-  - question: "How much does outsourced B2B appointment setting cost?"
-    answer: "Pricing commonly uses a monthly retainer, dedicated capacity, pay-per-appointment fee, project fee, or blended model. Compare the complete scope, data, channels, staffing, technology, qualification, meeting protection, management, and internal work instead of comparing headline fees alone."
+  - question: "How much does CallTeam charge for appointment setting?"
+    answer: "Monthly starting prices are C$4,500 in Canada with a call-ready list and US$4,000 for a campaign-ready U.S. program. Get a separate quote for new prospect data and confirm taxes and the initial term."
   - question: "Is outsourced appointment setting cheaper than hiring an SDR?"
     answer: "It can be, but the comparison should include salary, benefits, hiring, ramp time, management, data, tools, coaching, turnover risk, and the work that remains internal. Outsourcing is valuable when it transfers a genuine capability or capacity gap, not simply because its invoice looks smaller."
   - question: "When should appointment setting stay in-house?"
@@ -48,10 +48,12 @@ faqs:
   - question: "What should a company ask before hiring an appointment setting service?"
     answer: "Ask who owns every workflow step, how callers are trained and reviewed, what qualified means, how no-shows and rejected meetings are handled, what appears in the CRM, how pricing changes, which results are reported, and what the client must provide."
 sources:
+  - name: "CallTeam U.S. pricing and included services"
+    url: "https://www.callteam.ca/pricing/"
+  - name: "CallTeam Canadian campaign pricing and budget planner"
+    url: "https://www.callteam.ca/b2b-lead-generation-canada/#canada-pricing"
   - name: "US Bureau of Labor Statistics: Employer Costs for Employee Compensation, March 2026"
-    url: "https://www.bls.gov/news.release/ecec.nr0.htm"
-  - name: "McKinsey: B2B sales omnichannel everywhere, every time"
-    url: "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/b2b-sales-omnichannel-everywhere-every-time"
+    url: "https://www.bls.gov/news.release/archives/ecec_06122026.htm"
   - name: "US Federal Trade Commission: Complying with the Telemarketing Sales Rule"
     url: "https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule"
   - name: "Canadian Radio-television and Telecommunications Commission: Telemarketing and the National DNCL"
@@ -65,46 +67,40 @@ readNext:
     url: "/articles/best-b2b-appointment-setting-companies/"
   - title: "Lead Generation Tools vs. Done-For-You Services"
     url: "/articles/lead-generation-tools-vs-done-for-you-services/"
-callTeamTakeHeading: "Outsource the workload without outsourcing commercial judgment."
-callTeamTakeA: "CallTeam can own the strategy, scripts, calling, follow-up, qualification, scheduling, meeting protection, CRM context, reporting, and campaign improvement defined in the engagement. The client remains close to market feedback, sales acceptance, and the decisions that change the campaign."
-callTeamTakeB: "Our best-of-both-worlds model combines external execution capacity with shared commercial accountability. CallTeam should not win by pushing weak meetings onto a calendar, and the client should not lose sight of what buyers are saying. Mutual success requires both sides to protect quality."
-aboutHeading: "A global outbound team built for clear ownership."
-aboutCopyA: "CallTeam helps founders, revenue leaders, and sales teams create qualified B2B conversations across US, North American, and international markets. Services include human-led outbound calling, B2B lead generation, appointment setting, outsourced SDR execution, lead reactivation, AI-assisted lead research, AI GTM support, US market entry sales, and SDR training."
-aboutCopyB: "The international team combines elite sales talent with operating experience shaped inside Fortune 100 and Fortune 500 environments. CallTeam uses AI to support research and preparation while experienced people own the conversation, qualification, follow-up, meeting protection, CRM context, and sales handoff. The objective is mutual success, not calendar volume without commercial value."
+callTeamTakeHeading: "Ask to see a handoff before you buy"
+callTeamTakeA: "A calendar invitation gives a seller a time and a name. A good handoff adds the problem, the buyer’s role, the promised material and the decision the call should advance."
+callTeamTakeB: "Ask the provider to walk through one anonymized example. Check whether your rep could prepare for the meeting without calling the prospect again."
+aboutHeading: "What CallTeam handles"
+aboutCopyA: "CallTeam provides B2B appointment setting in Canada and the U.S. We use your prospect list or scope the research separately. Callers follow up, qualify interest and hand the meeting to your seller."
+aboutCopyB: "Your team sees call activity and meeting notes in a dashboard. We review attendance and buyer feedback together each week."
 ctaHeading: "Deciding whether to build or outsource appointment setting?"
 ctaText: "Book a free call and compare your target market, internal capacity, current data, qualification rules, sales coverage, and the work a managed program would need to own."
 ctaUrl: "https://calendly.com/hello-callteam/new-meeting"
+pageStyles: ["/assets/css/field-notes.css"]
+fieldNote: "appointment"
+readingAnchor: "compare-fees"
+readingLink: "Compare fees and meeting quality"
 ---
 
-Outsourcing appointment setting is not one decision. It is a collection of decisions about people, process, data, technology, management, and accountability. A company can outsource only the calling, transfer the complete path from target account to qualified meeting, or buy dedicated SDR capacity that operates beside its internal team.
+Two suppliers can quote the same monthly fee and deliver very different results. In a worked Canadian example, three months at C$4,500 costs C$13,500 before extras. If buyers book 20 meetings and attend 12, the cost is C$675 per booking and C$1,125 per meeting held.
 
-Those models may all appear under the same service label. They do not deliver the same work, carry the same risk, or require the same contribution from the client.
+Use the [meeting quality checker](/b2b-meeting-quality-check/) to separate bookings, attendance and sales acceptance. If only eight of those meetings meet the agreed qualification standard, the example cost rises to C$1,687.50 per accepted meeting.
 
-This buyer guide focuses on the structural choice: what to outsource, how different commercial models behave, how to compare the complete cost with an internal team, and what must be written into the engagement. For the definition and full operating process, start with [what B2B appointment setting is](/articles/what-is-b2b-appointment-setting/). If you already know the process and need help protecting meeting quality, use the [outbound appointment-setting operating guide](/articles/outbound-appointment-setting/).
+For the basics, see [what appointment setting covers](/articles/what-is-b2b-appointment-setting/). The [outbound appointment-setting guide](/articles/outbound-appointment-setting/) covers the work between an initial conversation and the handoff to sales.
 
-If the purchase may include data, lead generation, broader campaign execution, or a revenue system beyond appointment setting, the [B2B lead generation service buyer guide](/articles/b2b-lead-generation-services/) separates those categories before you compare proposals.
+For a proposal that includes list building or broader outreach, use the [B2B lead generation buyer guide](/articles/b2b-lead-generation-services/) to establish what else the fee covers.
 
 ## Start with the reason you are considering outsourcing
 
-An external appointment-setting team should solve an identifiable constraint. Otherwise, the company may pay someone else to operate the same confusion it already owns.
+Look at the last ten accounts your team wanted to reach. Where did the work stop? A rep who spends every morning finding phone numbers may need a better list. A founder with a good list and no time to call may need someone to run outreach.
 
-Common reasons to outsource include:
+Write down the job you want the provider to take over. For example, “Our account executives handle demos all week. We need someone to call the new accounts, follow up with interested buyers and leave a note in the CRM before each meeting.”
 
-- founders cannot sustain regular prospecting while running the business;
-- account executives spend too much time researching, calling, and chasing follow-up;
-- an internal SDR hire would take too long to recruit and ramp;
-- a new market needs controlled testing before permanent headcount is added;
-- lead follow-up is inconsistent and nobody owns the next action;
-- the company has target accounts but lacks a disciplined calling operation;
-- sales leadership wants external capacity without building every tool and workflow internally.
-
-Write the constraint in one sentence. “We need more meetings” is too broad. “Our account executives have a defined market but cannot maintain the calling, qualification, confirmation, and CRM work required to create a consistent first conversation” is specific enough to design a service around.
-
-Outsourcing will not repair an offer nobody understands, a market with no credible fit, or a sales team that ignores meetings after they arrive. A responsible provider should challenge those conditions before promising activity.
+If your sellers already have more meetings than they can attend, fix the handoff and calendar capacity first.
 
 ## Decide exactly what the service will own
 
-“Done for you” can mean almost anything. One proposal may provide a caller who works a client list. Another may include campaign strategy, contact data, scripts, calling, email, CRM administration, qualification, meeting protection, and weekly improvement. The buyer needs a responsibility map, not a slogan.
+One agency might assign a caller to your list. Another might research accounts, write the script and confirm every appointment. Ask each provider to put a name beside each job before comparing fees.
 
 | Workstream | Questions to settle before launch |
 | --- | --- |
@@ -138,9 +134,9 @@ The definition matters more than the price. If the provider is paid when any per
 
 ### Dedicated SDR capacity
 
-A dedicated model provides one or more sales development resources assigned to the client. It can offer continuity and deeper market knowledge, but the buyer must understand who manages the people, supplies data, owns tools, reviews calls, covers absences, and replaces a rep who leaves.
+A dedicated rep gets to know your accounts over time. Check who coaches the rep, supplies data and covers absences. Ask how the agency will transfer the account history if the rep leaves.
 
-Dedicated capacity is not the same as a complete managed system. A full-time person can still fail inside weak targeting, unclear scripts, poor management, or missing CRM discipline.
+Ask who reviews a sample of calls each week and what happens when a rep keeps booking meetings that sales rejects.
 
 CallTeam's [outsourced SDR services](/services/outsourced-sdr/) fit this broader capacity decision when the need extends beyond appointment setting into sustained territory coverage, CRM ownership, follow-up, and day-to-day sales development execution.
 
@@ -148,15 +144,17 @@ CallTeam's [outsourced SDR services](/services/outsourced-sdr/) fit this broader
 
 Hourly capacity is useful when the buyer already owns the system and needs someone to execute a defined amount of work. A project can fit a market test, event follow-up, lead reactivation, or time-limited campaign. Blended structures combine a base fee with performance components.
 
-Compare the behaviour each agreement rewards. A clever pricing formula cannot compensate for vague quality, incomplete ownership, or a target market that was never validated.
+Try a cancelled meeting against each proposal. Would you pay for it, get a replacement or carry the credit into the next month?
 
-## Compare the complete cost, not one invoice
+<span id="compare-fees"></span>
+
+## Which costs belong in an appointment-setting quote?
 
 The monthly fee is only one part of the build-versus-buy decision. An internal program also requires recruitment, compensation, benefits, management, data, a dialer, CRM access, training, coaching, quality assurance, reporting, and coverage when a team member leaves or is absent.
 
-US Bureau of Labor Statistics data illustrates why salary alone is incomplete. In March 2026, benefits represented 30.1 percent of private-industry employer compensation costs across the US workforce. That is not an SDR-specific cost estimate, but it demonstrates the broader point: wages are not the employer's full labour cost.
+In March 2026, the U.S. Bureau of Labor Statistics put benefits at 30.1% of total compensation for private industry workers. That figure covers many occupations. Use the actual benefits package for the rep you plan to hire.
 
-An outsourced quote also needs normalization. Ask whether the stated price includes:
+Check each proposal for the following costs. Mark each item as included, extra or paid directly by your team.
 
 - onboarding and campaign setup;
 - contact data, verification, and licensing;
@@ -169,11 +167,11 @@ An outsourced quote also needs normalization. Ask whether the stated price inclu
 - reporting and sales-outcome review;
 - taxes, currency terms, minimum commitments, and cancellation rules.
 
-The cheapest invoice can become expensive when internal leaders must rebuild the strategy, supervise every call, clean the CRM, and replace irrelevant meetings. A higher fee can still be poor value when the provider supplies activity without learning or accountability.
+Add your own management time. If a lower quote requires your sales manager to check every record and confirm every meeting, include those hours in the comparison.
 
-Use cost per sales-accepted meeting and cost per legitimate opportunity as later operating measures. Do not pretend those numbers are predictable before the market, offer, data, contactability, and sales process have been tested.
+Once you have enough completed meetings, compare the cost of each accepted meeting and each sales opportunity. Keep the same reporting window for both suppliers.
 
-## Compare in-house and outsourced appointment setting honestly
+## When does an in-house team make more sense?
 
 The correct choice depends on control, speed, expertise, permanence, and management capacity.
 
@@ -211,11 +209,9 @@ Attendance also needs an owner. The provider should not disappear after sending 
 
 The [qualified-meeting guide](/articles/outbound-appointment-setting/) explains the operating controls in detail. In the buying agreement, the important step is to assign them clearly.
 
-## Require a learning system, not an activity report
+## What should change after the weekly review?
 
-Outsourcing creates distance. Good reporting closes it.
-
-A weekly review should connect activity to decisions. Dials, emails, connections, and bookings explain production, but they should sit beside contact corrections, common objections, disqualification reasons, sales acceptance, attendance, opportunity movement, and market language.
+Start with the outcomes your sales team can verify. If bookings rose while attendance fell, check how the caller described the meeting and who confirmed it with the buyer.
 
 Useful questions include:
 
@@ -227,15 +223,15 @@ Useful questions include:
 - Which message or call-flow changes will be tested next?
 - What does the client need to fix in the offer, proof, or follow-up?
 
-McKinsey's B2B research shows that buyers use a mixture of traditional, remote, and digital interactions. An appointment-setting program should therefore support the actual buyer journey rather than measure one channel in isolation. Calling can create the human conversation, while approved follow-up and digital material preserve context around it.
+A buyer might ask for an email, invite a colleague and agree on a meeting by phone. Keep those steps on the same account record so the seller sees what the prospect requested before making the next call.
 
-The client has duties inside this loop. Sales must attend prepared, update outcomes, explain rejected meetings, and share what happened after the handoff. Without that feedback, even a strong external team is forced to optimize against partial information.
+Ask sales to record why it accepted or declined each meeting. A note like “The plant manager attended, but only head office can approve software” gives the caller a better question to ask next time.
 
-## Use a controlled first engagement
+## How to run a first campaign
 
-The first engagement should be long enough to test a meaningful operating cycle without treating an unproven model as permanent.
+Set a review date before the first call. Leave enough time for prospects to return calls, attend meetings and speak to sales.
 
-Before launch, document the starting hypothesis: target market, buyer roles, business reasons, exclusions, data source, channels, qualification standard, meeting purpose, and client response process. During the first phase, inspect evidence rather than waiting for a final presentation.
+Agree on the market, buyer roles, exclusions, data source, channels and qualification rules. Decide who will respond when a buyer asks for more information.
 
 A practical review sequence is:
 
@@ -245,25 +241,25 @@ A practical review sequence is:
 4. **Quality:** Are accepted meetings attending and matching the context promised?
 5. **Commercial signal:** Are relevant conversations creating next steps, opportunities, or clear reasons not to continue?
 
-Do not demand a universal number of meetings by a fixed week. Market size, seniority, brand awareness, data accuracy, offer maturity, seasonality, and buyer timing all affect the curve. Demand disciplined work, transparent evidence, and visible improvement.
+Compare the first results with the assumptions in your proposal. If the list contains too many branches without buying authority, correct it before asking the caller to increase volume.
 
-The [B2B SaaS demo case study](/case-studies/saas-demo-appointment-setting/) shows why early market language matters. A technically capable product did not need louder outreach. It needed a clearer explanation of why its distinctive data was useful to the buyer.
+In the [B2B SaaS demo case study](/case-studies/saas-demo-appointment-setting/), the challenge was explaining how the product’s data could help a buyer make a decision. Read how the team changed its opening.
 
 ## How CallTeam structures outsourced appointment setting
 
-CallTeam starts with the work that needs to be done, not a meeting target pulled from the air. We review the offer, market, buyer roles, account data, proof, calling reason, qualification threshold, sales capacity, and current handoff. If those pieces do not support responsible outbound, we say so before volume begins.
+We ask for a sample list, a description of your offer and an example of a meeting your team would accept. We also check which days your sellers can take meetings and how quickly they can respond to a prospect.
 
 CallTeam's [managed B2B appointment setting service](/services/b2b-appointment-setting/) can include strategy, scripts, human calling, follow-up, qualification, appointment setting, meeting protection, CRM context, weekly reporting, and campaign improvement. The client and CallTeam agree on what quality means, who owns each next step, and how sales outcomes return to the campaign.
 
 You can inspect the structure directly in CallTeam's [free cold call script library](/resources/cold-call-scripts/). Each resource shows the ICP, buyer roles, complete script, qualification questions, objection handling, CTA, alternatives, and the reasoning underneath the language.
 
-CallTeam's [public pricing](/pricing/) starts at US$4,000 per month for a campaign-ready company with a defined offer and market, target accounts or contacts ready to activate, CRM and calendar access, and sales capacity for qualified meetings. The agreed starting scope has no setup charge, hidden platform fee, or surprise program surcharge. When fresh prospect data, additional markets, languages, or greater capacity are needed, that work is defined and priced before launch.
+Check [CallTeam’s current pricing](/pricing/) against the written scope. Confirm who supplies the prospect list, what a second market would cost and whether your team needs extra language coverage. Ask the provider to separate recurring fees from one-time charges.
 
-AI supports account research, data preparation, signal review, and call preparation. People remain responsible for live conversations, judgment, objections, qualification, follow-up, confirmation, and handoff. The goal is not to automate responsibility away. It is to give skilled callers better information and keep the client close to what the market is saying.
+Our callers use AI to organise the research. They verify the details before picking up the phone and record what the buyer actually said.
 
-This is a mutual-success model. CallTeam should not win by pushing a weak meeting onto the client's calendar, and the client should not treat the external team as disconnected labour. Both sides own the quality of the system, the clarity of the feedback, and what happens after the prospect agrees to continue.
+On the weekly review, bring one accepted meeting and one your team rejected. Compare both sets of notes and agree on a change to the next call list or qualification question.
 
-## Choose the model that removes the real constraint
+## Final checks before signing
 
 Before signing, score the option against the problem you wrote at the beginning.
 
@@ -281,4 +277,4 @@ Before signing, score the option against the problem you wrote at the beginning.
 
 Calling and data rules vary by country, audience, technology, and campaign purpose. The US Federal Trade Commission and Canada's CRTC publish official telemarketing guidance, but global programs may involve additional requirements. Ask how the provider handles the actual markets being called and obtain appropriate legal guidance for your circumstances.
 
-The right outsourcing decision should make ownership clearer. Your team should know what it is buying, what it still needs to do, how a meeting earns acceptance, what the full cost includes, and how every result improves the next decision. If those answers remain vague, the appointment-setting service is not ready to launch.
+Ask the provider to walk through one account from first dial to sales follow-up. Before signing, check that the people, fees and responsibilities in that walkthrough match the proposal.

@@ -33,7 +33,9 @@ ogType: article
       {% endif %}
       "publisher": { "@id": "{{ site.organizationId }}" },
       "isPartOf": { "@id": "{{ site.websiteId }}" },
-      "articleSection": {{ (cluster or category or "B2B Sales") | json | safe }},
+      {% if fieldNote %}"abstract": {{ quickAnswer | json | safe }},
+      "citation": [{% for source in sources %}{{ source.url | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}],
+      {% endif %}"articleSection": {{ (cluster or category or "B2B Sales") | json | safe }},
       "inLanguage": {{ (contentLanguage or "en") | json | safe }}{% if socialImage %},
       "image": [{{ socialImage | json | safe }}]{% endif %}{% if topics and topics.length > 0 %},
       "about": [
@@ -115,12 +117,12 @@ ogType: article
   </div>
 </nav>{% endif %}
 
-<article class="article-page">
+<article class="article-page{% if fieldNote %} fn-page{% endif %}">
 {% if awardAnnouncement %}{% include "awards/announcement-hero.njk" %}{% else %}  <header class="hero article-hero{% if articleIntroInclude or articleHeroEvidence %} article-hero-compact{% endif %}">
     <div>
-      {% if category and not articleJumpLinks %}<div class="eyebrow">{{ category }}</div>{% endif %}
+      {% if fieldNote %}<div class="fn-intro">{% endif %}{% if category and not articleJumpLinks %}<div class="eyebrow">{{ category }}</div>{% endif %}
       <h1>{{ title }}</h1>
-      <p class="article-deck">{{ description }}</p>
+      {% if not fieldNote %}<p class="article-deck">{{ description }}</p>{% endif %}
       <div class="article-byline">
         {% if articleAuthor and showAuthorByline != false %}<span>Written by <a href="{{ articleAuthor.url }}" rel="author">{{ articleAuthor.name }}</a></span>{% endif %}<span>Published by <a href="/">CallTeam</a></span>
         {% if reviewedBy %}<span>Reviewed by {{ reviewedBy }}</span>{% endif %}
@@ -129,10 +131,14 @@ ogType: article
       </div>
       {% if quickAnswer %}
       <div class="quick-answer">
-        <strong>Quick answer:</strong> {{ quickAnswer }}
+        {% if not fieldNote %}<strong>Quick answer:</strong> {% endif %}{{ quickAnswer }}
       </div>
       {% endif %}{% if articleHeroEvidence %}
       <aside class="buying-guide-proof" aria-label="CallTeam campaign result"><p>{{ articleHeroEvidence.text }}</p><a href="{{ articleHeroEvidence.href }}">{{ articleHeroEvidence.label }} →</a></aside>
+      {% endif %}{% if fieldNote %}
+        <a class="fn-read" href="#{{ readingAnchor }}">{{ readingLink }} <span aria-hidden="true">↓</span></a>
+      </div>
+      {% include "field-notes/" + fieldNote + ".njk" %}
       {% endif %}
     </div>
   </header>{% endif %}
@@ -166,7 +172,7 @@ ogType: article
       <div>
         <span>Part of the Outbound Sales Library</span>
         <strong>{% if isObjectionDatabase %}Cold-Call Objection Database{% else %}{{ libraryParent.label }}{% endif %}</strong>
-        <p>Connect this guide to the scripts, buyer context and campaign system behind a qualified sales conversation.</p>
+        {% if not fieldNote %}<p>Connect this guide to the scripts, buyer context and campaign system behind a qualified sales conversation.</p>{% endif %}
       </div>
       <nav aria-label="Related library collections">
         {% if not isObjectionDatabase %}<a href="{{ libraryParent.url }}">Browse {{ libraryParent.shortLabel }} →</a>{% endif %}

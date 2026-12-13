@@ -20,7 +20,11 @@ layout: layouts/base.njk
       "name": {{ title | json | safe }},
       "description": {{ description | json | safe }},
       "isPartOf": { "@id": "{{ site.websiteId }}" },
-      "mainEntity": { "@id": "{{ canonicalUrl }}#resources" },
+      "mainEntity": { "@id": "{{ canonicalUrl }}#resources" },{% if hubEdition %}
+      "dateModified": "{{ modified }}",
+      "publisher": { "@id": "{{ site.organizationId }}" },
+      "abstract": {{ hubLead | json | safe }},
+      "citation": [{% if hubEdition == "industry" %}{% for item in hubQuickStarts %}"{{ site.url }}/resources/cold-call-scripts/{{ item.script }}/"{% if not loop.last %},{% endif %}{% endfor %}{% else %}"{{ site.url }}/resources/b2b-cold-calling-report/"{% endif %}],{% endif %}
       "inLanguage": "en"
     },
     {
@@ -52,7 +56,7 @@ layout: layouts/base.njk
 }
 </script>
 
-<main class="outbound-library-page library-track-page">
+<main class="outbound-library-page library-track-page{% if hubEdition %} fn-directory{% endif %}">
   <nav class="breadcrumb-trail" aria-label="Breadcrumb">
     <div class="container-wide"><a href="/">Home</a> / <a href="/resources/outbound-sales-library/">Outbound Sales Library</a> / <span>{{ hubShortTitle }}</span></div>
   </nav>
@@ -64,32 +68,39 @@ layout: layouts/base.njk
         <h1>{{ hubHeading }}</h1>
         <p>{{ hubLead }}</p>
         <div class="library-hero-actions">
-          <a href="#resource-finder" class="btn-primary">Browse {{ hubItems.length }} Resources</a>
-          <a href="/resources/outbound-sales-library/" class="btn-secondary">Explore the Full Library</a>
+          {% if hubEdition %}<a class="btn-primary" href="#quick-start-heading">{{ "Choose an industry" if hubEdition == "industry" else "Plan your campaign" }} <span aria-hidden="true">↓</span></a>
+          <a class="btn-secondary" href="#resource-finder">Browse {{ hubItems.length }} guides</a>{% else %}<a href="#resource-finder" class="btn-primary">Browse {{ hubItems.length }} Resources</a>
+          <a href="/resources/outbound-sales-library/" class="btn-secondary">Explore the Full Library</a>{% endif %}
         </div>
       </div>
-      <aside class="library-brief-card">
+      {% if hubEdition %}{% include "field-notes/" + hubEdition + ".njk" %}{% else %}<aside class="library-brief-card">
         <span>Use this collection to</span>
         <ul>
           {% for item in hubUses %}<li>{{ item }}</li>{% endfor %}
         </ul>
-      </aside>
+      </aside>{% endif %}
     </div>
   </section>
 
   <section class="library-quick-starts" aria-labelledby="quick-start-heading">
     <div class="container-wide">
       <div class="library-section-heading">
-        <div><div class="section-label">Start with the problem</div><h2 id="quick-start-heading">Choose the most useful path.</h2></div>
+        {% if hubEdition %}<div><div class="section-label">{{ "Four markets" if hubEdition == "industry" else "Planning guides" }}</div><h2 id="quick-start-heading">{{ "What should I say on the first call?" if hubEdition == "industry" else "Build your outbound plan" }}</h2></div>{% else %}<div><div class="section-label">Start with the problem</div><h2 id="quick-start-heading">Choose the most useful path.</h2></div>{% endif %}
         <p>{{ hubQuickIntro }}</p>
       </div>
-      <div class="library-quick-grid">
+      {% if hubEdition == "industry" %}{% include "field-notes/market-cards.njk" %}{% else %}<div class="library-quick-grid">
         {% for item in hubQuickStarts %}
         <a href="{{ item.url }}" class="library-quick-card">
           <span>0{{ loop.index }}</span><h3>{{ item.title }}</h3><p>{{ item.text }}</p><strong>{{ item.linkText or "Open the guide" }} →</strong>
         </a>
         {% endfor %}
-      </div>{% if contextToolCta %}
+      </div>{% endif %}{% if hubEdition == "campaign" %}
+      <aside class="fn-related" id="counting-rules">
+        <h3>What counted as a conversation?</h3>
+        <p>The dialer counted an answered call as a connect. Reps recorded a smaller group as conversations. A booking was a call marked as a meeting, and the study did not track attendance.</p>
+        <p>At the observed rates, 1,000 dials would produce about 141 connects, 41 conversations and eight booking calls. Use your own show rate to estimate how many meetings will take place.</p>
+        <div class="fn-actions"><a href="/resources/b2b-cold-calling-report/#methodology">See the counting rules ↗</a><a href="/resources/cold-call-to-signed-client-study/#results">Follow a separate campaign to a signed client ↗</a><a href="/b2b-meeting-quality-check/">Calculate your show rate ↗</a></div>
+      </aside>{% endif %}{% if contextToolCta %}
       <!-- Contextual tools CTA: {{ contextToolCta.id }} -->
       <aside class="context-tool-cta" id="{{ contextToolCta.id }}" data-context-tool-cta="{{ contextToolCta.id }}" aria-label="{{ contextToolCta.label }}">
         <p>{{ contextToolCta.text }}</p>
@@ -102,10 +113,10 @@ layout: layouts/base.njk
   <section class="library-campaign-map" aria-labelledby="campaign-map-heading">
     <div class="container-wide">
       <div class="section-label">Campaign map</div>
-      <h2 id="campaign-map-heading">Connect the resource to the complete outbound system.</h2>
+      <h2 id="campaign-map-heading">{% if hubEdition == "industry" %}From a target account to a qualified meeting{% elif hubEdition == "campaign" %}Five decisions before the first dial{% else %}Connect the resource to the complete outbound system.{% endif %}</h2>
       <ol>
-        <li><span>01</span><strong>Plan</strong><a href="/resources/outbound-campaign-strategy/">Campaign strategy</a></li>
-        <li><span>02</span><strong>Target</strong><a href="/resources/outbound-playbooks/industries/">Market and buyers</a></li>
+        {% if hubEdition == "campaign" %}<li><span>01</span><strong>Plan</strong><a href="/articles/launch-90-day-b2b-outbound-campaign/">Set a launch date</a></li>{% else %}<li><span>01</span><strong>Plan</strong><a href="/resources/outbound-campaign-strategy/">Campaign strategy</a></li>{% endif %}
+        {% if hubEdition == "industry" %}<li><span>02</span><strong>Target</strong><a href="/resources/outbound-playbooks/buyers/">Pick a buyer role</a></li>{% else %}<li><span>02</span><strong>Target</strong><a href="/resources/outbound-playbooks/industries/">Market and buyers</a></li>{% endif %}
         <li><span>03</span><strong>Call</strong><a href="/resources/cold-call-scripts/">Talk tracks</a></li>
         <li><span>04</span><strong>Handle</strong><a href="/articles/cold-call-objection-handling/">Live resistance</a></li>
         <li><span>05</span><strong>Qualify</strong><a href="/articles/cold-calling-metrics-campaign-quality/">Quality and outcomes</a></li>
@@ -126,13 +137,13 @@ layout: layouts/base.njk
           {% for group in hubGroups %}<button type="button" data-library-filter="{{ group.id }}" aria-pressed="false">{{ group.label }}</button>{% endfor %}
         </div>
       </div>
-      <div class="library-resource-grid">
+      {% if hubEdition %}<div class="fn-directory-tools"><a href="/resources/outbound-sales-library/">Search the full sales library</a><button type="button" data-fn-clear hidden>Clear search and filters</button></div>{% endif %}<div class="library-resource-grid">
         {% for resource in hubItems | reverse %}
-        <article class="library-resource-card" data-library-card data-track="{{ hubTrack }}" data-group="{{ resource.fileSlug | libraryGroupFor(hubTrack) }}" data-search="{{ resource.data.title }} {{ resource.data.description }} {{ resource.data.category }} {{ resource.data.cluster }} {% if resource.data.topics %}{{ resource.data.topics | join(' ') }}{% endif %}">
+        <article class="library-resource-card" data-library-card data-track="{{ hubTrack }}"{% if hubEdition %} data-fn-alias="{% for item in hubQuickStarts %}{% if item.url == resource.url %}{{ item.terms or item.title }} {{ item.buyer }}{% endif %}{% endfor %}"{% endif %} data-group="{{ resource.fileSlug | libraryGroupFor(hubTrack) }}" data-search="{{ resource.data.title }} {{ resource.data.description }} {{ resource.data.category }} {{ resource.data.cluster }} {% if resource.data.topics %}{{ resource.data.topics | join(' ') }}{% endif %}">
           <div class="library-card-top"><span>{{ resource.data.articleType or "Guide" }}</span><small>{{ resource.data.category }}</small></div>
           <h3><a href="{{ resource.url }}">{{ resource.data.title }}</a></h3>
           <p>{{ resource.data.description }}</p>
-          <div class="library-card-footer"><span>Updated {{ resource.data.modified | readableDate }}</span><a href="{{ resource.url }}">Read guide →</a></div>
+          <div class="library-card-footer"><span>Updated {{ resource.data.modified | readableDate }}</span><a href="{{ resource.url }}">Read guide →</a>{% if hubEdition == "industry" %}{% for item in hubQuickStarts %}{% if resource.url == item.url %}<a href="/resources/cold-call-scripts/{{ item.script }}/" aria-label="Open the {{ item.title }} call script">Call script →</a>{% endif %}{% endfor %}{% endif %}</div>
         </article>
         {% endfor %}
       </div>
@@ -147,4 +158,4 @@ layout: layouts/base.njk
     <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book a Free B2B Strategy Call</a>
   </section>
 </main>
-<script src="/assets/js/outbound-library.js" defer></script>
+{% if hubEdition %}<script src="/assets/js/field-notes.js" defer></script>{% else %}<script src="/assets/js/outbound-library.js" defer></script>{% endif %}

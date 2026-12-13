@@ -4,11 +4,11 @@ layout: "layouts/article.njk"
 tags:
   - "articles"
 date: "2026-10-09"
-modified: "2026-10-09"
+modified: "2026-12-12"
 permalink: "/articles/b2b-appointment-setting-selling-to-manufacturers/"
 canonicalUrl: "https://www.callteam.ca/articles/b2b-appointment-setting-selling-to-manufacturers/"
 articleType: "Service buying guide"
-aboutHeading: "About CallTeam"
+aboutHeading: "Calling into manufacturing accounts"
 aboutLinks:
   - title: "Meet CallTeam"
     url: "/about/"
@@ -17,9 +17,9 @@ aboutLinks:
   - title: "Explore campaign case studies"
     url: "/case-studies/"
 ctaUrl: "https://calendly.com/hello-callteam/new-meeting"
-title: "B2B Appointment Setting for Companies Selling to Manufacturers"
-seoTitle: "Manufacturing Appointment Setting | Canada & US | CallTeam"
-description: "Reach manufacturing buyers in Canada and the US with B2B appointment setting. See campaign scope, qualification, pricing factors and a CallTeam case study."
+title: "B2B appointment setting for manufacturing buyers"
+seoTitle: "Manufacturing Appointment Setting | 90-Day Case Study | CallTeam"
+description: "See how a cybersecurity provider booked nine qualified appointments with manufacturing buyers in 90 days. Check plant roles, call scripts and handoff criteria."
 category: "Manufacturing Appointment Setting"
 cluster: "B2B Appointment Setting"
 topics:
@@ -29,8 +29,8 @@ topics:
   - "cold calling manufacturing companies"
   - "plant manager appointment setting"
   - "Canada and US B2B appointment setting"
-quickAnswer: "CallTeam provides B2B appointment setting for companies selling technology and services to manufacturers in Canada and the United States. Campaigns can include account research, human calling, follow-up, qualification and meeting handoff. The scope depends on the production environments you serve, the buyers you need to reach and the information your sales team requires before accepting a meeting."
-cardsHeading: "What a manufacturing appointment program should establish"
+quickAnswer: "To book a meeting with a manufacturer, identify the facility and ask who owns the issue at that site. Confirm what the buyer wants to examine, which technical colleague should attend and what the seller needs to bring."
+cardsHeading: "What makes a meeting worthwhile?"
 cards:
   - title: "A serviceable account"
     text: "Identify the production environment, facility and territory your offer can support."
@@ -51,11 +51,11 @@ relatedCaseStudy:
 callTeamTakeHeading: "Give the caller access to someone who knows the product."
 callTeamTakeA: "A useful industrial conversation can produce a question about deployment, equipment compatibility or site access. Assign a technical contact who can answer those questions accurately and help decide whether the account belongs in the campaign."
 callTeamTakeB: "CallTeam can handle the outreach and initial qualification while your specialists retain ownership of product claims and technical evaluation. Agree on a response route so promising conversations keep moving."
-aboutCopyA: "CallTeam is a Canadian B2B sales execution company supporting campaigns in Canada, the United States and other agreed markets. Its services include prospect research, human cold calling, appointment setting, outsourced sales development and lead reactivation."
-aboutCopyB: "For manufacturing audiences, the work starts with the client offer and the facilities it can serve. Research and caller preparation support relevant conversations with operations, technology, security and other buying roles."
+aboutCopyA: "CallTeam runs B2B lead generation and appointment setting in Canada and the U.S. We work from a client list or research plants and corporate contacts within the agreed territory."
+aboutCopyB: "A caller can confirm which facility has the problem and who needs to attend. Your technical team receives those notes and any unanswered product questions before the meeting."
 faqs:
-  - question: "Who is this manufacturing appointment-setting service for?"
-    answer: "It is for B2B companies selling software, cybersecurity, technical services or other suitable offers to manufacturers. CallTeam reviews the product, production environment and target buyer before agreeing to a campaign. Manufacturers seeking buyers for their own products should describe that separate sales requirement during the initial discussion."
+  - question: "What makes a manufacturing appointment qualified?"
+    answer: "The site fits the offer, a relevant buyer has a reason to talk and both sides agree on the next discussion. A referral to another plant is useful research. Keep it separate from meetings booked."
   - question: "Can CallTeam reach plant managers and corporate decision-makers?"
     answer: "A campaign can target plant leadership and corporate buying roles where they are relevant to the offer. Account research and live conversations help establish who owns the issue and who should attend the next discussion. Access to a particular executive cannot be guaranteed."
   - question: "Does CallTeam support manufacturing campaigns in Canada and the US?"
@@ -78,13 +78,17 @@ readNext:
     url: "/articles/b2b-prospect-list-building-services/"
   - title: "What Makes a B2B Appointment Qualified?"
     url: "/articles/what-makes-b2b-appointment-qualified-practical-standard/"
-ctaHeading: "Build a calling campaign around the manufacturers you can serve."
+ctaHeading: "Which plants should your sales team reach?"
 ctaText: "Tell CallTeam what you sell, which facilities fit and who needs to be in the sales conversation. Book a free call to discuss a practical campaign scope."
+pageStyles: ["/assets/css/field-notes.css"]
+fieldNote: "manufacturing"
+readingAnchor: "buyer-roles"
+readingLink: "See what to ask plant and corporate buyers"
 ---
 
-Your sales team may understand its product inside out and still struggle to reach the right people at a manufacturing company. A useful introduction needs a clear connection between the offer, the facility and the person responsible for evaluating it.
+The maintenance manager at a plant may understand a production delay better than anyone at head office. The budget for a fix may sit with a corporate team three time zones away. A useful first call establishes which decision each person can make.
 
-CallTeam helps B2B companies open those conversations through research, human calling and appointment setting. For campaigns targeting Canada and the United States, the starting point is the group of manufacturers your business can credibly serve.
+For example, a caller offering recovery services could ask who decides when a production system is ready to restart. If the answer involves both IT and operations, ask which person can explain the last recovery test and whether they should join the discussion.
 
 ## When outsourced appointment setting makes sense
 
@@ -109,7 +113,9 @@ The scope can cover account preparation through to a scheduled sales conversatio
 
 Bring a sample list if you already have target accounts. A recognisable company name alone may leave the caller without the correct site or responsible team. The [prospect list buying guide](/articles/b2b-prospect-list-building-services/) explains how to specify the data work behind a usable calling list.
 
-## Define the buying roles around your offer
+<span id="buyer-roles"></span>
+
+## Who makes the decision at a manufacturing plant?
 
 The person who experiences an operating problem may share the purchase decision with colleagues at headquarters. Identify the role you want to reach first and the people who could join a later evaluation.
 
@@ -123,12 +129,12 @@ For detailed outreach planning and sample conversation approaches, use the [manu
 
 Your salesperson should be able to prepare without reconstructing the original call. A concise handoff should identify the facility or business unit, the relevant contact, the reason for the discussion and anything promised during outreach.
 
-The following is a fictional example of the detail to agree on before launch. It illustrates a record format rather than a result from a CallTeam client.
+This fictional example shows the notes a seller could receive before a discovery call with a food manufacturer.
 
 | Handoff field | Illustrative entry |
 | --- | --- |
-| Account and location | A food manufacturer; one Ontario production site in scope |
-| Buyer involvement | Maintenance manager will attend; IT input may be needed later |
+| Account and location | One Ontario production site at a food manufacturer |
+| Buyer involvement | The maintenance manager will attend. IT may join a later call. |
 | Current situation | Work orders are handled in an existing system |
 | Reason to meet | The manager wants to examine how recurring equipment issues are recorded |
 | Agreed purpose | A discovery discussion about the maintenance workflow |
@@ -137,13 +143,11 @@ The following is a fictional example of the detail to agree on before launch. It
 
 An early conversation will leave some questions unanswered. Record those gaps openly so the receiving seller can decide how to use the meeting. The [appointment qualification standard](/articles/what-makes-b2b-appointment-qualified-practical-standard/) provides a broader framework for setting acceptance criteria.
 
-## A published CallTeam manufacturing campaign
+## What happened after the manufacturing meetings?
 
-CallTeam reports nine qualified appointments booked during a 90-day cybersecurity campaign targeting manufacturers. Three advanced into sales opportunities. Two required longer-term follow-up, while one involved near-term discussions about a possible provider change.
+In the [manufacturing cybersecurity campaign](/case-studies/manufacturing-cybersecurity-appointment-setting/), two opportunities needed a longer follow-up. The third involved a possible near-term provider change. The case study describes sales opportunities, and it makes no claim about contracts won.
 
-The [manufacturing cybersecurity case study](/case-studies/manufacturing-cybersecurity-appointment-setting/) explains the connection between factory operating concerns, buyer selection and qualification. The client identity is withheld, and the figures describe that engagement. They should be read within its stated scope when assessing relevance to your own campaign.
-
-For a new client, the useful discussion is how to present the offer in a way an appropriate manufacturing buyer can evaluate. Bring evidence that your team is authorised to share, including any limits on the outcomes callers may describe.
+The caller had a practical reason to ask about production. A recovery plan can look complete on paper while the plant still has questions about who restarts equipment and in what order. Use the [plant security call script](/resources/cold-call-scripts/ot-security-cold-call-script-for-manufacturers/) to find the right owner before proposing a meeting.
 
 ## Set the coverage for Canada and the United States
 

@@ -1,0 +1,17 @@
+<div class="fn-markets">
+  {% for item in hubQuickStarts %}
+    {% set script = item.script | scriptBySlug(scriptPages) %}
+    <article class="fn-market" id="market-{{ loop.index }}">
+      <div class="fn-market-head"><p>{{ item.title }}</p><button hidden class="fn-copy" type="button" data-copy="market-open-{{ loop.index }}" aria-label="Copy {{ item.title }} opener">Copy opener</button><span class="fn-feedback" role="status"></span></div>
+      <h3>{{ item.buyer }}</h3>
+      <blockquote id="market-open-{{ loop.index }}">{{ script.opening }}</blockquote>
+      <p><strong>Follow-up</strong> {{ item.follow }}</p>
+      <div class="fn-actions"><a href="/resources/cold-call-scripts/{{ item.script }}/" aria-label="Read the {{ item.title }} script">Full script ↗</a><a href="{{ item.url }}" aria-label="Read the {{ item.title }} guide">Industry guide ↗</a></div>
+    </article>
+  {% endfor %}
+</div>
+<aside class="fn-related">
+  <h3>How do I turn a script into a call outline?</h3>
+  <p>Keep the opening question. Note one detail to listen for and one follow-up. For a shipper, listen for the bid date. If the list is closed, ask when the next review opens and whether a callback would be welcome.</p>
+  <div class="fn-actions"><a href="/cold-call-script-checker/">Check your opener ↗</a><a href="/case-studies/saas-demo-appointment-setting/">See a SaaS campaign ↗</a><a href="/resources/canadian-b2b-cold-calling-report/">Read the fleet repair study ↗</a><a href="/cold-calling-benchmark-calculator/">Compare call rates ↗</a></div>
+</aside>
