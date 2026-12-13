@@ -1,0 +1,524 @@
+{
+  "tools": [
+    {
+      "url": "/b2b-lead-generation-roi-calculator/",
+      "label": "ROI calculator",
+      "title": "B2B lead generation ROI calculator",
+      "description": "Estimate the return on a campaign and how many customers you need to break even.",
+      "terms": "calculate ROI gross margin cost per customer investment"
+    },
+    {
+      "url": "/b2b-lead-generation-audit/",
+      "label": "Lead gen audit",
+      "title": "B2B lead generation audit",
+      "description": "Answer six questions to spot gaps in targeting, outreach or follow-up.",
+      "terms": "outbound campaign checklist"
+    },
+    {
+      "url": "/cold-call-script-checker/",
+      "label": "Check a script",
+      "title": "Cold call script checker",
+      "description": "Paste your opening lines and find a clearer way to start the conversation.",
+      "terms": "opener pitch feedback score"
+    },
+    {
+      "url": "/b2b-lead-list-checker/",
+      "label": "Check a lead list",
+      "title": "B2B lead list checker",
+      "description": "Check a CSV for mobile numbers, work numbers and contacts that need attention.",
+      "terms": "phone clean data"
+    },
+    {
+      "url": "/cold-calling-benchmark-calculator/",
+      "label": "Compare call rates",
+      "title": "Cold calling benchmark calculator",
+      "description": "Compare your connects, conversations and bookings with our study of 24,901 dials.",
+      "terms": "compare my results dials per booking meetings"
+    },
+    {
+      "url": "/b2b-meeting-quality-check/",
+      "label": "Meeting quality",
+      "title": "Meeting quality check",
+      "description": "See how many booked meetings took place, were accepted by sales and became opportunities.",
+      "terms": "appointment setting performance calculator booked vs held meeting show rate attendance no show"
+    },
+    {
+      "url": "/b2b-outbound-campaign-planner/",
+      "label": "Plan a campaign",
+      "title": "B2B outbound campaign planner",
+      "description": "Choose a buyer and offer to get a call opener and qualification questions.",
+      "terms": "campaign preview prepare sales outreach"
+    },
+    {
+      "url": "/lead-generation-proposal-comparison/",
+      "label": "Compare proposals",
+      "title": "Lead generation proposal comparison",
+      "description": "Compare fees, deliverables and meeting definitions across two or three agencies.",
+      "terms": "agency cost vendor pricing"
+    }
+  ],
+  "shortcuts": [
+    {
+      "url": "/resources/cold-call-audio-examples/",
+      "type": "Audio",
+      "title": "Cold call audio examples",
+      "description": "Hear a cold call opener, a voicemail and replies to common objections. Follow along with transcripts.",
+      "terms": "cold call examples listen practice call demo coaching recording captions"
+    },
+    {
+      "url": "/resources/how-to-build-a-sales-call-library/",
+      "type": "Guide",
+      "title": "How to build a sales call library for SDR coaching",
+      "description": "Choose calls and organise clips your team can use to coach sales reps.",
+      "terms": "how to create a sales call library training"
+    },
+    {
+      "url": "/research/",
+      "type": "Research",
+      "title": "CallTeam cold calling research",
+      "description": "Compare campaigns and find the methods, citations and downloadable data behind each study.",
+      "terms": "studies methodology datasets benchmarks"
+    },
+    {
+      "url": "/case-studies/",
+      "type": "Case studies",
+      "title": "CallTeam client case studies",
+      "description": "See how client campaigns turned calls into sales conversations and appointments.",
+      "terms": "case study results b2b lead generation appointment setting"
+    },
+    {
+      "url": "/videos/callteam-process-demo/",
+      "type": "Video",
+      "title": "How CallTeam works",
+      "description": "Watch how our team chooses prospects, makes calls and hands off meetings.",
+      "terms": "video process demonstration transcript"
+    },
+    {
+      "url": "/cold-call-script-chrome-extension/",
+      "type": "Extension",
+      "title": "Cold Call Script Picker",
+      "description": "Find scripts and copy an opener from the free Chrome extension.",
+      "terms": "browser dialer"
+    }
+  ],
+  "routes": [
+    {
+      "url": "/resources/cold-call-scripts/",
+      "label": "01 · Talk tracks",
+      "title": "Cold-Call Scripts",
+      "description": "Start with a buyer or industry, copy the opener and practise a reply to an objection.",
+      "action": "Browse the scripts →"
+    },
+    {
+      "url": "/resources/outbound-playbooks/industries/",
+      "label": "02 · Markets",
+      "title": "Industry Playbooks",
+      "description": "Plan the message, triggers, discovery path and next step around how a specific market operates.",
+      "action": "Browse industry playbooks →"
+    },
+    {
+      "url": "/resources/outbound-playbooks/buyers/",
+      "label": "03 · People",
+      "title": "Buyer Playbooks",
+      "description": "Reach CFOs, CIOs, operations leaders, procurement and multi-person buying committees.",
+      "action": "Browse buyer playbooks →"
+    },
+    {
+      "url": "/articles/cold-call-objection-handling/",
+      "label": "04 · Resistance",
+      "title": "Objection Database",
+      "description": "Clarify timing, budget, incumbent, access, trust and change-risk objections without forcing the call.",
+      "action": "Open the database →"
+    },
+    {
+      "url": "/resources/outbound-campaign-strategy/",
+      "label": "05 · Operating system",
+      "title": "Qualification and Campaign Strategy",
+      "description": "Build the ICP, calling motion, accepted-meeting standard, compliance, metrics and 90-day plan.",
+      "action": "Build the campaign system →"
+    },
+    {
+      "url": "/articles/",
+      "label": "Complete index",
+      "title": "All B2B Sales Articles",
+      "description": "Browse guides to prospecting, handling objections and booking qualified meetings.",
+      "action": "View the article index →"
+    },
+    {
+      "url": "/resources/b2b-lead-generation-pricing-report/",
+      "id": "cta-library-agency-pricing-report",
+      "label": "Agency buying guide",
+      "title": "2027 B2B Lead Generation Pricing Report",
+      "description": "See ten agencies’ prices, fees, billing terms and the work each one includes.",
+      "action": "Compare agency prices →",
+      "terms": "cold calling cost agency fees packages",
+      "type": "Research"
+    },
+    {
+      "url": "/resources/b2b-cold-calling-report/",
+      "label": "Campaign research",
+      "title": "2027 B2B Cold Calling Report",
+      "description": "See how often six reps booked a meeting across 24,901 outbound dials.",
+      "action": "Read the cold calling benchmarks →",
+      "terms": "201 bookings 124 dials per booking US study",
+      "type": "Research"
+    },
+    {
+      "url": "/resources/cold-call-to-signed-client-study/",
+      "label": "Campaign research",
+      "title": "From 2,841 U.S. Cold Dials to One Signed Client",
+      "description": "Follow one sample through meetings booked, attendance, quotes and a signed deal.",
+      "action": "Read the dial-to-client study →",
+      "terms": "10 bookings 8 held meetings",
+      "type": "Research"
+    },
+    {
+      "url": "/resources/cold-call-follow-up-after-no-answer/",
+      "label": "Cold call follow-up",
+      "title": "What to Do After an Unanswered B2B Cold Call",
+      "description": "Decide when to try again, what to say and how to log a callback.",
+      "action": "Get the callback tracker →"
+    },
+    {
+      "url": "/resources/how-hotels-find-local-corporate-accounts/",
+      "label": "Hotel corporate sales",
+      "title": "How Hotels Find Local Corporate Accounts",
+      "description": "Find local companies that book rooms and ask about their next stay.",
+      "action": "Get the hotel prospecting worksheet →"
+    },
+    {
+      "url": "/resources/how-to-test-a-b2b-appointment-setting-company/",
+      "label": "Appointment setting buyers",
+      "title": "How to Test a B2B Appointment Setting Company for U.S. Sales",
+      "description": "Run a five-minute practice call with the rep who’ll call your prospects.",
+      "action": "Get the test call scorecard →"
+    },
+    {
+      "url": "/resources/us-credit-union-prospect-list-for-fintech-sales/",
+      "label": "Fintech sales",
+      "title": "How to Build a U.S. Credit Union Prospect List for Fintech Sales",
+      "description": "See six Colorado matches and the questions that qualify a lending software demo.",
+      "action": "Get the credit union prospect worksheet →"
+    },
+    {
+      "url": "/resources/how-to-book-b2b-appointments-canada/",
+      "label": "Canadian sales playbook",
+      "title": "How to book B2B appointments in Canada",
+      "description": "Choose local buyers, practise the opener and see what to pass to the sales rep.",
+      "action": "Use the Canadian playbook"
+    },
+    {
+      "url": "/resources/canadian-b2b-cold-calling-report/",
+      "label": "Canadian campaign research",
+      "title": "2027 Canadian B2B Cold Calling Report",
+      "description": "One Alberta campaign booked 30 meetings. See how many took place and how CallTeam counted them.",
+      "action": "Read the Canadian report",
+      "type": "Research"
+    },
+    {
+      "url": "/resources/best-saas-appointment-setting-companies/",
+      "label": "SaaS agency buying guide",
+      "title": "5 Best SaaS Appointment Setting Companies",
+      "description": "Compare prices, buyer roles, demo qualification and what goes to sales.",
+      "action": "Choose a SaaS demo partner →"
+    },
+    {
+      "url": "/resources/best-pay-per-appointment-companies/",
+      "label": "Agency buying guide",
+      "title": "Best Pay-Per-Appointment Companies for B2B",
+      "description": "Compare billing triggers, setup fees, minimums and what happens when the buyer misses the meeting.",
+      "action": "Compare pay-per-meeting providers"
+    },
+    {
+      "url": "/resources/best-outsourced-sdr-companies/",
+      "label": "SDR agency buying guide",
+      "title": "6 Best Outsourced SDR Companies for B2B",
+      "description": "Compare assigned reps, coaching, backup coverage and billing cycles.",
+      "action": "Compare outsourced SDR providers →"
+    },
+    {
+      "url": "/resources/best-cybersecurity-appointment-setting-companies/",
+      "label": "Cybersecurity agency buying guide",
+      "title": "5 Best Cybersecurity Appointment Setting Companies",
+      "description": "Compare outreach to security buyers, published fees and what goes in a qualified meeting handoff.",
+      "action": "Compare cybersecurity providers →"
+    },
+    {
+      "url": "/resources/best-commercial-contractor-lead-generation-companies/",
+      "label": "Contractor agency buying guide",
+      "title": "5 Best Lead Generation Companies for Commercial Contractors",
+      "description": "Compare prices, property buyer coverage, site walkthroughs and bid qualification.",
+      "action": "Compare commercial contractor providers →"
+    },
+    {
+      "url": "/resources/best-staffing-agency-lead-generation-companies/",
+      "label": "Staffing agency buying guide",
+      "title": "7 Best Lead Generation Companies for Staffing Agencies",
+      "description": "Compare published prices, calling scope and the hiring details an employer meeting should include.",
+      "action": "Compare staffing lead generation companies"
+    },
+    {
+      "url": "/compare/belkins-vs-callbox/",
+      "label": "Agency comparison",
+      "title": "Belkins vs Callbox",
+      "description": "Compare retainers, meeting packages, campaign pods and the first three months of costs.",
+      "action": "Compare the offers →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/compare/belkins-vs-salesroads/",
+      "label": "Agency comparison",
+      "title": "Belkins vs SalesRoads",
+      "description": "Compare managed retainers, dedicated SDR pricing and what counts as a meeting.",
+      "action": "Compare pricing and outreach",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/b2b-lead-providers/",
+      "id": "cta-library-lead-providers",
+      "label": "Free data buying tools",
+      "title": "Best B2B Lead Generation Databases",
+      "description": "Compare 10 providers, including Apollo, ZoomInfo and AeroLeads. Blunt verdicts, a free test scorecard and a cost-per-contact calculator.",
+      "action": "Choose where to buy leads →"
+    },
+    {
+      "url": "/resources/best-b2b-intent-data-providers/",
+      "label": "Buyer research guide",
+      "title": "10 Best B2B Intent Data Providers in 2027",
+      "description": "Compare signal sources, prices and which companies or people each tool can identify.",
+      "action": "Compare intent data providers"
+    },
+    {
+      "url": "/resources/best-waterfall-enrichment-tools/",
+      "id": "cta-library-enrichment",
+      "label": "Phone data buying guide",
+      "title": "Best Waterfall Enrichment Tools",
+      "description": "Compare Apollo, FullEnrich, BetterContact, Findymail and Clay on missing phone numbers and usable results.",
+      "action": "Compare phone number enrichment →"
+    },
+    {
+      "url": "/resources/how-to-buy-cold-calling-leads/",
+      "id": "cta-library-lead-buying",
+      "label": "Free calling-list tools",
+      "title": "Mobile or Company Number First?",
+      "description": "Decide what to call next, handle voicemail and AI screening, and download a blank calling-list template.",
+      "action": "Plan the next call →"
+    },
+    {
+      "url": "/resources/best-cold-calling-dialers/",
+      "id": "cta-library-dialers",
+      "label": "Free software buying tools",
+      "title": "10 Best Cold Calling Dialers",
+      "description": "Compare Nooks, Orum, Close, Apollo and six more. Check real plan costs and run a useful trial with a free calculator and scorecard.",
+      "action": "Choose your calling setup →"
+    },
+    {
+      "url": "/resources/business-calls-showing-as-spam-likely/",
+      "id": "cta-library-caller-reputation",
+      "label": "Caller ID troubleshooting",
+      "title": "Business Calls Showing as Spam Likely?",
+      "description": "Find the registration and dispute routes for Hiya, First Orion, TNS and other US starting points.",
+      "action": "Track down a spam label →"
+    },
+    {
+      "url": "/resources/best-cold-email-software/",
+      "id": "cta-library-cold-email",
+      "label": "Email outreach buying desk",
+      "title": "Best Cold Email Software for B2B Sales",
+      "description": "Compare ten tools, including Instantly, Smartlead, Apollo and lemlist. Clear prices, shared-team costs and blunt verdicts.",
+      "action": "Compare cold email software →"
+    },
+    {
+      "url": "/resources/best-crm-for-outbound-sales/",
+      "id": "cta-library-crm",
+      "label": "CRM buying desk",
+      "title": "Best CRMs for Outbound Sales",
+      "description": "Compare seven CRMs, including Close, HubSpot and monday. Simple costs, blunt verdicts and a reusable calling-workflow checklist.",
+      "action": "Choose your CRM →"
+    },
+    {
+      "url": "/resources/best-crm-for-outside-sales/",
+      "id": "cta-library-outside-sales-crm",
+      "label": "Field sales software",
+      "title": "Best CRMs for Outside Sales Reps",
+      "description": "Compare routes, territories, offline work and five-rep pricing across ten tools.",
+      "action": "Compare outside sales CRMs →"
+    },
+    {
+      "url": "/resources/hubspot-alternatives/",
+      "id": "cta-library-hubspot-alternatives",
+      "label": "CRM upgrade and switching decision",
+      "title": "Best HubSpot CRM Alternatives",
+      "description": "Compare eight alternatives, five-user licence costs and extra fees. Decide whether to keep, upgrade or replace HubSpot.",
+      "action": "Check the alternatives to HubSpot →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/apollo-alternatives/",
+      "id": "cta-library-apollo-alternatives",
+      "label": "Apollo buying decision",
+      "title": "Best Apollo Alternatives for Cold Calling",
+      "description": "Compare nine options, phone credits and real buying limits. Decide whether to keep Apollo, add another source or switch.",
+      "action": "Compare Apollo alternatives →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/apollo-vs-zoominfo/",
+      "id": "cta-library-apollo-vs-zoominfo",
+      "label": "Two-provider buying decision",
+      "title": "Apollo vs ZoomInfo",
+      "description": "Compare prices for one, three and five users, phone data, credits and exports. Get CallTeam’s verdict and five copyable quote questions.",
+      "action": "Compare Apollo and ZoomInfo →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/zoominfo-alternatives/",
+      "id": "cta-library-zoominfo-alternatives",
+      "label": "ZoomInfo buying decision",
+      "title": "Best ZoomInfo Alternatives for Small Sales Teams",
+      "description": "Compare eight options, published prices, phone access and contract limits. Copy five questions to send before a demo or renewal.",
+      "action": "Compare ZoomInfo alternatives →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/nooks-alternatives/",
+      "id": "cta-library-nooks-alternatives",
+      "label": "Small-team dialer comparison",
+      "title": "Nooks Alternatives: Prices and Our Verdict",
+      "description": "Compare eight alternatives, paid-seat minimums and add-ons. See subscription costs for one, five and ten callers.",
+      "action": "Decide whether you need Nooks →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/linkedin-sales-navigator-lead-generation/",
+      "id": "cta-library-sales-navigator",
+      "label": "Prospecting and contact data",
+      "title": "Sales Navigator vs Apollo for Lead Generation",
+      "description": "Compare prices, contact access and research value. Use a free prospect brief to prepare the first call.",
+      "action": "Choose your prospecting workflow →"
+    },
+    {
+      "url": "/resources/phantombuster-alternatives/",
+      "id": "cta-library-phantombuster",
+      "label": "Lead generation software",
+      "title": "Best PhantomBuster Alternatives",
+      "description": "Compare eight replacements for exports, contact enrichment and LinkedIn outreach. See prices, limits and our verdict.",
+      "action": "Choose a PhantomBuster replacement →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/best-linkedin-automation-tools/",
+      "id": "cta-library-linkedin-automation",
+      "label": "LinkedIn outreach software",
+      "title": "Best LinkedIn Automation Tools",
+      "description": "Compare eight tools, sender costs, reply handling and blunt CallTeam verdicts.",
+      "action": "Compare LinkedIn automation tools →"
+    },
+    {
+      "url": "/resources/auto-dialer-vs-predictive-dialer/",
+      "id": "cta-library-dialing-methods",
+      "label": "Choose a calling method",
+      "title": "Auto Dialer vs Predictive Dialer",
+      "description": "Power, parallel and predictive explained with brand examples, costs and a copyable session brief.",
+      "action": "Choose how the calls should run →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/best-crm-for-small-businesses/",
+      "id": "cta-library-first-crm",
+      "label": "Your first CRM",
+      "title": "Best CRM for Small Businesses",
+      "description": "Compare nine options, one-, three- and five-user costs, free-plan limits and a first-week setup plan.",
+      "action": "Choose your first CRM →"
+    },
+    {
+      "url": "/resources/gong-alternatives/",
+      "id": "cta-library-gong-alternatives",
+      "label": "Call recording and coaching software",
+      "title": "10 Best Gong Alternatives",
+      "description": "Compare published prices, coaching features and costs for one, three or five users. Find the tool your team will actually use.",
+      "action": "Compare Gong competitors →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/best-ai-cold-call-roleplay-tools/",
+      "id": "cta-library-ai-roleplay",
+      "label": "Sales practice tools",
+      "title": "Best AI Cold Call Roleplay Tools",
+      "description": "Compare Hyperbound, Yoodli, PitchMonster and Gong AI Trainer. Copy a trial scorecard for your SDRs.",
+      "action": "Choose a cold call practice tool →"
+    },
+    {
+      "url": "/resources/outreach-vs-salesloft/",
+      "id": "cta-library-outreach-salesloft",
+      "label": "Sales engagement head-to-head",
+      "title": "Outreach vs Salesloft",
+      "description": "Compare sequences, calling charges, CRM sync and coaching costs. See when a simpler setup earns your money.",
+      "action": "Compare Outreach and Salesloft →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/orum-alternatives/",
+      "id": "cta-library-orum-alternatives",
+      "label": "Orum buying decision",
+      "title": "8 Best Orum Alternatives",
+      "description": "Compare parallel and power dialers, minimum seats and costs for five or ten callers. Get a clear verdict before the demo.",
+      "action": "Compare Orum competitors →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/salesforce-alternatives/",
+      "id": "cta-library-salesforce-alternatives",
+      "label": "Salesforce replacement decision",
+      "title": "8 Best Salesforce Alternatives",
+      "description": "Compare CRM prices, first-year costs and the work of switching. See when Salesforce earns its cost and when a simpler tool fits.",
+      "action": "Compare Salesforce competitors →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/resources/instantly-vs-smartlead/",
+      "id": "cta-library-instantly-smartlead",
+      "label": "Email software head-to-head",
+      "title": "Instantly vs Smartlead",
+      "description": "Clear plan prices, contact limits, team access and a mailbox cost example. Choose the setup your campaign needs.",
+      "action": "Compare Instantly and Smartlead →",
+      "type": "Comparison"
+    },
+    {
+      "url": "/us-b2b-lead-generation-campaign-example/",
+      "id": "cta-library-us-example",
+      "label": "Worked campaign example",
+      "title": "US B2B Campaign Example",
+      "description": "Follow one campaign from target selection and cold call to qualification and a completed sales handoff.",
+      "action": "Explore the campaign →"
+    },
+    {
+      "url": "/b2b-cold-calling-campaign-process/",
+      "id": "cta-library-campaign-process",
+      "label": "Campaign walkthrough",
+      "title": "Your First 60 Days With CallTeam",
+      "description": "See how 300 prospects move through a monthly calling plan, with repeat attempts, weekly additions and follow-ups into month two.",
+      "action": "See the calling plan →"
+    }
+  ],
+  "services": [
+    {
+      "url": "/services/cybersecurity-lead-generation/",
+      "id": "cta-library-cybersecurity-service",
+      "label": "Managed cybersecurity outreach",
+      "title": "Put the cybersecurity resources to work.",
+      "description": "Explore the service behind the playbook and script: targeted calling, qualification and meetings prepared for your sales team.",
+      "action": "See Cybersecurity Lead Generation Services →",
+      "type": "Service"
+    },
+    {
+      "url": "/services/trade-show-lead-follow-up/",
+      "id": "cta-library-event-follow-up",
+      "label": "Event follow-up plan and free template",
+      "title": "Put your event contacts into a calling plan.",
+      "description": "See contact priorities, an illustrative two-week workflow and the handoff to sales. Download the intake template or explore managed follow-up.",
+      "action": "Explore Trade Show Lead Follow-Up →",
+      "type": "Service"
+    }
+  ]
+}

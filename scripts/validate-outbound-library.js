@@ -1,6 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
+const { parseDocument, DomUtils } = require("htmlparser2");
 const matter = require("gray-matter");
 const outboundLibrary = require("../src/_data/outboundLibrary");
 const callScripts = require("../src/_data/callScripts.js");
@@ -148,6 +149,35 @@ for (const route of requiredRoutes) {
 }
 
 const hubHtml = read(routeToFile(requiredRoutes[0]));
+// Verify the hub catalogue independently of the shared finder used by the topic pages.
+const hubDom = parseDocument(hubHtml);
+const elements = test => DomUtils.findAll(test, hubDom.children);
+const toolLinks = elements(node => node.name === "a" && node.attribs["data-hub-action"] === "tool");
+const toolUrls = new Set(toolLinks.map(node => node.attribs.href));
+if (toolUrls.size !== 8 || toolLinks.length !== 8) fail("Expected eight unique tool shortcuts.");
+const searchable = new Set(elements(node => node.attribs["data-hub-route"] !== undefined).map(node => node.attribs.href));
+for (const card of elements(node => node.attribs["data-library-card"] !== undefined)) {
+  const link = DomUtils.findOne(node => node.name === "a", card.children);
+  if (!link) fail("Library entry has no link.");
+  else searchable.add(link.attribs.href);
+}
+for (const url of [...toolUrls, "/resources/how-to-build-a-sales-call-library/", "/resources/cold-call-audio-examples/", "/resources/b2b-cold-calling-report/"]) {
+  if (!searchable.has(url)) fail("Missing searchable library entry: " + url);
+}
+const hubSchema = elements(node => node.name === "script" && node.attribs.type === "application/ld+json")
+  .flatMap(node => JSON.parse(DomUtils.textContent(node))["@graph"] || []);
+const list = hubSchema.find(node => node["@type"] === "ItemList");
+if (!list || list.numberOfItems !== searchable.size || list.itemListElement.length !== searchable.size) {
+  fail("Search directory and structured data counts differ.");
+} else {
+  const urls = new Set();
+  list.itemListElement.forEach(({ url, position }, index) => {
+    const parsed = new URL(url);
+    if (parsed.origin !== "https://www.callteam.ca" || !searchable.has(parsed.pathname) ||
+        urls.has(parsed.pathname) || position !== index + 1) fail("Invalid catalogue item: " + url);
+    urls.add(parsed.pathname);
+  });
+}
 for (const file of articleFiles) {
   const source = read(file);
   const permalink = source.match(/^permalink:\s*["']?([^"'\n]+)["']?/m);
@@ -200,7 +230,11 @@ for (const route of requiredRoutes) {
 const standardArticle = read(path.join(output, "articles/b2b-cold-calling-strategy/index.html"));
 if (!standardArticle.includes("Part of the Outbound Sales Library") || !standardArticle.includes("Qualification and Campaign Strategy")) fail("Article library context or primary breadcrumb is missing.");
 const scriptArticle = read(path.join(output, "resources/cold-call-scripts/b2b-saas-cold-call-script/index.html"));
-if (!scriptArticle.includes("Part of the Outbound Sales Library") || !scriptArticle.includes("Cold-Call Scripts")) fail("Script library context or breadcrumb is missing.");
+const breadcrumb = DomUtils.findOne(node => node.name === "nav" && node.attribs["aria-label"] === "Breadcrumb", parseDocument(scriptArticle).children);
+for (const [url, label] of [[requiredRoutes[0], "Outbound Sales Library"], [requiredRoutes[1], "Cold-Call Scripts"]]) {
+  if (!breadcrumb || !DomUtils.findOne(node => node.name === "a" && node.attribs.href === url &&
+      DomUtils.textContent(node).trim() === label, breadcrumb.children)) fail("Script breadcrumb missing: " + label);
+}
 const objectionPage = read(routeToFile("/articles/cold-call-objection-handling/"));
 if (!objectionPage.includes("#not-interested") || !objectionPage.includes("#objections")) fail("Objection database directory or ItemList schema is missing.");
 

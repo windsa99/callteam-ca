@@ -1,18 +1,17 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/chrome-extension.css"]
-title: "B2B Outbound Sales Library | CallTeam"
-seoTitle: "B2B Outbound Sales Library: Scripts and Playbooks | CallTeam"
-description: "Search CallTeam's B2B outbound sales library for cold-call scripts, industry and buyer playbooks, objection handling, qualification and campaign strategy."
+pageStyles: ["/assets/css/chrome-extension.css", "/assets/css/outbound-sales-library.css"]
+title: "Free B2B Sales Tools, Scripts & Research"
+seoTitle: "Free B2B Sales Tools, Scripts & Research | CallTeam"
 canonicalUrl: "https://www.callteam.ca/resources/outbound-sales-library/"
 permalink: "/resources/outbound-sales-library/"
-modified: "2026-12-02"
+modified: "2026-12-12"
 awardPlacements: true
 ---
 {% from "components/process-video-preview.njk" import processVideoWatch %}
-{% from "components/chrome-extension.njk" import storeBadge, scriptInstall, productCard with context %}
+{% from "components/chrome-extension.njk" import storeBadge with context %}
 
-{% from "components/award-recognition.njk" import awardPanel, bookingRecognition with context %}
+{% from "components/award-recognition.njk" import awardPanel with context %}
 
 
 <script type="application/ld+json">
@@ -23,7 +22,7 @@ awardPlacements: true
       "@type": "CollectionPage",
       "@id": "{{ canonicalUrl }}#webpage",
       "url": "{{ canonicalUrl }}",
-      "name": "CallTeam B2B Outbound Sales Library",
+      "name": {{ title | json | safe }},
       "description": {{ description | json | safe }},
       "isPartOf": { "@id": "{{ site.websiteId }}" },
       "mainEntity": { "@id": "{{ canonicalUrl }}#resources" },
@@ -32,14 +31,11 @@ awardPlacements: true
     {
       "@type": "ItemList",
       "@id": "{{ canonicalUrl }}#resources",
-      "name": "B2B outbound sales scripts, playbooks and campaign guides",
-      "numberOfItems": {{ collections.articles.length + callScripts.length }},
+      "name": "CallTeam B2B sales tools, scripts, guides and research",
+      "numberOfItems": {{ hub.entries.length }},
       "itemListElement": [
-        {%- for article in collections.articles | reverse %}
-        { "@type": "ListItem", "position": {{ loop.index }}, "name": {{ article.data.title | json | safe }}, "url": "{{ site.url }}{{ article.url }}" },
-        {%- endfor %}
-        {%- for script in callScripts %}
-        { "@type": "ListItem", "position": {{ collections.articles.length + loop.index }}, "name": {{ script.seoTitle | json | safe }}, "url": "{{ site.url }}/resources/cold-call-scripts/{{ script.slug }}/" }{% if not loop.last %},{% endif %}
+        {%- for item in hub.entries %}
+        { "@type": "ListItem", "position": {{ loop.index }}, "name": {{ item.title | json | safe }}, "url": {{ (site.url + item.url) | json | safe }} }{% if not loop.last %},{% endif %}
         {%- endfor %}
       ]
     },
@@ -58,96 +54,79 @@ awardPlacements: true
 <main class="outbound-library-page outbound-library-home">
   <nav class="breadcrumb-trail" aria-label="Breadcrumb"><div class="container-wide"><a href="/">Home</a> / <span>Outbound Sales Library</span></div></nav>
 
-  <section class="library-hero library-home-hero">
+  <section class="library-hero library-home-hero" id="library-search" aria-labelledby="hub-heading">
     <div class="container-wide library-hero-grid">
       <div>
-        <div class="section-label">CallTeam Outbound Sales Library</div>
-        <h1>Find the playbook for the next sales conversation.</h1>
-        <p>Search practical scripts, market and buyer playbooks, objection responses, qualification standards and campaign operating guides. Start with the problem you need to solve, then follow the connected path through the complete outbound system.</p>
-        <form class="library-hero-search" action="#library-finder" data-library-search-jump>
-          <label><span class="sr-only">Search the outbound sales library</span><input type="search" placeholder="Search a buyer, industry, objection or campaign problem" autocomplete="off"></label>
-          <button type="submit" class="btn-primary">Search the Library</button>
+        <div class="section-label">Outbound sales library</div>
+        <h1 id="hub-heading">Free B2B sales tools, scripts and research</h1>
+        <div class="hub-counts">
+          <a href="/resources/cold-call-scripts/"><b>{{ callScripts.length }}</b> scripts</a><span aria-hidden="true">·</span>
+          <a href="/articles/"><b>{{ collections.articles.length }}</b> guides</a><span aria-hidden="true">·</span>
+          <a href="/research/" data-hub-action="research">CallTeam research</a>
+        </div>
+        <form class="library-hero-search" action="#library-finder" role="search" data-library-search-jump>
+          <label><span class="sr-only">Search scripts, guides, tools and research</span><input type="search" placeholder="Try ROI or HVAC" aria-controls="library-results" autocomplete="off" data-clarity-mask="true"></label>
+          <button class="btn-primary" type="submit">Search</button>
         </form>
+        <div class="hub-shortcuts" id="call-examples">
+          <a href="/resources/cold-call-audio-examples/" data-hub-action="audio"><span aria-hidden="true">▶</span> Hear a cold call opener</a>
+          <a href="/resources/how-to-build-a-sales-call-library/" data-hub-action="coaching">Build a sales call library</a>
+        </div>
       </div>
-      <aside class="library-stat-panel" aria-label="Library size">
-        <div><strong>{{ callScripts.length }}</strong><span>complete cold-call scripts</span></div>
-        <div><strong>{{ collections.articles.length }}</strong><span>outbound sales guides</span></div>
-        <p><a href="/research/" style="color:inherit;text-decoration:underline">Explore CallTeam research</a> for campaign results, downloadable data and citations.</p>
-      </aside>
+      <div id="free-tools" class="hub-tools">
+        <h2>{{ hub.tools.length }} free sales tools</h2>
+        <div class="hub-tool-links">
+          {% for tool in hub.tools %}
+            <a href="{{ tool.url }}" title="{{ tool.title | escape }}" data-hub-action="tool"><span>{{ tool.label }}</span><span aria-hidden="true">↗</span></a>
+          {% endfor %}
+        </div>
+      </div>
     </div>
   </section>
 
+  <div class="container-wide hub-results" id="library-results" role="region" aria-labelledby="hub-result-count" hidden>
+    <div class="hub-results-heading"><h2 id="hub-result-count" role="status" aria-live="polite"></h2><button type="button" data-hub-reset>Clear</button></div>
+    <div data-hub-matches></div>
+    <button type="button" data-hub-more hidden>Show more</button>
+  </div>
+
+  <section id="calling-benchmark" class="hub-study" aria-labelledby="hub-question">
+    <div class="container-wide hub-study-grid">
+      <div>
+        <div class="section-label">CallTeam research &nbsp; / &nbsp; U.S. campaigns</div>
+        <h2 id="hub-question">How many cold calls does it take to book a meeting?</h2>
+        <p>Six CallTeam reps logged 201 bookings across 24,901 U.S. dials. That works out to <strong>about 124 dials per booking</strong> in this study. The study did not track attendance.</p>
+        <div class="hub-study-links">
+          <a class="btn-primary" href="/cold-calling-benchmark-calculator/" data-hub-action="compare">Compare my results <span aria-hidden="true">↗</span></a>
+          <a href="/resources/b2b-cold-calling-report/#cite" data-hub-action="cite">Cite the study</a>
+        </div>
+      </div>
+      <div class="hub-formula">
+        <div class="hub-period"><time datetime="2026-10-23">23 October</time> – <time datetime="2026-12-01">1 December 2026</time></div>
+        <div class="hub-numbers" aria-hidden="true">
+          <div><b>24,901</b> outbound dials</div><span>÷</span><div><b>201</b> logged bookings</div>
+        </div>
+        <div class="hub-answer" aria-hidden="true"><b>≈ 124</b> dials per booking</div>
+      </div>
+    </div>
+  </section>
+
+  {% macro routeCard(card) %}
+    <a class="library-route-card{% if card.url == '/resources/cold-call-scripts/' %} library-route-featured{% elif card.url == '/articles/' %} library-route-all{% endif %}"{% if card.id %} id="{{ card.id }}"{% endif %} href="{{ card.url }}" data-hub-route="{{ card.type or 'Resource' }}" data-search="{{ card.terms | default('') | escape }}">
+      <span>{{ card.label | escape }}</span><h3>{{ card.title | escape }}</h3><p>{{ card.description | escape }}</p><strong>{{ card.action | escape }}</strong>
+    </a>
+  {% endmacro %}
 
 {{ awardPanel("recognition-library", "library", "Free sales resources from an award-winning B2B calling agency.", "Practical scripts, guides and planning tools from the team behind CallTeam’s internationally recognised outbound services.") }}
 <section class="library-routes" aria-labelledby="library-routes-heading">
     <div class="container-wide">
       <div class="library-section-heading">
         <div><div class="section-label">Choose your route</div><h2 id="library-routes-heading">One library. Five working collections.</h2></div>
-        <p>Use the collection closest to the task. Cross-links connect the strategy, people, talk track, resistance and quality standard behind it.</p>
+        <p>Choose an industry, a buyer or an objection. Browse the collections below or <a href="#library-finder">filter all resources</a>.</p>
       </div>
       <div class="library-route-grid">
-        <article class="library-route-card ctce-library-card" id="chrome-library" data-chrome-promo="library"><span>Free Chrome extension</span><h3><a href="{{ chromeExtension.url }}">Cold Call Script Picker</a></h3><p>Keep 110 B2B scripts beside your dialer. Find a buyer or industry, copy an opener and read an objection reply.</p>{{ storeBadge("library") }}<a class="ctce-library-details" href="{{ chromeExtension.url }}">See the free Chrome extension →</a></article>
-        <a href="/resources/cold-call-scripts/" class="library-route-card library-route-featured"><span>01 · Talk tracks</span><h3>Cold-Call Scripts</h3><p>{{ callScripts.length }} complete, copyable B2B scripts with targeting, qualification, objections and campaign context.</p><strong>Browse the scripts →</strong></a>
-        <a href="/resources/outbound-playbooks/industries/" class="library-route-card"><span>02 · Markets</span><h3>Industry Playbooks</h3><p>Plan the message, triggers, discovery path and next step around how a specific market operates.</p><strong>Browse industry playbooks →</strong></a>
-        <a href="/resources/outbound-playbooks/buyers/" class="library-route-card"><span>03 · People</span><h3>Buyer Playbooks</h3><p>Reach CFOs, CIOs, operations leaders, procurement and multi-person buying committees.</p><strong>Browse buyer playbooks →</strong></a>
-        <a href="/articles/cold-call-objection-handling/" class="library-route-card"><span>04 · Resistance</span><h3>Objection Database</h3><p>Clarify timing, budget, incumbent, access, trust and change-risk objections without forcing the call.</p><strong>Open the database →</strong></a>
-        <a href="/resources/outbound-campaign-strategy/" class="library-route-card"><span>05 · Operating system</span><h3>Qualification and Campaign Strategy</h3><p>Build the ICP, calling motion, accepted-meeting standard, compliance, metrics and 90-day plan.</p><strong>Build the campaign system →</strong></a>
-        <a href="/articles/" class="library-route-card library-route-all"><span>Complete index</span><h3>All B2B Sales Articles</h3><p>Browse every article by its established SEO topic cluster while keeping the new task-based library structure.</p><strong>View the article index →</strong></a>
-        <a href="/b2b-lead-list-checker/" class="library-route-card"><span>Free calling tool</span><h3>B2B Lead List Checker</h3><p>Drop in your CSV to see which cell phones to call first and which leads need fixing.</p><strong>Check my lead list</strong></a>
-        <!-- ROI calculator link -->
-        <a href="/b2b-lead-generation-roi-calculator/" class="library-route-card"><span>Free planning tool</span><h3>B2B Lead Generation ROI Calculator</h3><p>Use your campaign costs, conversion assumptions and customer economics to explore returns and break-even.</p><strong>Calculate your campaign economics →</strong></a>
-        <!-- /ROI calculator link -->
-      <!-- Campaign preview link -->
-      <a href="/b2b-outbound-campaign-planner/" class="library-route-card"><span>Free campaign planning</span><h3>Your B2B Campaign Preview</h3><p>Choose your offer and target buyers. Get an opening, qualification questions and resources selected for your market.</p><strong>Build my campaign preview →</strong></a>
-      <!-- /Campaign preview link -->
-      <a class="library-route-card" id="cta-library-agency-pricing-report" href="/resources/b2b-lead-generation-pricing-report/"><span>Agency buying guide</span><h3>2027 B2B Lead Generation Pricing Report</h3><p>See ten agencies’ prices, fees, billing terms and the work each one includes.</p><strong>Compare agency prices →</strong></a>
-      <a class="library-route-card" href="/resources/b2b-cold-calling-report/"><span>Campaign research</span><h3>2027 B2B Cold Calling Report</h3><p>See how often six reps booked a meeting across 24,901 outbound dials.</p><strong>Read the cold calling benchmarks →</strong></a>
-      <a class="library-route-card" href="/resources/cold-call-to-signed-client-study/"><span>Campaign research</span><h3>From 2,841 U.S. Cold Dials to One Signed Client</h3><p>Follow one sample through meetings booked, attendance, quotes and a signed deal.</p><strong>Read the dial-to-client study →</strong></a>
-      <a class="library-route-card" href="/resources/cold-call-follow-up-after-no-answer/"><span>Cold call follow-up</span><h3>What to Do After an Unanswered B2B Cold Call</h3><p>Decide when to try again, what to say and how to log a callback.</p><strong>Get the callback tracker →</strong></a>
-      <a class="library-route-card" href="/resources/how-hotels-find-local-corporate-accounts/"><span>Hotel corporate sales</span><h3>How Hotels Find Local Corporate Accounts</h3><p>Find local companies that book rooms and ask about their next stay.</p><strong>Get the hotel prospecting worksheet →</strong></a>
-      <a class="library-route-card" href="/resources/how-to-test-a-b2b-appointment-setting-company/"><span>Appointment setting buyers</span><h3>How to Test a B2B Appointment Setting Company for U.S. Sales</h3><p>Run a five-minute practice call with the rep who’ll call your prospects.</p><strong>Get the test call scorecard →</strong></a>
-      <a class="library-route-card" href="/resources/us-credit-union-prospect-list-for-fintech-sales/"><span>Fintech sales</span><h3>How to Build a U.S. Credit Union Prospect List for Fintech Sales</h3><p>See six Colorado matches and the questions that qualify a lending software demo.</p><strong>Get the credit union prospect worksheet →</strong></a>
-      <a class="library-route-card" href="/resources/how-to-book-b2b-appointments-canada/"><span>Canadian sales playbook</span><h3>How to book B2B appointments in Canada</h3><p>Choose local buyers, practise the opener and see what to pass to the sales rep.</p><strong>Use the Canadian playbook</strong></a>
-      <a class="library-route-card" href="/resources/canadian-b2b-cold-calling-report/"><span>Canadian campaign research</span><h3>2027 Canadian B2B Cold Calling Report</h3><p>One Alberta campaign booked 30 meetings. See how many took place and how CallTeam counted them.</p><strong>Read the Canadian report</strong></a>
-      <a class="library-route-card" href="/resources/best-saas-appointment-setting-companies/"><span>SaaS agency buying guide</span><h3>5 Best SaaS Appointment Setting Companies</h3><p>Compare prices, buyer roles, demo qualification and what goes to sales.</p><strong>Choose a SaaS demo partner →</strong></a>
-      <a class="library-route-card" href="/resources/best-pay-per-appointment-companies/"><span>Agency buying guide</span><h3>Best Pay-Per-Appointment Companies for B2B</h3><p>Compare billing triggers, setup fees, minimums and what happens when the buyer misses the meeting.</p><strong>Compare pay-per-meeting providers</strong></a>
-      <a class="library-route-card" href="/resources/best-outsourced-sdr-companies/"><span>SDR agency buying guide</span><h3>6 Best Outsourced SDR Companies for B2B</h3><p>Compare assigned reps, coaching, backup coverage and billing cycles.</p><strong>Compare outsourced SDR providers →</strong></a>
-      <a class="library-route-card" href="/resources/best-cybersecurity-appointment-setting-companies/"><span>Cybersecurity agency buying guide</span><h3>5 Best Cybersecurity Appointment Setting Companies</h3><p>Compare outreach to security buyers, published fees and what goes in a qualified meeting handoff.</p><strong>Compare cybersecurity providers →</strong></a>
-      <a class="library-route-card" href="/resources/best-commercial-contractor-lead-generation-companies/"><span>Contractor agency buying guide</span><h3>5 Best Lead Generation Companies for Commercial Contractors</h3><p>Compare prices, property buyer coverage, site walkthroughs and bid qualification.</p><strong>Compare commercial contractor providers →</strong></a>
-      <a class="library-route-card" href="/resources/best-staffing-agency-lead-generation-companies/"><span>Staffing agency buying guide</span><h3>7 Best Lead Generation Companies for Staffing Agencies</h3><p>Compare published prices, calling scope and the hiring details an employer meeting should include.</p><strong>Compare staffing lead generation companies</strong></a>
-      <a class="library-route-card" href="/compare/belkins-vs-callbox/"><span>Agency comparison</span><h3>Belkins vs Callbox</h3><p>Compare retainers, meeting packages, campaign pods and the first three months of costs.</p><strong>Compare the offers →</strong></a>
-      <a class="library-route-card" href="/compare/belkins-vs-salesroads/"><span>Agency comparison</span><h3>Belkins vs SalesRoads</h3><p>Compare managed retainers, dedicated SDR pricing and what counts as a meeting.</p><strong>Compare pricing and outreach</strong></a>
-      <a class="library-route-card" id="cta-library-lead-providers" href="/resources/b2b-lead-providers/"><span>Free data buying tools</span><h3>Best B2B Lead Generation Databases</h3><p>Compare 10 providers, including Apollo, ZoomInfo and AeroLeads. Blunt verdicts, a free test scorecard and a cost-per-contact calculator.</p><strong>Choose where to buy leads →</strong></a>
-      <a class="library-route-card" href="/resources/best-b2b-intent-data-providers/"><span>Buyer research guide</span><h3>10 Best B2B Intent Data Providers in 2027</h3><p>Compare signal sources, prices and which companies or people each tool can identify.</p><strong>Compare intent data providers</strong></a>
-      <a class="library-route-card" id="cta-library-enrichment" href="/resources/best-waterfall-enrichment-tools/"><span>Phone data buying guide</span><h3>Best Waterfall Enrichment Tools</h3><p>Compare Apollo, FullEnrich, BetterContact, Findymail and Clay on missing phone numbers and usable results.</p><strong>Compare phone number enrichment →</strong></a>
-      <a class="library-route-card" id="cta-library-lead-buying" href="/resources/how-to-buy-cold-calling-leads/"><span>Free calling-list tools</span><h3>Mobile or Company Number First?</h3><p>Decide what to call next, handle voicemail and AI screening, and download a blank calling-list template.</p><strong>Plan the next call →</strong></a>
-      <a class="library-route-card" id="cta-library-dialers" href="/resources/best-cold-calling-dialers/"><span>Free software buying tools</span><h3>10 Best Cold Calling Dialers</h3><p>Compare Nooks, Orum, Close, Apollo and six more. Check real plan costs and run a useful trial with a free calculator and scorecard.</p><strong>Choose your calling setup →</strong></a>
-      <a class="library-route-card" id="cta-library-caller-reputation" href="/resources/business-calls-showing-as-spam-likely/"><span>Caller ID troubleshooting</span><h3>Business Calls Showing as Spam Likely?</h3><p>Find the registration and dispute routes for Hiya, First Orion, TNS and other US starting points.</p><strong>Track down a spam label →</strong></a>
-      <a class="library-route-card" id="cta-library-cold-email" href="/resources/best-cold-email-software/"><span>Email outreach buying desk</span><h3>Best Cold Email Software for B2B Sales</h3><p>Compare ten tools, including Instantly, Smartlead, Apollo and lemlist. Clear prices, shared-team costs and blunt verdicts.</p><strong>Compare cold email software →</strong></a>
-      <a class="library-route-card" id="cta-library-crm" href="/resources/best-crm-for-outbound-sales/"><span>CRM buying desk</span><h3>Best CRMs for Outbound Sales</h3><p>Compare seven CRMs, including Close, HubSpot and monday. Simple costs, blunt verdicts and a reusable calling-workflow checklist.</p><strong>Choose your CRM →</strong></a>
-      <a class="library-route-card" id="cta-library-outside-sales-crm" href="/resources/best-crm-for-outside-sales/"><span>Field sales software</span><h3>Best CRMs for Outside Sales Reps</h3><p>Compare routes, territories, offline work and five-rep pricing across ten tools.</p><strong>Compare outside sales CRMs →</strong></a>
-      <a class="library-route-card" id="cta-library-hubspot-alternatives" href="/resources/hubspot-alternatives/"><span>CRM upgrade and switching decision</span><h3>Best HubSpot CRM Alternatives</h3><p>Compare eight alternatives, five-user licence costs and extra fees. Decide whether to keep, upgrade or replace HubSpot.</p><strong>Check the alternatives to HubSpot →</strong></a>
-      <a class="library-route-card" id="cta-library-apollo-alternatives" href="/resources/apollo-alternatives/"><span>Apollo buying decision</span><h3>Best Apollo Alternatives for Cold Calling</h3><p>Compare nine options, phone credits and real buying limits. Decide whether to keep Apollo, add another source or switch.</p><strong>Compare Apollo alternatives →</strong></a>
-      <a class="library-route-card" id="cta-library-apollo-vs-zoominfo" href="/resources/apollo-vs-zoominfo/"><span>Two-provider buying decision</span><h3>Apollo vs ZoomInfo</h3><p>Compare prices for one, three and five users, phone data, credits and exports. Get CallTeam’s verdict and five copyable quote questions.</p><strong>Compare Apollo and ZoomInfo →</strong></a>
-      <a class="library-route-card" id="cta-library-zoominfo-alternatives" href="/resources/zoominfo-alternatives/"><span>ZoomInfo buying decision</span><h3>Best ZoomInfo Alternatives for Small Sales Teams</h3><p>Compare eight options, published prices, phone access and contract limits. Copy five questions to send before a demo or renewal.</p><strong>Compare ZoomInfo alternatives →</strong></a>
-      <a class="library-route-card" id="cta-library-nooks-alternatives" href="/resources/nooks-alternatives/"><span>Small-team dialer comparison</span><h3>Nooks Alternatives: Prices and Our Verdict</h3><p>Compare eight alternatives, paid-seat minimums and add-ons. See subscription costs for one, five and ten callers.</p><strong>Decide whether you need Nooks →</strong></a>
-      <a class="library-route-card" id="cta-library-sales-navigator" href="/resources/linkedin-sales-navigator-lead-generation/"><span>Prospecting and contact data</span><h3>Sales Navigator vs Apollo for Lead Generation</h3><p>Compare prices, contact access and research value. Use a free prospect brief to prepare the first call.</p><strong>Choose your prospecting workflow →</strong></a>
-      <a class="library-route-card" id="cta-library-phantombuster" href="/resources/phantombuster-alternatives/"><span>Lead generation software</span><h3>Best PhantomBuster Alternatives</h3><p>Compare eight replacements for exports, contact enrichment and LinkedIn outreach. See prices, limits and our verdict.</p><strong>Choose a PhantomBuster replacement →</strong></a>
-      <a class="library-route-card" id="cta-library-linkedin-automation" href="/resources/best-linkedin-automation-tools/"><span>LinkedIn outreach software</span><h3>Best LinkedIn Automation Tools</h3><p>Compare eight tools, sender costs, reply handling and blunt CallTeam verdicts.</p><strong>Compare LinkedIn automation tools →</strong></a>
-      <a class="library-route-card" id="cta-library-dialing-methods" href="/resources/auto-dialer-vs-predictive-dialer/"><span>Choose a calling method</span><h3>Auto Dialer vs Predictive Dialer</h3><p>Power, parallel and predictive explained with brand examples, costs and a copyable session brief.</p><strong>Choose how the calls should run →</strong></a>
-      <a class="library-route-card" id="cta-library-first-crm" href="/resources/best-crm-for-small-businesses/"><span>Your first CRM</span><h3>Best CRM for Small Businesses</h3><p>Compare nine options, one-, three- and five-user costs, free-plan limits and a first-week setup plan.</p><strong>Choose your first CRM →</strong></a>
-      <a class="library-route-card" id="cta-library-gong-alternatives" href="/resources/gong-alternatives/"><span>Call recording and coaching software</span><h3>10 Best Gong Alternatives</h3><p>Compare published prices, coaching features and costs for one, three or five users. Find the tool your team will actually use.</p><strong>Compare Gong competitors →</strong></a>
-      <a class="library-route-card" id="cta-library-ai-roleplay" href="/resources/best-ai-cold-call-roleplay-tools/"><span>Sales practice tools</span><h3>Best AI Cold Call Roleplay Tools</h3><p>Compare Hyperbound, Yoodli, PitchMonster and Gong AI Trainer. Copy a trial scorecard for your SDRs.</p><strong>Choose a cold call practice tool →</strong></a>
-      <a class="library-route-card" id="cta-library-outreach-salesloft" href="/resources/outreach-vs-salesloft/"><span>Sales engagement head-to-head</span><h3>Outreach vs Salesloft</h3><p>Compare sequences, calling charges, CRM sync and coaching costs. See when a simpler setup earns your money.</p><strong>Compare Outreach and Salesloft →</strong></a>
-      <a class="library-route-card" id="cta-library-orum-alternatives" href="/resources/orum-alternatives/"><span>Orum buying decision</span><h3>8 Best Orum Alternatives</h3><p>Compare parallel and power dialers, minimum seats and costs for five or ten callers. Get a clear verdict before the demo.</p><strong>Compare Orum competitors →</strong></a>
-      <a class="library-route-card" id="cta-library-salesforce-alternatives" href="/resources/salesforce-alternatives/"><span>Salesforce replacement decision</span><h3>8 Best Salesforce Alternatives</h3><p>Compare CRM prices, first-year costs and the work of switching. See when Salesforce earns its cost and when a simpler tool fits.</p><strong>Compare Salesforce competitors →</strong></a>
-      <a class="library-route-card" id="cta-library-instantly-smartlead" href="/resources/instantly-vs-smartlead/"><span>Email software head-to-head</span><h3>Instantly vs Smartlead</h3><p>Clear plan prices, contact limits, team access and a mailbox cost example. Choose the setup your campaign needs.</p><strong>Compare Instantly and Smartlead →</strong></a>
-      <!-- US campaign example link: cta-library-us-example -->
-      <a id="cta-library-us-example" href="/us-b2b-lead-generation-campaign-example/" class="library-route-card"><span>Worked campaign example</span><h3>US B2B Campaign Example</h3><p>Follow one campaign from target selection and cold call to qualification and a completed sales handoff.</p><strong>Explore the campaign →</strong></a>
-      <!-- /US campaign example link: cta-library-us-example -->
-<!-- Campaign process link: cta-library-campaign-process -->
-<a class="library-route-card" id="cta-library-campaign-process" href="/b2b-cold-calling-campaign-process/"><span>Campaign walkthrough</span><h3>Your First 60 Days With CallTeam</h3><p>See how 300 prospects move through a monthly calling plan, with repeat attempts, weekly additions and follow-ups into month two.</p><strong>See the calling plan →</strong></a>
-<!-- /Campaign process link: cta-library-campaign-process -->
+        <article class="library-route-card ctce-library-card" id="chrome-library" data-chrome-promo="library"><span>Free Chrome extension</span><h3><a href="{{ chromeExtension.url }}">Cold Call Script Picker</a></h3><p>Keep {{ chromeExtension.scriptCount }} B2B scripts beside your dialer. Find a buyer or industry, copy an opener and read an objection reply.</p>{{ storeBadge("library") }}<a class="ctce-library-details" href="{{ chromeExtension.url }}">See the free Chrome extension →</a></article>
+        {% for card in hub.routes %}{{ routeCard(card) }}{% endfor %}
         <article class="library-route-card"><span>78-second demonstration</span><h3>How CallTeam Works</h3><p>See prospect selection, human calls, follow-up and the meeting handoff.</p>{{ processVideoWatch("Watch the demonstration", "outbound-library") }}</article>
       </div>
     </div>
@@ -170,13 +149,15 @@ awardPlacements: true
   <section id="library-finder" class="library-finder-section library-global-finder" data-resource-finder data-limit="18">
     <div class="container-wide">
       <div class="library-section-heading">
-        <div><div class="section-label">Search all resources</div><h2>Find the most useful answer.</h2></div>
-        <p data-library-count aria-live="polite">Showing 18 of {{ collections.articles.length + callScripts.length }} resources</p>
+        <div><div class="section-label">Search all resources</div><h2>Browse the full library</h2></div>
+        <p data-library-count aria-live="polite">Showing 18 of {{ hub.entries.length }} resources</p>
       </div>
       <div class="library-finder-controls" role="search" aria-label="Search and filter the outbound sales library">
-        <label class="library-search"><span class="sr-only">Search the outbound sales library</span><input type="search" data-library-search placeholder="Search by buyer, industry, objection, objective or keyword" autocomplete="off"></label>
+        <label class="library-search"><span class="sr-only">Search the outbound sales library</span><input type="search" data-library-search data-clarity-mask="true" placeholder="Try a buyer, industry or tool" autocomplete="off"></label>
         <div class="library-filter-row" role="group" aria-label="Resource collections">
           <button type="button" class="is-active" data-library-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-library-filter="tools" aria-pressed="false">Tools</button>
+          <button type="button" data-library-filter="research" aria-pressed="false">Research</button>
           <button type="button" data-library-filter="scripts" aria-pressed="false">Scripts</button>
           <button type="button" data-library-filter="industries" aria-pressed="false">Industry</button>
           <button type="button" data-library-filter="buyers" aria-pressed="false">Buyer</button>
@@ -185,33 +166,26 @@ awardPlacements: true
         </div>
       </div>
       <div class="library-resource-grid">
-        {% for article in collections.articles | reverse %}
-          {% set articleSection = article.fileSlug | librarySectionFor %}
-          <article class="library-resource-card" data-library-card data-track="{{ articleSection.id }}" data-search="{{ article.data.title }} {{ article.data.description }} {{ article.data.category }} {{ article.data.cluster }} {% if article.data.topics %}{{ article.data.topics | join(' ') }}{% endif %}">
-            <div class="library-card-top"><span>{{ articleSection.shortLabel }}</span><small>{{ article.data.articleType or article.data.category }}</small></div>
-            <h3><a href="{{ article.url }}">{{ article.data.title }}</a></h3><p>{{ article.data.description }}</p>
-            <div class="library-card-footer"><span>Updated {{ article.data.modified | readableDate }}</span><a href="{{ article.url }}">Read guide →</a></div>
-          </article>
-        {% endfor %}
-        {% for script in callScripts %}
-          <article class="library-resource-card library-script-card" data-library-card data-track="scripts" data-search="{{ script.seoTitle }} {{ script.industry }} {{ script.buyers | join(' ') }} {{ script.objective }} {{ script.primaryKeyword }} {{ script.secondaryKeywords | join(' ') }}">
-            <div class="library-card-top"><span>Cold-Call Script</span><small>{{ script.category }}</small></div>
-            <h3><a href="/resources/cold-call-scripts/{{ script.slug }}/">{{ script.seoTitle }}</a></h3><p>{{ script.metaDescription }}</p>
-            <div class="library-card-footer"><span>{{ script.objective }}</span><a href="/resources/cold-call-scripts/{{ script.slug }}/">Open script →</a></div>
+        {% for item in hub.directory %}
+          <article class="library-resource-card{% if item.track == 'scripts' %} library-script-card{% endif %}" data-library-card data-track="{{ item.track }}" data-kind="{{ item.type }}" data-search="{{ item.terms | default('') | escape }}">
+            <div class="library-card-top"><span>{{ (item.label or item.type) | escape }}</span>{% if item.detail %}<small>{{ item.detail | escape }}</small>{% endif %}</div>
+            <h3><a href="{{ item.url }}">{{ item.title | escape }}</a></h3>
+            <p>{{ item.description | escape }}</p>
+            <div class="library-card-footer">
+              <span>{% if item.modified %}Updated {{ item.modified | readableDate }}{% elif item.objective %}{{ item.objective | escape }}{% else %}{{ item.type }}{% endif %}</span>
+              <a href="{{ item.url }}" aria-label="Open {{ item.title | escape }}">{% if item.type == "Case studies" %}View cases{% else %}Open {{ item.type | lower }}{% endif %} →</a>
+            </div>
           </article>
         {% endfor %}
       </div>
       <p class="library-empty-state" data-library-empty hidden>No resources match that search. Try a buyer title, industry, objection or campaign problem.</p>
-      <div class="library-load-row"><button type="button" class="btn-secondary" data-library-more>Show all {{ collections.articles.length + callScripts.length }} resources</button></div>
+      <div class="library-load-row"><button type="button" class="btn-secondary" data-library-more>Show all {{ hub.entries.length }} resources</button></div>
     </div>
   </section>
 
-<!-- Cybersecurity service link: cta-library-cybersecurity-service -->
-<section aria-label="Cybersecurity campaign support" style="padding: 0 0 56px;"><div class="container-wide"><a class="library-route-card" id="cta-library-cybersecurity-service" href="/services/cybersecurity-lead-generation/"><span>Managed cybersecurity outreach</span><h3>Put the cybersecurity resources to work.</h3><p>Explore the service behind the playbook and script: targeted calling, qualification and meetings prepared for your sales team.</p><strong>See Cybersecurity Lead Generation Services →</strong></a></div></section>
-<!-- /Cybersecurity service link: cta-library-cybersecurity-service -->
-<!-- Event follow-up link: cta-library-event-follow-up -->
-<section aria-label="Event follow-up resources and support" style="padding: 0 0 56px;"><div class="container-wide"><a class="library-route-card" id="cta-library-event-follow-up" href="/services/trade-show-lead-follow-up/"><span>Event follow-up plan and free template</span><h3>Put your event contacts into a calling plan.</h3><p>See contact priorities, an illustrative two-week workflow and the handoff to sales. Download the intake template or explore managed follow-up.</p><strong>Explore Trade Show Lead Follow-Up →</strong></a></div></section>
-<!-- /Event follow-up link: cta-library-event-follow-up -->
+  {% for card in hub.services %}
+    <section aria-label="{{ card.label }}" class="hub-service"><div class="container-wide">{{ routeCard(card) }}</div></section>
+  {% endfor %}
   <section class="cta-band library-final-cta">
     <div class="section-label">Need execution, not another document?</div>
     <h2>CallTeam can build the list, make the calls and qualify the right next step.</h2>
@@ -219,4 +193,4 @@ awardPlacements: true
     <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book a Free B2B Strategy Call</a>
   </section>
 </main>
-<script src="/assets/js/outbound-library.js" defer></script>
+<script src="/assets/js/library/outbound-library.js" defer></script>
