@@ -1,0 +1,2189 @@
+{
+  "CT-R029": {
+    "title": "Cold Call Script for Selling AI Voice Agents",
+    "description": "Selling voice agents to contact centres? Ask how missed calls are handled after hours and what happens when a customer asks for a person.",
+    "lead": "Find out when a caller needs a person and what can wait until morning.",
+    "question": "When customers call after hours, what happens if nobody picks up?",
+    "audience": [
+      "A voice AI sales rep",
+      "A contact centre director",
+      "A demo of an after-hours call"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Book voice AI demos",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/case-studies/saas-demo-appointment-setting/",
+      "From software demo to opportunity",
+      "In a campaign for a commercial real estate data platform, 11 qualified demos led to four sales opportunities.",
+      "Count how many supervisors agree to test a handoff after the demo."
+    ],
+    "reply": "Our customers want a human.",
+    "follow": "If someone asks for a person at nine tonight, who can take that call?",
+    "dialogue": "Buyer: Our customers want a human.\nYou: If someone asks for a person at nine tonight, who can take that call?\n\nBuyer: There’s an on-call team for urgent issues. The rest go to voicemail.\nYou: What do people leave messages about most often?\n\nBuyer: Mostly delivery times. We call them back in the morning.\nYou: We could try a delivery question first, then have the caller ask for a person so you can hear the handoff.\n\n[If the buyer is interested]\nYou: Would you have ten minutes on Thursday to listen to both parts with your evening supervisor?\n\n[If every call needs a person]\nYou: Sounds like a live answering service makes more sense for you. Thanks for walking me through it.",
+    "questions": [
+      "How many calls do you return on a typical morning?",
+      "What do people leave messages about most often?",
+      "Who decides which calls can wait until morning?",
+      "What happens if the caller changes their mind and asks for a person?"
+    ],
+    "bridge": "We could try a delivery question first, then have the caller ask for a person so you can hear the handoff.",
+    "ask": "Would you have ten minutes on Thursday to listen to both parts with your evening supervisor?",
+    "why": "A delivery question gives the director a concrete way to judge both the answer and the transfer.",
+    "coaching": [
+      "Listen for routine messages that tie up the morning team.",
+      "Let the supervisor pick the exact words a caller might use to ask for a person."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ]
+  },
+  "CT-R081": {
+    "title": "Microsoft 365 Cold Call Script for MSPs",
+    "description": "Call IT directors about Microsoft 365 support. Find out who handles late departures, respond to an existing MSP and suggest a short offboarding review.",
+    "lead": "Ask who handles account changes when the IT team is off duty.",
+    "question": "When someone leaves on a Friday afternoon, who closes out their Microsoft 365 account?",
+    "audience": [
+      "A managed services rep",
+      "An IT director",
+      "A review of one employee departure"
+    ],
+    "service": [
+      "msp-lead-generation",
+      "Reach Microsoft 365 buyers",
+      "CallTeam contacts IT leaders to find out what their current provider covers and where they need support."
+    ],
+    "evidence": [
+      "/case-studies/it-disaster-recovery-appointment-setting/",
+      "IT disaster recovery outreach",
+      "CallTeam booked 22 meetings in six months for a disaster recovery provider.",
+      "Track how many IT leads join the review and identify a real coverage gap."
+    ],
+    "reply": "We have an MSP for that.",
+    "follow": "Do they also handle requests that come in after their desk closes?",
+    "dialogue": "Buyer: We have an MSP for that.\nYou: Do they also handle requests that come in after their desk closes?\n\nBuyer: Our IT lead takes those. She has to check with HR first.\nYou: How does she know when HR has signed off?\n\nBuyer: Usually a phone call, then she updates the ticket on Monday.\nYou: We could look at how that approval gets from HR to the person on duty. A sample ticket is enough.\n\n[If the buyer is interested]\nYou: Could we take fifteen minutes with your IT lead to walk through a Friday request, without any account details?\n\n[If the provider covers evenings]\nYou: Sounds like you already have the coverage you need. I’ll leave that with you.",
+    "questions": [
+      "Where do urgent requests go if the IT lead is away?",
+      "How does the IT lead know HR has approved the change?",
+      "Who confirms the request is complete?",
+      "How often do after-hours requests come in?"
+    ],
+    "bridge": "We could look at how that approval gets from HR to the person on duty. A sample ticket is enough.",
+    "ask": "Could we take fifteen minutes with your IT lead to walk through a Friday request, without any account details?",
+    "why": "A Friday departure makes the division of work between HR, IT and the provider easy to describe.",
+    "coaching": [
+      "An informal phone call may be the only record until Monday.",
+      "Ask the IT lead to show where a completed request would be recorded on a blank form."
+    ],
+    "serviceCard": [
+      "MSP lead generation",
+      "Focus on accounts that fit your support area, service model and contract timing."
+    ],
+    "triggers": [
+      "Weekend support hours",
+      "An upcoming office move",
+      "A new HR platform",
+      "A change in service provider"
+    ]
+  },
+  "CT-R098": {
+    "title": "Commercial HVAC Cold Call Script for Maintenance Contracts",
+    "description": "Call a facilities manager about a commercial HVAC contract. Handle “We already have a contractor” and ask for a site visit before pricing new units.",
+    "lead": "Check which units the current maintenance contract covers before quoting.",
+    "question": "When you add a rooftop unit, does it go straight onto your maintenance contract?",
+    "audience": [
+      "An HVAC service rep",
+      "A facilities manager",
+      "A site visit for uncovered units"
+    ],
+    "service": [
+      "commercial-contractor-lead-generation",
+      "Find commercial HVAC contracts",
+      "CallTeam speaks with facilities teams about upcoming work, service agreements and site visits."
+    ],
+    "evidence": [
+      "/resources/cold-call-to-signed-client-study/",
+      "From first call to signed client",
+      "In one U.S. study of 2,841 dials, CallTeam logged ten bookings. Eight meetings took place, four opportunities reached the quote stage and one signed.",
+      "For HVAC, record the site visit, the quote and the signed agreement separately."
+    ],
+    "reply": "We already have a contractor.",
+    "follow": "Did they add the newest units to the service list on their last visit?",
+    "dialogue": "Buyer: We already have a contractor.\nYou: Did they add the newest units to the service list on their last visit?\n\nBuyer: I’m not sure. We added two for the new tenant.\nYou: Who looks after those two until the list gets updated?\n\nBuyer: That’s what I need to check with the property manager.\nYou: I can price just those two units if there’s a gap. The rest of the building can stay with your contractor.\n\n[If the buyer is interested]\nYou: If they’re missing from the list, could we meet on site for fifteen minutes before the tenants arrive?\n\n[If all units are covered]\nYou: Great, that saves us both a visit. Thanks for checking.",
+    "questions": [
+      "Which units were installed after the contract started?",
+      "Who handles repairs on units waiting to be added?",
+      "When is the next scheduled service visit?",
+      "Who keeps the equipment list up to date?"
+    ],
+    "bridge": "I can price just those two units if there’s a gap. The rest of the building can stay with your contractor.",
+    "ask": "If they’re missing from the list, could we meet on site for fifteen minutes before the tenants arrive?",
+    "why": "A new unit can have a different service date from the rest of the building. The equipment list settles the question.",
+    "coaching": [
+      "A tenant may have added equipment since the last inspection.",
+      "Check the service list before asking the manager to arrange building access."
+    ],
+    "serviceCard": [
+      "Commercial contractor lead generation",
+      "Identify the properties in your service area that are accepting bids or arranging walkthroughs."
+    ],
+    "triggers": [
+      "New rooftop units",
+      "A change of tenant",
+      "A contract anniversary",
+      "An updated equipment list"
+    ]
+  },
+  "CT-R095": {
+    "title": "Hotel Guest Messaging Cold Call Script for Front Desks",
+    "description": "Ask hotel managers how staff handle guest texts, assign a request to housekeeping and confirm delivery. Includes a reply when the hotel already has messaging.",
+    "lead": "Follow one request from the front desk to housekeeping and back.",
+    "question": "When a guest texts for extra towels, how does the front desk know they arrived?",
+    "audience": [
+      "A hospitality software rep",
+      "A director of rooms",
+      "A walkthrough of a guest request"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Book hotel software demos",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/",
+      "How long did booking calls last?",
+      "Across 201 calls logged as booked in CallTeam’s U.S. study, the median call lasted 3 minutes and 16 seconds.",
+      "Keep the first call to one request. Save the screen demonstration for the desk supervisor."
+    ],
+    "reply": "Guests can already message us.",
+    "follow": "Once the desk forwards the request, who lets the guest know it’s done?",
+    "dialogue": "Buyer: Guests can already message us.\nYou: Once the desk forwards the request, who lets the guest know it’s done?\n\nBuyer: Usually the desk, if housekeeping calls back.\nYou: What happens when the request comes in just before a shift change?\n\nBuyer: The next shift checks the chat and calls upstairs again.\nYou: I can show you how the evening clerk would see who took the request and when the towels arrived.\n\n[If the buyer is interested]\nYou: Could we run that example with a front desk supervisor for ten minutes between checkout and check-in?\n\n[If the desk already sees delivery]\nYou: That covers the handoff I was calling about. I’ll let you get back to your guests.",
+    "questions": [
+      "How do staff accept a request from the desk?",
+      "What happens when the request comes in just before a shift change?",
+      "Who lets the guest know the request is complete?",
+      "Which requests need a call back to the guest?"
+    ],
+    "bridge": "I can show you how the evening clerk would see who took the request and when the towels arrived.",
+    "ask": "Could we run that example with a front desk supervisor for ten minutes between checkout and check-in?",
+    "why": "The guest gets a reply only if someone knows the job is done. A shift change makes any missing step easier to spot.",
+    "coaching": [
+      "A forwarded text tells you little about whether anyone has taken the job.",
+      "Have the next clerk find an unfinished request without calling upstairs."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ],
+    "triggers": [
+      "A new guest texting option",
+      "Longer reception hours",
+      "A change in housekeeping shifts",
+      "An upcoming booking peak"
+    ]
+  },
+  "CT-R039": {
+    "title": "Digital Marketing Cold Call Script for Paid Media",
+    "description": "Call a marketing director about paid media. Trace one campaign from ad click to sales meeting and offer a review that keeps the current agency involved.",
+    "lead": "Start with the leads sales accepted before discussing ad spend.",
+    "question": "Which of your paid channels is hardest to tie back to revenue?",
+    "audience": [
+      "A digital agency rep",
+      "A marketing director",
+      "A review of one paid campaign"
+    ],
+    "service": [
+      "professional-services-lead-generation",
+      "Meet paid media buyers",
+      "CallTeam finds the person responsible for the project and checks whether they are considering outside help."
+    ],
+    "evidence": [
+      "/case-studies/professional-services-appointment-setting/",
+      "Professional services outreach",
+      "A professional services campaign led to six qualified meetings, three opportunities and one new client in 90 days.",
+      "For paid media, compare booked reviews with the number that lead to a request for a proposal."
+    ],
+    "reply": "We already have an agency.",
+    "follow": "When you review results together, can you see which leads turned into sales conversations?",
+    "dialogue": "Buyer: We already have an agency.\nYou: When you review results together, can you see which leads turned into sales conversations?\n\nBuyer: For search, yes. Our paid social report stops at form fills.\nYou: How do you decide whether to renew that campaign?\n\nBuyer: Sales sends us a spreadsheet at the end of the month.\nYou: We could compare the totals in those two reports before you commit next month’s budget. No account access needed.\n\n[If the buyer is interested]\nYou: Would it help to spend fifteen minutes on one campaign with whoever prepares the sales numbers?\n\n[If they already track sales by campaign]\nYou: Sounds like you have a good handle on it. Thanks for the time.",
+    "questions": [
+      "What can you trace from an ad click to a meeting today?",
+      "How do you decide whether to renew that campaign?",
+      "Which leads did sales accept last month?",
+      "Who checks the lead totals against the CRM?"
+    ],
+    "bridge": "We could compare the totals in those two reports before you commit next month’s budget. No account access needed.",
+    "ask": "Would it help to spend fifteen minutes on one campaign with whoever prepares the sales numbers?",
+    "why": "A buyer can explain a gap between two reports without sharing ad spend or blaming the agency.",
+    "coaching": [
+      "A campaign can look busy even when few enquiries reach sales.",
+      "Agree on the date range and the definition of an accepted lead before comparing totals."
+    ],
+    "serviceCard": [
+      "Lead generation for professional services",
+      "Define the types of assignments your firm can take on and when a prospect is ready to bring in an adviser."
+    ]
+  },
+  "CT-R087": {
+    "title": "B2B SEO Agency Cold Call Script for Better Leads",
+    "description": "Selling SEO to B2B companies? Ask which enquiries became real sales conversations, handle an existing agency and offer a focused service page review.",
+    "lead": "Ask which enquiries the sales team would actually take again.",
+    "question": "When people find your site through Google, what kind of work do they ask you to quote?",
+    "audience": [
+      "An SEO agency rep",
+      "A B2B marketing lead",
+      "A review of one service page"
+    ],
+    "service": [
+      "professional-services-lead-generation",
+      "Meet B2B marketing teams",
+      "CallTeam finds the person responsible for the project and checks whether they are considering outside help."
+    ],
+    "evidence": [
+      "/resources/cold-call-to-signed-client-study/",
+      "From first call to signed client",
+      "In one U.S. study of 2,841 dials, CallTeam logged ten bookings. Eight meetings took place, four opportunities reached the quote stage and one signed.",
+      "Follow search enquiries through to quotes so a rise in form fills has some context."
+    ],
+    "reply": "We pay an SEO firm already.",
+    "follow": "Which of the enquiries they bring in would you like more of?",
+    "dialogue": "Buyer: We pay an SEO firm already.\nYou: Which of the enquiries they bring in would you like more of?\n\nBuyer: Commercial jobs. Most of the forms are from homeowners.\nYou: When someone lands on your main service page, how soon can they tell you serve businesses?\n\nBuyer: Probably halfway down, after the photos.\nYou: We could compare that page with the wording your best commercial customers use when they call.\n\n[If the buyer is interested]\nYou: Would you have ten minutes to look at the page together and pick one change to test with your agency?\n\n[If the right buyers already enquire]\nYou: That sounds like a good fit. I’ll leave you to it. Thanks for taking the call.",
+    "questions": [
+      "Which type of customer brings you the most repeat work?",
+      "When someone lands on your main service page, how soon can they tell you serve businesses?",
+      "Which enquiries does the sales team turn down?",
+      "Which service should the page make easier to find?"
+    ],
+    "bridge": "We could compare that page with the wording your best commercial customers use when they call.",
+    "ask": "Would you have ten minutes to look at the page together and pick one change to test with your agency?",
+    "why": "The mix of residential and commercial enquiries gives both sides a concrete way to judge lead quality.",
+    "coaching": [
+      "Listen for a gap between the jobs advertised and the ones people ask about.",
+      "Ask sales to select a recent enquiry they would have liked to receive again."
+    ],
+    "serviceCard": [
+      "Lead generation for professional services",
+      "Define the types of assignments your firm can take on and when a prospect is ready to bring in an adviser."
+    ],
+    "triggers": [
+      "A move into commercial work",
+      "New qualification rules",
+      "Updated quote forms",
+      "A change in sales territory"
+    ]
+  },
+  "CT-R091": {
+    "title": "IT Disaster Recovery Cold Call Script for MSPs",
+    "description": "Call IT directors about disaster recovery testing. Ask how business users sign off after a restore and propose a short review of an existing exercise.",
+    "lead": "Find out who confirms the team can get back to work after a restore.",
+    "question": "After your last recovery test, who confirmed the business could actually get back to work?",
+    "audience": [
+      "An IT services rep",
+      "An IT director",
+      "A review of a recovery exercise"
+    ],
+    "service": [
+      "msp-lead-generation",
+      "Book disaster recovery meetings",
+      "CallTeam contacts IT leaders to find out what their current provider covers and where they need support."
+    ],
+    "evidence": [
+      "/case-studies/it-disaster-recovery-appointment-setting/",
+      "IT disaster recovery outreach",
+      "CallTeam booked 22 meetings in six months for a disaster recovery provider.",
+      "Note whether an operations lead accepts the invitation alongside IT."
+    ],
+    "reply": "We already test our backups.",
+    "follow": "Did someone from the business try a normal task once the restore was finished?",
+    "dialogue": "Buyer: We already test our backups.\nYou: Did someone from the business try a normal task once the restore was finished?\n\nBuyer: IT signed off. I don’t think anyone from operations was there.\nYou: What would operations want to try first?\n\nBuyer: They’d want to see an order go all the way through.\nYou: We could use a sample order to agree on what a successful test looks like for both teams. We can do that on paper.\n\n[If the buyer is interested]\nYou: Would your operations lead join us for fifteen minutes before the next exercise to define that check?\n\n[If business users already sign off]\nYou: Good to hear you’ve got them involved. Thanks for explaining how you handle it.",
+    "questions": [
+      "Who decides when a restored application is ready for staff?",
+      "What would operations want to try first?",
+      "When is the next planned exercise?",
+      "What would count as a successful test for the order desk?"
+    ],
+    "bridge": "We could use a sample order to agree on what a successful test looks like for both teams. We can do that on paper.",
+    "ask": "Would your operations lead join us for fifteen minutes before the next exercise to define that check?",
+    "why": "An order is a familiar task. It gives business users a clear role in a recovery exercise.",
+    "coaching": [
+      "A successful restore may still leave an everyday task untested.",
+      "Have the business lead describe what a completed order should look like."
+    ],
+    "serviceCard": [
+      "MSP lead generation",
+      "Focus on accounts that fit your support area, service model and contract timing."
+    ],
+    "triggers": [
+      "A recovery exercise on the calendar",
+      "A recent business process change",
+      "New testing responsibilities",
+      "A service agreement review"
+    ]
+  },
+  "CT-R064": {
+    "title": "Cybersecurity Cold Call Script for Utility CISOs",
+    "description": "Reach utility CISOs about cybersecurity reviews. Ask who coordinates with operations, respect disclosure limits and suggest a planning conversation.",
+    "lead": "Keep the first call about review responsibilities. Leave system details out.",
+    "question": "When a security review needs time from operations, who brings the two teams together?",
+    "audience": [
+      "A cybersecurity sales rep",
+      "A utility CISO",
+      "A joint planning conversation"
+    ],
+    "service": [
+      "cybersecurity-lead-generation",
+      "Reach utility security leaders",
+      "CallTeam connects security providers with decision-makers and checks who should join the first discussion."
+    ],
+    "evidence": [
+      "/case-studies/manufacturing-cybersecurity-appointment-setting/",
+      "Cybersecurity outreach to manufacturers",
+      "A manufacturing cybersecurity campaign produced nine booked appointments and three sales opportunities.",
+      "For a utility, confirm that operations has a reason to attend before counting a meeting as qualified."
+    ],
+    "reply": "We keep those reviews in-house.",
+    "follow": "Would it be useful to have outside help with the planning, or is that covered too?",
+    "dialogue": "Buyer: We keep those reviews in-house.\nYou: Would it be useful to have outside help with the planning, or is that covered too?\n\nBuyer: Planning gets tight around our annual review.\nYou: Which part takes the most coordination?\n\nBuyer: Getting everyone to agree on what they need to sign off on.\nYou: We can show a blank agenda with space for each team’s decisions. We can leave your systems and schedules out of it.\n\n[If the buyer is interested]\nYou: Would you and the operations lead have fifteen minutes to see if that agenda would help?\n\n[If outside help is off the table]\nYou: Understood. I’ll leave the review with your team. Thanks for taking my call.",
+    "questions": [
+      "How far ahead do the teams agree on the agenda?",
+      "Which part takes the most coordination?",
+      "Who needs to approve the review plan?",
+      "How do you document decisions after the review?"
+    ],
+    "bridge": "We can show a blank agenda with space for each team’s decisions. We can leave your systems and schedules out of it.",
+    "ask": "Would you and the operations lead have fifteen minutes to see if that agenda would help?",
+    "why": "A planning question lets the buyer discuss coordination without disclosing details about the utility.",
+    "coaching": [
+      "Notice whether the delay comes from arranging the meeting or agreeing on responsibilities.",
+      "Offer a blank review plan and let the utility decide what belongs on it."
+    ],
+    "serviceCard": [
+      "Cybersecurity lead generation",
+      "Choose target accounts by sector, buyer responsibility and the type of review your team supports."
+    ]
+  },
+  "CT-R090": {
+    "title": "Hotel Revenue Management Cold Call Script for RMS Sales",
+    "description": "Sell hotel revenue management software with a weekend pricing example. Ask how teams handle group cancellations and compare forecasts without changing rates.",
+    "lead": "Use a busy weekend to see how the hotel makes a rate decision.",
+    "question": "When a group drops rooms for a busy weekend, how do you decide whether to change the rate?",
+    "audience": [
+      "A hotel software rep",
+      "A revenue manager",
+      "A forecast comparison for one weekend"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Book revenue software demos",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/case-studies/saas-demo-appointment-setting/",
+      "From software demo to opportunity",
+      "In a campaign for a commercial real estate data platform, 11 qualified demos led to four sales opportunities.",
+      "After a demo, check whether the manager wants to compare another weekend using the hotel’s own figures."
+    ],
+    "reply": "Our revenue manager sets every price.",
+    "follow": "What does the manager check first when those rooms come back?",
+    "dialogue": "Buyer: Our revenue manager sets every price.\nYou: What does the manager check first when those rooms come back?\n\nBuyer: Bookings since yesterday and the rates at nearby hotels.\nYou: Can they see both before the morning meeting?\n\nBuyer: One report is ready. The other takes a bit of work.\nYou: We can replay a past weekend and put those two numbers side by side. Your manager still makes the rate decision.\n\n[If the buyer is interested]\nYou: Could we use ten minutes after your next meeting to try that with a sample cancellation?\n\n[If one report already covers it]\nYou: Sounds like the morning meeting is well covered. Thanks for your time.",
+    "questions": [
+      "Which dates do you review first after a group cancellation?",
+      "Are both reports ready for the morning meeting?",
+      "How soon do released rooms show up in the forecast?",
+      "Who needs to approve a rate change?"
+    ],
+    "bridge": "We can replay a past weekend and put those two numbers side by side. Your manager still makes the rate decision.",
+    "ask": "Could we use ten minutes after your next meeting to try that with a sample cancellation?",
+    "why": "A cancelled block of rooms gives the buyer a pricing decision they can recognise and evaluate.",
+    "coaching": [
+      "A manager may have the numbers but receive them too late for the morning review.",
+      "Replay a past cancellation and ask which figure would have changed the decision."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ],
+    "triggers": [
+      "A large group cancellation",
+      "Dates with unusual demand",
+      "A new group booking policy",
+      "A change to the daily forecast"
+    ]
+  },
+  "CT-R007": {
+    "title": "AI Recruiting Cold Call Script for Talent Teams",
+    "description": "Call recruiting leaders about AI scheduling. Handle concerns about automation and walk through a rescheduled interview without handing hiring decisions to AI.",
+    "lead": "Explore interview scheduling while recruiters keep hiring decisions.",
+    "question": "When a candidate needs to move an interview, who finds a new time with the panel?",
+    "audience": [
+      "A recruiting software rep",
+      "A talent acquisition lead",
+      "A scheduling demo for one role"
+    ],
+    "service": [
+      "hr-tech-lead-generation",
+      "Find HR software buyers",
+      "CallTeam reaches HR and operations leaders to confirm where the current process falls short before arranging a demo."
+    ],
+    "evidence": [
+      "/case-studies/hr-software-lead-generation/",
+      "Workforce software outreach",
+      "CallTeam booked nine demos for a workforce software provider. Two proposals followed.",
+      "For recruiting software, track which demos progress to a test with a recruiter."
+    ],
+    "reply": "Our recruiters handle that personally.",
+    "follow": "What part would your recruiters want to keep doing themselves?",
+    "dialogue": "Buyer: Our recruiters handle that personally.\nYou: What part would your recruiters want to keep doing themselves?\n\nBuyer: Talking to the candidate. Getting three managers to agree on a time is the headache.\nYou: How often did that happen on the last role you filled?\n\nBuyer: Four or five, mostly for the final round.\nYou: We could show how a recruiter checks available times and chooses what to send. The recruiter still talks to the candidate.\n\n[If the buyer is interested]\nYou: Would you have ten minutes to try a reschedule for a sample panel with one of your recruiters?\n\n[If scheduling is easy]\nYou: Sounds like the team has that part sorted. Thanks for the quick answer.",
+    "questions": [
+      "How many people have to confirm a new interview slot?",
+      "How often did you have to reschedule interviews for the last role?",
+      "Who approves the new interview time?",
+      "How much notice do you give candidates if a time changes?"
+    ],
+    "bridge": "We could show how a recruiter checks available times and chooses what to send. The recruiter still talks to the candidate.",
+    "ask": "Would you have ten minutes to try a reschedule for a sample panel with one of your recruiters?",
+    "why": "A reschedule separates the calendar work from the judgement involved in hiring someone.",
+    "coaching": [
+      "Recruiters may want help gathering times while keeping direct contact with candidates.",
+      "Try a panel where one manager becomes unavailable at the last minute."
+    ],
+    "serviceCard": [
+      "HR technology outreach",
+      "Plan a campaign around a specific HR task, the existing system and the people who use it."
+    ]
+  },
+  "CT-R061": {
+    "title": "Banking Software Cold Call Script for Bank Operations",
+    "description": "Call bank executives about lending software. Trace a loan application from branch to underwriting and offer a walkthrough using a fictional borrower.",
+    "lead": "Ask where lending staff enter the same information twice.",
+    "question": "When a loan application moves from a branch to underwriting, what has to be typed in again?",
+    "audience": [
+      "A banking software rep",
+      "A bank operations executive",
+      "A walkthrough of a loan file"
+    ],
+    "service": [
+      "fintech-lead-generation",
+      "Meet banking software buyers",
+      "CallTeam contacts finance and operations leaders to qualify a specific use case before scheduling a meeting."
+    ],
+    "evidence": [
+      "/case-studies/credit-union-income-verification-appointment-setting/",
+      "Lending software outreach",
+      "A campaign for an income verification provider produced eight qualified meetings with credit unions and two new customers.",
+      "Record whether a lending manager can name a step worth reviewing before booking a demo."
+    ],
+    "reply": "Our core system handles applications.",
+    "follow": "Does the underwriter get everything in that system, including later updates?",
+    "dialogue": "Buyer: Our core system handles applications.\nYou: Does the underwriter get everything in that system, including later updates?\n\nBuyer: Branch staff email corrections separately.\nYou: Who checks which version the underwriter used?\n\nBuyer: A team lead compares the notes before approval.\nYou: We could use a fictional application to show how the team lead would see a correction alongside the original entry.\n\n[If the buyer is interested]\nYou: Would your lending lead have fifteen minutes to try one example with us before the next process review?\n\n[If the branch updates go straight through]\nYou: It sounds like you’ve already dealt with that step. Thanks for taking the call.",
+    "questions": [
+      "How do branch staff send a correction after an application is submitted?",
+      "Who checks which version the underwriter used?",
+      "How often does a correction hold up a file?",
+      "Where do staff check for updates to an application?"
+    ],
+    "bridge": "We could use a fictional application to show how the team lead would see a correction alongside the original entry.",
+    "ask": "Would your lending lead have fifteen minutes to try one example with us before the next process review?",
+    "why": "A correction is a small enough example to discuss without requesting borrower information.",
+    "coaching": [
+      "Look for a second version of the file travelling outside the banking system.",
+      "Ask the reviewer to find the latest correction in a fictional file."
+    ],
+    "serviceCard": [
+      "Fintech lead generation",
+      "Identify the finance teams that have a reason to evaluate a change and a person responsible for the decision."
+    ]
+  },
+  "CT-R041": {
+    "title": "B2B SaaS Cold Call Script to Book a Demo",
+    "description": "Book a B2B SaaS demo around one sales task. Ask how new leads get assigned, reply to “We use a CRM” and agree on what a useful demo should show.",
+    "lead": "Find a task the prospect wants to see before offering a demo.",
+    "question": "When a demo request comes in for an account you already know, who gets it?",
+    "audience": [
+      "A SaaS sales rep",
+      "A head of sales",
+      "A demo using a sample lead"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Book qualified SaaS demos",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/case-studies/saas-demo-appointment-setting/",
+      "From software demo to opportunity",
+      "In a campaign for a commercial real estate data platform, 11 qualified demos led to four sales opportunities.",
+      "Track how many demos lead to a second conversation with the person who manages the CRM."
+    ],
+    "reply": "We use a CRM for that.",
+    "follow": "Does the request go to the account owner even if the person uses a different email address?",
+    "dialogue": "Buyer: We use a CRM for that.\nYou: Does the request go to the account owner even if the person uses a different email address?\n\nBuyer: Sometimes a second rep gets it.\nYou: What happened the last time that came up?\n\nBuyer: Two people called the same buyer. That was awkward.\nYou: I can show you how we’d handle a new contact at an existing account. We can use sample names for both reps.\n\n[If the buyer is interested]\nYou: Would you give me ten minutes on Tuesday to see whether the request lands with the right person?\n\n[If requests always reach the owner]\nYou: Sounds like your CRM has that covered. I appreciate you walking me through it.",
+    "questions": [
+      "What happens if two contacts from one company request a demo?",
+      "When did two reps last contact the same buyer?",
+      "Who checks for duplicate assignments?",
+      "How quickly should a demo request reach the owner?"
+    ],
+    "bridge": "I can show you how we’d handle a new contact at an existing account. We can use sample names for both reps.",
+    "ask": "Would you give me ten minutes on Tuesday to see whether the request lands with the right person?",
+    "why": "The buyer can judge the demo by one result. Did the right rep get the request?",
+    "coaching": [
+      "A duplicate call can reveal a problem with how new contacts are assigned.",
+      "Let the buyer choose the account owner before you run the example."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ]
+  },
+  "CT-R070": {
+    "title": "Commercial Insurance Cold Call Script for Renewals",
+    "description": "Call a business owner before a commercial insurance renewal. Ask about a new location, handle the existing broker objection and agree on when to follow up.",
+    "lead": "Ask what has changed in the business since the last renewal.",
+    "question": "Since your last insurance renewal, have you opened another location or added equipment?",
+    "audience": [
+      "A commercial insurance broker",
+      "A business owner",
+      "A conversation ahead of renewal"
+    ],
+    "service": [
+      "financial-services-appointment-setting",
+      "Reach businesses before renewal",
+      "CallTeam identifies who manages the relationship and when the business expects to review its options."
+    ],
+    "evidence": [
+      "/resources/cold-call-to-signed-client-study/",
+      "From first call to signed client",
+      "In one U.S. study of 2,841 dials, CallTeam logged ten bookings. Eight meetings took place, four opportunities reached the quote stage and one signed.",
+      "Keep a reminder to call in September separate from a meeting or a quote request."
+    ],
+    "reply": "We already have a broker.",
+    "follow": "Have you had a chance to go over the changes with them yet?",
+    "dialogue": "Buyer: We already have a broker.\nYou: Have you had a chance to go over the changes with them yet?\n\nBuyer: We’ve mentioned the new warehouse. We haven’t sat down yet.\nYou: When do you usually start getting things together for renewal?\n\nBuyer: In September, about two months ahead.\nYou: If you want a second opinion then, I can send a short list of the warehouse details we’d ask about first.\n\n[If the buyer is interested]\nYou: Would it be useful if I emailed the list and called in early September to see if you want to compare options?\n\n[If the broker has reviewed everything]\nYou: Sounds like you’re in good hands. Thanks for your time today.",
+    "questions": [
+      "What has changed at the business since the last policy review?",
+      "How far ahead of renewal do you gather the paperwork?",
+      "Who coordinates the renewal paperwork?",
+      "When did the new location open?"
+    ],
+    "bridge": "If you want a second opinion then, I can send a short list of the warehouse details we’d ask about first.",
+    "ask": "Would it be useful if I emailed the list and called in early September to see if you want to compare options?",
+    "why": "The owner can share the renewal month and decide whether another conversation is worthwhile.",
+    "coaching": [
+      "The owner may be happy with the broker and still have a change to discuss.",
+      "Get permission to follow up in a specific month and confirm what the owner wants to receive."
+    ],
+    "serviceCard": [
+      "Financial services appointments",
+      "Set the criteria for an introduction and agree on the details your adviser needs before the meeting."
+    ]
+  },
+  "CT-R033": {
+    "title": "Recruitment Agency Cold Call Script for Global Hiring Teams",
+    "description": "Call talent leaders about international hiring. Ask about the first role in a new market, work with internal recruiters and agree on a candidate brief.",
+    "lead": "Ask where the team is hiring and what is slowing the search.",
+    "question": "When you hire in a new country, which role usually takes the longest to fill?",
+    "audience": [
+      "An international recruiter",
+      "A head of talent",
+      "A brief for one hard-to-fill role"
+    ],
+    "service": [
+      "staffing-agency-lead-generation",
+      "Find employers hiring abroad",
+      "CallTeam asks employers about open roles, timing and supplier requirements before introducing your recruiters."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/#follow-up-chart",
+      "What happened after an unanswered call?",
+      "In CallTeam’s U.S. study, 42 of 201 booking calls followed an earlier unanswered attempt. That figure describes the bookings. It cannot tell you how often redials work.",
+      "For a global search, note the recruiter’s local time and their preferred callback window."
+    ],
+    "reply": "Our own recruiters run those searches.",
+    "follow": "Where would they use local help, if anywhere?",
+    "dialogue": "Buyer: Our own recruiters run those searches.\nYou: Where would they use local help, if anywhere?\n\nBuyer: We’re having trouble finding bilingual account managers.\nYou: Which languages do they need to use with customers every day?\n\nBuyer: French and English, and they need to cover eastern hours.\nYou: I could put together a sample search for those hours and languages. Your recruiters would still choose whom to interview.\n\n[If the buyer is interested]\nYou: Could I get ten minutes with the recruiter on that role to check the brief before I start?\n\n[If the team has a strong shortlist]\nYou: Great, I hope the interviews go well. I’ll leave it there.",
+    "questions": [
+      "Where will the new hire be based?",
+      "Which languages does the new hire need every day?",
+      "Which time zone should the new hire cover?",
+      "Which qualifications are essential on day one?"
+    ],
+    "bridge": "I could put together a sample search for those hours and languages. Your recruiters would still choose whom to interview.",
+    "ask": "Could I get ten minutes with the recruiter on that role to check the brief before I start?",
+    "why": "Working hours and language requirements narrow the search before either side invests time in profiles.",
+    "coaching": [
+      "A role may be hard to fill because the hours and language requirements overlap.",
+      "Have the recruiter distinguish day-one requirements from skills the company can teach."
+    ],
+    "serviceCard": [
+      "Staffing agency lead generation",
+      "Build an employer list around the jobs, locations and start dates your recruiters can cover."
+    ]
+  },
+  "CT-R082": {
+    "title": "Cloud Cost Optimization Cold Call Script for FinOps",
+    "description": "Call a FinOps or finance lead about cloud costs. Ask what changed on the last invoice and propose a review with engineering using a sample bill.",
+    "lead": "Ask how finance traced a change in last month’s bill.",
+    "question": "When the cloud bill jumps, how do you find out which team to ask about it?",
+    "audience": [
+      "A cloud advisory rep",
+      "A finance or FinOps lead",
+      "A review of a cloud cost increase"
+    ],
+    "service": [
+      "professional-services-lead-generation",
+      "Meet cloud cost decision-makers",
+      "CallTeam finds the person responsible for the project and checks whether they are considering outside help."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/",
+      "How long did booking calls last?",
+      "Across 201 calls logged as booked in CallTeam’s U.S. study, the median call lasted 3 minutes and 16 seconds.",
+      "Use the first call to identify the charge. Leave the invoice review for the people who own it."
+    ],
+    "reply": "We’ve got a dashboard for that.",
+    "follow": "Does it tell you who owns the extra spend, or just which service went up?",
+    "dialogue": "Buyer: We’ve got a dashboard for that.\nYou: Does it tell you who owns the extra spend, or just which service went up?\n\nBuyer: Some shared costs still land in one bucket.\nYou: How did you split those up at the last month-end?\n\nBuyer: Finance had to ask three product leads for estimates.\nYou: We could show how one shared charge gets assigned and flag which decisions still need an engineer’s input.\n\n[If the buyer is interested]\nYou: Could we take fifteen minutes with finance and engineering to try that on a sample invoice?\n\n[If the dashboard already assigns costs]\nYou: Good, it sounds like the report gives you what you need. Thanks for your time.",
+    "questions": [
+      "Which teams use the service that went up in price?",
+      "How did you divide shared costs at the last month-end?",
+      "Who signs off on the split each month?",
+      "Which portion of the bill is hardest to explain?"
+    ],
+    "bridge": "We could show how one shared charge gets assigned and flag which decisions still need an engineer’s input.",
+    "ask": "Could we take fifteen minutes with finance and engineering to try that on a sample invoice?",
+    "why": "A shared charge gets finance and engineering talking about the same expense without assuming it is waste.",
+    "coaching": [
+      "A shared charge can take more time to explain than a much larger dedicated expense.",
+      "Ask finance and engineering to agree on how they would assign one sample charge."
+    ],
+    "serviceCard": [
+      "Lead generation for professional services",
+      "Define the types of assignments your firm can take on and when a prospect is ready to bring in an adviser."
+    ],
+    "triggers": [
+      "A growing share of unassigned charges",
+      "A shared billing account",
+      "A cloud migration",
+      "A budget review"
+    ]
+  },
+  "CT-R055": {
+    "title": "Warehouse Staffing Cold Call Script for Shift Coverage",
+    "description": "Call a warehouse manager about staffing for late deliveries. Check shift times, hiring rules and headcount before offering backup workers.",
+    "lead": "Ask who covers the shift when a late truck changes the workload.",
+    "question": "When an inbound truck runs late, who stays to unload it after the day shift leaves?",
+    "audience": [
+      "A staffing agency rep",
+      "A warehouse manager",
+      "A staffing brief for one shift"
+    ],
+    "service": [
+      "staffing-agency-lead-generation",
+      "Find warehouse staffing clients",
+      "CallTeam asks employers about open roles, timing and supplier requirements before introducing your recruiters."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/#follow-up-chart",
+      "What happened after an unanswered call?",
+      "In CallTeam’s U.S. study, 42 of 201 booking calls followed an earlier unanswered attempt. That figure describes the bookings. It cannot tell you how often redials work.",
+      "When calling a warehouse, note the change of shift and ask when the supervisor is free to talk."
+    ],
+    "reply": "We usually cover it with overtime.",
+    "follow": "How did that work out the last time two trucks came in together?",
+    "dialogue": "Buyer: We usually cover it with overtime.\nYou: How did that work out the last time two trucks came in together?\n\nBuyer: The second load had to wait until morning.\nYou: How many extra people would have kept that dock moving?\n\nBuyer: Three unloaders, probably until midnight.\nYou: I can check whether we have people nearby who can work those hours. I’d need your site requirements first.\n\n[If the buyer is interested]\nYou: Could we take ten minutes with your shift lead to confirm the duties and how much notice you can give us?\n\n[If overtime covers it reliably]\nYou: Sounds like your crew has it handled. Thanks for filling me in.",
+    "questions": [
+      "Which deliveries tend to run past the end of a shift?",
+      "How many extra people would have kept that dock moving?",
+      "What does a new worker need before the first shift?",
+      "How much notice do you usually have before a late delivery?"
+    ],
+    "bridge": "I can check whether we have people nearby who can work those hours. I’d need your site requirements first.",
+    "ask": "Could we take ten minutes with your shift lead to confirm the duties and how much notice you can give us?",
+    "why": "A delayed truck gives the manager a real shift, headcount and finish time to work from.",
+    "coaching": [
+      "A truck still waiting the next morning tells you more than a general request for extra hands.",
+      "Check that a worker could get to the site and complete orientation in time."
+    ],
+    "serviceCard": [
+      "Staffing agency lead generation",
+      "Build an employer list around the jobs, locations and start dates your recruiters can cover."
+    ]
+  },
+  "CT-R083": {
+    "title": "Healthcare Staffing Cold Call Script for Shift Gaps",
+    "description": "Call a healthcare staffing director about weekend coverage. Ask which shifts stay open, check agency approval and confirm credential requirements.",
+    "lead": "Check the facility’s staffing rules before discussing availability.",
+    "question": "Which weekend shifts are still open after your casual staff have had first pick?",
+    "audience": [
+      "A healthcare recruiter",
+      "A staffing director",
+      "A shift and credential review"
+    ],
+    "service": [
+      "staffing-agency-lead-generation",
+      "Find healthcare staffing needs",
+      "CallTeam asks employers about open roles, timing and supplier requirements before introducing your recruiters."
+    ],
+    "evidence": [
+      "/resources/cold-call-to-signed-client-study/",
+      "From first call to signed client",
+      "In one U.S. study of 2,841 dials, CallTeam logged ten bookings. Eight meetings took place, four opportunities reached the quote stage and one signed.",
+      "Track vendor approval separately from a shift request or a confirmed placement."
+    ],
+    "reply": "We have an internal float pool.",
+    "follow": "When the whole pool is booked, are there shifts you can offer to an agency?",
+    "dialogue": "Buyer: We have an internal float pool.\nYou: When the whole pool is booked, are there shifts you can offer to an agency?\n\nBuyer: Only weekend nights, and HR has to clear the agency first.\nYou: What does HR need to see before we can discuss those shifts?\n\nBuyer: Our vendor form and proof that we check credentials.\nYou: I can send our process to HR for review. I’d want to confirm your requirements before offering anyone a shift.\n\n[If the buyer is interested]\nYou: Could you point me to the person who reviews agency applications so I can check the next steps with them?\n\n[If the agency list is closed]\nYou: Understood. I’ll leave staffing with your internal team. Thanks for explaining.",
+    "questions": [
+      "Which roles can an outside agency cover?",
+      "What does HR need to see before we can discuss those shifts?",
+      "Which credentials does the facility require for that role?",
+      "How early does the roster need to be confirmed?"
+    ],
+    "bridge": "I can send our process to HR for review. I’d want to confirm your requirements before offering anyone a shift.",
+    "ask": "Could you point me to the person who reviews agency applications so I can check the next steps with them?",
+    "why": "The staffing director can identify a gap even when another department has to approve the supplier.",
+    "coaching": [
+      "A staffing gap and permission to bring in a new supplier are separate decisions.",
+      "Confirm the application route before discussing candidates or promising coverage."
+    ],
+    "serviceCard": [
+      "Staffing agency lead generation",
+      "Build an employer list around the jobs, locations and start dates your recruiters can cover."
+    ],
+    "triggers": [
+      "Unfilled weekend shifts",
+      "Seasonal leave",
+      "Changes to the float pool",
+      "An upcoming staffing review"
+    ]
+  },
+  "CT-R008": {
+    "title": "Tour Booking Software Cold Call Script for Operators",
+    "description": "Call tour operators about booking software. Ask how they keep phone and online sales in sync and offer a demo using the last two seats on a tour.",
+    "lead": "Check how phone and online bookings share the last seats on a tour.",
+    "question": "When you sell the last two seats by phone, how quickly do they disappear from your website?",
+    "audience": [
+      "A travel software rep",
+      "A tour operator",
+      "A demo of a last-minute booking"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Book tourism software demos",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/",
+      "How long did booking calls last?",
+      "Across 201 calls logged as booked in CallTeam’s U.S. study, the median call lasted 3 minutes and 16 seconds.",
+      "Keep the call short while the desk is busy and agree on a time after departures for the demo."
+    ],
+    "reply": "We already take bookings online.",
+    "follow": "Can the person on the phone hold the seats while they take payment?",
+    "dialogue": "Buyer: We already take bookings online.\nYou: Can the person on the phone hold the seats while they take payment?\n\nBuyer: They have to ask someone at the desk to block them.\nYou: What happens if the desk is busy with a departure?\n\nBuyer: Sometimes we have to call the customer back.\nYou: I can show you a sample tour with two places left. You can watch the online count while I put the booking on hold.\n\n[If the buyer is interested]\nYou: Would you have ten minutes after the last departure on Wednesday to try it together?\n\n[If availability updates immediately]\nYou: Sounds like you’ve already solved that one. Enjoy the rest of your season.",
+    "questions": [
+      "Can the guide take bookings while the desk is closed?",
+      "What happens if the desk is busy with a departure?",
+      "Which other booking channels need the same update?",
+      "How long can staff hold a seat before it goes back on sale?"
+    ],
+    "bridge": "I can show you a sample tour with two places left. You can watch the online count while I put the booking on hold.",
+    "ask": "Would you have ten minutes after the last departure on Wednesday to try it together?",
+    "why": "The last two seats make it easy to see when two sales channels could accept the same booking.",
+    "coaching": [
+      "A phone reservation can leave the same seats available online for a few minutes.",
+      "Ask the operator to watch the customer view while a booking is on hold."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ]
+  },
+  "CT-R024": {
+    "title": "Software Procurement Cold Call Script for Renewals",
+    "description": "Call IT procurement about software renewals. Ask when notice is due, compare paid seats with usage and offer help before the licence count is locked in.",
+    "lead": "Find the date that still gives the team time to change its order.",
+    "question": "How far ahead of a software renewal do you know how many seats you want to keep?",
+    "audience": [
+      "A procurement adviser",
+      "An IT procurement lead",
+      "A review before the notice deadline"
+    ],
+    "service": [
+      "professional-services-lead-generation",
+      "Reach procurement leaders",
+      "CallTeam finds the person responsible for the project and checks whether they are considering outside help."
+    ],
+    "evidence": [
+      "/case-studies/professional-services-appointment-setting/",
+      "Professional services outreach",
+      "A professional services campaign led to six qualified meetings, three opportunities and one new client in 90 days.",
+      "For advisory work, qualify the meeting against the notice date while the buyer can still act."
+    ],
+    "reply": "Our procurement team handles renewals.",
+    "follow": "Do they get the usage report before the deadline to reduce the order?",
+    "dialogue": "Buyer: Our procurement team handles renewals.\nYou: Do they get the usage report before the deadline to reduce the order?\n\nBuyer: Last time we had the report about a week too late.\nYou: What held it up?\n\nBuyer: The department managers had to confirm who still needed access.\nYou: We could work back from the next notice date and see when managers would need to confirm their numbers.\n\n[If the buyer is interested]\nYou: Could we map that out for one renewal in fifteen minutes with whoever prepares the usage report?\n\n[If the renewal is already settled]\nYou: That makes sense. I’ll leave this one with your team. Thanks for the update.",
+    "questions": [
+      "When do managers receive the first usage report?",
+      "What delayed the usage report last time?",
+      "When does the supplier need the final seat count?",
+      "Which teams still need to confirm their seat counts?"
+    ],
+    "bridge": "We could work back from the next notice date and see when managers would need to confirm their numbers.",
+    "ask": "Could we map that out for one renewal in fifteen minutes with whoever prepares the usage report?",
+    "why": "The notice deadline tells the adviser whether there is time to do anything useful before renewal.",
+    "coaching": [
+      "One late approval can cost the team its chance to reduce an order.",
+      "Write down the last day each department can respond in time."
+    ],
+    "serviceCard": [
+      "Lead generation for professional services",
+      "Define the types of assignments your firm can take on and when a prospect is ready to bring in an adviser."
+    ]
+  },
+  "CT-R092": {
+    "title": "Executive Search Cold Call Script for CEO Outreach",
+    "description": "Call a CEO about executive search without assuming a vacancy. Discuss internal successors, external comparisons and when a confidential call makes sense.",
+    "lead": "Ask about succession planning without asking who might leave.",
+    "question": "When you plan for a leadership role, do you ever compare internal candidates with the outside market?",
+    "audience": [
+      "An executive recruiter",
+      "A CEO",
+      "A private discussion about a future hire"
+    ],
+    "service": [
+      "staffing-agency-lead-generation",
+      "Meet executive search clients",
+      "CallTeam asks employers about open roles, timing and supplier requirements before introducing your recruiters."
+    ],
+    "evidence": [
+      "/case-studies/professional-services-appointment-setting/",
+      "Professional services outreach",
+      "A professional services campaign led to six qualified meetings, three opportunities and one new client in 90 days.",
+      "For search work, distinguish a role discussion from permission to start a search."
+    ],
+    "reply": "We prefer to promote from within.",
+    "follow": "What would you want to learn from an outside comparison, if anything?",
+    "dialogue": "Buyer: We prefer to promote from within.\nYou: What would you want to learn from an outside comparison, if anything?\n\nBuyer: How other companies define the role as they grow.\nYou: Which responsibility is changing most for you?\n\nBuyer: Regional leaders are taking on a second market.\nYou: I can bring an example of how other roles split responsibility across two markets. We can talk about responsibilities without discussing any individuals.\n\n[If the buyer is interested]\nYou: Would a private fifteen-minute call next week help you decide what to include in the next role review?\n\n[If succession plans are settled]\nYou: I understand. Thanks for taking the call. I’ll leave it there.",
+    "questions": [
+      "How do you define the scope of a leadership role before a search?",
+      "Which responsibility is changing most for you?",
+      "When do you next review leadership responsibilities?",
+      "What would success in the expanded role look like?"
+    ],
+    "bridge": "I can bring an example of how other roles split responsibility across two markets. We can talk about responsibilities without discussing any individuals.",
+    "ask": "Would a private fifteen-minute call next week help you decide what to include in the next role review?",
+    "why": "A question about the scope of a job lets the CEO talk about growth without identifying a successor.",
+    "coaching": [
+      "The CEO may be considering a change in responsibilities without planning a hire.",
+      "Keep the discussion about the role until the CEO asks to talk about candidates."
+    ],
+    "serviceCard": [
+      "Staffing agency lead generation",
+      "Build an employer list around the jobs, locations and start dates your recruiters can cover."
+    ],
+    "triggers": [
+      "A leadership role spanning two regions",
+      "A succession review",
+      "A change in reporting lines",
+      "A board planning session"
+    ]
+  },
+  "CT-R045": {
+    "title": "BPO Cold Call Script for Outsourcing Order Entry",
+    "description": "Call an operations director about outsourcing order entry. Handle in-house staffing concerns and define which orders would still need internal approval.",
+    "lead": "Separate routine orders from the exceptions your buyer needs to keep.",
+    "question": "When orders pile up at month-end, who helps your team get them entered?",
+    "audience": [
+      "A BPO sales rep",
+      "An operations director",
+      "A review of one order type"
+    ],
+    "service": [
+      "b2b-appointment-setting",
+      "Find buyers for BPO services",
+      "CallTeam checks who owns the decision and what the buyer needs to discuss before setting up a meeting."
+    ],
+    "evidence": [
+      "/case-studies/professional-services-appointment-setting/",
+      "Professional services outreach",
+      "A professional services campaign led to six qualified meetings, three opportunities and one new client in 90 days.",
+      "For an outsourcing opportunity, record which tasks the buyer would let an outside team handle."
+    ],
+    "reply": "We like to keep order entry in-house.",
+    "follow": "Are there any orders that go through without someone checking the price or terms?",
+    "dialogue": "Buyer: We like to keep order entry in-house.\nYou: Are there any orders that go through without someone checking the price or terms?\n\nBuyer: Repeat orders usually do. Special pricing needs a manager.\nYou: How much of the backlog is repeat business?\n\nBuyer: About half on a busy day.\nYou: We could look at repeat orders alone and show where a price change would send an order back to your team.\n\n[If the buyer is interested]\nYou: Could we take fifteen minutes to walk through a sample order with the person who checks pricing?\n\n[If every order needs internal review]\nYou: That sounds like work your team needs to keep. I appreciate the explanation.",
+    "questions": [
+      "Which orders follow the same steps every time?",
+      "Which order changes still need a manager’s approval?",
+      "How long does a new order usually wait before someone picks it up?",
+      "How many repeat orders arrive on a peak day?"
+    ],
+    "bridge": "We could look at repeat orders alone and show where a price change would send an order back to your team.",
+    "ask": "Could we take fifteen minutes to walk through a sample order with the person who checks pricing?",
+    "why": "The buyer sets the boundary between routine work and decisions that require a manager.",
+    "coaching": [
+      "Repeat business can still need a manager when prices or terms change.",
+      "Test an ordinary order and an exception so the buyer can set the approval rules."
+    ],
+    "serviceCard": [
+      "B2B appointment setting",
+      "Decide which accounts fit, what a caller should confirm and how the meeting reaches your sales team."
+    ]
+  },
+  "CT-R063": {
+    "title": "Telecom Cold Call Script for Multi-Site Businesses",
+    "description": "Call a CIO about telecom support across multiple sites. Ask who owns a ticket that crosses carriers and offer to review a past service issue.",
+    "lead": "Ask who takes responsibility when a branch has two providers.",
+    "question": "When a branch reports a connection problem, who works out which carrier needs to act?",
+    "audience": [
+      "A telecom services rep",
+      "A CIO or IT director",
+      "A review of one service ticket"
+    ],
+    "service": [
+      "b2b-appointment-setting",
+      "Reach multi-site IT teams",
+      "CallTeam reaches IT leaders, checks contract timing and arranges meetings with the people responsible for the service."
+    ],
+    "evidence": [
+      "/case-studies/it-disaster-recovery-appointment-setting/",
+      "IT disaster recovery outreach",
+      "CallTeam booked 22 meetings in six months for a disaster recovery provider.",
+      "For a telecom meeting, confirm whether the buyer can bring the person who manages carrier support."
+    ],
+    "reply": "We’ve had the same carriers for years.",
+    "follow": "If both say their service is fine, who stays on the ticket until it’s resolved?",
+    "dialogue": "Buyer: We’ve had the same carriers for years.\nYou: If both say their service is fine, who stays on the ticket until it’s resolved?\n\nBuyer: Our help desk ends up managing both calls.\nYou: How did that go the last time it happened?\n\nBuyer: The branch manager had to chase us for updates all afternoon.\nYou: We could take a closed ticket and map who updated the branch and who was responsible for the next call.\n\n[If the buyer is interested]\nYou: Would your help desk lead have fifteen minutes this week to look at a sample ticket with us?\n\n[If one provider already owns the ticket]\nYou: Good to hear the branch has a single contact. Thanks for the time.",
+    "questions": [
+      "Who keeps the branch informed while a ticket is open?",
+      "What slowed things down on the last ticket?",
+      "How often does the branch expect an update?",
+      "Who can close the ticket once service returns?"
+    ],
+    "bridge": "We could take a closed ticket and map who updated the branch and who was responsible for the next call.",
+    "ask": "Would your help desk lead have fifteen minutes this week to look at a sample ticket with us?",
+    "why": "A past ticket shows who handled the work and whether the branch had a clear point of contact.",
+    "coaching": [
+      "A branch manager chasing updates can point to a gap between two service desks.",
+      "Use a closed example to agree who owns the next update."
+    ],
+    "serviceCard": [
+      "B2B appointment setting",
+      "Decide which accounts fit, what a caller should confirm and how the meeting reaches your sales team."
+    ]
+  },
+  "CT-R096": {
+    "title": "ERP Implementation Cold Call Script for Project Leads",
+    "description": "Call an ERP project lead about implementation support. Ask who owns testing, respect the existing partner and review a single issue before launch.",
+    "lead": "Ask what still needs to pass before the business can go live.",
+    "question": "Which part of the ERP rollout still needs a sign-off from the business?",
+    "audience": [
+      "An ERP consultant",
+      "An ERP project manager",
+      "A review of the next test run"
+    ],
+    "service": [
+      "professional-services-lead-generation",
+      "Find ERP implementation projects",
+      "CallTeam finds the person responsible for the project and checks whether they are considering outside help."
+    ],
+    "evidence": [
+      "/case-studies/professional-services-appointment-setting/",
+      "Professional services outreach",
+      "A professional services campaign led to six qualified meetings, three opportunities and one new client in 90 days.",
+      "Qualify an ERP discussion against a specific open task and a date the buyer can still meet."
+    ],
+    "reply": "We already have an implementation partner.",
+    "follow": "What’s left for your own team to test before they can sign off?",
+    "dialogue": "Buyer: We already have an implementation partner.\nYou: What’s left for your own team to test before they can sign off?\n\nBuyer: Returns. We’ve tested orders, but credits are still open.\nYou: Who needs to see the credit before that test can pass?\n\nBuyer: Finance needs to see it against the original invoice.\nYou: We could draft a sample return with that check built in. Your partner can use it in the test plan they already have.\n\n[If the buyer is interested]\nYou: Would you have fifteen minutes with the finance lead to check the example ahead of the next test run?\n\n[If every test has an owner]\nYou: Sounds like the plan is covered. Best of luck with the rollout.",
+    "questions": [
+      "What still needs business approval before launch?",
+      "Who needs to see the credit before that test can pass?",
+      "When is the next round of user testing?",
+      "Which test records do you still need to prepare?"
+    ],
+    "bridge": "We could draft a sample return with that check built in. Your partner can use it in the test plan they already have.",
+    "ask": "Would you have fifteen minutes with the finance lead to check the example ahead of the next test run?",
+    "why": "An incomplete return gives the consultant a clear test case and identifies the person who can accept it.",
+    "coaching": [
+      "A working order screen can hide an unfinished returns process.",
+      "Ask finance to define the one result that would let them sign off."
+    ],
+    "serviceCard": [
+      "Lead generation for professional services",
+      "Define the types of assignments your firm can take on and when a prospect is ready to bring in an adviser."
+    ],
+    "triggers": [
+      "An approaching test cycle",
+      "Unresolved returns",
+      "A deadline for finance approval",
+      "A phased launch"
+    ]
+  },
+  "CT-R044": {
+    "title": "Custom Software Cold Call Script for Development Teams",
+    "description": "Call a CTO about custom software development. Ask what is holding up a release and scope one feature the internal team could review before delivery.",
+    "lead": "Find a piece of work the internal team could hand off safely.",
+    "question": "What keeps getting pushed to the next release because your team is busy with the main product?",
+    "audience": [
+      "A software development rep",
+      "A CTO or engineering lead",
+      "A discussion about a delayed feature"
+    ],
+    "service": [
+      "lead-generation-for-software-development-companies",
+      "Find software development projects",
+      "CallTeam checks the project scope, delivery date and need for outside development help before booking a call."
+    ],
+    "evidence": [
+      "/resources/cold-call-to-signed-client-study/",
+      "From first call to signed client",
+      "In one U.S. study of 2,841 dials, CallTeam logged ten bookings. Eight meetings took place, four opportunities reached the quote stage and one signed.",
+      "Track which scoping calls produce enough detail for an estimate, then track signed work separately."
+    ],
+    "reply": "Our engineers build everything here.",
+    "follow": "Is there anything outside the main product they wish they had time for?",
+    "dialogue": "Buyer: Our engineers build everything here.\nYou: Is there anything outside the main product they wish they had time for?\n\nBuyer: Customers have been waiting for a better export.\nYou: What do they need that the current export leaves out?\n\nBuyer: A separate total for each office. They’re splitting the file by hand.\nYou: We could mock up that report with sample figures and let your engineers decide whether it fits their design.\n\n[If the buyer is interested]\nYou: Would your product lead have fifteen minutes to sketch the output before we discuss an estimate?\n\n[If everything needs to stay internal]\nYou: Understood. It sounds like you’ve made that decision already. Thanks for taking the call.",
+    "questions": [
+      "Which customer request keeps slipping down the release list?",
+      "What information is missing from the current export?",
+      "Who would review the first version?",
+      "What deadline does the customer have for the report?"
+    ],
+    "bridge": "We could mock up that report with sample figures and let your engineers decide whether it fits their design.",
+    "ask": "Would your product lead have fifteen minutes to sketch the output before we discuss an estimate?",
+    "why": "A report with a defined output is easier to scope than an open-ended offer of extra developers.",
+    "coaching": [
+      "A useful first project has a clear output and someone who can review it.",
+      "Sketch the expected report before discussing delivery dates or team size."
+    ],
+    "serviceCard": [
+      "Software development outreach",
+      "Target teams with a defined project, a delivery window and a reason to consider a development partner."
+    ]
+  },
+  "CT-R048": {
+    "title": "HRIS Implementation Cold Call Script for HR Teams",
+    "description": "Call HR teams after an HRIS rollout. Follow a new hire record into payroll, handle an existing partner and agree on a short review with both teams.",
+    "lead": "Find the work HR still does by hand after the system goes live.",
+    "question": "When HR adds a new employee, what does payroll still have to enter by hand?",
+    "audience": [
+      "An HR systems consultant",
+      "An HR operations lead",
+      "A review of a new hire record"
+    ],
+    "service": [
+      "hr-tech-lead-generation",
+      "Meet HRIS project owners",
+      "CallTeam reaches HR and operations leaders to confirm where the current process falls short before arranging a demo."
+    ],
+    "evidence": [
+      "/case-studies/hr-software-lead-generation/",
+      "Workforce software outreach",
+      "CallTeam booked nine demos for a workforce software provider. Two proposals followed.",
+      "For implementation services, note which follow-up meetings include both the HR and payroll owners."
+    ],
+    "reply": "Our HRIS partner set up that connection.",
+    "follow": "Does it also pick up a change to someone’s start date?",
+    "dialogue": "Buyer: Our HRIS partner set up that connection.\nYou: Does it also pick up a change to someone’s start date?\n\nBuyer: That one still goes by email.\nYou: How does HR know the new date made it into payroll?\n\nBuyer: Someone checks the payroll report on Friday.\nYou: We could follow one date change through both systems with a made-up employee and see where the email comes in.\n\n[If the buyer is interested]\nYou: Could we get HR and payroll together for fifteen minutes before your next partner call to map that step?\n\n[If all changes carry over]\nYou: Sounds like the connection is working well for you. Thanks for explaining.",
+    "questions": [
+      "Which employee changes still go by email?",
+      "How does HR know the new date made it into payroll?",
+      "Who checks updates after the payroll cutoff?",
+      "How often does a start date change after the original record goes through?"
+    ],
+    "bridge": "We could follow one date change through both systems with a made-up employee and see where the email comes in.",
+    "ask": "Could we get HR and payroll together for fifteen minutes before your next partner call to map that step?",
+    "why": "A changed start date tests the connection after the initial record has already gone through.",
+    "coaching": [
+      "A correction made after the initial record transfer may follow a different route.",
+      "Have both teams trace one change from its approval to its appearance on a payroll report."
+    ],
+    "serviceCard": [
+      "HR technology outreach",
+      "Plan a campaign around a specific HR task, the existing system and the people who use it."
+    ]
+  },
+  "CT-R084": {
+    "title": "Manufacturing Staffing Cold Call Script for Plant Managers",
+    "description": "Call plant managers about manufacturing staffing. Check shift hours, required experience and the HR approval process before sending candidates.",
+    "lead": "Identify one station that needs cover and what a new hire must know.",
+    "question": "When someone misses the afternoon shift, which station is hardest to cover?",
+    "audience": [
+      "A manufacturing recruiter",
+      "A plant manager",
+      "A shift brief with HR"
+    ],
+    "service": [
+      "staffing-agency-lead-generation",
+      "Find plants hiring shift workers",
+      "CallTeam asks employers about open roles, timing and supplier requirements before introducing your recruiters."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/#follow-up-chart",
+      "What happened after an unanswered call?",
+      "In CallTeam’s U.S. study, 42 of 201 booking calls followed an earlier unanswered attempt. That figure describes the bookings. It cannot tell you how often redials work.",
+      "For plant outreach, record the right shift and who is available before making another attempt."
+    ],
+    "reply": "HR handles hiring here.",
+    "follow": "What do you ask HR to check before they send someone to that station?",
+    "dialogue": "Buyer: HR handles hiring here.\nYou: What do you ask HR to check before they send someone to that station?\n\nBuyer: Packing is the issue. We need people who can read the order sheets.\nYou: What gave the last new hire trouble?\n\nBuyer: Matching the right labels to mixed orders.\nYou: We could add a sample order to the screening conversation and have HR confirm what a good answer looks like.\n\n[If the buyer is interested]\nYou: Would you introduce me to your HR contact so we can review the afternoon shift and the screening step together?\n\n[If HR is filling every shift]\nYou: That’s good to hear. I’ll leave recruiting with them. Thanks for your time.",
+    "questions": [
+      "What should a new person be able to do on their first shift?",
+      "What gave the last new hire trouble?",
+      "When can a new hire attend orientation?",
+      "Which shift would the first hire join?"
+    ],
+    "bridge": "We could add a sample order to the screening conversation and have HR confirm what a good answer looks like.",
+    "ask": "Would you introduce me to your HR contact so we can review the afternoon shift and the screening step together?",
+    "why": "The station supervisor can describe a real hiring requirement even when HR controls the supplier list.",
+    "coaching": [
+      "A specific task can explain why previous candidates struggled.",
+      "Check the screening example with the supervisor before sending it to HR."
+    ],
+    "serviceCard": [
+      "Staffing agency lead generation",
+      "Build an employer list around the jobs, locations and start dates your recruiters can cover."
+    ],
+    "triggers": [
+      "A second packing shift",
+      "Seasonal order volume",
+      "Overtime on one station",
+      "A site onboarding day"
+    ]
+  },
+  "CT-R068": {
+    "title": "Fleet Software Cold Call Script for Fleet Managers",
+    "description": "Call fleet managers about maintenance software. Ask when dispatch knows a vehicle is available again and offer a demo alongside the current tracking system.",
+    "lead": "Follow one vehicle from the shop back onto the dispatch board.",
+    "question": "When a truck comes out of the shop, how does dispatch know it’s available again?",
+    "audience": [
+      "A fleet software rep",
+      "A fleet manager",
+      "A demo of a vehicle status update"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Book fleet software demos",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/resources/canadian-b2b-cold-calling-report/",
+      "Alberta fleet repair outreach",
+      "In one Alberta fleet repair campaign, 1,013 outbound attempts included 26 booking calls. The campaign total of 30 bookings also included inbound calls.",
+      "For software outreach, keep incoming demo requests separate from meetings booked on outbound calls."
+    ],
+    "reply": "We already have GPS tracking.",
+    "follow": "Can dispatch tell from that screen whether the shop has released the truck?",
+    "dialogue": "Buyer: We already have GPS tracking.\nYou: Can dispatch tell from that screen whether the shop has released the truck?\n\nBuyer: They can see where it is. They still have to call the shop.\nYou: What happened the last time the shop finished after dispatch left?\n\nBuyer: We hired a spare for the morning before we saw the update.\nYou: I can show you what dispatch would see when the shop marks a job complete, using a sample truck.\n\n[If the buyer is interested]\nYou: Could we take ten minutes with your dispatcher to try an overnight release and see if the update reaches the right person?\n\n[If the release is already visible]\nYou: Sounds like your team has that covered. Thanks for walking me through it.",
+    "questions": [
+      "How often does dispatch call the shop for an update?",
+      "What happened the last time the shop finished after dispatch left?",
+      "Who changes the truck’s status after hours?",
+      "Where does the dispatcher check for updates before assigning a route?"
+    ],
+    "bridge": "I can show you what dispatch would see when the shop marks a job complete, using a sample truck.",
+    "ask": "Could we take ten minutes with your dispatcher to try an overnight release and see if the update reaches the right person?",
+    "why": "Knowing where a truck is and knowing it can take a route are two different decisions for dispatch.",
+    "coaching": [
+      "A vehicle can be back in the yard while dispatch still believes it is unavailable.",
+      "Let the dispatcher check the morning list after a sample overnight release."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ]
+  },
+  "CT-R013": {
+    "title": "Event Marketing Software Cold Call Script for B2B Teams",
+    "description": "Call B2B event teams about marketing software. Ask how a booth conversation reaches sales and demonstrate who follows up after a badge scan.",
+    "lead": "Trace a meeting request from the event floor to the sales rep.",
+    "question": "If I ask for a demo at your booth today, when does a sales rep see my request?",
+    "audience": [
+      "An event software rep",
+      "A marketing director",
+      "A demo of how to follow up with attendees"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Book event technology demos",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/case-studies/saas-demo-appointment-setting/",
+      "From software demo to opportunity",
+      "In a campaign for a commercial real estate data platform, 11 qualified demos led to four sales opportunities.",
+      "Measure how many attendees ask for a demo and how many of those demos become sales opportunities."
+    ],
+    "reply": "We scan every badge.",
+    "follow": "How can the rep tell I asked for a meeting and didn’t just pick up a brochure?",
+    "dialogue": "Buyer: We scan every badge.\nYou: How can the rep tell I asked for a meeting and didn’t just pick up a brochure?\n\nBuyer: We add a note. Sales gets those after we upload the list.\nYou: How long did that take after the last show?\n\nBuyer: About three days. A few people had already emailed us by then.\nYou: We could try two scans on a sample list and see which one gets a meeting reminder while the show is still on.\n\n[If the buyer is interested]\nYou: Would ten minutes with the person who manages the event list be useful before your next show?\n\n[If requests already reach sales immediately]\nYou: That sounds like a quick handoff. Thanks for the time, and have a good show.",
+    "questions": [
+      "Where do booth staff record a visitor’s request for a meeting?",
+      "How soon did reps receive the leads after the last show?",
+      "Who owns follow-up when an account has no assigned rep?",
+      "How do reps mark a request as handled?"
+    ],
+    "bridge": "We could try two scans on a sample list and see which one gets a meeting reminder while the show is still on.",
+    "ask": "Would ten minutes with the person who manages the event list be useful before your next show?",
+    "why": "A brochure pickup and a demo request need different follow-up even if both start with a badge scan.",
+    "coaching": [
+      "A note may sit in an export for days before anyone follows up.",
+      "Ask the rep to find the visitor who requested a meeting among ordinary badge scans."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ]
+  },
+  "CT-R057": {
+    "title": "RevOps Consulting Cold Call Script for Sales Leaders",
+    "description": "Call a sales leader about revenue operations consulting. Ask why a close date slipped and compare the CRM update with what sales knew on the forecast call.",
+    "lead": "Ask the sales leader to explain one deal that moved out of the forecast.",
+    "question": "When a deal slips into next month, where do you look first to find out why?",
+    "audience": [
+      "A revenue operations consultant",
+      "A head of sales",
+      "A review of a forecast change"
+    ],
+    "service": [
+      "professional-services-lead-generation",
+      "Find RevOps consulting clients",
+      "CallTeam finds the person responsible for the project and checks whether they are considering outside help."
+    ],
+    "evidence": [
+      "/case-studies/professional-services-appointment-setting/",
+      "Professional services outreach",
+      "A professional services campaign led to six qualified meetings, three opportunities and one new client in 90 days.",
+      "For a consulting meeting, check which forecast decision the sales leader wants to improve."
+    ],
+    "reply": "We go through that on our weekly forecast call.",
+    "follow": "Can you see what changed after the call without asking the rep again?",
+    "dialogue": "Buyer: We go through that on our weekly forecast call.\nYou: Can you see what changed after the call without asking the rep again?\n\nBuyer: Sometimes. The new close date is there, but the reason usually isn’t.\nYou: What do you end up asking the rep?\n\nBuyer: Whether the buyer moved the date or we guessed wrong to begin with.\nYou: We could replay that change with a sample deal and decide what a manager needs to see before the next call.\n\n[If the buyer is interested]\nYou: Would you and your RevOps lead have fifteen minutes to compare the two versions of that deal?\n\n[If the reason is always visible]\nYou: That gives you what you need for the forecast. Thanks for sharing it.",
+    "questions": [
+      "Which forecast changes are hardest to explain to leadership?",
+      "What do you need to know before moving a deal into next month?",
+      "Which changes need a sales manager’s review?",
+      "How many forecast changes needed an extra call last week?"
+    ],
+    "bridge": "We could replay that change with a sample deal and decide what a manager needs to see before the next call.",
+    "ask": "Would you and your RevOps lead have fifteen minutes to compare the two versions of that deal?",
+    "why": "A moved date is easy to spot. The reason behind it tells the manager what to do next.",
+    "coaching": [
+      "A date change can reflect a buyer decision or a rep correcting an estimate.",
+      "Agree on the note that would let a manager tell those situations apart."
+    ],
+    "serviceCard": [
+      "Lead generation for professional services",
+      "Define the types of assignments your firm can take on and when a prospect is ready to bring in an adviser."
+    ]
+  },
+  "CT-R016": {
+    "title": "ERP Replacement Cold Call Script for CFOs",
+    "description": "Call a CFO about replacing an ERP system. Explore month-end workarounds, weigh the disruption of switching and agree on a focused cost comparison.",
+    "lead": "Ask what it costs to keep a manual process running before discussing a switch.",
+    "question": "What still has to happen in a spreadsheet before you can close the month?",
+    "audience": [
+      "An ERP sales rep",
+      "A CFO or controller",
+      "A cost comparison for one workaround"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Meet ERP software buyers",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/resources/cold-call-to-signed-client-study/",
+      "From first call to signed client",
+      "In one U.S. study of 2,841 dials, CallTeam logged ten bookings. Eight meetings took place, four opportunities reached the quote stage and one signed.",
+      "Record a replacement opportunity only when finance sees a reason to explore a change after reviewing the costs."
+    ],
+    "reply": "Replacing our ERP would be a huge job.",
+    "follow": "Which spreadsheet would you want to get rid of first, even if you kept the ERP?",
+    "dialogue": "Buyer: Replacing our ERP would be a huge job.\nYou: Which spreadsheet would you want to get rid of first, even if you kept the ERP?\n\nBuyer: The one we use to combine the branches.\nYou: How much work went into it last month?\n\nBuyer: Two people spent most of Friday checking the totals.\nYou: We could compare the cost of that work over a year with the cost of fixing the report in your existing system.\n\n[If the buyer is interested]\nYou: Could we spend fifteen minutes with your controller on that comparison before deciding whether a replacement is worth considering?\n\n[If the extra work is minor]\nYou: It sounds like there’s little reason to change systems. I appreciate the time.",
+    "questions": [
+      "Which month-end report needs the most checking?",
+      "How much time did the team spend on that report last month?",
+      "Which reporting change would make the current system last longer?",
+      "How often do you need to reconcile the branches?"
+    ],
+    "bridge": "We could compare the cost of that work over a year with the cost of fixing the report in your existing system.",
+    "ask": "Could we spend fifteen minutes with your controller on that comparison before deciding whether a replacement is worth considering?",
+    "why": "The controller can price a recurring task before committing to a larger software evaluation.",
+    "coaching": [
+      "A recurring workaround may be cheaper to fix inside the existing system.",
+      "Compare a year of staff time with the cost of improving the existing report."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ]
+  },
+  "CT-R053": {
+    "title": "EHR Software Cold Call Script for Healthcare IT Teams",
+    "description": "Call healthcare IT leaders about EHR software. Ask how referral updates get back to the clinic and explore a workflow with fictional patient data.",
+    "lead": "Use a fictional referral to find out where staff repeat work.",
+    "question": "When a referral comes back from another clinic, who updates the status in the EHR?",
+    "audience": [
+      "A health software rep",
+      "A healthcare CIO",
+      "A walkthrough of a referral update"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Book healthcare software demos",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/",
+      "How long did booking calls last?",
+      "Across 201 calls logged as booked in CallTeam’s U.S. study, the median call lasted 3 minutes and 16 seconds.",
+      "Identify the handoff on the phone and reserve the detailed demonstration for the referral team."
+    ],
+    "reply": "We’re keeping our current EHR.",
+    "follow": "Can the referring team see the update there as soon as it comes back?",
+    "dialogue": "Buyer: We’re keeping our current EHR.\nYou: Can the referring team see the update there as soon as it comes back?\n\nBuyer: Only after someone opens the document and updates the record.\nYou: Which team handles that step?\n\nBuyer: The referral desk checks the inbox twice a day.\nYou: We can use a fictional referral to show what the desk would see before and after an update in the current workflow.\n\n[If the buyer is interested]\nYou: Could we walk through that example with the referral lead for fifteen minutes and check what needs to stay manual?\n\n[If updates are automatic]\nYou: Sounds like your referral desk already has that covered. Thank you for your time.",
+    "questions": [
+      "How do staff know an incoming referral needs attention?",
+      "Who enters the new referral status?",
+      "How does the referring clinic know an update is ready?",
+      "Which referral updates take the longest to enter?"
+    ],
+    "bridge": "We can use a fictional referral to show what the desk would see before and after an update in the current workflow.",
+    "ask": "Could we walk through that example with the referral lead for fifteen minutes and check what needs to stay manual?",
+    "why": "A fictional referral is enough to discuss the work while keeping patient information out of the call.",
+    "coaching": [
+      "Someone may still need to read each document before the clinic sees an update.",
+      "Show where a fictional referral would appear in the team’s work queue."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ]
+  },
+  "CT-R040": {
+    "title": "M&A Cold Call Script for Business Succession",
+    "description": "Call business owners about succession without assuming they want to sell. Respond to “We’re not selling” and ask permission for a private follow-up.",
+    "lead": "Give the owner room to discuss timing or decline the conversation.",
+    "question": "Is succession something you want to plan for this year, or is it too early to talk about it?",
+    "audience": [
+      "An M&A adviser",
+      "A business owner",
+      "A private call about succession"
+    ],
+    "service": [
+      "financial-services-appointment-setting",
+      "Meet owners planning a transition",
+      "CallTeam identifies who manages the relationship and when the business expects to review its options."
+    ],
+    "evidence": [
+      "/case-studies/financial-services-appointment-setting/",
+      "Financial research outreach",
+      "CallTeam booked 18 meetings for a provider of financial research and analyst support.",
+      "For an advisory call, record the owner’s preferred next step without treating interest in succession as intent to sell."
+    ],
+    "reply": "We’re not selling the company.",
+    "follow": "Understood. Would it help to talk about an internal handover, or would you rather leave it here?",
+    "dialogue": "Buyer: We’re not selling the company.\nYou: Understood. Would it help to talk about an internal handover, or would you rather leave it here?\n\nBuyer: An internal handover might make sense in a few years.\nYou: What would you want to sort out first?\n\nBuyer: How much of the day-to-day work still comes to me.\nYou: I can share a short list of decisions an owner might want to pass on gradually. We can keep the discussion general.\n\n[If the buyer is interested]\nYou: Would you like a private call next week to go through that list, just the two of us?\n\n[If the owner declines]\nYou: Of course. I’ll leave it there. Thanks for taking my call.",
+    "questions": [
+      "Would you prefer to discuss the role of the owner or the timing of a transition?",
+      "What would you like to delegate first?",
+      "Who would take over those responsibilities?",
+      "What would make the timing right for a planning conversation?"
+    ],
+    "bridge": "I can share a short list of decisions an owner might want to pass on gradually. We can keep the discussion general.",
+    "ask": "Would you like a private call next week to go through that list, just the two of us?",
+    "why": "The owner can choose the subject and timing without disclosing a transaction or naming a successor.",
+    "coaching": [
+      "A founder who wants fewer daily approvals may have no interest in a sale.",
+      "Let the owner choose the topic and who, if anyone, joins the conversation."
+    ],
+    "serviceCard": [
+      "Financial services appointments",
+      "Set the criteria for an introduction and agree on the details your adviser needs before the meeting."
+    ]
+  },
+  "CT-R050": {
+    "title": "Telehealth Cold Call Script for Clinic Directors",
+    "description": "Call a clinic director about telehealth capacity. Ask how staff offer virtual appointments and review one scheduling gap without discussing patient details.",
+    "lead": "Ask about scheduling once the clinical team has approved a virtual visit.",
+    "question": "When a clinician approves a virtual follow-up, how soon can your team offer a time?",
+    "audience": [
+      "A telehealth services rep",
+      "A clinic director",
+      "A review of appointment availability"
+    ],
+    "service": [
+      "b2b-appointment-setting",
+      "Meet healthcare service buyers",
+      "CallTeam checks who owns the decision and what the buyer needs to discuss before setting up a meeting."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/",
+      "How long did booking calls last?",
+      "Across 201 calls logged as booked in CallTeam’s U.S. study, the median call lasted 3 minutes and 16 seconds.",
+      "Use the first call to establish the scheduling issue and arrange a separate review with the right team."
+    ],
+    "reply": "We already offer video visits.",
+    "follow": "Can schedulers see those openings alongside the in-person slots?",
+    "dialogue": "Buyer: We already offer video visits.\nYou: Can schedulers see those openings alongside the in-person slots?\n\nBuyer: They check a second calendar for evening visits.\nYou: What happens when a caller asks for an evening appointment?\n\nBuyer: We take a message and someone calls back the next day.\nYou: We could walk through a sample evening request with your scheduler. Your clinicians would still decide which visits are suitable.\n\n[If the buyer is interested]\nYou: Would a fifteen-minute look at both calendars using a fictional week be useful to the scheduling lead?\n\n[If all appointments are visible together]\nYou: That sounds straightforward for the desk. Thanks for taking my call.",
+    "questions": [
+      "Which appointment times are hardest for staff to offer on the first call?",
+      "What happens when a caller asks for an evening appointment?",
+      "Who confirms the evening appointment?",
+      "When are the next evening times released?"
+    ],
+    "bridge": "We could walk through a sample evening request with your scheduler. Your clinicians would still decide which visits are suitable.",
+    "ask": "Would a fifteen-minute look at both calendars using a fictional week be useful to the scheduling lead?",
+    "why": "A scheduling question keeps the conversation within the director’s remit and leaves care decisions with clinicians.",
+    "coaching": [
+      "A second calendar can create a callback even when a time is available.",
+      "Ask the scheduler to find the next approved evening slot in a sample week."
+    ],
+    "serviceCard": [
+      "B2B appointment setting",
+      "Decide which accounts fit, what a caller should confirm and how the meeting reaches your sales team."
+    ]
+  },
+  "CT-R019": {
+    "title": "Parcel Locker Cold Call Script for Apartment Buildings",
+    "description": "Call apartment managers about parcel lockers. Check after-hours pickup, handle a space objection and ask for a walkthrough at one building.",
+    "lead": "Ask where parcels go when the office closes and residents are still at work.",
+    "question": "If a resident gets home after the office closes, when can they pick up a package?",
+    "audience": [
+      "A parcel locker rep",
+      "A property manager",
+      "A walkthrough of one lobby"
+    ],
+    "service": [
+      "proptech-lead-generation",
+      "Reach apartment managers",
+      "CallTeam reaches property teams to confirm the building, operational need and who can approve a trial."
+    ],
+    "evidence": [
+      "/case-studies/maxwell-realty-canada-appointment-setting/",
+      "MaxWell Realty Canada",
+      "A commercial property campaign for MaxWell Realty Canada booked 36 appointments in six months.",
+      "For parcel lockers, track site visits where the manager can confirm space and access for residents."
+    ],
+    "reply": "We don’t have room for lockers in the lobby.",
+    "follow": "Where do the packages wait overnight now?",
+    "dialogue": "Buyer: We don’t have room for lockers in the lobby.\nYou: Where do the packages wait overnight now?\n\nBuyer: They fill up the room behind the desk.\nYou: How many are usually left there by Friday evening?\n\nBuyer: Two shelves, sometimes three after a big sale.\nYou: We could look at the space those shelves already take up and see whether residents could reach it outside office hours.\n\n[If the buyer is interested]\nYou: Would you have ten minutes on Friday for a walkthrough of that building before we discuss any equipment?\n\n[If residents can’t access the area]\nYou: That probably rules out that space. Thanks for helping me understand the building.",
+    "questions": [
+      "When does the package room get busiest?",
+      "How many packages are still waiting for pickup on Friday evening?",
+      "Who would need to approve a change to the pickup area?",
+      "How many deliveries arrive on a typical Friday?"
+    ],
+    "bridge": "We could look at the space those shelves already take up and see whether residents could reach it outside office hours.",
+    "ask": "Would you have ten minutes on Friday for a walkthrough of that building before we discuss any equipment?",
+    "why": "A full shelf is a useful starting point for a site visit. The manager can check access before considering equipment.",
+    "coaching": [
+      "Parcels left over the weekend can take up space needed for Monday deliveries.",
+      "Check the pickup route and opening hours before discussing locker sizes."
+    ],
+    "serviceCard": [
+      "PropTech lead generation",
+      "Narrow your list by building type, portfolio size and who can approve a site visit."
+    ]
+  },
+  "CT-R006": {
+    "title": "Cold Call Script for Medical Device Engineering Software",
+    "description": "Call medical device engineers about requirements software. Discuss test traceability and show a design change using a sample specification.",
+    "lead": "Follow one revised requirement to the tests that need another look.",
+    "question": "When a design requirement changes, how do reviewers find the tests that need another look?",
+    "audience": [
+      "An engineering software rep",
+      "A medical device engineering lead",
+      "A demonstration of a design change"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Reach engineering software buyers",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/case-studies/saas-demo-appointment-setting/",
+      "From software demo to opportunity",
+      "In a campaign for a commercial real estate data platform, 11 qualified demos led to four sales opportunities.",
+      "For an engineering demo, check whether a technical reviewer wants to test a second example."
+    ],
+    "reply": "We already have a traceability matrix.",
+    "follow": "Can a reviewer see which tests changed since the last review?",
+    "dialogue": "Buyer: We already have a traceability matrix.\nYou: Can a reviewer see which tests changed since the last review?\n\nBuyer: They compare two versions of a spreadsheet.\nYou: What takes the longest in that comparison?\n\nBuyer: Confirming which test belongs to a requirement after it’s been split in two.\nYou: We can show a fictional requirement split into two and let your reviewer check the links back to the original test.\n\n[If the buyer is interested]\nYou: Could we try that example for fifteen minutes with someone who reviews design changes?\n\n[If reviewers can already see every link]\nYou: That’s the step I wanted to check. Thanks for explaining how you cover it.",
+    "questions": [
+      "How do reviewers track a requirement that splits into two?",
+      "Which part of comparing two versions takes the longest?",
+      "Who confirms the updated links before sign-off?",
+      "Which changes need a second reviewer?"
+    ],
+    "bridge": "We can show a fictional requirement split into two and let your reviewer check the links back to the original test.",
+    "ask": "Could we try that example for fifteen minutes with someone who reviews design changes?",
+    "why": "A split requirement gives the reviewer a specific change to trace without relying on confidential designs.",
+    "coaching": [
+      "The original test may still be linked to only one of the revised requirements.",
+      "Ask a reviewer to trace both revisions back to the original test."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ]
+  },
+  "CT-R089": {
+    "title": "Hotel PMS Cold Call Script for Front Desk Operations",
+    "description": "Call hotel managers about property management software. Ask how the desk confirms a clean room, then demonstrate an early check-in without touching live bookings.",
+    "lead": "Follow a room status change from housekeeping to the front desk.",
+    "question": "If a guest arrives early, how does the desk know which rooms housekeeping just cleared?",
+    "audience": [
+      "A hotel PMS sales rep",
+      "A hotel general manager",
+      "A demo of an early check-in"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Book hotel PMS demos",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/",
+      "How long did booking calls last?",
+      "Across 201 calls logged as booked in CallTeam’s U.S. study, the median call lasted 3 minutes and 16 seconds.",
+      "Agree on the room status the manager wants to see before scheduling a longer demonstration."
+    ],
+    "reply": "We’ve had the same property system for years.",
+    "follow": "Does the room show up as ready while the guest is still at the desk?",
+    "dialogue": "Buyer: We’ve had the same property system for years.\nYou: Does the room show up as ready while the guest is still at the desk?\n\nBuyer: Sometimes. We usually call the floor supervisor first.\nYou: What’s missing from the screen when you call?\n\nBuyer: We see that it’s clean, but we can’t tell whether it’s been inspected.\nYou: I can show you a sample room moving from clean to inspected, with the desk view open beside it.\n\n[If the buyer is interested]\nYou: Would your front desk lead have ten minutes after checkout to see how that works for an early arrival?\n\n[If both updates appear immediately]\nYou: Sounds like you can already give the guest an answer. Thanks for the quick call.",
+    "questions": [
+      "How do desk staff distinguish a cleaned room from an inspected one?",
+      "Which room details still need a call to the floor supervisor?",
+      "Who can release a room for check-in?",
+      "Where does a supervisor record the final inspection?"
+    ],
+    "bridge": "I can show you a sample room moving from clean to inspected, with the desk view open beside it.",
+    "ask": "Would your front desk lead have ten minutes after checkout to see how that works for an early arrival?",
+    "why": "An early arrival puts a time limit on the question the desk needs to answer.",
+    "coaching": [
+      "Repeated calls to the floor supervisor suggest the desk needs another status update.",
+      "Have the clerk point out the moment a sample room becomes available."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ],
+    "triggers": [
+      "An early check-in offer",
+      "A room inspection process change",
+      "A new housekeeping contractor",
+      "An upcoming system renewal"
+    ]
+  },
+  "CT-R058": {
+    "title": "Payroll Software Cold Call Script for Payroll Managers",
+    "description": "Call payroll managers about late timesheets. Ask how a correction gets approved after cutoff and demonstrate the steps using a sample pay period.",
+    "lead": "Trace a late timesheet from supervisor approval to the next pay run.",
+    "question": "When a supervisor corrects someone’s hours after cutoff, how does payroll find out?",
+    "audience": [
+      "A payroll software rep",
+      "A payroll manager",
+      "A review of one time correction"
+    ],
+    "service": [
+      "hr-tech-lead-generation",
+      "Reach payroll software buyers",
+      "CallTeam reaches HR and operations leaders to confirm where the current process falls short before arranging a demo."
+    ],
+    "evidence": [
+      "/case-studies/hr-software-lead-generation/",
+      "Workforce software outreach",
+      "CallTeam booked nine demos for a workforce software provider. Two proposals followed.",
+      "Track whether the payroll manager asks to involve a supervisor after the demo."
+    ],
+    "reply": "We’re happy with our payroll provider.",
+    "follow": "Does the supervisor put that change into the system or send you a separate message?",
+    "dialogue": "Buyer: We’re happy with our payroll provider.\nYou: Does the supervisor put that change into the system or send you a separate message?\n\nBuyer: Usually an email with the corrected hours.\nYou: How do you know the correction only gets entered once?\n\nBuyer: We keep a shared list until the next pay run.\nYou: I can use a sample timesheet to show where a supervisor would approve the change and where payroll would see it was applied.\n\n[If the buyer is interested]\nYou: Could we try one correction with your payroll lead for ten minutes after the next run closes?\n\n[If every correction is tracked already]\nYou: That sounds like a reliable process. Thanks for making time today.",
+    "questions": [
+      "Where does a supervisor record a late correction?",
+      "How do you know the correction only gets entered once?",
+      "Who checks outstanding corrections before the next run?",
+      "How often do you need to make an adjustment after cutoff?"
+    ],
+    "bridge": "I can use a sample timesheet to show where a supervisor would approve the change and where payroll would see it was applied.",
+    "ask": "Could we try one correction with your payroll lead for ten minutes after the next run closes?",
+    "why": "A late change lets the rep test a specific exception while respecting a process that usually works.",
+    "coaching": [
+      "A separate list may be the only thing preventing a second entry.",
+      "Try the same correction twice and ask payroll what they would expect to see."
+    ],
+    "serviceCard": [
+      "HR technology outreach",
+      "Plan a campaign around a specific HR task, the existing system and the people who use it."
+    ]
+  },
+  "CT-R009": {
+    "title": "Freight Broker Cold Call Script for Overflow Drayage",
+    "description": "Call shippers about overflow freight and drayage. Handle the current carrier objection and confirm the port, delivery window and backup approval process.",
+    "lead": "Find out when a shipper can use a backup carrier for a port pickup.",
+    "question": "When your usual carrier can’t make a port pickup, who gets the next call?",
+    "audience": [
+      "A freight broker",
+      "A logistics manager",
+      "A backup quote for one lane"
+    ],
+    "service": [
+      "freight-broker-lead-generation",
+      "Find shippers needing backup capacity",
+      "CallTeam asks shippers about lanes, shipment frequency and the process for adding a carrier."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/#follow-up-chart",
+      "What happened after an unanswered call?",
+      "In CallTeam’s U.S. study, 42 of 201 booking calls followed an earlier unanswered attempt. That figure describes the bookings. It cannot tell you how often redials work.",
+      "For freight calls, ask the shipping manager when they review capacity and schedule any agreed callback around that time."
+    ],
+    "reply": "We’ve used the same carriers for years.",
+    "follow": "What happens when they’re all full on the same afternoon?",
+    "dialogue": "Buyer: We’ve used the same carriers for years.\nYou: What happens when they’re all full on the same afternoon?\n\nBuyer: We start calling around, especially near the end of the month.\nYou: Which run was hardest to cover last time?\n\nBuyer: The terminal to our north warehouse. We only receive until four.\nYou: I can check that lane against your receiving hours. I’d want to confirm the pickup window before putting a rate in front of you.\n\n[If the buyer is interested]\nYou: Could we take ten minutes with dispatch to go over the next pickup and how you approve a backup carrier?\n\n[If the carrier list is closed]\nYou: Understood. I’ll leave the lane with your regular carriers. Thanks for your time.",
+    "questions": [
+      "Which lanes are open to a second carrier?",
+      "Which run was hardest to cover last time?",
+      "Which terminal and equipment type should the quote cover?",
+      "How far ahead do you know a pickup is at risk?"
+    ],
+    "bridge": "I can check that lane against your receiving hours. I’d want to confirm the pickup window before putting a rate in front of you.",
+    "ask": "Could we take ten minutes with dispatch to go over the next pickup and how you approve a backup carrier?",
+    "why": "The receiving cutoff tells a broker whether a pickup can work before the discussion turns to price.",
+    "coaching": [
+      "A short receiving window can rule out a truck that is otherwise available.",
+      "Confirm the pickup and delivery windows before offering a rate."
+    ],
+    "serviceCard": [
+      "Freight broker lead generation",
+      "Select accounts by shipping region, equipment needs and the freight your team can move."
+    ]
+  },
+  "CT-R072": {
+    "title": "Insurance Fraud Detection Cold Call Script for Claims Teams",
+    "description": "Call claims leaders about insurance fraud detection software. Discuss how staff review a flagged claim and offer a walkthrough using fictional details.",
+    "lead": "Ask what a claims reviewer needs to understand before taking action.",
+    "question": "When a claim is sent for a second look, can the reviewer see why it was flagged?",
+    "audience": [
+      "An insurance technology rep",
+      "A claims director",
+      "A review of a fictional claim"
+    ],
+    "service": [
+      "fintech-lead-generation",
+      "Meet insurance technology buyers",
+      "CallTeam contacts finance and operations leaders to qualify a specific use case before scheduling a meeting."
+    ],
+    "evidence": [
+      "/case-studies/credit-union-income-verification-appointment-setting/",
+      "Lending software outreach",
+      "A campaign for an income verification provider produced eight qualified meetings with credit unions and two new customers.",
+      "For claims software, check whether a reviewer agrees to assess a sample before treating the demo as a sales opportunity."
+    ],
+    "reply": "We already have a fraud team.",
+    "follow": "Do they get the reason with the file or have to ask the adjuster?",
+    "dialogue": "Buyer: We already have a fraud team.\nYou: Do they get the reason with the file or have to ask the adjuster?\n\nBuyer: They often call the adjuster to get context.\nYou: What would make the first review easier?\n\nBuyer: A short explanation in the file, with room for the reviewer’s own notes.\nYou: I can show you a fictional file with a reason attached. Your reviewer can add a note and decide what happens next.\n\n[If the buyer is interested]\nYou: Would a claims supervisor have fifteen minutes to try that example without discussing any live cases?\n\n[If the review notes already travel with the file]\nYou: That covers the handoff I wanted to ask about. Thank you for explaining it.",
+    "questions": [
+      "Who receives a claim when it needs another review?",
+      "What would make the first review easier?",
+      "Who records the final review decision?",
+      "Where can an adjuster see the reviewer’s decision?"
+    ],
+    "bridge": "I can show you a fictional file with a reason attached. Your reviewer can add a note and decide what happens next.",
+    "ask": "Would a claims supervisor have fifteen minutes to try that example without discussing any live cases?",
+    "why": "The buyer can describe the information reviewers need without revealing rules or discussing a claimant.",
+    "coaching": [
+      "A reviewer calling back for context may need a clearer note with the file.",
+      "Use an invented case so the reviewer can assess the explanation without sharing claim details."
+    ],
+    "serviceCard": [
+      "Fintech lead generation",
+      "Identify the finance teams that have a reason to evaluate a change and a person responsible for the decision."
+    ]
+  },
+  "CT-R038": {
+    "title": "CMMS Cold Call Script for Plant Maintenance Teams",
+    "description": "Call a plant maintenance manager about CMMS software. Ask how work orders pass between shifts and show a repair waiting for a part.",
+    "lead": "Ask how the next shift finds out why a repair is still open.",
+    "question": "When a repair runs into the next shift, where does the incoming crew look for an update?",
+    "audience": [
+      "A maintenance software rep",
+      "A maintenance manager",
+      "A demo of an unfinished work order"
+    ],
+    "service": [
+      "industrial-appointment-setting",
+      "Meet plant maintenance buyers",
+      "CallTeam reaches plant and maintenance leaders to identify current projects and book technical conversations."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/",
+      "How long did booking calls last?",
+      "Across 201 calls logged as booked in CallTeam’s U.S. study, the median call lasted 3 minutes and 16 seconds.",
+      "Ask about a single open job on the first call. Leave the work order demonstration for a quiet time between shifts."
+    ],
+    "reply": "We already use a CMMS.",
+    "follow": "Can they tell from the work order why the job is still open?",
+    "dialogue": "Buyer: We already use a CMMS.\nYou: Can they tell from the work order why the job is still open?\n\nBuyer: Sometimes the explanation is in the shift log instead.\nYou: What was the last thing the next crew had to chase down?\n\nBuyer: Whether a part was on order or still sitting on a request list.\nYou: I could show you an open work order with the part request beside it, from the incoming supervisor’s point of view.\n\n[If the buyer is interested]\nYou: Could we use ten minutes after shift change to try that example with the supervisor?\n\n[If the status is always clear]\nYou: Sounds like your crews already get the information they need. I’ll leave it there.",
+    "questions": [
+      "How do you flag a job that is waiting for parts?",
+      "What was the last thing the next crew had to chase down?",
+      "Who updates the work order when the part arrives?",
+      "When does the next crew review open work?"
+    ],
+    "bridge": "I could show you an open work order with the part request beside it, from the incoming supervisor’s point of view.",
+    "ask": "Could we use ten minutes after shift change to try that example with the supervisor?",
+    "why": "A missing part gives both crews a reason to check the same work order.",
+    "coaching": [
+      "The shift log may have a newer answer than the work order.",
+      "Ask the incoming supervisor to find the part status without phoning the previous crew."
+    ],
+    "serviceCard": [
+      "Industrial appointment setting",
+      "Reach the people who evaluate equipment and software at the plant level."
+    ]
+  },
+  "CT-R059": {
+    "title": "AI Governance Cold Call Script for Software Buyers",
+    "description": "Call procurement leaders about AI governance software. Ask who reviews a new AI feature in an existing contract and where the approval is recorded.",
+    "lead": "Ask what happens when an existing supplier adds an AI feature.",
+    "question": "When a supplier adds AI to a tool you already buy, who decides whether staff can use it?",
+    "audience": [
+      "An AI governance software rep",
+      "A procurement director",
+      "A walkthrough of a supplier update"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Meet procurement software buyers",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/resources/b2b-cold-calling-report/",
+      "How long did booking calls last?",
+      "Across 201 calls logged as booked in CallTeam’s U.S. study, the median call lasted 3 minutes and 16 seconds.",
+      "Confirm which supplier change matters before inviting other teams to a software demo."
+    ],
+    "reply": "We review every new vendor.",
+    "follow": "What happens if the vendor stays the same and the feature arrives halfway through the contract?",
+    "dialogue": "Buyer: We review every new vendor.\nYou: What happens if the vendor stays the same and the feature arrives halfway through the contract?\n\nBuyer: The product owner emails Legal and IT.\nYou: Where would procurement find their decision at renewal time?\n\nBuyer: Usually in the product owner’s inbox.\nYou: I could show you a sample supplier record with the feature, review date and decision together so the next buyer can find them.\n\n[If the buyer is interested]\nYou: Would your procurement lead have fifteen minutes to try that example before your next software renewal?\n\n[If the review is already documented]\nYou: Good to hear the next buyer can find it. I’ll leave you to it. Thanks for your time.",
+    "questions": [
+      "How do you find out about features added between renewals?",
+      "Where would procurement find their decision at renewal time?",
+      "Who checks whether the decision still applies at renewal?",
+      "How do you tell the product owner what was approved?"
+    ],
+    "bridge": "I could show you a sample supplier record with the feature, review date and decision together so the next buyer can find them.",
+    "ask": "Would your procurement lead have fifteen minutes to try that example before your next software renewal?",
+    "why": "An existing contract reveals whether the team can review a new feature between purchasing decisions.",
+    "coaching": [
+      "The person who approved a feature may have moved on by the next renewal.",
+      "Ask a second buyer to locate a sample decision and its review date."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ]
+  },
+  "CT-R079": {
+    "title": "Workforce Analytics Cold Call Script for HR Leaders",
+    "description": "Call HR leaders about workforce analytics. Compare hiring plans with approved positions and show how to reconcile two headcount reports using sample data.",
+    "lead": "Ask how HR and finance agree on the number of open roles.",
+    "question": "When finance and HR bring different headcounts to a planning meeting, what do you check first?",
+    "audience": [
+      "An HR software rep",
+      "A chief HR officer",
+      "A headcount planning demo"
+    ],
+    "service": [
+      "hr-tech-lead-generation",
+      "Meet workforce planning teams",
+      "CallTeam reaches HR and operations leaders to confirm where the current process falls short before arranging a demo."
+    ],
+    "evidence": [
+      "/case-studies/hr-software-lead-generation/",
+      "Workforce software outreach",
+      "CallTeam booked nine demos for a workforce software provider. Two proposals followed.",
+      "For workforce analytics, check which demos lead to a joint review with finance."
+    ],
+    "reply": "We already have a dashboard.",
+    "follow": "Does it show the difference between an approved position and a job someone has started?",
+    "dialogue": "Buyer: We already have a dashboard.\nYou: Does it show the difference between an approved position and a job someone has started?\n\nBuyer: It does, but finance counts people who have accepted offers too.\nYou: How do you line up the numbers for the meeting?\n\nBuyer: We go through the start dates and adjust the total by hand.\nYou: We can use a fictional department to show both totals on the same date and explain the difference without showing employee names.\n\n[If the buyer is interested]\nYou: Would you and your finance partner have ten minutes to compare those views before the next planning meeting?\n\n[If the numbers already agree]\nYou: Great, it sounds like the report is doing its job. Thanks for your time.",
+    "questions": [
+      "At what point does an accepted offer count as a hire?",
+      "How do you line up the numbers for the meeting?",
+      "Which date does each team use for its count?",
+      "How do you account for someone moving between departments?"
+    ],
+    "bridge": "We can use a fictional department to show both totals on the same date and explain the difference without showing employee names.",
+    "ask": "Would you and your finance partner have ten minutes to compare those views before the next planning meeting?",
+    "why": "Both totals can be right. The example helps the buyer explain which one belongs in the hiring plan.",
+    "coaching": [
+      "A future start date can explain the difference between two reports.",
+      "Choose one reporting date and reconcile both totals with a fictional hire."
+    ],
+    "serviceCard": [
+      "HR technology outreach",
+      "Plan a campaign around a specific HR task, the existing system and the people who use it."
+    ]
+  },
+  "CT-R094": {
+    "title": "Website Redesign Cold Call Script for B2B Agencies",
+    "description": "Call a B2B marketing director about a website redesign. Ask what buyers need to request a quote and offer a mobile walkthrough of one service page.",
+    "lead": "Ask how a buyer requests a quote before suggesting design changes.",
+    "question": "When someone wants a quote from your website, what does sales still have to ask them for?",
+    "audience": [
+      "A web agency rep",
+      "A marketing director",
+      "A walkthrough of one quote request"
+    ],
+    "service": [
+      "professional-services-lead-generation",
+      "Find website redesign clients",
+      "CallTeam finds the person responsible for the project and checks whether they are considering outside help."
+    ],
+    "evidence": [
+      "/resources/cold-call-to-signed-client-study/",
+      "From first call to signed client",
+      "In one U.S. study of 2,841 dials, CallTeam logged ten bookings. Eight meetings took place, four opportunities reached the quote stage and one signed.",
+      "Check whether more enquiries turn into quotes after a form change, alongside the total number of submissions."
+    ],
+    "reply": "We just updated the website.",
+    "follow": "What do you find yourself writing back to ask for most often?",
+    "dialogue": "Buyer: We just updated the website.\nYou: What do you find yourself writing back to ask for most often?\n\nBuyer: The location of the job and when they need it done.\nYou: Can a buyer add those details on the form from their phone?\n\nBuyer: There’s a general message box, but we don’t ask for either one.\nYou: I can sketch how those two questions would look on a phone and leave the rest of the page alone.\n\n[If the buyer is interested]\nYou: Could we take ten minutes with someone who replies to those enquiries and check whether that would save an email?\n\n[If the form already captures everything]\nYou: That sounds like a good fit for your sales team. I’ll leave it there. Thanks for the time.",
+    "questions": [
+      "What do customers most often leave off a quote request?",
+      "Can a buyer add those details on the form from their phone?",
+      "Which details does sales need to prepare a first quote?",
+      "Who reviews quote requests that come in after hours?"
+    ],
+    "bridge": "I can sketch how those two questions would look on a phone and leave the rest of the page alone.",
+    "ask": "Could we take ten minutes with someone who replies to those enquiries and check whether that would save an email?",
+    "why": "The sales team can point to a repeated question before anyone recommends rebuilding a page.",
+    "coaching": [
+      "Repeated replies asking for the same detail suggest a useful change to the form.",
+      "Test the new question on a phone with the person who prepares the quotes."
+    ],
+    "serviceCard": [
+      "Lead generation for professional services",
+      "Define the types of assignments your firm can take on and when a prospect is ready to bring in an adviser."
+    ],
+    "triggers": [
+      "A new online quote form",
+      "A revised sales process",
+      "A new customer segment",
+      "A change to enquiry routing"
+    ]
+  },
+  "CT-R015": {
+    "title": "Accounting Software to ERP Cold Call Script for CFOs",
+    "description": "Call a finance director about moving from accounting software to ERP. Ask how two locations handle stock transfers and compare the work involved.",
+    "lead": "Ask where stock counts and the accounts fall out of step.",
+    "question": "When stock moves between locations, how soon does the change show up in your accounts?",
+    "audience": [
+      "An ERP sales rep",
+      "A finance director",
+      "A review of an inventory adjustment"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Find companies evaluating ERP",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/resources/cold-call-to-signed-client-study/",
+      "From first call to signed client",
+      "In one U.S. study of 2,841 dials, CallTeam logged ten bookings. Eight meetings took place, four opportunities reached the quote stage and one signed.",
+      "Keep early software comparisons separate from requests for a formal implementation quote."
+    ],
+    "reply": "Our accounting software still works well.",
+    "follow": "How does the warehouse tell finance what moved?",
+    "dialogue": "Buyer: Our accounting software still works well.\nYou: How does the warehouse tell finance what moved?\n\nBuyer: They email a transfer sheet at the end of the day.\nYou: What happens if one location records the transfer a day later than the other?\n\nBuyer: We have to match the sheets before we can trust the totals.\nYou: I can show a sample transfer between two locations and let you compare it with what your team does today.\n\n[If the buyer is interested]\nYou: Could we spend fifteen minutes with your inventory lead to see whether that difference is big enough to look at ERP?\n\n[If transfers already match]\nYou: Sounds like the current setup is working for you. Thanks for taking the call.",
+    "questions": [
+      "How do warehouse staff tell finance a transfer is complete?",
+      "What happens if one location records the transfer a day later than the other?",
+      "How many transfers need checking in a normal week?",
+      "Which location confirms the quantity received?"
+    ],
+    "bridge": "I can show a sample transfer between two locations and let you compare it with what your team does today.",
+    "ask": "Could we spend fifteen minutes with your inventory lead to see whether that difference is big enough to look at ERP?",
+    "why": "A stock transfer gives the finance director a small, measurable example of the work involved in keeping two locations aligned.",
+    "coaching": [
+      "A timing difference between locations can make a correct stock count look wrong.",
+      "Follow one transfer from dispatch to receipt before considering a larger project."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ]
+  },
+  "CT-R034": {
+    "title": "GRC Software Cold Call Script for Audit Readiness",
+    "description": "Call compliance leaders about GRC software. Trace an audit request to the right document owner and show how to distinguish an approved file from a draft.",
+    "lead": "Ask how an audit reviewer finds the latest approved document.",
+    "question": "When an auditor asks for the latest approved policy, how do you know you’ve got the right version?",
+    "audience": [
+      "A GRC software rep",
+      "A compliance lead",
+      "A demo of an evidence request"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Meet GRC software buyers",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/case-studies/manufacturing-cybersecurity-appointment-setting/",
+      "Cybersecurity outreach to manufacturers",
+      "A manufacturing cybersecurity campaign produced nine booked appointments and three sales opportunities.",
+      "For a GRC demo, record which audit task the buyer wants to test before opening a sales opportunity."
+    ],
+    "reply": "We use a shared drive.",
+    "follow": "Can the reviewer see who approved it without opening another file?",
+    "dialogue": "Buyer: We use a shared drive.\nYou: Can the reviewer see who approved it without opening another file?\n\nBuyer: The approval usually sits in an email.\nYou: What did the team have to do at the last audit?\n\nBuyer: We went back to the policy owner for a copy of the message.\nYou: I can show you a sample request with the document, approval and owner together so you can see what a reviewer would receive.\n\n[If the buyer is interested]\nYou: Could we take ten minutes with the person who collects audit evidence and walk through one request?\n\n[If the approval is already attached]\nYou: That sounds easy for a reviewer to check. Thanks for walking me through it.",
+    "questions": [
+      "Where do document owners record approval?",
+      "How long did it take to gather evidence for the last audit?",
+      "Who follows up when the approval is missing?",
+      "How does the reviewer know a policy has been replaced?"
+    ],
+    "bridge": "I can show you a sample request with the document, approval and owner together so you can see what a reviewer would receive.",
+    "ask": "Could we take ten minutes with the person who collects audit evidence and walk through one request?",
+    "why": "An approved policy gives the buyer an easy way to check whether the document and its history stay together.",
+    "coaching": [
+      "The team may find a document quickly and still spend hours proving it was approved.",
+      "Ask a reviewer to identify the current version without opening a separate email."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ],
+    "triggers": [
+      "Audit finding",
+      "Upcoming policy review",
+      "Control-mapping project",
+      "Acquisition",
+      "Board scrutiny",
+      "Platform review",
+      "New compliance or risk leader"
+    ]
+  },
+  "CT-R052": {
+    "title": "Accounts Payable Cold Call Script for Invoice Automation",
+    "description": "Call a CFO about accounts payable automation. Ask how staff handle a missing approval and offer an invoice demo that keeps the existing ERP in place.",
+    "lead": "Ask what holds up an invoice when the usual approver is away.",
+    "question": "When an invoice is due and the approver is away, how does your team get it cleared?",
+    "audience": [
+      "An AP software rep",
+      "A controller or CFO",
+      "A demo of an invoice exception"
+    ],
+    "service": [
+      "fintech-lead-generation",
+      "Find accounts payable software buyers",
+      "CallTeam contacts finance and operations leaders to qualify a specific use case before scheduling a meeting."
+    ],
+    "evidence": [
+      "/case-studies/fintech-payment-platform-appointment-setting/",
+      "Payment software outreach",
+      "A payments platform campaign recorded 15 qualified demos and three closed deals in 90 days.",
+      "For AP software, follow demos through to a review with the person who owns payments."
+    ],
+    "reply": "Our ERP handles approvals.",
+    "follow": "Does it route the invoice to a backup automatically when someone’s on leave?",
+    "dialogue": "Buyer: Our ERP handles approvals.\nYou: Does it route the invoice to a backup automatically when someone’s on leave?\n\nBuyer: Only if the manager sets that up in advance.\nYou: What happened the last time they forgot?\n\nBuyer: Accounts payable spent a morning finding someone with the right limit.\nYou: We could use a sample invoice to show how a request reaches an authorised backup while the approval stays in your ERP.\n\n[If the buyer is interested]\nYou: Would you and your AP lead have ten minutes after the next payment run to try that example?\n\n[If the backup is automatic]\nYou: Sounds like your team has already taken care of that. Thanks for the time.",
+    "questions": [
+      "Who handles unpaid invoices when a manager is on leave?",
+      "What happened the last time an invoice missed its deadline?",
+      "Who checks that the backup has the right approval limit?",
+      "Where do managers see invoices still awaiting approval?"
+    ],
+    "bridge": "We could use a sample invoice to show how a request reaches an authorised backup while the approval stays in your ERP.",
+    "ask": "Would you and your AP lead have ten minutes after the next payment run to try that example?",
+    "why": "An absent approver is a familiar exception the team can test without sharing an invoice or payment details.",
+    "coaching": [
+      "A backup may be available but unable to approve the invoice amount.",
+      "Try a sample invoice that needs a different level of authorisation."
+    ],
+    "serviceCard": [
+      "Fintech lead generation",
+      "Identify the finance teams that have a reason to evaluate a change and a person responsible for the decision."
+    ]
+  },
+  "CT-R074": {
+    "title": "UCaaS Cold Call Script for Business Phone Systems",
+    "description": "Call IT leaders about UCaaS and business phone systems. Ask how staff transfers affect call routing and show a sample office move before discussing a switch.",
+    "lead": "Ask who updates phone numbers and call groups when staff change locations.",
+    "question": "When someone changes branches, who updates which calls ring through to them?",
+    "audience": [
+      "A cloud communications rep",
+      "An IT director",
+      "A review of one office move"
+    ],
+    "service": [
+      "b2b-appointment-setting",
+      "Meet business phone system buyers",
+      "CallTeam reaches IT leaders, checks contract timing and arranges meetings with the people responsible for the service."
+    ],
+    "evidence": [
+      "/case-studies/it-disaster-recovery-appointment-setting/",
+      "IT disaster recovery outreach",
+      "CallTeam booked 22 meetings in six months for a disaster recovery provider.",
+      "For a phone system review, check whether the administrator can attend and describe a change worth testing."
+    ],
+    "reply": "We’ve already moved our phones to the cloud.",
+    "follow": "Can the branch manager make that change, or does IT have to take a ticket?",
+    "dialogue": "Buyer: We’ve already moved our phones to the cloud.\nYou: Can the branch manager make that change, or does IT have to take a ticket?\n\nBuyer: IT gets a ticket, and the provider has to change the main group.\nYou: How long did that take on the last move?\n\nBuyer: Two days. The old branch still got calls for the new one.\nYou: We could map that move with a sample extension and see which steps your own team could manage.\n\n[If the buyer is interested]\nYou: Would you have fifteen minutes with your phone administrator to look at that one change before your next provider review?\n\n[If the branch can do it already]\nYou: Sounds like the managers have what they need. Thanks for taking the call.",
+    "questions": [
+      "Which phone changes still need a provider ticket?",
+      "How long did the last branch transfer take?",
+      "Who confirms calls are going to the right branch?",
+      "How many branch changes does IT handle each month?"
+    ],
+    "bridge": "We could map that move with a sample extension and see which steps your own team could manage.",
+    "ask": "Would you have fifteen minutes with your phone administrator to look at that one change before your next provider review?",
+    "why": "A branch move makes the split between provider work and local administration easy to see.",
+    "coaching": [
+      "A routine move may take several days if responsibility shifts between teams.",
+      "Map the steps an administrator can complete and those that need provider help."
+    ],
+    "serviceCard": [
+      "B2B appointment setting",
+      "Decide which accounts fit, what a caller should confirm and how the meeting reaches your sales team."
+    ]
+  },
+  "CT-R077": {
+    "title": "Construction Software Cold Call Script for Project Managers",
+    "description": "Call construction project managers about project management software. Follow a revised drawing from the office to the field and offer a mobile demo.",
+    "lead": "Ask how the site crew knows which drawing to build from.",
+    "question": "When a drawing changes after the crew gets to site, how does the foreman know which version to use?",
+    "audience": [
+      "A construction software rep",
+      "A project manager",
+      "A demo of a drawing revision"
+    ],
+    "service": [
+      "saas-appointment-setting",
+      "Book construction software demos",
+      "CallTeam asks software buyers how they handle the task today and what they would want to see in a demo."
+    ],
+    "evidence": [
+      "/case-studies/saas-demo-appointment-setting/",
+      "From software demo to opportunity",
+      "In a campaign for a commercial real estate data platform, 11 qualified demos led to four sales opportunities.",
+      "For a construction demo, note whether a field supervisor agrees to try the update on a phone."
+    ],
+    "reply": "We have project software for that.",
+    "follow": "Can the office see whether the foreman opened the new version?",
+    "dialogue": "Buyer: We have project software for that.\nYou: Can the office see whether the foreman opened the new version?\n\nBuyer: We usually call to make sure.\nYou: What happened the last time two revisions went out on the same day?\n\nBuyer: We had to read the revision number over the phone to every crew lead.\nYou: I can show a sample drawing on a phone and the matching confirmation back in the office.\n\n[If the buyer is interested]\nYou: Could we get ten minutes with one foreman before the next site meeting to see if that would save a call?\n\n[If crews already confirm in the app]\nYou: Sounds like the office can see what it needs. I’ll let you get back to the job.",
+    "questions": [
+      "How do you tell the crew that a newer drawing is available?",
+      "What happened the last time two revisions went out on the same day?",
+      "Who needs to confirm a drawing change before work resumes?",
+      "Where does the foreman check for pending revisions?"
+    ],
+    "bridge": "I can show a sample drawing on a phone and the matching confirmation back in the office.",
+    "ask": "Could we get ten minutes with one foreman before the next site meeting to see if that would save a call?",
+    "why": "A second revision on the same day tests whether the field and office are working from the same information.",
+    "coaching": [
+      "A file can reach the site while the crew still has an earlier copy open.",
+      "Send two sample revisions and have the foreman confirm the current one."
+    ],
+    "serviceCard": [
+      "SaaS appointment setting",
+      "Give your demo team the buyer’s current process, the problem to test and the people who need to see the product."
+    ]
+  },
+  "CT-R037": {
+    "title": "Compliance Training Cold Call Script for Software Sales",
+    "description": "Call compliance teams about training software. Ask how a role change affects assigned courses and show the records a supervisor needs to verify completion.",
+    "lead": "Ask how the team checks a person’s training after a role change.",
+    "question": "When an employee moves to a new role, how does the supervisor know which training still applies?",
+    "audience": [
+      "A training software rep",
+      "A compliance or training lead",
+      "A review of one training record"
+    ],
+    "service": [
+      "hr-tech-lead-generation",
+      "Find training software buyers",
+      "CallTeam reaches HR and operations leaders to confirm where the current process falls short before arranging a demo."
+    ],
+    "evidence": [
+      "/case-studies/hr-software-lead-generation/",
+      "Workforce software outreach",
+      "CallTeam booked nine demos for a workforce software provider. Two proposals followed.",
+      "Ask the training lead which qualification record they want to check during the demo."
+    ],
+    "reply": "We already have a learning system.",
+    "follow": "Does it update the course list as soon as the new role takes effect?",
+    "dialogue": "Buyer: We already have a learning system.\nYou: Does it update the course list as soon as the new role takes effect?\n\nBuyer: HR changes the title, then a coordinator checks the courses.\nYou: How does the supervisor know that check is finished?\n\nBuyer: The coordinator sends a spreadsheet once a week.\nYou: We can use a fictional transfer to show the supervisor which courses carried over and which still need review.\n\n[If the buyer is interested]\nYou: Would the training coordinator have ten minutes to walk through one transfer with us this week?\n\n[If the list updates automatically]\nYou: Sounds like the supervisor can already see what changed. Thanks for taking the time.",
+    "questions": [
+      "What starts a training review when an employee changes jobs?",
+      "How does the supervisor know the training review is complete?",
+      "Who confirms whether a previous course still counts?",
+      "How quickly does a supervisor need to see a transfer?"
+    ],
+    "bridge": "We can use a fictional transfer to show the supervisor which courses carried over and which still need review.",
+    "ask": "Would the training coordinator have ten minutes to walk through one transfer with us this week?",
+    "why": "A role change tests whether existing course records are still useful for the employee’s new responsibilities.",
+    "coaching": [
+      "A new title may appear in HR before the course list changes.",
+      "Use a transfer where one course carries over and another needs review."
+    ],
+    "serviceCard": [
+      "HR technology outreach",
+      "Plan a campaign around a specific HR task, the existing system and the people who use it."
+    ]
+  },
+  "CT-R051": {
+    "title": "vCISO Cold Call Script for Cybersecurity Services",
+    "description": "Call a CEO about virtual CISO services. Ask who owns customer security reviews, work alongside the IT provider and offer a short planning call.",
+    "lead": "Ask who explains a security decision to the board or a customer.",
+    "question": "When a customer asks who signs off on security commitments, whose name goes on the reply?",
+    "audience": [
+      "A virtual CISO provider",
+      "A CEO or business owner",
+      "A review of security responsibilities"
+    ],
+    "service": [
+      "cybersecurity-lead-generation",
+      "Find companies considering a vCISO",
+      "CallTeam connects security providers with decision-makers and checks who should join the first discussion."
+    ],
+    "evidence": [
+      "/case-studies/manufacturing-cybersecurity-appointment-setting/",
+      "Cybersecurity outreach to manufacturers",
+      "A manufacturing cybersecurity campaign produced nine booked appointments and three sales opportunities.",
+      "For vCISO outreach, qualify the meeting around an executive decision the buyer actually needs help with."
+    ],
+    "reply": "Our IT provider handles security.",
+    "follow": "Do they sign for the business, or does someone on your team make the final call?",
+    "dialogue": "Buyer: Our IT provider handles security.\nYou: Do they sign for the business, or does someone on your team make the final call?\n\nBuyer: That comes to me. I usually ask IT to explain what we’re agreeing to.\nYou: Which part took the most time on the last request?\n\nBuyer: Figuring out who was responsible for the follow-up once we signed.\nYou: I can bring a blank example that shows who advises, who signs and who follows up. Your provider can stay involved.\n\n[If the buyer is interested]\nYou: Could we spend fifteen minutes with your IT lead to see whether that would help on the next request?\n\n[If the responsibilities are already clear]\nYou: That sounds well organised. Thanks for explaining it. Have a good afternoon.",
+    "questions": [
+      "Which customer requests need an executive signature?",
+      "Which part of the last customer review took the most time?",
+      "Who reports progress back to the customer?",
+      "When does the leadership team review outstanding commitments?"
+    ],
+    "bridge": "I can bring a blank example that shows who advises, who signs and who follows up. Your provider can stay involved.",
+    "ask": "Could we spend fifteen minutes with your IT lead to see whether that would help on the next request?",
+    "why": "The CEO can explain responsibility for a commitment without discussing sensitive technical information.",
+    "coaching": [
+      "The person who explains a commitment may have no authority to sign it.",
+      "Ask who will advise, approve and report back on one sample request."
+    ],
+    "serviceCard": [
+      "Cybersecurity lead generation",
+      "Choose target accounts by sector, buyer responsibility and the type of review your team supports."
+    ]
+  }
+}

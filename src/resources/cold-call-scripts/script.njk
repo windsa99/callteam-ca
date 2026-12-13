@@ -396,8 +396,9 @@ eleventyComputed:
   </section>
 
   <section class="cta-band script-resource-final-cta">
-    {% if resource.edition %}<div class="section-label">Want CallTeam to run the campaign?</div>
-    <h2>{{ resource.edition.service[1] }}</h2>
+    {% if resource.edition %}{% if resource.edition.serviceCard %}<div class="section-label">Next step</div>
+    <h2>Plan your first calls with CallTeam</h2>{% else %}<div class="section-label">Want CallTeam to run the campaign?</div>
+    <h2>{{ resource.edition.service[1] }}</h2>{% endif %}
     <p>Tell us who you want to reach and what a useful conversation would cover.</p>
     <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book a B2B Strategy Call</a>{% elif resource.fieldGuide %}<div class="section-label">Want CallTeam to run the campaign?</div>
     <h2>{{ resource.fieldGuide.finalHeading }}</h2><p>{{ resource.fieldGuide.finalText }}</p>

@@ -1,6 +1,6 @@
 // Detail pages keep their own search titles. The library and extension retain their short labels.
 const library = require('./callScripts');
-const editions = require('../../config/script-editions');
+const editions = { ...require('../../config/script-editions'), ...require('../../config/script-editions-50.json') };
 
 module.exports = library.map(original => {
   const e = editions[original.id];
@@ -19,7 +19,9 @@ module.exports = library.map(original => {
     if (supporting.length >= 2) break;
     if (!supporting.includes(item) && !item.href.endsWith(service)) supporting.push(item);
   }
-  page.relevantServices = [{href:service,title:e.service[1],description:e.service[2]}, ...supporting.slice(0,2)];
+  const [title,description] = e.serviceCard || e.service.slice(1);
+  page.relevantServices = [{href:service,title,description}, ...supporting.slice(0,2)];
+  if (e.triggers) page.triggers = e.triggers;
   if (page.fieldGuide) {
     const g = page.fieldGuide;
     for (const [from,to] of e.changes) {
@@ -41,8 +43,8 @@ module.exports = library.map(original => {
     page.cta=e.ask;
     page.objections[0]={objection:e.reply,response:e.follow};
     page.whyItWorks=e.why;
-    page.whyBreakdown[0]={label:'What to listen for',text:e.questions[0]};
-    page.whyBreakdown[page.whyBreakdown.length-1]={label:'Give the meeting a purpose',text:e.ask};
+    page.whyBreakdown[0]={label:'What to listen for',text:e.coaching?.[0] || e.questions[0]};
+    page.whyBreakdown[page.whyBreakdown.length-1]={label:'Give the meeting a purpose',text:e.coaching?.[1] || e.ask};
   }
   return page;
 });
