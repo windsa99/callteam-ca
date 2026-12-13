@@ -1,6 +1,6 @@
 // Detail pages keep their own search titles. The library and extension retain their short labels.
 const library = require('./callScripts');
-const editions = { ...require('../../config/script-editions'), ...require('../../config/script-editions-50.json') };
+const editions = { ...require('../../config/script-editions'), ...require('../../config/script-editions-50.json'), ...require('../../config/script-editions-44.json') };
 
 module.exports = library.map(original => {
   const e = editions[original.id];
@@ -43,6 +43,7 @@ module.exports = library.map(original => {
     page.cta=e.ask;
     page.objections[0]={objection:e.reply,response:e.follow};
     page.whyItWorks=e.why;
+    if (e.analysisNotes) page.whyBreakdown.splice(1, page.whyBreakdown.length - 2, ...e.analysisNotes);
     page.whyBreakdown[0]={label:'What to listen for',text:e.coaching?.[0] || e.questions[0]};
     page.whyBreakdown[page.whyBreakdown.length-1]={label:'Give the meeting a purpose',text:e.coaching?.[1] || e.ask};
   }
