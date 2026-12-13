@@ -5,3 +5,49 @@
 @media(max-width:600px){.mq-page .mq-wrap{width:calc(100% - 36px)}.mq-page section{padding:50px 0}.mq-page .mq-hero{padding:34px 0 42px;gap:30px}.mq-page .mq-hero h1{font-size:40px;line-height:1.09}.mq-page .mq-hero h1 span{text-decoration-thickness:3px;text-underline-offset:5px}.mq-page .mq-lead{font-size:16px}.mq-page .mq-hero-sheet{padding:22px}.mq-page .mq-example-stages{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.mq-page .mq-example-stages li{flex-direction:row;justify-content:space-between;align-items:center;gap:9px}.mq-page .mq-example-stages span{font-size:11px}.mq-page .mq-example-stages strong{font-size:33px}.mq-page .mq-input-panel{padding:23px 18px}.mq-page .mq-field-grid{grid-template-columns:1fr;gap:20px}.mq-page .mq-field>label{margin-bottom:8px}.mq-page .mq-field-index{display:inline;margin-right:10px}.mq-page .mq-field select{font-size:16px}.mq-page .mq-input-panel .mq-actions>.mq-button{width:100%}.mq-page .mq-input-aside{display:block}.mq-page .mq-samples{margin-top:12px}.mq-page .mq-results{padding:24px 17px}.mq-page .mq-result-heading{display:block}.mq-page .mq-status-label{display:inline-block;margin-top:17px}.mq-page .mq-result-stages,.mq-page .mq-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}.mq-page .mq-stage strong{font-size:34px}.mq-page .mq-metric strong{font-size:27px}.mq-page .mq-context{padding:20px}.mq-page .mq-save>.mq-button{width:100%}.mq-page .mq-result-cta{padding:22px 19px}.mq-page .mq-table{min-width:620px}.mq-page .mq-table th,.mq-page .mq-table td{padding-right:20px}.mq-page .mq-example-grid{grid-template-columns:1fr;gap:27px}.mq-page .mq-formulas strong{font-size:25px}.mq-page .mq-example-reading{padding:24px}.mq-page .mq-proof-grid blockquote{font-size:27px}.mq-page .mq-proof-grid aside{padding-left:23px}.mq-page .mq-final-grid .mq-button{font-size:12px;gap:16px}}
 @media(prefers-reduced-motion:reduce){.mq-page *{scroll-behavior:auto!important;transition:none!important}}
 .mq-page .mq-stage strong.mq-count-compact{font-size:clamp(19px,2.2vw,29px);overflow-wrap:anywhere}
+
+/* Study attendance and illustrative pipeline examples use different groups. */
+.mq-page .mq-hero-sheet { background: #14222c; }
+.mq-page .mq-sheet-label { font: 600 11px/1.5 Inter,sans-serif; letter-spacing: .08em; }
+.mq-page .mq-hero-sheet .mq-sheet-label span { color: white; font-size: 11px; }
+.mq-attended { display: flex; gap: 14px; align-items: baseline; font-weight: 600; margin-block: 15px 16px; }
+.mq-attended strong { font: 900 clamp(62px,6vw,84px)/1 Archivo,sans-serif; color: var(--orange); letter-spacing: -.06em; }
+.mq-tally { display: grid; grid-template-columns: repeat(10,minmax(0,1fr)); gap: 5px; margin-bottom: 17px; }
+.mq-tally span { background: #364751; height: 12px; border-radius: 2px; }
+.mq-tally .mq-attended-mark { background: var(--orange); }
+.mq-page .mq-hero-sheet h2 { color: white; font-size: clamp(21px,1.75vw,26px); margin-bottom: 14px; }
+.mq-page .mq-hero-sheet p { margin-top: 10px; color: #d7dfe4; font-size: 14px; line-height: 1.55; }
+.mq-page .mq-study-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 20px; margin-top: 15px; border-top: 1px solid #415059; padding-top: 6px; }
+.mq-page .mq-study-actions a, .mq-page .mq-study-actions button { color: white; font: 600 13px/1.5 Inter,sans-serif; text-decoration: underline; text-underline-offset: 4px; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
+.mq-page .mq-study-actions button span { font-size: 16px; }
+.mq-page .mq-study-actions :is(a, button):hover, .mq-page .mq-return-link a:hover { color: var(--orange); }
+.mq-page .mq-return-link { padding: 18px 0; font-size: 14px; }
+.mq-page .mq-return-link a { font-weight: 600; color: var(--mq-ink); }
+.mq-page .mq-hero { gap: 4%; grid-template-columns: minmax(0,1.35fr) minmax(345px,1fr); padding-block: 40px 46px; }
+.mq-page .mq-hero h1 { font-size: clamp(39px,4.2vw,60px); line-height: 1.1; }
+.mq-page .mq-hero .mq-lead { font-size: 16px; line-height: 1.6; margin-top: 20px; }
+.mq-page .mq-hero .mq-byline { margin-top: 7px; }
+@media(max-width: 900px) {
+ .mq-page .mq-hero { grid-template-columns: 1fr; gap: 22px; padding: 26px 0 30px; }
+ .mq-page .mq-hero h1 { font-size: clamp(32px,8.75vw,50px); }
+ .mq-page .mq-hero .mq-lead { font-size: 15px; line-height: 1.5; margin-top: 17px; }
+ .mq-page .mq-hero .mq-actions { margin-top: 16px; gap: 6px 18px; }
+ .mq-page .mq-hero .mq-micro { margin-top: 8px; }
+ .mq-page .mq-hero-sheet { padding: 18px 19px 10px; }
+ .mq-page .mq-hero-sheet p { font-size: 13px; }
+ .mq-attended { margin-block: 10px 12px; }
+ .mq-attended strong { font-size: 54px; }
+ .mq-tally { margin-bottom: 12px; }
+}
+@media (max-width: 410px) {
+ .mq-page .mq-hero .mq-actions { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 12px; }
+ .mq-page .mq-hero .mq-actions .mq-button { padding: 10px; font-size: 12px; min-height: 46px; gap: 6px; }
+ .mq-page .mq-hero .mq-actions .mq-text-link { font-size: 12px; gap: 3px; max-width: 103px; line-height: 1.4; }
+ .mq-page .mq-study-actions { gap: 2px 12px; }
+ .mq-page .mq-study-actions a, .mq-page .mq-study-actions button { font-size: 12px; gap: 4px; }
+}
+
+.mq-page .mq-metrics:has(> :only-child) { grid-template-columns: minmax(0,1fr); }
+.mq-page .mq-hero h1 { letter-spacing: -.04em; }
+.mq-page .mq-hero h1 span { text-decoration-skip-ink: none; }
+@media (prefers-reduced-motion: reduce) { html:has(.mq-page) { scroll-behavior: auto; } }

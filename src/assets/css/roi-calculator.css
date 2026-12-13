@@ -337,3 +337,53 @@
   .roi-page .roi-worked-example { padding: 16px; }
   .roi-page .roi-worked-example h3 { font-size: 24px; }
 }
+
+/* Put the illustration beside the formula and keep it separate from the live estimate. */
+.roi-page [id] { scroll-margin-top: 96px; }
+.roi-page .roi-question { font: 600 clamp(17px,1.6vw,22px)/1.35 Inter,sans-serif; letter-spacing: -.025em; margin-top: 25px; }
+.roi-page .roi-start { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 22px; padding: 14px 21px; font-size: 14px; font-weight: 600; background: var(--orange); color: var(--roi-ink); border-radius: 4px; text-decoration: none; }
+.roi-page .roi-start:hover { background: var(--roi-ink); color: #fff; }
+.roi-page .roi-sample { background: #14222c; padding: 27px 30px; border-top: 4px solid var(--orange); color: white; }
+.roi-page .roi-sample h2 { font: 600 11px/1.55 Inter,sans-serif; text-transform: uppercase; letter-spacing: .09em; }
+.roi-sample-rate { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 12px; margin: 16px 0; font-size: 14px; }
+.roi-sample-rate strong { font: 900 clamp(42px,4.5vw,62px)/1 Archivo,sans-serif; letter-spacing: -.05em; color: var(--orange); }
+.roi-sample dl { margin: 0; font-size: 13px; }
+.roi-sample dl div { padding: 9px 0; display: flex; justify-content: space-between; align-items: center; gap: 10px; border-top: 1px solid #415059; }
+.roi-sample dt { color: #d7dfe4; }
+.roi-sample dd { margin: 0; font-weight: 600; white-space: nowrap; }
+.roi-page .roi-sample p { color: #d7dfe4; margin-top: 9px; font-size: 13px; line-height: 1.6; }
+.roi-page .roi-sample p strong { color: white; }
+.roi-page .roi-observed { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items: center; background: #fff; border: 1px solid var(--roi-line); padding: 28px; margin-bottom: 24px; }
+.roi-page .roi-observed p { margin: 12px 0; color: #505050; line-height: 1.65; font-size: 15px; }
+.roi-page .roi-observed a, .roi-page .roi-field a { color: var(--roi-ink); text-decoration: underline; font-weight: 600; }
+.roi-page .roi-observed a { font-size: 14px; }
+.roi-page .roi-observed a:hover, .roi-page .roi-field a:hover { color: var(--orange); }
+.roi-page .roi-observed-links a { display: flex; padding: 13px 0; justify-content: space-between; gap: 10px; }
+.roi-page .roi-observed-links a + a { border-top: 1px solid var(--roi-line); }
+@media screen {
+  .roi-page .roi-hero { grid-template-columns: minmax(0,1.3fr) minmax(346px,1fr); gap: 5%; align-items: center; padding-block: 38px 46px; }
+  .roi-page .roi-hero h1 { font-size: clamp(46px,4.8vw,68px); }
+  .roi-page .roi-calculation-section { padding-top: 42px; }
+}
+@media screen and (max-width: 900px) {
+  .roi-page .roi-hero { grid-template-columns: 1fr; gap: 28px; padding: 26px 0 30px; }
+  .roi-page .roi-hero h1 { font-size: clamp(34px,8.7vw,55px); }
+  .roi-page .roi-hero-description { margin-top: 8px; line-height: 1.55; font-size: 15px; max-width: 64ch; }
+  .roi-page .roi-question { margin-top: 17px; }
+  .roi-page .roi-start { margin-top: 16px; }
+  .roi-page .roi-sample { padding: 20px; }
+  .roi-page .roi-sample dl div { padding-block: 7px; line-height: 1.4; }
+  .roi-page .roi-sample-rate { margin: 12px 0; }
+  .roi-page .roi-observed { grid-template-columns: 1fr; padding: 19px; gap: 18px; }
+}
+@media (max-width: 425px) {
+  .roi-page .roi-sample { padding: 17px 15px; }
+  .roi-page .roi-sample dl { font-size: 12px; }
+  .roi-page .roi-sample p { font-size: 12px; }
+  .roi-page .roi-sample-rate { font-size: 12px; }
+}
+@media print { .roi-page .roi-start { display: none; } }
+
+.roi-page .roi-hero h1 { letter-spacing: -.04em; }
+@media screen and (min-width: 901px) { .roi-page .roi-hero h1 { font-size: clamp(40px,4.48vw,63px); } }
+@media (prefers-reduced-motion: reduce) { html:has(.roi-page) { scroll-behavior: auto; } }

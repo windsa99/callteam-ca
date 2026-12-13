@@ -2,18 +2,18 @@
 layout: layouts/base.njk
 permalink: "/b2b-lead-generation-roi-calculator/"
 title: "B2B Lead Generation ROI Calculator"
-seoTitle: "B2B Lead Generation ROI Calculator | CallTeam"
-description: "Calculate the potential return on B2B appointment setting. Model campaign cost, held meetings, new customers, gross profit and break-even with your own numbers."
+seoTitle: "Free B2B Lead Generation ROI Calculator & Break-Even | CallTeam"
+description: "Calculate B2B lead generation ROI using held meetings, close rate, gross margin and campaign costs. See how many customers cover your spend. Free, no email required."
 canonicalUrl: "https://www.callteam.ca/b2b-lead-generation-roi-calculator/"
-socialTitle: "What could better sales conversations be worth? | CallTeam"
-socialDescription: "Build the business case for outbound with CallTeam's free B2B lead generation ROI calculator. Start with a US$4,000 monthly example and make the numbers yours."
+socialTitle: "How many customers would cover your campaign cost? | CallTeam"
+socialDescription: "Run your numbers in CallTeam’s free B2B lead generation ROI calculator. Compare three close rates and see your break-even point."
 pageStyles:
   - "/assets/css/roi-calculator.css"
 pageScripts:
   - "/assets/js/roi-model.js"
   - "/assets/js/roi-calculator.js"
 date: "2026-10-11"
-modified: "2026-10-11"
+modified: "2026-12-12"
 ---
 <script type="application/ld+json">
 {
@@ -28,7 +28,22 @@ modified: "2026-10-11"
       "isPartOf": { "@id": "{{ site.websiteId }}" },
       "publisher": { "@id": "{{ site.organizationId }}" },
       "breadcrumb": { "@id": "https://www.callteam.ca/b2b-lead-generation-roi-calculator/#breadcrumb" },
+      "dateModified": "{{ modified }}",
+      "mainEntity": { "@id": "{{ canonicalUrl }}#tool" },
+      "citation": { "@id": "{{ site.url }}/resources/cold-call-to-signed-client-study/#report" },
       "inLanguage": "en"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "{{ canonicalUrl }}#tool",
+      "url": "{{ canonicalUrl }}",
+      "name": "CallTeam B2B Lead Generation ROI Calculator",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "JavaScript enabled",
+      "isAccessibleForFree": true,
+      "description": {{ description | json | safe }},
+      "provider": { "@id": "{{ site.organizationId }}" }
     },
     {
       "@type": "BreadcrumbList",
@@ -49,17 +64,23 @@ modified: "2026-10-11"
     </nav>
     <section class="roi-hero roi-wrap" aria-labelledby="roi-page-title">
       <div>
-        <p class="roi-eyebrow">The business case for outbound</p>
-        <h1 id="roi-page-title">B2B lead generation<br><span>ROI calculator.</span></h1>
-        <p class="roi-hero-lead">What could the right sales conversations be worth to your business?</p>
-        <p class="roi-hero-description">Put your customer value, close rate and campaign investment to work. See the potential return, find your break-even point, and start with a clearer plan.</p>
-        <a class="roi-text-link" href="#roi-inputs">Run your numbers <span aria-hidden="true">↘</span></a>
+        <p class="roi-eyebrow">Free tool &nbsp; / &nbsp; No email required</p>
+        <h1 id="roi-page-title">B2B lead generation<br><span>ROI calculator</span></h1>
+        <h2 class="roi-question">How do you calculate lead generation ROI?</h2>
+        <p class="roi-hero-description">Subtract campaign cost from the first-year gross profit on new customers. Divide the difference by campaign cost and multiply by 100.</p>
+        <a class="roi-start" href="#roi-inputs">Run your numbers <span aria-hidden="true">↓</span></a>
       </div>
-      <aside class="roi-hero-note" aria-label="How to use this calculator">
-        <span class="roi-note-number" aria-hidden="true">01 / THE OPPORTUNITY</span>
-        <p>A few good customers<br>can change the year.</p>
-        <span>Find out what it would take to earn them.</span>
-        <div class="roi-note-foot"><span aria-hidden="true">●</span> Free to use. No email required.</div>
+      <aside class="roi-sample roi-screen-only" id="roi-example" aria-labelledby="roi-sample-label">
+        <h2 id="roi-sample-label">Worked example &nbsp; / &nbsp; US dollars</h2>
+        <div class="roi-sample-rate"><strong>108.3%</strong> campaign ROI</div>
+        <dl>
+          <div><dt>Campaign cost · 3 months</dt><dd>US$12,000</dd></div>
+          <div><dt>20 held meetings × 10% close rate</dt><dd>2 customers</dd></div>
+          <div><dt>First-year revenue</dt><dd>US$50,000</dd></div>
+          <div><dt>Gross profit · 50% margin</dt><dd>US$25,000</dd></div>
+          <div><dt>After campaign cost</dt><dd>US$13,000</dd></div>
+        </dl>
+        <p><strong>Break-even</strong> &nbsp;One US$25,000 customer at a 50% margin covers the campaign and leaves US$500.</p>
       </aside>
     </section>
   </div>
@@ -67,7 +88,7 @@ modified: "2026-10-11"
   <section class="roi-calculation-section" aria-labelledby="roi-calculation-title">
     <div class="roi-wrap">
       <div class="roi-section-heading roi-calculation-heading">
-        <div><p class="roi-eyebrow">Your assumptions. A clearer decision.</p><h2 id="roi-calculation-title">Make the numbers yours.</h2></div>
+        <div><p class="roi-eyebrow">Your campaign</p><h2 id="roi-calculation-title">Calculate your return</h2></div>
         <p>All amounts are in US dollars. Start with the example, then enter figures that reflect your business.</p>
       </div>
       <noscript><p class="roi-noscript">The worked example and formulas remain available below. Enable JavaScript to update the calculator, or <a href="#contact">ask CallTeam to review your numbers</a>.</p></noscript>
@@ -95,7 +116,7 @@ modified: "2026-10-11"
               <div class="roi-field">
                 <label for="roi-meetings">Qualified meetings held <span>campaign total</span></label>
                 <input id="roi-meetings" type="number" inputmode="numeric" min="0" max="100000" step="1" value="20" aria-describedby="roi-meetings-help">
-                <p id="roi-meetings-help">Meetings that take place across all campaign months. The starting 20 is an example.</p>
+                <p id="roi-meetings-help">Count qualified meetings that took place over the full campaign. <a href="/b2b-meeting-quality-check/#mq-checker">Check meeting quality</a>.</p>
               </div>
               <div class="roi-field">
                 <label for="roi-closeRate">Meeting-to-customer rate <span>%</span></label>
@@ -174,7 +195,19 @@ modified: "2026-10-11"
 
   <section class="roi-proof-section roi-screen-only" aria-labelledby="roi-proof-title">
     <div class="roi-wrap">
-      <div class="roi-section-heading"><div><p class="roi-eyebrow">The work behind the numbers</p><h2 id="roi-proof-title">Real conversations.<br>Real commercial movement.</h2></div><p>Read what happened in individual CallTeam campaigns, including the time it took to move from a meeting to an opportunity.</p></div>
+      <div class="roi-section-heading" id="roi-evidence"><div><p class="roi-eyebrow">CallTeam research</p><h2 id="roi-proof-title">Which meetings should you count?</h2></div><p>Count the meetings your team held and qualified. Apply a close rate from comparable meetings. A booking on its own can overstate potential revenue.</p></div>
+      <div class="roi-observed">
+        <div>
+          <h3>What happened after 2,841 U.S. dials?</h3>
+          <p>One caller logged 10 bookings. The campaign reported eight meetings held, four quotes and one signed client. The study did not report enough cost or margin data to calculate a return.</p>
+          <a href="/resources/cold-call-to-signed-client-study/#results">Read the campaign results <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="roi-observed-links">
+          <a href="/cold-calling-benchmark-calculator/">Compare your call rates <span aria-hidden="true">↗</span></a>
+          <a href="/b2b-meeting-quality-check/">Check booked and held meetings <span aria-hidden="true">↗</span></a>
+          <a href="/lead-generation-proposal-comparison/">Compare agency proposals <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
       <div class="roi-case-grid">
         <article class="roi-case-card">
           <p class="roi-case-category">B2B SaaS / Location intelligence</p>
@@ -222,9 +255,9 @@ modified: "2026-10-11"
     <div class="roi-wrap">
       <div class="roi-section-heading"><div><p class="roi-eyebrow">Open arithmetic</p><h2 id="roi-method-title">How we calculate<br>your return</h2></div><p>First-year gross profit from modelled customers, less your full campaign investment. Every input stays under your control.</p></div>
       <details class="roi-method-details">
-        <summary>See the formulas, worked example and timing <span aria-hidden="true">+</span></summary>
+        <summary>See the formulas and timing assumptions <span aria-hidden="true">+</span></summary>
         <div class="roi-method-grid">
-          <div class="roi-worked-example"><p class="roi-eyebrow">The starting example</p><h3>Two customers.<br>One business case.</h3><ol><li><span>Campaign investment</span><strong>US$4,000 × 3 months = US$12,000</strong></li><li><span>Modelled new customers</span><strong>20 held meetings × 10% = 2</strong></li><li><span>Potential first-year revenue</span><strong>2 × US$25,000 = US$50,000</strong></li><li><span>Gross profit</span><strong>US$50,000 × 50% = US$25,000</strong></li><li><span>Contribution after campaign cost</span><strong>US$25,000 − US$12,000 = US$13,000</strong></li><li><span>Return on campaign investment</span><strong>US$13,000 ÷ US$12,000 × 100 ≈ 108.3%</strong></li></ol><p>One customer contributes US$12,500 before campaign cost, covering the US$12,000 investment at these assumptions.</p></div>
+          <div class="roi-worked-example"><p class="roi-eyebrow">The starting example</p><h3>How the example adds up</h3><ol><li><span>Campaign investment</span><strong>US$4,000 × 3 months = US$12,000</strong></li><li><span>Modelled new customers</span><strong>20 held meetings × 10% = 2</strong></li><li><span>Potential first-year revenue</span><strong>2 × US$25,000 = US$50,000</strong></li><li><span>Gross profit</span><strong>US$50,000 × 50% = US$25,000</strong></li><li><span>Contribution after campaign cost</span><strong>US$25,000 − US$12,000 = US$13,000</strong></li><li><span>Return on campaign investment</span><strong>US$13,000 ÷ US$12,000 × 100 ≈ 108.3%</strong></li></ol><p>One customer contributes US$12,500 before campaign cost, covering the US$12,000 investment at these assumptions.</p></div>
           <div class="roi-method-notes"><article><span>01 / THE FORMULAS</span><h3>From meetings to contribution.</h3><p><strong>Investment</strong> = monthly cost × months + additional costs. <strong>Customers</strong> = held meetings × close rate. <strong>Revenue</strong> = customers × first-year customer value.</p><p><strong>Gross profit</strong> = revenue × margin. <strong>Contribution</strong> = gross profit − investment. <strong>ROI</strong> = contribution ÷ investment × 100. Convert percentages to decimals when multiplying.</p></article><article><span>02 / BREAK-EVEN</span><h3>The whole-customer target.</h3><p>Divide investment by the gross profit from one customer and round up. A zero customer value or margin cannot produce a finite target; zero investment makes percentage ROI undefined.</p></article><article><span>03 / TIMING</span><h3>Follow the customer beyond the campaign.</h3><p>Outreach can create customers who sign later. The model counts their first-year revenue, which may arrive after the campaign ends. Payment timing, general overhead and tax sit outside this calculation.</p></article></div>
         </div>
       </details>
