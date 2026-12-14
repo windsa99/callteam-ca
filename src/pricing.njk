@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/contextual-tools.css"]
+pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/pricing-plan.css"]
 permalink: "/pricing/"
 title: "B2B Outbound Calling and Appointment Setting Pricing"
 seoTitle: "B2B Appointment Setting Pricing | From $4,000"
@@ -9,441 +9,223 @@ canonicalUrl: "https://www.callteam.ca/pricing/"
 socialTitle: "CallTeam B2B Outbound Calling Pricing"
 socialDescription: "See what CallTeam includes in a managed B2B outbound calling and appointment-setting program starting at US$4,000 per month."
 date: 2026-08-15
-modified: "2026-11-11"
+modified: "2026-12-14"
+contentLanguage: "en-CA"
 awardPlacements: true
 ---
-{% from "components/process-video-preview.njk" import processVideoWatch %}
-{% from "components/award-recognition.njk" import awardPanel, bookingRecognition with context %}
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "https://www.callteam.ca/pricing/#webpage",
-      "url": "https://www.callteam.ca/pricing/",
-      "name": {{ title | json | safe }},
-      "description": {{ description | json | safe }},
-      "isPartOf": { "@id": "{{ site.websiteId }}" },
-      "about": { "@id": "https://www.callteam.ca/pricing/#service" },
-      "mainEntity": { "@id": "https://www.callteam.ca/pricing/#service" },
-      "breadcrumb": { "@id": "https://www.callteam.ca/pricing/#breadcrumb" },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "Service",
-      "@id": "https://www.callteam.ca/pricing/#service",
-      "name": "Managed B2B Outbound Calling and Appointment Setting",
-      "serviceType": "B2B outbound calling and appointment setting",
-      "description": "A managed B2B outbound program covering strategy, campaign development, human calling, qualification, appointment setting, confirmation, sales handoff, reporting, and continuous optimization.",
-      "provider": { "@id": "{{ site.organizationId }}" },
-      "areaServed": [
-        { "@type": "Country", "name": "United States" },
-        { "@type": "Country", "name": "Canada" },
-        { "@type": "Place", "name": "North America" },
-        { "@type": "Place", "name": "Worldwide" }
-      ],
-      "offers": { "@id": "https://www.callteam.ca/pricing/#offer" }
-    },
-    {
-      "@type": "Offer",
-      "@id": "https://www.callteam.ca/pricing/#offer",
-      "url": "https://www.callteam.ca/pricing/",
-      "name": "Managed B2B Outbound Calling Program",
-      "description": "Starting monthly price for a campaign-ready B2B outbound program with an established offer, defined market, target accounts ready to activate, CRM and calendar access, and a sales team ready to handle qualified meetings.",
-      "price": "4000",
-      "priceCurrency": "USD",
-      "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "4000",
-        "priceCurrency": "USD",
-        "unitText": "MONTH",
-        "description": "Starting monthly price. Prospect research, list creation, data licensing, additional markets, and expanded campaign capacity are scoped separately."
-      },
-      "itemOffered": { "@id": "https://www.callteam.ca/pricing/#service" },
-      "seller": { "@id": "{{ site.organizationId }}" }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.callteam.ca/pricing/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.callteam.ca/" },
-        { "@type": "ListItem", "position": 2, "name": "Pricing", "item": "https://www.callteam.ca/pricing/" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.callteam.ca/pricing/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How much does CallTeam cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "CallTeam managed B2B outbound calling and appointment-setting programs start at US$4,000 per month. The starting rate is designed for a campaign-ready company with an established offer, defined target market, target accounts ready to activate, CRM and calendar access, and a sales team ready to handle qualified meetings." }
-        },
-        {
-          "@type": "Question",
-          "name": "What is included in the CallTeam starting program?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The starting program includes campaign assessment, target-market alignment, call strategy, scripts, talk tracks, objection handling, live human outbound calling, follow-up, qualification, appointment scheduling, meeting confirmation, no-show recovery, CRM handoff, weekly reporting, and ongoing optimization." }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the US$4,000 starting price include prospect data?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The US$4,000 starting price is designed for a campaign that already has target accounts or contact data ready to activate. If a fresh audience is required, CallTeam can build an ICP-matched prospect list using business-data platforms covering more than 300 million contacts. Research, validation, licensing, and list volume are priced into the final scope." }
-        },
-        {
-          "@type": "Question",
-          "name": "What can increase the monthly price?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Pricing can increase when a campaign requires prospect research or licensed data, additional markets or buyer groups, greater calling capacity, multiple offers, deeper CRM work, specialized reporting, or additional sales development resources." }
-        },
-        {
-          "@type": "Question",
-          "name": "Does CallTeam charge per appointment?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. CallTeam uses a managed monthly engagement because the work includes strategy, preparation, live calling, qualification, follow-up, booking, meeting protection, reporting, and optimization. A meeting-only fee can reward calendar volume without protecting quality." }
-        },
-        {
-          "@type": "Question",
-          "name": "How long is the initial CallTeam engagement?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Most managed outbound programs begin with an initial three-month engagement. That gives the team enough time to launch, learn from real conversations, improve targeting and messaging, and judge the campaign on more than its first few calls." }
-        },
-        {
-          "@type": "Question",
-          "name": "How quickly can an outbound campaign produce results?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Early conversations can begin after launch, but there is no responsible universal promise for a specific number of leads or meetings by a fixed week. Results depend on the offer, market, data, contact rates, buyer timing, qualification standard, feedback speed, and sales follow-through." }
-        },
-        {
-          "@type": "Question",
-          "name": "Who is the CallTeam managed outbound program built for?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The program is built for B2B companies with a credible offer, enough customer value to support a serious outbound investment, a reasonably defined market, sales capacity to handle qualified conversations, and leadership willing to share timely feedback." }
-        }
-      ]
-    }
-  ]
-}
-</script>
-
-<nav class="breadcrumb-trail" aria-label="Breadcrumb">
-  <div class="container-wide"><a href="/">Home</a> / <span>Pricing</span></div>
-</nav>
-
-<style>
-#meeting-cost-example p { max-width: 960px; margin: 22px 0; font-size: 16px; line-height: 1.7; }
-#meeting-cost-example .context-tool-cta p { margin: 0 0 18px; color: var(--black); }
-#meeting-cost-example .context-tool-cta { margin-top: 30px; }
-</style>
-<main class="pricing-page">
-  <section class="pricing-hero">
-    <div class="container-wide pricing-hero-grid">
-      <div class="pricing-hero-copy">
-        <div class="eyebrow">Clear B2B outbound pricing</div>
-        <h1>B2B outbound calling and appointment setting from US$4,000 a month.</h1>
-        <p>Know the investment before the sales call. CallTeam runs the strategy, scripts, human calling, follow-up, qualification, appointment setting, meeting protection, CRM handoff, reporting, and optimization. Work the accounts you already have or add fresh ICP-matched prospect data to the scope.</p>
-        <div class="pricing-hero-actions">
-          <a href="#included" class="btn-primary">See everything included</a>
-          <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-secondary" target="_blank" rel="noopener">Check fit and scope</a>
-        </div>
-        {% include "components/clutch-review-proof.njk" %}
+{% from "components/inline-video.njk" import videoPlayer %}
+{% set plan = pricingPlan %}
+{% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
+{% macro arrow(out=false) %}<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{% if out %}M5 19 19 5M6 5h13v13{% else %}M3 12h17m-7-7 7 7-7 7{% endif %}"/></svg>{% endmacro %}
+{% macro quote(url) %}<a class="btn-primary pp-quote" href="{{ url }}">Get a Written Quote {{ arrow() }}</a>{% endmacro %}
+{% macro call(url,placement) %}<a class="pp-book" href="{{ url }}" target="_blank" rel="noopener" data-booking-placement="{{ placement }}">Book a Free Call {{ arrow(true) }}</a>{% endmacro %}
+<main id="pp" class="pricing-page">
+  <div class="pp-hero">
+    <nav class="pp-wrap pp-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><b aria-current="page">Pricing</b></nav>
+    <div class="pp-wrap pp-intro">
+      <div class="pp-copy">
+        <h1>B2B Appointment Setting <span>Pricing</span></h1>
+        <h2>Managed cold calling and appointment setting from {{ plan.fee }} per month</h2>
+        <p>Get experienced callers, campaign strategy, scripts, follow-up, lead qualification, appointment booking and weekly reporting in one managed service.</p>
+        <p>Bring your existing prospect list or have CallTeam build one for you.</p>
+        <div class="pp-actions">{{ quote(plan.quote) }}{{ call(plan.book,"pricing-intro") }}</div>
+        <aside id="cta-pricing-tools" data-context-tool-cta="cta-pricing-tools" class="pp-shortcuts" aria-label="Pricing tools">
+          <a class="pp-link" href="{{ plan.roi }}">Calculate Your ROI {{ arrow() }}</a>
+          <a class="pp-link" href="#included">See what’s included <span aria-hidden="true">↓</span></a>
+        </aside>
       </div>
-
-      <aside class="pricing-offer-card" aria-label="CallTeam starting price">
-        <span class="pricing-card-label">Campaign-ready managed program</span>
-        <div class="pricing-amount"><strong>US$4,000</strong><span>per month</span></div>
-        <p class="pricing-card-summary">The starting rate is designed for a campaign ready to activate:</p>
-        <ul>
-          <li>A clear B2B offer</li>
-          <li>A defined target market</li>
-          <li>Target accounts or contacts ready to activate</li>
-          <li>CRM and calendar access</li>
-          <li>A sales team ready for meetings</li>
-        </ul>
-        <p class="pricing-card-data"><strong>Need fresh prospect data?</strong> Add ICP-matched list development using business-data platforms covering 300M+ contacts.</p>
-        <p class="pricing-card-note">Research, data licensing, validation, and list volume are priced into the final scope. Most programs begin with an initial three-month engagement.</p>
-        <a href="https://calendly.com/hello-callteam/new-meeting" class="pricing-card-cta" target="_blank" rel="noopener">Start the conversation →</a>
-      </aside>
-    </div>
-  </section>
-
-
-{{ awardPanel("recognition-pricing", "strip", "Internationally recognised. Ready to work for your business.", "CallTeam’s awards recognise B2B outbound calling, lead generation and appointment setting.") }}
-<section class="pricing-proof-strip" aria-label="CallTeam track record">
-    <div class="container-wide">
-      <div><strong>650,000+</strong><span>outbound calls made</span></div>
-      <div><strong>150+</strong><span>clients served</span></div>
-      <div><strong>Fortune 100/500</strong><span>sales and leadership experience</span></div>
-    </div>
-    <p>CallTeam has made 650,000+ outbound calls and served 150+ clients.</p>
-  </section>
-
-  <section class="pricing-answer-section">
-    <div class="container pricing-answer-box">
-      <div class="section-label">The short answer</div>
-      <h2>How much does B2B appointment setting cost with CallTeam?</h2>
-      <p><strong>CallTeam managed B2B outbound calling and appointment-setting programs start at US$4,000 per month.</strong> The starting rate is designed for a campaign-ready company with an established offer, defined target market, target accounts ready to activate, CRM and calendar access, and a sales team prepared to handle qualified conversations.</p>
-      <p>If you need a fresh prospect universe, CallTeam can build an ICP-matched list using business-data platforms covering 300M+ contacts. Research, data licensing, validation, volume, additional markets, and expanded campaign capacity are priced clearly into the final scope.</p>
-      <p><a href="/b2b-appointment-setting-quote/">Preview your scope and get a written appointment setting quote</a> for the market you want to reach.</p>
-      <!-- Contextual tools CTA: cta-pricing-tools -->
-      <aside class="context-tool-cta" id="cta-pricing-tools" aria-label="Calculate campaign economics and explore the approach" data-context-tool-cta="cta-pricing-tools">
-        <p>Model your campaign investment, customer economics and break-even, then explore the targeting and conversation behind the plan.</p>
-        <div class="context-tool-actions">
-          <a class="btn-primary" href="/b2b-lead-generation-roi-calculator/">Calculate Your Campaign ROI</a>
-          <a class="btn-secondary" href="/b2b-outbound-campaign-planner/">See How We’d Approach Your Market</a>
-        </div>
-      </aside>
-      <!-- /Contextual tools CTA: cta-pricing-tools -->
-    </div>
-  </section>
-
-  <section id="included" class="pricing-included-section">
-    <div class="container-wide">
-      <div class="pricing-section-heading">
-        <div>
-          <div class="section-label">Everything included</div>
-          <h2>One managed outbound program. Twelve connected parts.</h2>
-        </div>
-        <p>You bring an established offer and sales capacity. CallTeam operates the work required to turn a ready market into qualified sales conversations.</p>
-      </div>
-
-      <div class="pricing-included-grid">
-        <article><span>01</span><h3>Campaign assessment</h3><p>Offer, market, proof, sales process, and readiness.</p></article>
-        <article><span>02</span><h3>Target-market alignment</h3><p>Account criteria, buyer roles, exclusions, and priorities.</p></article>
-        <article><span>03</span><h3>Call strategy</h3><p>Reason to call, conversation path, and qualification standard.</p></article>
-        <article><span>04</span><h3>Scripts and talk tracks</h3><p>Openings, questions, transitions, and meeting language.</p></article>
-        <article><span>05</span><h3>Objection framework</h3><p>Practical responses built around the real offer and buyer.</p></article>
-        <article><span>06</span><h3>Live human calling</h3><p>Experienced people create and manage the conversation.</p></article>
-        <article><span>07</span><h3>Follow-up</h3><p>Live voicemails, approved voicemail drops, callbacks, and agreed next steps.</p></article>
-        <article><span>08</span><h3>Qualification</h3><p>Fit, relevance, business reason, timing, and commitment.</p></article>
-        <article><span>09</span><h3>Appointment setting</h3><p>Clear purpose, correct people, timing, and calendar details.</p></article>
-        <article><span>10</span><h3>Meeting protection</h3><p>Confirmation, changes, rescheduling, and no-show recovery.</p></article>
-        <article><span>11</span><h3>CRM and sales handoff</h3><p>Useful notes, buyer context, commitments, and unknowns.</p></article>
-        <article><span>12</span><h3>Weekly optimization</h3><p>Reporting, call learning, feedback, and campaign improvement.</p></article>
-      </div>
-      {{ processVideoWatch("Watch how we work · 78 sec", "pricing") }}
-    </div>
-  </section>
-
-  <section class="pricing-scope-section">
-    <div class="container-wide pricing-scope-grid">
-      <div>
-        <div class="section-label">What changes the scope</div>
-        <h2>The starting price is real. Additional work is priced openly.</h2>
-        <p>The US$4,000 program is a complete managed calling offer when your campaign essentials are ready. If CallTeam needs to build more of the operating foundation, the scope expands with it.</p>
-        <p id="pricing-proposal-comparison">Comparing quotes? <a href="/lead-generation-proposal-comparison/" style="color: var(--orange); text-decoration: underline; text-underline-offset: 3px;">Compare your agency proposals</a> to check costs, scope and meeting definitions side by side.</p>
-      </div>
-      <div class="pricing-scope-list">
-        <div><span>01</span><strong>Prospect research and list creation</strong></div>
-        <div><span>02</span><strong>Licensed data, validation, and enrichment</strong></div>
-        <div><span>03</span><strong>Additional markets, offers, or buyer groups</strong></div>
-        <div><span>04</span><strong>Expanded calling capacity or SDR resources</strong></div>
-        <div><span>05</span><strong>Deeper CRM integration and reporting</strong></div>
-        <div><span>06</span><strong>Specialized geographic or campaign requirements</strong></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="meeting-cost-example" class="pricing-compare-section" aria-labelledby="meeting-cost-heading" style="scroll-margin-top:110px">
-    <div class="container-wide">
-      <div class="section-label">Illustrative campaign economics</div>
-      <h2 id="meeting-cost-heading">Cost per booking and cost per held, qualified meeting.</h2>
-      <p>A calendar booking is one stage. A held, qualified meeting is a conversation that took place and met the qualification standard agreed before launch. Use the same campaign cost and reporting period when comparing these measures.</p>
-      <p><strong>Hypothetical one-month example:</strong> assume US$4,000 in campaign fees, 20 unique meetings booked, 16 attended and 10 of those attended meetings confirmed as qualified. These counts are invented to explain the arithmetic. They are not CallTeam results, averages, forecasts or promised volumes.</p>
-      <div class="pricing-table-wrap" tabindex="0" role="region" aria-label="Illustrative meeting costs; scroll horizontally on smaller screens">
-        <table class="pricing-compare-table">
-          <caption class="sr-only">Hypothetical monthly campaign fees divided by each meeting stage</caption>
-          <thead><tr><th scope="col">Measure</th><th scope="col">Assumed count</th><th scope="col">Calculation</th><th scope="col">Illustrative cost</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Cost per booked meeting</th><td>20 unique bookings</td><td>US$4,000 ÷ 20</td><td>US$200</td></tr>
-            <tr><th scope="row">Cost per held meeting</th><td>16 attended meetings</td><td>US$4,000 ÷ 16</td><td>US$250</td></tr>
-            <tr class="featured"><th scope="row">Cost per held, qualified meeting</th><td>10 attended meetings meeting the agreed criteria</td><td>US$4,000 ÷ 10</td><td>US$400</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>In this scenario, 16 of 20 bookings attend: an 80% attendance rate. Ten of those 16 held meetings qualify: 62.5% of held meetings, or 50% of bookings. Four bookings do not take place during the period; six held meetings fail the agreed qualification criteria.</p>
-      <p>Agree company fit, buyer role, business relevance and meeting purpose before launch, then confirm them with sales feedback. Count each meeting once at each stage; a rescheduled booking is not a second meeting. Keep pending meetings separate until their outcome is known. A qualified meeting still needs discovery and does not guarantee an opportunity or sale.</p>
-      <p>This example uses the published starting monthly fee for a campaign-ready scope. It assumes no additional research, data or expanded-capacity charges and excludes taxes and your internal sales costs. Use your full agreed campaign cost, including scoped extras, for your own comparison. CallTeam charges for the managed engagement; these calculated unit costs are not per-appointment prices. Most programs begin with an initial three-month engagement.</p>
-      <p>If no held meetings qualify, cost per held, qualified meeting cannot be calculated by division; report zero qualified meetings alongside the spend.</p>
-      <aside class="context-tool-cta" id="cta-pricing-meeting-cost" aria-label="Model your own campaign economics">
-        <p>Use your own budget and customer economics in the ROI calculator. Track actual booking, attendance and qualification outcomes with the Meeting Quality Check.</p>
-        <div class="context-tool-actions">
-          <a class="btn-primary" href="/b2b-lead-generation-roi-calculator/">Calculate Your Campaign ROI</a>
-          <a class="btn-secondary" href="/b2b-meeting-quality-check/">Check Your Meeting Quality</a>
-        </div>
-      </aside>
-    </div>
-  </section>
-
-  <section class="pricing-ramp-section">
-    <div class="container-wide">
-      <div class="pricing-section-heading">
-        <div>
-          <div class="section-label">The first 12 weeks</div>
-          <h2>A campaign should become smarter as the market answers.</h2>
-        </div>
-        <p>Outbound is not a switch that produces a guaranteed meeting count on a universal timetable. It is a managed learning system that improves through real conversations and fast feedback.</p>
-      </div>
-
-      <div class="pricing-ramp-layout">
-        <div class="pricing-ramp-chart" role="img" aria-label="Illustrative campaign maturity increasing across the first twelve weeks">
-          <div class="ramp-axis"><span>Campaign maturity</span></div>
-          <div class="ramp-bars">
-            <div class="ramp-column">
-              <div class="ramp-bar ramp-one"><span>Launch</span></div>
-              <strong>Weeks 1–2</strong>
+      <aside class="pp-price" aria-labelledby="pp-price-title">
+        <h2 class="pp-tag" id="pp-price-title">Managed outbound</h2>
+        <div class="pp-rate"><span>From</span><strong>{{ plan.fee }}</strong><span>per month</span></div>
+        <fieldset class="pp-options">
+          <legend>Do you have a prospect list?</legend>
+          <input type="radio" name="prospects" id="pp-have" value="ready" aria-controls="pp-ready" checked>
+          <label for="pp-have">I have a list</label>
+          <input type="radio" name="prospects" id="pp-need" value="sourced" aria-controls="pp-source">
+          <label for="pp-need">I need a list</label>
+          <div class="pp-answer" aria-live="polite" aria-atomic="true">
+            <div id="pp-ready">
+              <strong>Use your existing contacts</strong>
+              <p>Bring a list ready to call and a clear target market. Your team provides CRM and calendar access. We quote new contact data separately.</p>
             </div>
-            <div class="ramp-column">
-              <div class="ramp-bar ramp-two"><span>Refine</span></div>
-              <strong>Weeks 3–4</strong>
-            </div>
-            <div class="ramp-column">
-              <div class="ramp-bar ramp-three"><span>Repeat</span></div>
-              <strong>Weeks 5–8</strong>
-            </div>
-            <div class="ramp-column">
-              <div class="ramp-bar ramp-four"><span>Compound</span></div>
-              <strong>Weeks 9–12</strong>
+            <div id="pp-source">
+              <strong>Monthly fee plus list costs</strong>
+              <p>We find companies, identify buyers and verify contact details. Your written quote separates the calling fee from research, data licensing and validation.</p>
             </div>
           </div>
-        </div>
-
-        <div class="pricing-ramp-steps">
-          <article><span>01</span><div><h3>Align and launch</h3><p>Finalize the market, qualification, scripts, workflow, reporting, and first calling cycle.</p></div></article>
-          <article><span>02</span><div><h3>Listen and improve</h3><p>Use objections, contact patterns, buyer language, and early outcomes to correct assumptions.</p></div></article>
-          <article><span>03</span><div><h3>Build repeatability</h3><p>Strengthen targeting, talk tracks, follow-up, qualification, and meeting acceptance.</p></div></article>
-          <article><span>04</span><div><h3>Compound the learning</h3><p>Connect market feedback and sales outcomes to the next campaign decisions.</p></div></article>
-        </div>
+        </fieldset>
+        <p class="pp-term"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M8 15h3"/></svg>{{ plan.caption }}</p>
+      </aside>
+      <dl class="pp-track" aria-label="CallTeam experience">
+        <div><dt>Outbound Calls</dt><dd>650,000+</dd></div>
+        <div><dt>Clients Served</dt><dd>150+</dd></div>
+        <div><dt>Published Case Studies</dt><dd>{{ plan.count }}</dd></div>
+      </dl>
+    </div>
+  </div>
+  <section class="pp-block pp-results" id="client-results" aria-labelledby="pp-clients">
+    <div class="pp-wrap">
+      <div class="pp-head">
+        <div><div class="pp-tag">Client results</div><h2 id="pp-clients">What our clients achieved</h2></div>
+        <a class="pp-link" href="/case-studies/">Compare all {{ plan.count }} case studies {{ arrow() }}</a>
       </div>
-      <p class="pricing-ramp-note">This chart illustrates the operating progression, not a guaranteed timeline or result. Performance depends on the offer, market, data, contact rates, buyer timing, feedback, and sales follow-through.</p>
-<!-- Campaign process link: cta-pricing-campaign-process -->
-<aside class="context-tool-cta" id="cta-pricing-campaign-process" aria-label="Your first 60 days with CallTeam"><p>See how a monthly calling plan balances new prospects, repeat attempts and continuing follow-ups.</p><div class="context-tool-actions"><a class="btn-primary" href="/b2b-cold-calling-campaign-process/">See Your First 60 Days <span aria-hidden="true">→</span></a></div></aside>
-<!-- /Campaign process link: cta-pricing-campaign-process -->
+      <div class="pp-reviews">
+        {% for r in plan.clients %}
+        {% set data = cases[r.slug][0].data %}
+        {% if r.industry == "communications" %}{% set review = bellwetherTestimonial %}
+        {% elif r.industry == "property" %}{% set review = maxwellTestimonial %}
+        {% else %}{% set review = data.clientReview %}{% endif %}
+        <article class="pp-review">
+          <h3><img src="{{ data.client.logo }}" alt="{{ r.client }}" width="162" height="44" loading="lazy"></h3>
+          <p class="pp-result"><strong>{{ r.results[0] }}</strong><span>{{ r.period }}</span></p>
+          <blockquote cite="{{ review.permalink or (r.path + '#client-testimonial') }}">“{{ review.outcome or review.quote }}”</blockquote>
+          <p class="pp-attrib"><strong>{{ review.name }}</strong>{% if review.title %}, {{ review.title }}{% endif %}<br>{{ r.client }}</p>
+          <a class="pp-link" href="{{ r.path }}">Read the case study {{ arrow() }}<span class="sr-only"> for {{ r.client }}</span></a>
+        </article>
+        {% endfor %}
+      </div>
+      <aside class="pp-clutch" aria-label="Verified Clutch review">
+        <div><div class="pp-tag">Verified client review on Clutch</div><blockquote cite="https://clutch.co/profile/callteam#reviews">“We've added two clients so far, which includes four jobs overall.”</blockquote></div>
+        {% include "components/clutch-review-proof.njk" %}
+      </aside>
     </div>
   </section>
-
-  <section class="pricing-engagement-section">
-    <div class="container-wide">
-      <div class="section-label">The engagement</div>
-      <h2>Three months to launch, learn, and judge the system properly.</h2>
-      <div class="pricing-engagement-grid">
-        <article><span>Month 01</span><h3>Build and activate</h3><ul><li>Campaign alignment</li><li>Messaging and call preparation</li><li>Workflow setup</li><li>Live calling begins</li></ul></article>
-        <article><span>Month 02</span><h3>Calibrate and strengthen</h3><ul><li>Targeting corrections</li><li>Objection learning</li><li>Qualification refinement</li><li>Follow-up improvement</li></ul></article>
-        <article><span>Month 03</span><h3>Evaluate and expand</h3><ul><li>Meeting-quality review</li><li>Sales feedback loop</li><li>Campaign evidence</li><li>Next-stage decision</li></ul></article>
+  <section class="pp-block pp-tint" id="included" aria-labelledby="pp-scope">
+    <div class="pp-wrap">
+      <div class="pp-head">
+        <div><div class="pp-tag">What’s included</div><h2 id="pp-scope">What your monthly fee covers</h2></div>
+        <a class="pp-link" href="/b2b-outbound-campaign-planner/">Preview your campaign {{ arrow() }}</a>
+      </div>
+      <div class="pp-duo pp-how">
+        <ol class="pp-scope">
+          {% for heading,detail in plan.scope %}
+            <li><h3>{{ heading }}</h3><p>{{ detail }}</p></li>
+          {% endfor %}
+        </ol>
+        <div>
+          <figure class="pp-film">
+            {{ videoPlayer(plan.video.asset,1920,1080,"How CallTeam works in 78 seconds",{poster:true,captions:true,placement:"pricing",id:"pricing-video"}) }}
+            <figcaption><strong>How we work · 78 sec</strong><a class="pp-link" href="{{ plan.video.watch }}#transcript">Read transcript {{ arrow() }}</a></figcaption>
+          </figure>
+          <p class="pp-film-note">See how a caller checks whether a distributor has multiple locations, speaks to the controller and hands the meeting to your salesperson.</p>
+        </div>
+      </div>
+      <div class="pp-extra">
+        <div><h3>What costs extra?</h3><p>We quote new prospect data, additional markets, more calling capacity and custom CRM work separately.</p></div>
+        <div class="pp-actions">{{ quote(plan.quote) }}{{ call(plan.book,"pricing-scope") }}</div>
       </div>
     </div>
   </section>
-
-  <section class="pricing-fit-section">
-    <div class="container-wide">
-      <div class="section-label">Fit before activity</div>
-      <h2>The program works best when both sides are ready.</h2>
-      <div class="pricing-fit-grid">
-        <article class="pricing-fit-good">
-          <span>Strong fit</span>
-          <h3>CallTeam should be considered when:</h3>
-          <ul>
-            <li>You sell a credible B2B product or service</li>
-            <li>A real conversation can move the sale forward</li>
-            <li>Your customer value supports serious outbound investment</li>
-            <li>Your market can be defined and reached</li>
-            <li>Your team can handle qualified meetings</li>
-            <li>Leadership will provide timely feedback</li>
-          </ul>
+  <section class="pp-block" id="meeting-cost-example" aria-labelledby="meeting-cost-heading">
+    <div class="pp-wrap pp-duo pp-math">
+      <div>
+        <div class="pp-tag">Illustrative example</div>
+        <h2 id="meeting-cost-heading">What does each meeting cost?</h2>
+        <p>In this hypothetical month, {{ plan.fee }} pays for the campaign. You book 20 meetings, 16 take place and 10 meet your qualification criteria.</p>
+        <p>To estimate break-even, divide your total campaign cost by the gross profit from one new customer. At US$2,000 in gross profit per customer, two wins cover this example’s monthly fee.</p>
+        <aside id="cta-pricing-meeting-cost" class="pp-actions" aria-label="Estimate your return">
+          <a class="btn-primary" href="{{ plan.roi }}">Calculate Your ROI {{ arrow() }}</a>
+          <a class="pp-link" href="/b2b-meeting-quality-check/">Check meeting quality {{ arrow() }}</a>
+        </aside>
+      </div>
+      <div class="pp-cost">
+        <table>
+          <caption>Example monthly spend <strong>{{ plan.fee }}</strong></caption>
+          <thead><tr><th scope="col">Stage</th><th scope="col">Count</th><th scope="col">Cost per meeting</th></tr></thead>
+          <tbody>{% for stage in plan.stages %}<tr><th scope="row">{{ stage.label }}</th><td>{{ stage.count }}</td><td>{{ stage.cost }}</td></tr>{% endfor %}</tbody>
+        </table>
+        <p>Divide the monthly spend by each count. Include any list costs or extras. These figures show the cost per outcome. We bill monthly.</p>
+      </div>
+    </div>
+  </section>
+  <section class="pp-block pp-tint" id="campaign-research" aria-labelledby="pp-research">
+    <div class="pp-wrap">
+      <div class="pp-head"><div><div class="pp-tag">CallTeam research</div><h2 id="pp-research">From calls to customers</h2></div>
+        <a class="pp-link" href="/research/">Explore our research {{ arrow() }}</a></div>
+      <div class="pp-duo pp-reports">
+        <article>
+          <div class="pp-market">Alberta, Canada <span>November 2026</span></div>
+          <h3>Fleet repair campaign</h3>
+          <dl><div><dt>Calls</dt><dd>1,013</dd></div><div><dt>Bookings</dt><dd>30</dd></div><div><dt>Meetings held</dt><dd>14</dd></div></dl>
+          <p>Outbound calls produced 26 bookings. Inbound responses brought the total to 30. By November 30, the team had confirmed 14 meetings took place.</p>
+          <p>The campaign lead later reported <strong>two new customers</strong>. The records don’t link those wins to specific meetings.</p>
+          <div class="pp-sources"><a class="pp-link" href="{{ plan.canada.path }}">Read the Canadian report {{ arrow() }}</a><a class="pp-link" href="{{ plan.canada.doi }}">Cite the data {{ arrow(true) }}</a></div>
         </article>
         <article>
-          <span>Not ready yet</span>
-          <h3>The program is unlikely to fit when:</h3>
-          <ul>
-            <li>The offer is still unclear or unproven</li>
-            <li>No one can define the intended buyer</li>
-            <li>The economics cannot support US$4,000 monthly</li>
-            <li>The sales team cannot attend or follow up</li>
-            <li>The only acceptable outcome is a guaranteed meeting count</li>
-            <li>Volume matters more than qualification and context</li>
-          </ul>
+          <div class="pp-market">United States <span>October to December 2026</span></div>
+          <h3>One caller over 14 calling days</h3>
+          <dl><div><dt>Calls</dt><dd>{{ plan.study.dialsDisplay }}</dd></div><div><dt>Bookings</dt><dd>{{ plan.study.funnel[0].count }}</dd></div><div><dt>Meetings held</dt><dd>{{ plan.study.funnel[1].count }}</dd></div></dl>
+          <p>One caller logged 10 bookings across eight outreach sequences. The team reported eight meetings held and four quotes sent. <strong>One buyer signed</strong> by December 12.</p>
+          <p>The dial count includes repeat attempts to reach the same buyer.</p>
+          <div class="pp-sources"><a class="pp-link" href="{{ plan.usa.path }}">Read the U.S. study {{ arrow() }}</a><a class="pp-link" href="{{ plan.usa.doi }}">Cite the data {{ arrow(true) }}</a></div>
         </article>
       </div>
+      <p class="pp-related">Compare three 90-day campaigns for
+        <a href="{{ plan.examples[0].path }}">FinTech demos</a>,
+        <a href="{{ plan.examples[1].path }}">cybersecurity appointments</a> and
+        <a href="{{ plan.examples[2].path }}">SaaS opportunities</a>.</p>
     </div>
   </section>
-
-  <section class="pricing-compare-section">
-    <div class="container-wide">
-      <div class="section-label">Compare the operating models</div>
-      <h2>Software is not execution. A caller is not automatically a system.</h2>
-      <div class="pricing-table-wrap">
-        <table class="pricing-compare-table">
-          <thead>
-            <tr><th>Option</th><th>What you receive</th><th>What you still manage</th><th>Best when</th></tr>
-          </thead>
-          <tbody>
-            <tr class="featured"><th>CallTeam</th><td>Managed strategy, human calling, qualification, booking, handoff, reporting, and optimization</td><td>Sales meetings, commercial follow-through, and timely feedback</td><td>You need a connected outbound function without building one internally</td></tr>
-            <tr><th>In-house SDR</th><td>Dedicated internal capacity and direct control</td><td>Hiring, training, management, tools, data, coaching, and performance risk</td><td>You have the budget and leadership capacity to build a permanent team</td></tr>
-            <tr><th>Freelance caller</th><td>Flexible calling capacity</td><td>Strategy, data, scripts, systems, supervision, QA, reporting, and continuity</td><td>You already own the complete operating system</td></tr>
-            <tr><th>Tools only</th><td>Software, automation, data, or workflow support</td><td>Every decision, conversation, qualification step, and sales outcome</td><td>Your internal team already has time and outbound expertise</td></tr>
-          </tbody>
+  <section class="pp-block" id="campaign-timeline" aria-labelledby="pp-timeline">
+    <div class="pp-wrap">
+      <div class="pp-head"><div><div class="pp-tag">Getting started</div><h2 id="pp-timeline">Your first three months</h2></div>
+        <aside id="cta-pricing-campaign-process" aria-label="Your first 60 days with CallTeam"><a class="pp-link" href="/b2b-cold-calling-campaign-process/">See your first 60 days {{ arrow() }}</a></aside>
+      </div>
+      <div class="pp-phases">
+        <article><div class="pp-tag">Month 1</div><h3>Launch the calls</h3><p>You approve the target list, script and qualification rules. We connect your calendar and CRM, start calling and share early buyer feedback.</p></article>
+        <article><div class="pp-tag">Month 2</div><h3>Refine the approach</h3><p>We compare responses by buyer role, adjust the opening and follow up with prospects who asked us to call again.</p></article>
+        <article><div class="pp-tag">Month 3</div><h3>Review the opportunities</h3><p>Together we look at meetings held, sales feedback and open opportunities. We use those results to decide where to invest next.</p></article>
+      </div>
+      <div class="pp-head pp-subhead"><div><div class="pp-tag">Compare your options</div><h2 id="pp-models">Who manages the work?</h2></div>
+        <a class="pp-link" href="/should-you-hire-callteam/">Check your campaign fit {{ arrow() }}</a>
+      </div>
+      <div class="pp-models">
+        <table role="table" aria-labelledby="pp-models">
+          <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Option</th><th role="columnheader" scope="col">What you get</th><th role="columnheader" scope="col">What you manage</th></tr></thead>
+          <tbody role="rowgroup">{% for name,delivery,client in plan.compare %}
+            <tr role="row"><th role="rowheader" scope="row">{{ name }}</th>
+              <td role="cell"><strong aria-hidden="true">What you get</strong>{{ delivery }}</td>
+              <td role="cell"><strong aria-hidden="true">What you manage</strong>{{ client }}</td></tr>
+          {% endfor %}</tbody>
         </table>
       </div>
+      <p class="pp-related" id="pricing-proposal-comparison"><a href="/lead-generation-proposal-comparison/">Compare written proposals</a> using the same time period, data costs and definition of a qualified meeting.</p>
     </div>
   </section>
-
-  <section class="pricing-proof-section">
-    <div class="container-wide">
-      <div class="pricing-section-heading">
-        <div>
-          <div class="section-label">See the work</div>
-          <h2>Campaign proof should show what happened after the calendar booking.</h2>
-        </div>
-        <p>These case studies connect targeting, calling, qualification, meetings, and commercial movement without exposing confidential client identities.</p>
+  <aside id="recognition-pricing" class="pp-recognition" data-ct-recognition aria-label="Awards and industry coverage">
+    <div class="pp-wrap">
+      <div class="pp-head"><div><div class="pp-tag">Industry recognition</div><h2>CallTeam awards</h2></div><a class="pp-link" href="/awards/">View all awards {{ arrow() }}</a></div>
+      <div class="pp-badges">{% for key,award in awards %}
+        <a href="{{ award.url }}" data-award-key="{{ key }}" data-award-placement="recognition-pricing" title="{{ award.title }}">
+          <img src="{{ award.image }}" width="{{ award.imageWidth or award.size }}" height="{{ award.imageHeight or award.size }}" alt="{{ award.label }}" loading="lazy" decoding="async">
+          <span>{{ award.programme }} · {{ award.edition }}</span>
+        </a>
+      {% endfor %}</div>
+      <p class="pp-related" id="pricing-coverage">Hlib Storchak included CallTeam in his <a href="https://storchak.eu/blog/outbound-agency-pricing-report-2026.html">pricing comparison of 62 outbound agencies</a>.</p>
+    </div>
+  </aside>
+  <section class="pp-block" id="faq" aria-labelledby="pp-faq-title">
+    <div class="pp-wrap pp-duo pp-faq">
+      <div class="pp-faq-heading"><div class="pp-tag">Pricing FAQ</div><h2 id="pp-faq-title">Before you book</h2></div>
+      <div class="pp-context">
+        <p>CallTeam is a Calgary-based B2B lead generation agency serving companies in Canada and the U.S. We work best with teams that have a clear offer, a defined buyer and a salesperson ready to take meetings.</p>
+        <a class="pp-link" href="/about/">About CallTeam {{ arrow() }}</a>
+        <a class="pp-link" href="/services/b2b-appointment-setting/">Appointment setting services {{ arrow() }}</a>
+        <a class="pp-link" href="/services/outsourced-sdr/">Outsourced SDR services {{ arrow() }}</a>
+        <a class="pp-link" href="/articles/outbound-appointment-setting/">Outbound appointment setting guide {{ arrow() }}</a>
       </div>
-      <div class="pricing-proof-grid">
-        <a href="/case-studies/fintech-payment-platform-appointment-setting/"><span>FinTech</span><h3>Payment platform appointment setting</h3><p>Focused outbound calling, qualified demos, and closed business.</p><strong>Read the case study →</strong></a>
-        <a href="/case-studies/manufacturing-cybersecurity-appointment-setting/"><span>Cybersecurity</span><h3>Manufacturing market campaign</h3><p>Technical relevance, buyer conversations, and real opportunities.</p><strong>Read the case study →</strong></a>
-        <a href="/case-studies/saas-demo-appointment-setting/"><span>B2B SaaS</span><h3>SaaS demo appointment setting</h3><p>Buyer relevance, product demonstrations, and commercial movement.</p><strong>Read the case study →</strong></a>
-      </div>
+      <div class="pp-questions">{% for question, answer in plan.faqs %}
+        <details><summary>{{ question }}</summary><p>{{ answer }}</p></details>
+      {% endfor %}</div>
     </div>
   </section>
-
-  <section class="pricing-links-section">
-    <div class="container-wide pricing-links-grid">
-      <div>
-        <div class="section-label">Understand the service</div>
-        <h2>See exactly how CallTeam manages outbound execution.</h2>
+  <section class="pp-block pp-close" id="recognition-pricing-booking" aria-labelledby="pp-final">
+    <div class="pp-wrap pp-head">
+      <div><h2 id="pp-final">What would your campaign cost?</h2>
+        <p>Preview the scope without sharing your email. Request a written quote or talk through your market with our team.</p>
+        <a class="pp-link" href="mailto:hello@callteam.ca">hello@callteam.ca</a>
       </div>
-      <div class="pricing-link-list">
-        <a href="/should-you-hire-callteam/"><strong>Should you hire CallTeam?</strong><span>Check campaign results, benchmarks and fit</span></a>
-        <a href="/services/b2b-appointment-setting/"><strong>B2B Appointment Setting Services</strong><span>Qualification, booking, attendance, and handoff →</span></a>
-        <a href="/services/outsourced-sdr/"><strong>Outsourced SDR Services</strong><span>A managed sales development function →</span></a>
-        <a href="/articles/outbound-appointment-setting/"><strong>Outbound Appointment Setting Guide</strong><span>How qualified meetings are built and protected →</span></a>
-        <a href="/about/"><strong>About CallTeam</strong><span>Company, team, services, and operating model →</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" class="pricing-faq-section">
-    <div class="container-wide">
-      <div class="section-label">Pricing FAQ</div>
-      <h2>Direct answers before you book a call.</h2>
-      <div class="pricing-faq-list">
-        <details open><summary>How much does CallTeam cost?</summary><p>CallTeam managed B2B outbound calling and appointment-setting programs start at US$4,000 per month. The starting rate is designed for a campaign-ready company with an established offer, defined target market, target accounts ready to activate, CRM and calendar access, and a sales team ready to handle qualified meetings.</p></details>
-        <details><summary>What is included in the starting program?</summary><p>Campaign assessment, target-market alignment, call strategy, scripts, talk tracks, objection handling, live human calling, follow-up, qualification, appointment scheduling, meeting confirmation, no-show recovery, CRM handoff, weekly reporting, and ongoing optimization are included.</p></details>
-        <details><summary>Does the US$4,000 starting price include prospect data?</summary><p>The starting price is designed for a campaign that already has target accounts or contact data ready to activate. If you need a fresh audience, CallTeam can build an ICP-matched prospect list using business-data platforms covering 300M+ contacts. Research, validation, licensing, and list volume are priced into the final scope.</p></details>
-        <details><summary>What can increase the monthly price?</summary><p>Prospect research, licensed data, additional markets or buyer groups, greater calling capacity, multiple offers, deeper CRM work, specialized reporting, and additional sales development resources can expand the scope.</p></details>
-        <details><summary>Does CallTeam charge per appointment?</summary><p>No. CallTeam uses a managed monthly engagement because the work includes far more than placing a name on a calendar. Strategy, preparation, calling, qualification, follow-up, meeting protection, handoff, reporting, and improvement all matter.</p></details>
-        <details><summary>How long is the initial engagement?</summary><p>Most managed outbound programs begin with an initial three-month engagement. That gives the team time to launch, learn from real conversations, improve the campaign, and evaluate the system on meaningful evidence.</p></details>
-        <details><summary>How quickly can the campaign produce results?</summary><p>Early conversations can begin after launch, but there is no responsible universal promise for a particular number of leads or meetings by a fixed week. Results depend on the offer, market, data, contact rates, buyer timing, qualification standard, feedback speed, and sales follow-through.</p></details>
-        <details><summary>Who is the managed outbound program built for?</summary><p>It is built for B2B companies with a credible offer, enough customer value to support a serious outbound investment, a reasonably defined market, sales capacity to handle qualified conversations, and leadership willing to share timely feedback.</p></details>
-      </div>
-      <p id="pricing-coverage" style="max-width: 980px; margin: 16px auto 0; font-size: 14px; line-height: 1.6;">CallTeam was included in <a href="https://storchak.eu/blog/outbound-agency-pricing-report-2026.html" style="color: inherit; text-decoration: underline; text-underline-offset: 0.2em;">Hlib Storchak’s comparison of 62 outbound agencies</a>.</p>
-    </div>
-  </section>
-
-  <section class="pricing-final-cta">
-    <div class="container pricing-final-inner">
-      <div class="section-label">Clear price. Clear scope.</div>
-      <h2>Start with the market, the offer, and the work that actually needs to be done.</h2>
-      <p>Tell us what you sell, who you need to reach, what campaign assets you already have, and where the current outbound process is breaking. We will confirm whether the US$4,000 starting program fits or whether the scope needs to change.</p>
-      <div class="pricing-hero-actions">
-        {{ bookingRecognition("recognition-pricing-booking") }}
-    <a href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="body-54" class="btn-primary" target="_blank" rel="noopener">Check fit and scope</a>
-        <a href="mailto:hello@callteam.ca" class="btn-secondary">Email hello@callteam.ca</a>
-      </div>
+      <div class="pp-actions">{{ quote(plan.quote) }}{{ call(plan.book,"pricing-close") }}</div>
     </div>
   </section>
 </main>
