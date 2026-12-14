@@ -59,31 +59,6 @@ jobs:
           run-id: ${{ steps.prior.outputs.run_id }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/indexnow
-      - name: Initialise this verified deployment only
-        if: github.event_name == 'deployment_status'
-        env:
-          EXPECTED_PARENT: 'f955a330ffc577654efb909434b6fa1e1f4b8d38'
-          EXPECTED_DIGEST: '0f590f0d68514f983485559248402f55107356111a8950078392a681ae1da7cf'
-        run: |
-          set -euo pipefail
-          if [[ -e "$RUNNER_TEMP/indexnow/indexnow-state.json" || "$(git rev-parse HEAD^)" != "$EXPECTED_PARENT" ]]; then exit 0; fi
-          mkdir -p "$RUNNER_TEMP/indexnow"
-          python3 - <<'PYCODE'
-          import hashlib, json, os, sys
-          from pathlib import Path
-          sys.path.insert(0, '.github/indexnow')
-          import notify as ix
-          ix.authorize()
-          ix.ownership(ix.fetch)
-          entries = ix.manifest(ix.fetch)
-          digest = hashlib.sha256(json.dumps(entries, sort_keys=True).encode()).hexdigest()
-          if digest != os.environ['EXPECTED_DIGEST']:
-              raise SystemExit('The published sitemap changed since verification.')
-          state = ix.snapshot(os.environ['EXPECTED_PARENT'], entries)
-          Path(os.environ['RUNNER_TEMP'], 'indexnow', 'indexnow-state.json').write_text(json.dumps(state))
-          print('Verified starting snapshot:', len(entries))
-          PYCODE
-          echo "INDEXNOW_FIRST_RELEASE=yes" >> "$GITHUB_ENV"
       - name: Validate published URLs and apply the requested mode
         env:
           MODE: ${{ github.event_name == 'deployment_status' && 'submit' || inputs.mode }}
@@ -115,8 +90,3 @@ jobs:
           if-no-files-found: error
           retention-days: 90
           overwrite: true
-      - name: Verify a second distinct page updated today
-        if: success() && env.INDEXNOW_FIRST_RELEASE == 'yes'
-        env:
-          INDEXNOW_ENABLED: ${{ vars.INDEXNOW_ENABLED || 'true' }}
-        run: python3 .github/indexnow/notify.py --send --paths /case-studies/
