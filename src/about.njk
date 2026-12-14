@@ -1,435 +1,175 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/client-campaign-proof.css"]
 permalink: "/about/"
-title: "About CallTeam"
-seoTitle: "About CallTeam | CallTeam AI & Global B2B Sales"
-description: "Learn how CallTeam combines CallTeam AI, AI lead generation, buyer signals, human cold calling, qualification, and global B2B appointment setting."
 canonicalUrl: "https://www.callteam.ca/about/"
-socialTitle: "About CallTeam | CallTeam AI & Human-Led B2B Sales"
-socialDescription: "See how CallTeam AI supports account research and buyer-signal review while experienced people handle calling, qualification, and appointment setting."
+modified: "2026-12-14"
+contentLanguage: "en-CA"
 date: 2026-08-15
-modified: "2026-11-11"
 awardPlacements: true
+pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/about-team.css"]
 ---
-{% from "components/process-video-preview.njk" import processVideoWatch %}
-{% from "components/award-recognition.njk" import awardPanel, bookingRecognition with context %}
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "AboutPage",
-      "@id": "https://www.callteam.ca/about/#webpage",
-      "url": "https://www.callteam.ca/about/",
-      "name": "About CallTeam",
-      "description": {{ description | json | safe }},
-      "isPartOf": { "@id": "{{ site.websiteId }}" },
-      "about": { "@id": "{{ site.organizationId }}" },
-      "mainEntity": { "@id": "{{ site.organizationId }}" },
-      "breadcrumb": { "@id": "https://www.callteam.ca/about/#breadcrumb" },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "Organization",
-      "@id": "{{ site.organizationId }}",
-      "name": "CallTeam",
-      "alternateName": ["CallTeam.ca", "Call Team"],
-      "url": "https://www.callteam.ca/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "{{ site.logo }}"
-      },
-      "email": "{{ site.email }}",
-      "description": "CallTeam is a global B2B outbound sales execution company combining CallTeam AI, AI lead generation, buyer-signal research, human cold calling, qualification, appointment setting, outsourced SDR execution, training, and revenue systems.",
-      "brand": [
-        { "@type": "Brand", "name": "CallTeam AI" },
-        { "@type": "Brand", "name": "CallTeam AI GTM" },
-        { "@type": "Brand", "name": "CallTeam Buyer Signal Radar" }
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "sales",
-        "email": "{{ site.email }}",
-        "url": "https://calendly.com/hello-callteam/new-meeting",
-        "availableLanguage": "English"
-      },
-      "areaServed": [
-        { "@type": "Country", "name": "United States" },
-        { "@type": "Country", "name": "Canada" },
-        { "@type": "Place", "name": "North America" },
-        { "@type": "Place", "name": "Worldwide" }
-      ],
-      "knowsAbout": [
-        "B2B outbound sales",
-        "B2B lead generation",
-        "cold calling",
-        "B2B appointment setting",
-        "outsourced SDR services",
-        "lead reactivation",
-        "AI lead generation",
-        "CallTeam AI",
-        "CallTeam AI GTM",
-        "CallTeam Buyer Signal Radar",
-        "B2B buyer signals",
-        "US market entry sales",
-        "SDR training",
-        "sales coaching",
-        "revenue systems"
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "CallTeam B2B sales services",
-        "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Outbound Calling", "url": "https://www.callteam.ca/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Lead Generation", "url": "https://www.callteam.ca/ai-lead-generation-services/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CallTeam AI GTM", "alternateName": "AI GTM Services", "url": "https://www.callteam.ca/services/ai-gtm/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "B2B Appointment Setting", "url": "https://www.callteam.ca/services/b2b-appointment-setting/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lead Reactivation", "url": "https://www.callteam.ca/services/lead-reactivation/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Outsourced SDR Services", "url": "https://www.callteam.ca/services/outsourced-sdr/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "US Market Entry Sales", "url": "https://www.callteam.ca/services/us-market-entry-sales/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SDR Training", "url": "https://www.callteam.ca/services/sdr-training/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sales Execution Lab", "url": "https://www.callteam.ca/sales-execution-lab/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "90-Day Revenue Engine", "url": "https://www.callteam.ca/90-day-revenue-engine/" } }
-        ]
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.callteam.ca/about/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.callteam.ca/" },
-        { "@type": "ListItem", "position": 2, "name": "About CallTeam", "item": "https://www.callteam.ca/about/" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.callteam.ca/about/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is CallTeam?",
-          "acceptedAnswer": { "@type": "Answer", "text": "CallTeam is a global B2B outbound sales execution company. It helps founders, revenue leaders, and sales teams create qualified conversations through human-led cold calling, B2B lead generation, appointment setting, outsourced SDR execution, lead reactivation, AI-assisted sales intelligence, sales training, and revenue system consulting." }
-        },
-        {
-          "@type": "Question",
-          "name": "Is CallTeam a B2B lead generation agency?",
-          "acceptedAnswer": { "@type": "Answer", "text": "CallTeam provides B2B lead generation, but its role is broader than supplying names or running isolated outreach. CallTeam connects targeting, research, human calling, qualification, follow-up, appointment setting, CRM handoff, campaign learning, sales training, and revenue system improvement." }
-        },
-        {
-          "@type": "Question",
-          "name": "Does CallTeam provide cold calling and appointment setting?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. CallTeam provides human-led B2B cold calling, qualification, follow-up, and appointment setting. The goal is not meeting volume at any cost. The goal is to create relevant conversations with suitable business buyers and hand useful context to the sales team." }
-        },
-        {
-          "@type": "Question",
-          "name": "Does CallTeam provide outsourced SDR services?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. CallTeam can provide managed outsourced SDR execution covering target accounts, contact research, call preparation, calling, follow-up, qualification, meeting booking, CRM updates, reporting, and campaign learning." }
-        },
-        {
-          "@type": "Question",
-          "name": "What is CallTeam AI?",
-          "acceptedAnswer": { "@type": "Answer", "text": "CallTeam AI prepares better B2B sales conversations by organizing the intelligence behind CallTeam's human-led outbound work. It supports account research, decision-maker identification, buyer-signal review, prioritization, and call preparation. Experienced people remain responsible for live calls, judgment, qualification, follow-up, and meeting handoff." }
-        },
-        {
-          "@type": "Question",
-          "name": "Is CallTeam AI an AI receptionist or voice bot?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. CallTeam AI supports B2B account research, buyer-signal review, prioritization, and outbound preparation. Experienced CallTeam callers conduct live sales conversations, qualify buyers, and book appropriate meetings." }
-        },
-        {
-          "@type": "Question",
-          "name": "Where does CallTeam operate?",
-          "acceptedAnswer": { "@type": "Answer", "text": "CallTeam supports B2B companies selling in the United States, Canada, across North America, and in global English-speaking markets. It can also help international B2B companies build a practical route into the US market." }
-        },
-        {
-          "@type": "Question",
-          "name": "Who does CallTeam work with?",
-          "acceptedAnswer": { "@type": "Answer", "text": "CallTeam works with founders, chief executive officers, revenue leaders, sales leaders, SDR and BDR teams, small sales teams, and international companies that need more qualified B2B conversations, stronger outbound execution, better sales behavior, or a more reliable revenue system." }
-        },
-        {
-          "@type": "Question",
-          "name": "Are Call Team and CallTeam.ca the same company?",
-          "acceptedAnswer": { "@type": "Answer", "text": "CallTeam is the official brand and CallTeam.ca is its official website. Some people type the name as Call Team using two words, but the company name is written as one word: CallTeam." }
-        },
-        {
-          "@type": "Question",
-          "name": "How can a company work with CallTeam?",
-          "acceptedAnswer": { "@type": "Answer", "text": "A company can engage CallTeam for a focused outbound campaign, appointment setting, lead reactivation, outsourced SDR execution, AI-assisted GTM work, US market entry support, SDR training, the Sales Execution Lab, or the 90-Day Revenue Engine. The right starting point depends on where the pipeline is breaking." }
-        }
-      ]
-    }
-  ]
-}
-</script>
-
-<nav class="breadcrumb-trail" aria-label="Breadcrumb">
-  <div class="container-wide"><a href="/">Home</a> / <span>About CallTeam</span></div>
-</nav>
-
-<main class="about-page">
-  <section class="about-hero">
-    <div class="about-hero-inner">
-      <div>
-        <div class="eyebrow">About CallTeam</div>
-        <h1>A global B2B outbound sales execution company.</h1>
-        <p class="about-hero-deck">CallTeam helps founders, revenue leaders, and sales teams create qualified conversations through human-led cold calling, B2B lead generation, appointment setting, outsourced SDR execution, AI-assisted sales intelligence, training, and revenue systems.</p>
-        <div class="about-hero-actions">
-          <a href="#what-callteam-does" class="btn-primary">Understand what CallTeam does</a>
-          <a href="/services/" class="btn-secondary">Explore all services</a>
+{% from "components/inline-video.njk" import videoPlayer %}
+{% set t = teamPage %}
+{% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
+{% macro arrow(diagonal=false) %}<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{% if diagonal %}M5 19 19 5M6 5h13v13{% else %}M3 12h17m-7-7 7 7-7 7{% endif %}"/></svg>{% endmacro %}
+{% macro metric(type,number,meaning) %}
+<div><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+{% if type == "call" %}<path d="m7 3 2.3 4.8-2.2 2.3a15.7 15.7 0 0 0 6.8 6.8l2.3-2.2L21 17v3c0 1-.8 1.6-1.8 1.5A19.7 19.7 0 0 1 2.5 4.8C2.4 3.8 3 3 4 3zM14 3a8 8 0 0 1 7 7m-7-3a4 4 0 0 1 3 3"/>
+{% elif type == "people" %}<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-1.5C2.5 15.6 5 14 9 14s6.5 1.6 6.5 4.5V20M16 5a3.3 3.3 0 0 1 0 6.2M18 14.7c2.3.7 3.5 2.1 3.5 4.1V20"/>
+{% else %}<path d="M5 2.5h9l5 5v14H5zM14 3v5h5M9 16v-3m3 3v-5m3 5v-2"/>{% endif %}</svg>
+<dt>{{ meaning }}</dt><dd>{{ number }}</dd></div>
+{% endmacro %}
+<main class="about-page" id="ab">
+  <header class="ab-hero">
+    <div class="ab-wrap">
+      <div class="ab-top"><nav aria-label="Breadcrumb" class="ab-crumb"><a href="/">Home</a><span aria-hidden="true">/</span>About CallTeam</nav><span class="ab-pin"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg> Calgary, Alberta, Canada</span></div>
+      <div class="ab-intro">
+        <div class="ab-lead">
+          <h1>About Call<span>Team</span></h1>
+          <h2>A B2B Lead Generation and Appointment Setting Agency</h2>
+          <p>CallTeam helps companies in Canada, the United States and international markets generate qualified sales opportunities through human-led cold calling, appointment setting, lead reactivation and outsourced SDR services.</p>
+          <p>Our team has made more than 650,000 outbound calls and served over 150 clients. We combine experienced callers, AI-assisted research and structured follow-up to help businesses reach decision-makers and win new customers.</p>
+          <div class="ab-actions">
+            <a class="btn-primary" href="/case-studies/">Explore Our Case Studies {{ arrow() }}</a>
+            <a class="ab-link" href="/research/">Explore Our Research {{ arrow() }}</a>
+          </div>
         </div>
+        <figure class="ab-player">
+          {{ videoPlayer(t.video.asset,1920,1080,"How CallTeam works in 78 seconds",{poster:true,captions:true,placement:"about",id:"about-process-video"}) }}
+          <figcaption><div><strong>How CallTeam works</strong><span>From prospect research to a meeting · 78 sec</span></div>
+            <a href="{{ t.video.watch }}#transcript">Read transcript {{ arrow() }}</a>
+          </figcaption>
+        </figure>
       </div>
-      <aside class="about-answer" aria-label="Short answer about CallTeam">
-        <span>Short answer</span>
-        <h2>What is CallTeam?</h2>
-        <p>CallTeam is a global B2B outbound sales execution company. We combine sales intelligence, international talent, human conversations, disciplined qualification, and clear handoff systems to help companies build pipeline and improve how sales work gets done.</p>
+      <dl class="ab-stats" aria-label="CallTeam experience">
+        {{ metric("call","650,000+","Outbound Calls") }}
+        {{ metric("people","150+","Clients Served") }}
+        {{ metric("studies",t.count,"Published Case Studies") }}
+      </dl>
+    </div>
+  </header>
+  <section class="ab-space ab-results" id="about-client-campaigns" aria-labelledby="about-client-campaigns-heading">
+    <div class="ab-wrap">
+      <div class="ab-head">
+        <div><div class="ab-tag">Client results</div><h2 id="about-client-campaigns-heading">Results from six clients</h2></div>
+        <a class="ab-link" href="/case-studies/#named-case-studies">Compare all {{ t.count }} case studies {{ arrow() }}</a>
+      </div>
+      <div class="ab-proof" id="about-client-logos" aria-labelledby="about-experience-brands-heading">
+        <h3 class="sr-only" id="about-experience-brands-heading">Named clients and their results</h3>
+        {% for row in t.named %}
+          {% set client = cases[row.slug][0].data.client %}
+          {% if row.slug == "bellwether-technologies-outbound-client-acquisition" %}{% set review = bellwetherTestimonial %}{% set quote = review.opening %}{% set source = review.permalink %}
+          {% elif row.slug == "mainstreet-research-lead-generation" %}{% set review = cases[row.slug][0].data.clientReview %}{% set quote = review.quote %}{% set source = row.path + "#client-testimonial" %}
+          {% elif row.slug == "maxwell-realty-canada-appointment-setting" %}{% set review = maxwellTestimonial %}{% set quote = review.outcome %}{% set source = review.permalink %}
+          {% else %}{% set review = false %}{% endif %}
+          <article class="ab-card{% if not review %} ab-compact{% endif %}">
+            <h3><img src="{{ '/assets/images/experience/maxsold-home.png' if row.industry == 'auctions' else client.logo }}" alt="{{ client.name }}" loading="lazy" decoding="async" width="158" height="44"></h3>
+            <p class="ab-result"><strong>{{ row.results[0] }}</strong>
+            {% if row.industry == "auctions" %}<span>Separately, {{ row.results[1] }} in six months</span>
+            {% elif row.results.length > 1 %}<span>{{ row.results[1] }} in {{ row.period }}</span>
+            {% else %}<span>{{ row.period }}</span>{% endif %}</p>
+            {% if review %}
+              <blockquote cite="{{ source }}">“{{ quote }}”</blockquote>
+              <p class="ab-name"><strong>{{ review.name }}</strong>{% if review.title %}, {{ review.title }}{% endif %}<br>{{ row.client }}</p>
+            {% endif %}
+            <a class="ab-link" href="{{ row.path }}">{{ row.client }} case study {{ arrow() }}</a>
+          </article>
+        {% endfor %}
+      </div>
+      <p class="ab-more">For technology campaigns, see how we booked <a href="/case-studies/fintech-payment-platform-appointment-setting/">15 qualified FinTech demos</a>, <a href="/case-studies/manufacturing-cybersecurity-appointment-setting/">9 cybersecurity appointments</a> and <a href="/case-studies/saas-demo-appointment-setting/">11 SaaS demos</a>. These figures cover the first 90 days of each campaign.</p>
+      <aside class="ab-clutch" aria-label="Verified client review">
+        <div><div class="ab-tag">Verified client review on Clutch</div><blockquote cite="{{ t.clutch }}#reviews">“We've added two clients so far, which includes four jobs overall.”</blockquote></div>
+        {% include "components/clutch-review-proof.njk" %}
       </aside>
     </div>
   </section>
 
-  <section class="about-identity-strip" aria-label="CallTeam company facts">
-    <div class="container-wide">
-      <div><strong>Company type</strong><span>B2B outbound sales execution</span></div>
-      <div><strong>Market coverage</strong><span>United States, North America, and global</span></div>
-      <div><strong>Delivery model</strong><span>Human-led and AI-assisted</span></div>
-      <div><strong>Operating scope</strong><span>Campaigns, training, and revenue systems</span></div>
-    </div>
-  </section>
-
-  <section id="about-client-logos" class="experience-brands-section" aria-labelledby="about-experience-brands-heading">
-    <div class="container-wide experience-brands-inner">
-      <div class="experience-brands-copy">
-        <h2 id="about-experience-brands-heading">Companies our team has done work for</h2>
-      </div>
+  <section class="ab-space ab-people" id="campaign-leadership" aria-labelledby="ab-who">
+    <div class="ab-wrap ab-two">
       <div>
-        <ul class="experience-brand-grid" aria-label="Organizations represented in the experience behind CallTeam">
-          <li><img src="/assets/images/experience/maxsold.jpg" alt="MaxSold" decoding="async"></li>
-          <li><img src="/assets/images/experience/homelife.jpg" alt="HomeLife Realty" decoding="async"></li>
-          <li><img src="/assets/images/experience/maxwell.png" alt="MaxWell Realty Canada" decoding="async"></li>
-          <li><img src="/assets/images/experience/mainstreet.png" alt="Mainstreet Research" decoding="async"></li>
-          <li><img src="/assets/images/experience/bellwether.jpg" alt="Bellwether Technologies" decoding="async"></li>
-          <li><img src="/assets/images/experience/wells-fargo.png" alt="Wells Fargo" decoding="async"></li>
-          <li><img src="/assets/images/experience/anytime-fitness.png" alt="Anytime Fitness" decoding="async"></li>
-          <li class="experience-brand-pair" aria-label="CIBC Visa experience">
-            <img src="/assets/images/experience/cibc.png" alt="CIBC" decoding="async">
-            <span class="experience-brand-divider" aria-hidden="true"></span>
-            <img src="/assets/images/experience/visa.png" alt="Visa" decoding="async">
-          </li>
-        </ul>
+        <div class="ab-tag">Campaign leadership</div>
+        <h2 id="ab-who">Who runs your campaign?</h2>
+        <p>Our sales leaders have managed outbound teams and coached sellers in financial services and technology. Your campaign lead works with you to decide which companies to call, who makes the buying decision and what your team needs to know before accepting a meeting.</p>
+        <p id="callteam-ai">We build a prospect list or start with yours. AI helps us prepare for each conversation. A caller speaks with the buyer and qualifies the opportunity. If a call goes to voicemail, the caller leaves a personal message or uses an approved prerecorded voicemail drop.</p>
+        <p>When a buyer agrees to meet, you get a calendar invitation and CRM notes. You can track calls and meetings in your dashboard. At your weekly review, we discuss buyer feedback and decide where to focus next.</p>
+        <a class="ab-link" href="/b2b-outbound-campaign-planner/">See how we’d run your campaign {{ arrow() }}</a>
       </div>
+      <aside class="ab-profile" aria-labelledby="ab-profile-heading">
+        <div class="ab-identity"><span aria-hidden="true">HS</span><div><h3 id="ab-profile-heading">{{ t.author.name }}</h3><p>{{ t.author.role }}</p></div></div>
+        <p>Harj draws on 20 years in banking, financial services, software sales and sales training, including work in Fortune 100 and Fortune 500 environments. He writes and edits CallTeam’s guides to calling and qualifying buyers.</p>
+        <div class="ab-example"><strong>When a buyer already has a supplier</strong><blockquote cite="{{ t.author.url }}">“What would have to change for you to consider a second option?”</blockquote></div>
+        <a class="ab-link" href="{{ t.author.url }}">Read Harj’s background and guides {{ arrow() }}</a>
+      </aside>
+    </div>
+    <div class="ab-wrap ab-exp"><strong>Our team’s banking and payments experience</strong>
+      <div><img src="/assets/images/experience/wells-fargo.png" alt="Wells Fargo" loading="lazy"><img src="/assets/images/experience/cibc.png" alt="CIBC" loading="lazy"><img src="/assets/images/experience/visa.png" alt="Visa" loading="lazy"></div>
     </div>
   </section>
-
-  <section id="about-client-campaigns" class="about-client-campaigns" aria-labelledby="about-client-campaigns-heading">
-    <div class="container-wide">
-      <h2 id="about-client-campaigns-heading" class="client-campaign-heading">Six campaigns our team ran</h2>
-      {% set showAllClientCampaigns = true %}
-      {% include "partials/client-campaign-results.njk" %}
-      <p><a class="about-text-link" href="/should-you-hire-callteam/">Should you hire CallTeam? Check the results and campaign fit.</a></p>
-    </div>
-  </section>
-
-{{ awardPanel("recognition-about", "strip", "Internationally recognised for B2B sales expertise.", "Recognised for B2B outbound calling, lead generation and appointment setting. Explore the awards behind CallTeam’s international recognition.") }}
-
-  <section id="what-callteam-does" class="about-definition-section">
-    <div class="container about-copy">
-      <div class="section-label">CallTeam in simple English</div>
-      <h2>We help B2B companies find the right buyers, start real conversations, and create a useful next step.</h2>
-      <p>Some companies call this B2B lead generation. Others search for a cold calling company, an appointment-setting company, an outsourced SDR provider, an AI GTM partner, or a sales training company. CallTeam connects those jobs inside one operating model.</p>
-      <p>We help define the target market, identify relevant accounts and decision-makers, prepare the outreach, make the calls, handle follow-up, qualify the opportunity, book the meeting, update the CRM, and transfer useful context to the sales team. When the problem is inside the team or the wider revenue system, CallTeam can also train sellers, improve management behavior, and rebuild the operating process.</p>
-      <p>The objective is not activity for its own sake. The objective is more qualified B2B sales conversations and better evidence about the market, message, buyer, and next step.</p>
-    </div>
-  </section>
-
-  <section class="about-services-section">
-    <div class="container-wide">
-      <div class="section-label">Complete service taxonomy</div>
-      <h2>One company across outbound execution, sales intelligence, training, and revenue systems.</h2>
-      <p class="about-section-intro">Each CallTeam service has a specific job. The services connect, but they do not mean the same thing.</p>
-      <div class="about-service-groups">
-        <article>
-          <span>Done-for-you execution</span>
-          <h3>Outbound calling and pipeline creation</h3>
-          <p>CallTeam can manage the front end of sales from target accounts and call preparation through qualification, follow-up, meeting booking, CRM updates, and campaign learning.</p>
-          <ul>
-            <li><a href="/">B2B outbound calling</a></li>
-            <li><a href="/services/b2b-appointment-setting/">B2B appointment setting</a></li>
-            <li><a href="/services/outsourced-sdr/">Outsourced SDR services</a></li>
-            <li><a href="/services/lead-reactivation/">Lead reactivation services</a></li>
-            <li><a href="/services/us-market-entry-sales/">US market entry sales</a></li>
-          </ul>
+  <section class="ab-space ab-data" id="calling-research" aria-labelledby="ab-research">
+    <div class="ab-wrap">
+      <div class="ab-head"><div><div class="ab-tag">Original research</div><h2 id="ab-research">What happened after the booking?</h2></div>
+        <a class="ab-link" href="/research/">All research and data {{ arrow() }}</a></div>
+      <div class="ab-reports">
+        <article><div class="ab-country">Alberta, Canada <span>November 2026</span></div>
+          <h3>Fleet repair outreach</h3>
+          <dl class="ab-steps"><div><dt>Outbound calls</dt><dd>1,013</dd></div><div><dt>Bookings</dt><dd>30</dd></div><div><dt>Meetings held</dt><dd>14</dd></div></dl>
+          <p>Outbound calls produced 26 bookings. Inbound responses brought the total to 30. By November 30, the team had confirmed 14 meetings took place.</p>
+          <p>The campaign lead later reported <strong>two new customers</strong>. The records don’t identify which meetings led to those wins.</p>
+          <div class="ab-sources"><a class="ab-link" href="{{ t.canada.path }}">Read the Canadian report {{ arrow() }}</a><a class="ab-link" href="{{ t.canada.doi }}">Cite the data {{ arrow(true) }}</a></div>
         </article>
-        <article>
-          <span>Sales intelligence</span>
-          <h3>AI-assisted lead generation and GTM execution</h3>
-          <p>AI helps CallTeam research accounts, identify decision-makers, review signals, prepare outreach, and prioritize work. People remain responsible for the live conversation and final judgment.</p>
-          <ul>
-            <li><a href="/ai-lead-generation-services/">AI lead generation services</a></li>
-            <li><a href="/services/ai-gtm/">CallTeam AI GTM</a></li>
-          </ul>
-        </article>
-        <article>
-          <span>People performance</span>
-          <h3>SDR training, coaching, and sales execution</h3>
-          <p>CallTeam helps founders, SDRs, BDRs, AEs, and managers improve call openings, listening, discovery, objections, qualification, follow-up, coaching, and accountability.</p>
-          <ul>
-            <li><a href="/services/sdr-training/">SDR training services</a></li>
-            <li><a href="/sales-execution-lab/">Sales Execution Lab</a></li>
-          </ul>
-        </article>
-        <article>
-          <span>Revenue systems</span>
-          <h3>Pipeline design and revenue operating systems</h3>
-          <p>When the ICP, CRM, stages, responsibilities, reporting, tools, management rhythm, and sales behavior do not connect, CallTeam can rebuild the wider operating system.</p>
-          <ul>
-            <li><a href="/90-day-revenue-engine/">90-Day Revenue Engine</a></li>
-          </ul>
+        <article><div class="ab-country">United States <span>October to December 2026</span></div>
+          <h3>One caller over 14 calling days</h3>
+          <dl class="ab-steps"><div><dt>Outbound calls</dt><dd>{{ t.study.dialsDisplay }}</dd></div><div><dt>Bookings</dt><dd>{{ t.study.funnel[0].count }}</dd></div><div><dt>Meetings held</dt><dd>{{ t.study.funnel[1].count }}</dd></div></dl>
+          <p>One caller logged 10 bookings across eight outreach sequences. The campaign team reported that eight meetings took place and four buyers received quotes.</p>
+          <p>By December 12, <strong>one buyer had signed</strong>. The dial count includes repeat attempts to reach the same prospect.</p>
+          <div class="ab-sources"><a class="ab-link" href="{{ t.usa.path }}">Read the U.S. study {{ arrow() }}</a><a class="ab-link" href="{{ t.usa.doi }}">Cite the data {{ arrow(true) }}</a></div>
         </article>
       </div>
     </div>
   </section>
-
-  <section id="callteam-ai" class="about-definition-section">
-    <div class="container about-copy">
-      <div class="section-label">CallTeam AI in simple English</div>
-      <h2>AI prepares the account. Experienced people earn the conversation.</h2>
-      <p><strong>CallTeam AI is the AI-assisted sales intelligence layer behind CallTeam's human-led B2B outbound work.</strong> It helps organize account research, decision-makers, buyer signals, campaign evidence, and call preparation before a person contacts the market.</p>
-      <p><a href="/ai-lead-generation-services/">AI Lead Generation</a> finds, researches, and prioritizes potential accounts and contacts. The proprietary CallTeam Buyer Signal Radar identifies observable business changes worth investigating. <a href="/services/ai-gtm/">CallTeam AI GTM</a> connects that intelligence to campaign workflow, human calling, qualification, meeting handoff, and market learning.</p>
-      <p>A signal is not proof that a company wants to buy. Experienced callers verify the situation, speak with the right people, qualify what is real, and book meetings only when there is a useful reason to continue.</p>
+  <section class="ab-space ab-offer" id="what-callteam-does" aria-labelledby="ab-services">
+    <div class="ab-wrap">
+      <div class="ab-head"><div><div class="ab-tag">What we do</div><h2 id="ab-services">How we help your sales team</h2></div>
+      <a class="ab-link" href="/services/">All services and training {{ arrow() }}</a></div>
+      <div class="ab-services">
+        {% for name, path, explanation in t.services %}
+        <article><h3><a href="{{ path }}">{{ name }} {{ arrow() }}</a></h3><p>{{ explanation }}</p></article>
+        {% endfor %}
+      </div>
+      <p class="ab-more">Already have a sales team? We coach callers through <a href="/services/sdr-training/">SDR training</a> and the <a href="/sales-execution-lab/">Sales Execution Lab</a>. Explore <a href="/services/ai-gtm/">CallTeam AI GTM</a> for account research or the <a href="/90-day-revenue-engine/">90-Day Revenue Engine</a> to improve your sales process.</p>
     </div>
   </section>
-
-  <section class="about-process-section">
-    <div class="container-wide">
-      <div class="section-label">How the work moves</div>
-      <h2>From intelligence to calling, qualification, and handoff.</h2>
-      <div class="about-process-grid">
-        <article><span>01</span><h3>Build the market view</h3><p>Define the ICP, buying problem, account criteria, decision-makers, proof, offer, and reason for a conversation.</p></article>
-        <article><span>02</span><h3>Prepare the work</h3><p>Build or clean the list, research the account, review useful signals, prepare the call language, and define qualification.</p></article>
-        <article><span>03</span><h3>Create the conversation</h3><p>Make the calls, listen, handle objections, follow up, qualify the opportunity, and protect the quality of the calendar.</p></article>
-        <article><span>04</span><h3>Transfer and learn</h3><p>Book the next step, record useful context, update the CRM, support attendance, review outcomes, and improve the campaign.</p></article>
-      </div>
-      {{ processVideoWatch("Watch how we work · 78 sec", "about") }}
-    </div>
-  </section>
-
-  <section class="about-global-section">
-    <div class="container-wide about-split">
-      <div>
-        <div class="section-label">Global B2B market coverage</div>
-        <h2>International talent built around the market the client needs to reach.</h2>
-      </div>
-      <div class="about-copy-stack">
-        <p>CallTeam supports companies selling in the United States, Canada, across North America, and in global English-speaking B2B markets. We also help international companies build a practical route into the United States through clear market selection, relevant buyer language, real conversations, qualification, and market evidence.</p>
-        <p>The CallTeam model brings together international sales talent with clear campaign standards. Geography does not replace judgment. Every campaign still needs the right account, the right person, a credible reason to talk, useful qualification, and a sales team prepared to handle the opportunity.</p>
+  <section class="ab-space ab-honours" id="recognition-about" data-ct-recognition aria-labelledby="ab-awards">
+    <div class="ab-wrap">
+      <div class="ab-head"><div><div class="ab-tag">Awards and recognition</div><h2 id="ab-awards">B2B sales awards</h2></div>
+      <a class="ab-link" href="/awards/">Explore our awards {{ arrow() }}</a></div>
+      <div class="ab-marks">
+        {% for award in t.honours %}
+          <a href="{{ award.url }}" data-award-key="{{ award.key }}" data-award-placement="recognition-about">
+            <img src="{{ award.image }}" alt="{{ award.label }}" width="{{ award.imageWidth or award.size }}" height="{{ award.imageHeight or award.size }}" loading="lazy" decoding="async">
+            <span>{{ award.programme }} · {{ award.edition }}</span>
+            <strong>{{ award.title }}</strong>
+          </a>
+        {% endfor %}
       </div>
     </div>
   </section>
-
-  <section class="about-experience-section">
-    <div class="container-wide about-split">
-      <div>
-        <div class="section-label">Experience behind CallTeam</div>
-        <h2>Fortune 100 and Fortune 500 operating DNA without the corporate drag.</h2>
-      </div>
-      <div class="about-copy-stack">
-        <p>The leadership and operating experience behind CallTeam was shaped through nearly two decades of financial services, enterprise sales, outbound programs, sales management, seller coaching, entrepreneurship, and work inside demanding Fortune 100 and Fortune 500 environments.</p>
-        <p>That background matters because B2B outbound is not learned from a script alone. It is learned through real calls, difficult objections, complex offers, missed meetings, weak lists, changing markets, coaching conversations, and the discipline to turn activity into evidence.</p>
-        <p>CallTeam applies that experience without forcing a client to build an oversized internal function. The model is focused, accountable, and designed around the work required to create conversations worth having.</p>
-      </div>
+  <section class="ab-space ab-faq" id="faq" aria-labelledby="ab-faq-heading">
+    <div class="ab-wrap ab-two">
+      <div><div class="ab-tag">Before you hire us</div><h2 id="ab-faq-heading">Buyer questions</h2>
+        <a class="ab-link" href="/articles/">Read our sales guides {{ arrow() }}</a></div>
+      <div>{% for q in t.faqs %}
+        <details><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p><a class="ab-link" href="{{ q[3] }}">{{ q[2] }} {{ arrow() }}</a></details>
+      {% endfor %}</div>
     </div>
   </section>
-
-  <section class="about-audience-section">
-    <div class="container-wide">
-      <div class="section-label">Who CallTeam works with</div>
-      <h2>Built for B2B companies where a real conversation moves the sale forward.</h2>
-      <div class="about-audience-grid">
-        <article><h3>Founders and chief executive officers</h3><p>Leaders who can sell the work but cannot spend every day researching accounts, calling prospects, and managing follow-up.</p></article>
-        <article><h3>Revenue and sales leaders</h3><p>CROs, VPs of Sales, sales directors, and managers who need more front-end capacity, cleaner qualification, or better evidence.</p></article>
-        <article><h3>SDR, BDR, and AE teams</h3><p>Teams that need stronger calls, better objection handling, clearer qualification, better coaching, and more consistent execution.</p></article>
-        <article><h3>International B2B companies</h3><p>Companies with a credible offer that need a practical way to test demand, reach buyers, and build pipeline in the United States.</p></article>
-        <article><h3>SaaS, technology, and complex services</h3><p>Offers that need explanation, context, trust, discovery, and a qualified next step rather than a simple transaction.</p></article>
-        <article><h3>Companies with neglected pipeline</h3><p>Businesses with old leads, dormant CRM records, event contacts, missed follow-up, stalled opportunities, or past no-decisions.</p></article>
-      </div>
+  <section class="ab-space ab-talk" id="recognition-about-booking" aria-labelledby="ab-talk-title">
+    <div class="ab-wrap ab-head"><div><h2 id="ab-talk-title">Who would you like to reach?</h2>
+      <p>Tell us what you sell and who usually buys it. We’ll talk through the list, the opening question and what would make a meeting worth taking.</p>
+      <a class="ab-link" href="mailto:hello@callteam.ca">hello@callteam.ca</a></div>
+      <div class="ab-actions"><a href="{{ t.booking }}" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="about-campaign">Book a free call {{ arrow(true) }}</a>
+      <a class="ab-link" href="/pricing/">See pricing {{ arrow() }}</a></div>
     </div>
   </section>
-
-  <section class="about-clarity-section">
-    <div class="container-wide">
-      <div class="section-label">What CallTeam is and is not</div>
-      <h2>Clear category. Clear operating model.</h2>
-      <div class="about-clarity-grid">
-        <article class="featured"><span>CallTeam is</span><h3>A B2B outbound sales execution company</h3><p>We connect intelligence, human calling, follow-up, qualification, appointment setting, CRM handoff, sales improvement, and revenue systems.</p></article>
-        <article><span>CallTeam is not</span><h3>A generic call centre</h3><p>The work is not built around call volume alone. Relevance, judgment, qualification, market learning, and useful handoff matter.</p></article>
-        <article><span>CallTeam is not</span><h3>An AI-only sales tool</h3><p>Technology supports the work. Experienced people remain accountable for live conversations, decisions, and outcomes.</p></article>
-        <article><span>CallTeam is not</span><h3>A meeting-at-any-cost operation</h3><p>A weak appointment wastes the prospect's time and the seller's calendar. Quality, context, attendance, and next-step value matter.</p></article>
-      </div>
-    </div>
-  </section>
-
-
-<section class="about-proof-section">
-    <div class="container-wide">
-      <div class="section-label">Case studies and proof</div>
-      <h2>See how focused B2B campaigns are built and measured.</h2>
-      <p class="about-section-intro">See who we called, how we qualified prospects, and what each campaign delivered.</p>
-      <div class="about-link-grid">
-        <a href="/case-studies/fintech-payment-platform-appointment-setting/"><span>FinTech</span><strong>Payment platform appointment setting</strong><small>Targeting, calling, qualified demos, and pipeline outcomes</small></a>
-        <a href="/case-studies/manufacturing-cybersecurity-appointment-setting/"><span>Cybersecurity</span><strong>Manufacturing appointment setting</strong><small>A focused market, technical relevance, and real opportunities</small></a>
-        <a href="/case-studies/saas-demo-appointment-setting/"><span>B2B SaaS</span><strong>SaaS demo appointment setting</strong><small>Buyer relevance, product demos, and commercial movement</small></a>
-      </div>
-      <a href="/case-studies/" class="about-text-link">Explore all B2B sales case studies</a>
-    </div>
-  </section>
-
-  <section class="about-perspectives-section">
-    <div class="container-wide">
-      <div class="section-label">Articles and operating perspectives</div>
-      <h2>CallTeam publishes practical guidance from the work itself.</h2>
-      <p class="about-section-intro">The article library explains B2B lead generation, outbound calling, appointment setting, AI-assisted sales, tools, qualification, sales training, and revenue systems in direct language for founders and sales teams.</p>
-      <p class="about-section-intro">Our <a href="/research/" style="color:var(--black);font-weight:600;text-decoration:underline;text-underline-offset:4px">original calling studies</a> follow U.S. and Canadian campaigns from the first dial to the meeting. Download the data to see how we count bookings, attendance and sales opportunities.</p>
-      <div class="about-link-grid">
-        <a href="/articles/what-is-b2b-lead-generation/"><span>Cornerstone guide</span><strong>What is B2B lead generation?</strong><small>The complete system from targeting through handoff</small></a>
-        <a href="/articles/outbound-lead-generation/"><span>Outbound execution</span><strong>How outbound lead generation works</strong><small>Accounts, outreach, qualification, and follow-up</small></a>
-        <a href="/articles/ai-lead-generation/"><span>AI and sales</span><strong>What AI can and cannot do</strong><small>Where intelligence helps and where humans remain accountable</small></a>
-      </div>
-      <a href="/articles/" class="about-text-link">Explore all B2B sales and lead generation articles</a>
-    </div>
-  </section>
-
-  <section id="faq" class="about-faq-section">
-    <div class="container-wide">
-      <div class="section-label">About CallTeam FAQ</div>
-      <h2>Direct answers about the company, services, markets, and model.</h2>
-      <div class="about-faq-list">
-        <details open><summary>What is CallTeam?</summary><p>CallTeam is a global B2B outbound sales execution company. It helps founders, revenue leaders, and sales teams create qualified conversations through human-led cold calling, B2B lead generation, appointment setting, outsourced SDR execution, lead reactivation, AI-assisted sales intelligence, sales training, and revenue system consulting.</p></details>
-        <details><summary>Is CallTeam a B2B lead generation agency?</summary><p>CallTeam provides B2B lead generation, but its role is broader than supplying names or running isolated outreach. CallTeam connects targeting, research, human calling, qualification, follow-up, appointment setting, CRM handoff, campaign learning, sales training, and revenue system improvement.</p></details>
-        <details><summary>Does CallTeam provide cold calling and appointment setting?</summary><p>Yes. CallTeam provides human-led B2B cold calling, qualification, follow-up, and appointment setting. The goal is not meeting volume at any cost. The goal is to create relevant conversations with suitable business buyers and hand useful context to the sales team.</p></details>
-        <details><summary>Does CallTeam provide outsourced SDR services?</summary><p>Yes. CallTeam can provide managed outsourced SDR execution covering target accounts, contact research, call preparation, calling, follow-up, qualification, meeting booking, CRM updates, reporting, and campaign learning.</p></details>
-        <details><summary>What is CallTeam AI?</summary><p>CallTeam AI prepares better B2B sales conversations by organizing the intelligence behind CallTeam's human-led outbound work. It supports account research, decision-maker identification, buyer-signal review, prioritization, and call preparation. Experienced people remain responsible for live calls, judgment, qualification, follow-up, and meeting handoff.</p></details>
-        <details><summary>Is CallTeam AI an AI receptionist or voice bot?</summary><p>No. CallTeam AI supports B2B account research, buyer-signal review, prioritization, and outbound preparation. Experienced CallTeam callers conduct live sales conversations, qualify buyers, and book appropriate meetings.</p></details>
-        <details><summary>Where does CallTeam operate?</summary><p>CallTeam supports B2B companies selling in the United States, Canada, across North America, and in global English-speaking markets. It can also help international B2B companies build a practical route into the US market.</p></details>
-        <details><summary>Who does CallTeam work with?</summary><p>CallTeam works with founders, chief executive officers, revenue leaders, sales leaders, SDR and BDR teams, small sales teams, and international companies that need more qualified B2B conversations, stronger outbound execution, better sales behavior, or a more reliable revenue system.</p></details>
-        <details><summary>Are Call Team and CallTeam.ca the same company?</summary><p>CallTeam is the official brand and CallTeam.ca is its official website. Some people type the name as Call Team using two words, but the company name is written as one word: CallTeam.</p></details>
-        <details><summary>How can a company work with CallTeam?</summary><p>A company can engage CallTeam for a focused outbound campaign, appointment setting, lead reactivation, outsourced SDR execution, AI-assisted GTM work, US market entry support, SDR training, the Sales Execution Lab, or the 90-Day Revenue Engine. The right starting point depends on where the pipeline is breaking.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section class="about-contact-section">
-    <div class="container about-contact-inner">
-      <div class="section-label">Contact CallTeam</div>
-      <h2>Start with the pipeline problem, not a preselected package.</h2>
-      <p>Tell us what you sell, who you need to reach, what your team already has, and where the process is breaking. We will identify the most useful starting point.</p>
-      <div class="about-hero-actions">
-        {{ bookingRecognition("recognition-about-booking") }}
-    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="body-66">Book a free call</a>
-        <a href="/pricing/" class="btn-secondary">See managed outbound pricing</a>
-        <a href="mailto:hello@callteam.ca" class="btn-secondary">Email hello@callteam.ca</a>
-      </div>
-    </div>
-  </section>
-
   {% include "partials/platform-partners.njk" %}
 </main>

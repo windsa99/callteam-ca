@@ -1,5 +1,6 @@
 const fs = require("fs");
 const path = require("path");
+const { parseDocument, DomUtils } = require("htmlparser2");
 
 const root = path.resolve(__dirname, "..");
 const sourcePath = path.join(root, "src", "about.njk");
@@ -50,10 +51,23 @@ for (const [index, match] of jsonLdBlocks.entries()) {
   }
 }
 
-const visibleFaqCount = (html.match(/<details(?:\s|>)/g) || []).length;
+// The shared footer also uses <details> for a video. Check only the FAQ section.
+const faqSection = DomUtils.getElementById("faq", parseDocument(html).children);
+if (!faqSection) fail("missing About FAQ section");
+const questions = DomUtils.findAll(el => el.name === "details", faqSection.children);
+const visibleFaqCount = questions.length;
+if (!visibleFaqCount) fail("expected visible questions in the About FAQ");
 const aboutGraph = JSON.parse(jsonLdBlocks[1][1]);
 const faqNode = aboutGraph["@graph"].find((node) => node["@type"] === "FAQPage");
 if (!faqNode || faqNode.mainEntity.length !== visibleFaqCount) fail("visible FAQ and FAQ schema counts must match");
+for (const [i, item] of questions.entries()) {
+  const text = name => DomUtils.findAll(el => el.name === name, item.children)
+    .map(el => DomUtils.textContent(el).trim()).join(" ");
+  const entry = faqNode.mainEntity[i];
+  if (text("summary") !== entry.name || text("p") !== entry.acceptedAnswer?.text) {
+    fail(`FAQ ${i + 1} must match the question and answer shown to readers`);
+  }
+}
 
 for (const [name, content] of [["header navigation", navigation], ["footer", footer], ["article About module", articleLayout]]) {
   if (!content.includes('/about/')) fail(`${name} must link to /about/`);
