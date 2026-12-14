@@ -1,0 +1,66 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/best-b2b-appointment-setting-companies-canada/"
+canonicalUrl: "https://www.callteam.ca/resources/best-b2b-appointment-setting-companies-canada/"
+title: "7 Best B2B Appointment Setting Companies in Canada"
+seoTitle: "7 Best B2B Appointment Setting Companies in Canada | CallTeam"
+description: "Compare Canadian appointment setting companies by price, language and what counts as a meeting. Calculate cost per held meeting and download a scorecard."
+socialImage: "https://www.callteam.ca/assets/images/best-b2b-appointment-setting-companies-canada.png"
+socialImageAlt: "7 Best B2B Appointment Setting Companies in Canada by CallTeam"
+socialImageWidth: 1200
+socialImageHeight: 630
+ogType: article
+contentLanguage: "en-CA"
+date: "2026-12-13"
+modified: "2026-12-13"
+briefKey: "canada"
+pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/buyer-brief.css"]
+pageScripts: ["/assets/js/calling-lessons.js", "/assets/js/buyer-brief.js"]
+---
+{% import "components/buyer-guide.njk" as guide with context %}
+{% set g = buyerBriefs[briefKey] %}
+<main id="main-content" class="bg-page bg-{{ briefKey }}">
+{{ guide.intro(g) }}
+{{ guide.compare(g,"Which Canadian provider fits your sales team?", "These seven companies have a Canadian base and publish how they reach buyers or book meetings. We compared their published services, languages, pricing and sales handoffs.") }}
+{{ guide.delivery(
+  "We research accounts or use your list. Our reps call in English, confirm the buyer’s role and ask what they want to discuss.",
+  "When a call goes to voicemail, the rep leaves a personal message live or plays a recording you’ve approved. We log the message and schedule the next attempt.",
+  "See call attempts, conversations and appointments. We track bookings and confirmed attendance separately, so you can see how many buyers met with sales.",
+  "We review buyer feedback and meeting quality with your sales team. Together we decide which accounts to pursue and what to change in the next round of calls."
+) }}
+<section class="bg-band" id="evidence"><div class="bg-wide bg-section">
+  <div class="bg-label">Alberta fleet repair · 2 November to 3 December 2026</div>
+  <h2>How many booked meetings went ahead?</h2>
+  <p class="bg-lead">CallTeam confirmed that 14 of 35 booked meetings had taken place by 3 December. Some bookings came from inbound replies. The other 21 bookings had no recorded attendance status.</p>
+  <dl class="bg-stats"><div><dt>Outbound attempts, including repeat calls</dt><dd>1,400</dd></div><div><dt>Distinct bookings across the campaign</dt><dd>35</dd></div><div><dt>Meetings confirmed held by the cutoff</dt><dd>14</dd></div></dl>
+  <div class="bg-split">
+    <div><h3>What happened after the calls?</h3><p>The campaign lead later <a href="/resources/canadian-b2b-cold-calling-report/#meetings">reported two new customers</a>. The records don’t tie those wins to specific meetings, so they can’t establish a close rate.</p>
+    <div class="bg-actions"><a href="{{ albertaFleetUpdate.pagePath }}">Check the counting method</a><a href="{{ albertaFleetUpdate.csvPath }}" download>Get the data (CSV)</a></div></div>
+    <blockquote><p>“{{ maxwellTestimonial.lead }} {{ maxwellTestimonial.outcome }}”</p><cite>Robert Fyfe · MaxWell Realty Canada</cite><a href="{{ maxwellTestimonial.permalink }}">Read Robert’s review and the brokerage results</a></blockquote>
+  </div>
+</div></section>
+<section class="bg-wide bg-section" id="watch">
+  <div class="bg-split bg-centre"><div>
+    <div class="bg-label">Sample appointment setting call</div>
+    <h2>Would your team accept this meeting?</h2>
+    <p>A purchasing manager has two orders waiting on a pump seal. The caller asks for ten minutes with a parts specialist. The buyer agrees to bring the part number.</p>
+    <p><strong>Why it qualifies</strong> The right person has a specific problem and agrees to work on it with the seller. A request for a catalogue alone would stay in follow-up.</p>
+    <a href="/resources/cold-call-scripts/b2b-appointment-setting-cold-call-script/">Use the full appointment setting script</a>
+  </div>{{ guide.movie(briefKey) }}</div>
+  <div class="bg-note"><div class="bg-label">Sample CRM handoff</div>
+    <div id="seal-note"><p><strong>Tuesday, 10 a.m. Mountain time.</strong> Purchasing manager will bring the pump seal number. Two orders delayed this month. Parts specialist to check compatibility. Confirm quantity and delivery date on the call.</p></div>{{ guide.copy('seal-note','Copy CRM note') }}
+  </div>
+</section>
+{{ guide.calc(g,"What does a held meeting cost?", "Ask each provider for the full cost over the same period. Use one currency. The example below uses Canadian dollars and hypothetical attendance.", [
+ ['monthly','Monthly fee (C$)',4500,1000000,'0.01'],['months','Months',3,120,'1'],['extras','Total extras (C$)',0,1000000,'0.01'],['booked','Meetings booked',20,100000,'1'],['held','Meetings held',15,100000,'1'],['bid','Alternative per held meeting (C$)',950,1000000,'0.01']
+],false,'C$900','Cost per held meeting','C$13,500 in total. At C$950 per held meeting, the alternative costs C$14,250.','Total cost = monthly fee × months + extras. Divide by meetings held. Include setup, research and required tools in extras.') }}
+<section id="scorecard" class="bg-wide bg-section bg-split">
+  <div><div class="bg-label">Before signing</div><h2>Score the same sample call with every agency</h2>
+  <p>Give each team the same account, buyer and objection. Ask for a live response and the note they would send to sales. Score each item from zero to two.</p>
+  <div class="bg-actions"><a class="btn-primary" href="/assets/downloads/canadian-appointment-setting-scorecard.csv" download>Download scorecard (CSV)</a></div>
+  <p class="bg-small">Zero for missing, one for a verbal answer and two for a written example. Five checks, ten possible points. Treat a required language or budget limit as a pass or fail condition.</p>
+  </div>
+  <ol class="bg-steps"><li><strong>Buyer fit</strong>Can the caller explain why this account belongs on your list?</li><li><strong>Language and coverage</strong>Who handles callbacks across provinces and time zones?</li><li><strong>Qualification</strong>Would they decline a meeting with the wrong person?</li><li><strong>Attendance and notes</strong>Can sales flag a no-show or reject a meeting with a reason?</li><li><strong>Written cost</strong>Is the currency clear? Check the minimum term, setup fee and any data charges.</li></ol>
+</section>
+{{ guide.close(g,"For each qualified appointment, we send your rep the buyer’s priorities and the agreed next step. In the parts example above, that means knowing which component to check before the meeting.") }}
+</main>

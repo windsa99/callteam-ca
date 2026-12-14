@@ -1,0 +1,75 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/best-b2b-lead-reactivation-companies/"
+canonicalUrl: "https://www.callteam.ca/resources/best-b2b-lead-reactivation-companies/"
+title: "Best B2B Lead Reactivation Companies in the U.S. and Canada"
+seoTitle: "Best B2B Lead Reactivation Companies in the U.S. and Canada"
+description: "Compare five providers for stalled quotes, dormant CRM leads and past customers. Check fees, hear a callback and estimate the value of reactivating your list."
+socialImage: "https://www.callteam.ca/assets/images/best-b2b-lead-reactivation-companies.png"
+socialImageAlt: "Best B2B Lead Reactivation Companies in the U.S. and Canada by CallTeam"
+socialImageWidth: 1200
+socialImageHeight: 630
+ogType: article
+contentLanguage: "en-CA"
+date: "2026-12-13"
+modified: "2026-12-13"
+briefKey: "revival"
+pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/buyer-brief.css"]
+pageScripts: ["/assets/js/calling-lessons.js", "/assets/js/buyer-brief.js"]
+---
+{% import "components/buyer-guide.njk" as guide with context %}
+{% set g = buyerBriefs[briefKey] %}
+<main id="main-content" class="bg-page bg-{{ briefKey }}">
+{{ guide.intro(g) }}
+{{ guide.compare(g,"Who should work your old leads?", "These five providers reconnect with past enquiries or former customers in the U.S. or Canada. We compared their published outreach methods, fees and sales handoffs.") }}
+{{ guide.delivery(
+  "We check your approved CRM records for exclusions and open deals. A caller uses the last quote or conversation to ask what has changed.",
+  "When a buyer’s voicemail picks up, we leave a personal message live or play a prerecorded message you approve. We log the outcome and assign the callback.",
+  "Track calls, conversations and meetings in your dashboard. CRM notes distinguish an agreed callback from a buyer who wants to reopen a quote.",
+  "We review which opportunities sales accepted, which records to close and when to try again. Each follow-up has an owner and a date."
+) }}
+<section class="bg-band" id="lists"><div class="bg-wide bg-section">
+  <div class="bg-label">Choose a starting list</div><h2>Why did the conversation stop?</h2>
+  <p class="bg-lead">Start with records that give a caller a reason to get back in touch. Keep active deals with their current owner. Remove duplicates, wrong numbers and anyone who asked you to stop.</p>
+  <div class="bg-grid">
+    <article><small>01 / Proposal went quiet</small><h3>Old quotes</h3><p>Use the quote date, scope and last objection. Ask whether the project went ahead, changed or moved to a later budget.</p><strong>Reopen when</strong><p>The buyer confirms an active need and agrees to review the scope.</p></article>
+    <article><small>02 / Timing was wrong</small><h3>Deferred projects</h3><p>Find the event that was supposed to change things. A renewal, board decision or new site gives the call a purpose.</p><strong>Schedule a callback when</strong><p>The buyer gives you a date and asks you to reconnect.</p></article>
+    <article><small>03 / Orders stopped</small><h3>Former customers</h3><p>Check the last order and any unresolved issue. Ask what changed before offering a discount or a sales meeting.</p><strong>Route to service when</strong><p>An unresolved delivery or billing problem needs attention first.</p></article>
+  </div>
+  <div class="bg-note"><h3>What to send a provider for a pilot quote</h3>
+  <div id="pilot-brief"><p>We have [count] eligible records from [source] last contacted in [period]. Start with [reason the deal stalled]. Exclude [open accounts and suppression lists]. Ask [qualification question]. A meeting counts when [buyer role] attends to discuss [specific decision]. Return the outcome, notes, owner and follow-up date in [CRM]. Quote the full cost for [period] and list any extras.</p></div>
+  {{ guide.copy('pilot-brief','Copy pilot brief') }}</div>
+  <p>For records with no previous conversation, compare <a href="/resources/best-b2b-lead-qualification-companies/">B2B lead qualification providers</a> before paying for a win-back campaign.</p>
+</div></section>
+<section class="bg-wide bg-section" id="evidence">
+  <div class="bg-label">Published CallTeam results</div><h2>What did each campaign actually produce?</h2>
+  <p class="bg-lead">Each campaign ran for six months. The teams tracked different outcomes, from booked appointments to returning members.</p>
+  <div class="bg-grid bg-cases">
+    <article><img src="/assets/images/experience/homelife.jpg" alt="HomeLife Realty" loading="lazy"><h3>18 follow-up appointments</h3><p>Callers revisited earlier property enquiries. A webinar invitation gave people a way to get an update even if they weren’t ready to speak with an agent.</p><a href="/case-studies/homelife-realty-lead-reactivation/">See HomeLife’s two outcomes</a></article>
+    <article><img src="/assets/images/experience/maxwell.png" alt="MaxWell Realty Canada" loading="lazy"><h3>36 appointments booked</h3><p>Prospects discussed property needs and private listings. MaxWell tracked appointments across the campaign, without a separate rate for dormant leads.</p><a href="/case-studies/maxwell-realty-canada-appointment-setting/">Read MaxWell’s case study</a></article>
+    <article><img src="/assets/images/experience/anytime-fitness.png" alt="Anytime Fitness" loading="lazy"><h3>27 membership sign-ups</h3><p>A Calgary club used a rejoin offer for former members. This was a consumer win-back campaign. The club tracked sign-ups directly.</p><a href="/case-studies/anytime-fitness-membership-reactivation/#rob-f-feedback">Read the club owner’s feedback</a></article>
+  </div>
+</section>
+<section class="bg-band" id="script"><div class="bg-wide bg-section">
+  <div class="bg-label">Sample callback · Deferred project</div><h2>Use the last conversation to open the next one</h2>
+  <div class="bg-split bg-centre">
+    <div><div class="bg-dialogue" id="quote-call">
+      <p><strong>Caller</strong>Hi Morgan, it’s Sam from [company]. When we priced the second loading bay in September, you were waiting on the lease. Did you end up taking the space?</p>
+      <p><strong>Buyer</strong>We did, but we only need one bay now.</p>
+      <p><strong>Caller</strong>Would it help to review the smaller job with our estimator before we revise the quote?</p>
+      <p><strong>Buyer</strong>Thursday at two Eastern works. I’ll bring the new floor plan.</p>
+    </div>{{ guide.copy('quote-call','Copy callback script') }}
+    <p class="bg-small">In the coaching clip, the buyer asks for a call next week. Listen for how the rep agrees on the reason and time.</p></div>
+    {{ guide.movie(briefKey) }}
+  </div>
+  <div class="bg-note"><div class="bg-label">Sample CRM update</div><div id="quote-note"><p><strong>Reopened for review.</strong> Lease signed. One bay instead of two. Estimator to review the new floor plan with Morgan on Thursday at 2 p.m. Eastern. Replace the old quote amount after scope review. No sale recorded.</p></div>{{ guide.copy('quote-note','Copy CRM update') }}</div>
+</div></section>
+{{ guide.calc(g,"How much revenue could your dormant list generate?", "Count each eligible record once. Adjust the example rates using your own figures for conversations, meetings held and sales.",[
+ ['records','Eligible records',500,1000000,'1'],['reach','People reached (%)',50,100,'0.01'],['meet','Reached buyers who meet (%)',10,100,'0.01'],['win','Meetings that lead to sales (%)',20,100,'0.01'],['value','Average sale value',3000,10000000,'0.01'],['fee','Total campaign spend',4000,10000000,'0.01']
+],true,'US$15,000','Estimated gross sales','250 reached · 25 held meetings · 5 wins. At US$4,000 total spend that’s US$800 per modelled win.','Records × reach rate × meeting rate × win rate × sale value. This scenario estimates sales before expenses. Currency selection changes the unit only.') }}
+<section class="bg-wide bg-section bg-split" id="fees">
+  <div><div class="bg-label">Cost and measurement</div><h2>When is a pilot worth paying for?</h2><p>CallTeam starts at <a href="/pricing/">US$4,000 per month</a> in the U.S. and <a href="/b2b-lead-generation-canada/#canada-pricing">C$4,500 per month</a> in Canada with your call-ready list. Confirm the total term, data work and billing currency.</p><p>If you have 25 old quotes and the sales rep knows every buyer, have that rep start. Bring in a team when the list is large enough that consistent follow-up keeps slipping.</p></div>
+  <article class="bg-ticket"><h3>Would those leads have returned anyway?</h3><p>For a large list, randomly select a group that receives only your usual service. Honour every promised callback. Use the same cutoff date for both groups.</p><p><strong>Illustration</strong> If 12 of 200 accounts assigned to outreach buy and 8 of 200 comparison accounts buy, the observed gap is four sales. A small difference can happen by chance.</p><a href="/resources/cold-call-to-signed-client-study/">See how we trace calls through to a signed client</a></article>
+</section>
+{{ guide.close(g,"Our lead reactivation service picks up where your last conversation ended. If a project has changed, the salesperson gets the revised scope before calling back.") }}
+</main>

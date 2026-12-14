@@ -1,0 +1,89 @@
+---
+layout: layouts/base.njk
+permalink: "/services/hotel-lead-generation/"
+canonicalUrl: "https://www.callteam.ca/services/hotel-lead-generation/"
+title: "Hotel Lead Generation and Appointment Setting Services"
+seoTitle: "Hotel Lead Generation and Appointment Setting Services | CallTeam"
+description: "CallTeam helps Canadian and U.S. hotels find corporate accounts, crew stays and group business. See our 30-day plan and estimate potential room revenue."
+socialImage: "https://www.callteam.ca/assets/images/hotel-lead-generation.png"
+socialImageAlt: "Hotel Lead Generation and Appointment Setting Services by CallTeam"
+socialImageWidth: 1200
+socialImageHeight: 630
+ogType: website
+contentLanguage: "en-CA"
+date: "2026-12-13"
+modified: "2026-12-13"
+briefKey: "hotel"
+pageStyles: ["/assets/css/process-video-preview.css", "/assets/css/buyer-brief.css"]
+pageScripts: ["/assets/js/calling-lessons.js", "/assets/js/buyer-brief.js"]
+---
+{% import "components/buyer-guide.njk" as guide with context %}
+{% set g = buyerBriefs[briefKey] %}
+<main id="main-content" class="bg-page bg-{{ briefKey }}">
+{{ guide.intro(g) }}
+<section class="bg-wide bg-section" id="buyers">
+  <div class="bg-label">Corporate accounts and group sales</div><h2>Which companies need the nights you have open?</h2>
+  <p class="bg-lead">A downtown hotel with empty rooms on Mondays needs different accounts from an airport property that can take a crew at short notice. We start with your quiet nights, location and room mix.</p>
+  <div class="bg-grid">
+    <article><small>01 / Project crews</small><h3>Construction and field service</h3><p>Call the project coordinator or dispatcher. Ask when the crew rotates, how many vans need parking and whether technicians need separate rooms.</p><strong>Useful lead</strong><p>A site supervisor needs five rooms near a job site every other Monday.</p></article>
+    <article><small>02 / Corporate travel</small><h3>Visiting staff and trainees</h3><p>Call the travel coordinator, office manager or procurement lead. Check who approves local hotels and when the preferred list reopens.</p><strong>Useful lead</strong><p>A regional office expects monthly training visits and can consider another property.</p></article>
+    <article><small>03 / Group bookings</small><h3>Events and associations</h3><p>Call the planner. Confirm arrival dates, rooms on the busiest night, meeting space and when proposals are due.</p><strong>Useful lead</strong><p>A planner wants a site tour before choosing a venue for a two-day workshop.</p></article>
+  </div>
+  <p class="bg-small">These are examples of buyer needs. For a one-time event, use our <a href="/resources/cold-call-scripts/hotel-group-sales-call-script-event-planners/">group sales call script</a>.</p>
+</section>
+<section class="bg-band" id="plan"><div class="bg-wide bg-section bg-split">
+  <div><div class="bg-label">First 30 days</div><h2>From empty nights to a corporate sales call</h2><p>Start with the dates you want to fill, your rate limits and the accounts you already serve. Your sales manager decides which business to quote.</p>
+  <a href="/resources/how-hotels-find-local-corporate-accounts/">Get the local account prospecting worksheet</a></div>
+  <ol class="bg-steps">
+    <li><strong>Days 1–3 · Set the brief</strong>Choose the nights to fill. Flag sold-out dates, negotiated accounts, room types and the longest practical drive to each worksite.</li>
+    <li><strong>Days 4–7 · Find the buyers</strong>Map nearby sites, training centres and employers. Check who books travel centrally and who can choose a local property.</li>
+    <li><strong>Days 8–21 · Call and qualify</strong>Ask about one upcoming stay. Record dates, party size and approval steps. Schedule callbacks around project awards and travel reviews.</li>
+    <li><strong>Days 22–30 · Review with sales</strong>Check which buyers met, requested rates or ruled the property out. Separate open proposals from confirmed room nights.</li>
+  </ol>
+</div></section>
+{{ guide.delivery(
+  "We use your account list or research employers near the property. Our callers find out who books travel, which nights they need and who approves a new hotel.",
+  "If the coordinator is unavailable, we leave a live message or use an approved prerecorded voicemail drop. We record the attempt and time the callback around their travel plans.",
+  "Your dashboard shows calls, conversations and appointments. CRM notes give hotel sales the requested dates, room count and next action for each opportunity.",
+  "We review buyer feedback with hotel sales. If crews need van parking or planners want a site visit, we agree on the next step and who will follow up."
+) }}
+<section class="bg-wide bg-section" id="script"><div class="bg-label">Sample hotel cold call</div><h2>“Our crews already have a hotel.”</h2>
+  <div class="bg-split bg-centre">
+    <div><div class="bg-dialogue" id="hotel-script">
+      <p><strong>Caller</strong>Hi Sam, it’s Alex calling for [Hotel] near [job site]. When technicians come in from out of town, do you arrange their rooms or does head office?</p>
+      <p><strong>Coordinator</strong>I do, but we already have a hotel.</p>
+      <p><strong>Caller</strong>When it’s full, can you use another property nearby?</p>
+      <p><strong>Coordinator</strong>Yes, if we can park two vans. We have five people coming in next month.</p>
+      <p><strong>Caller</strong>Which nights do they need? I can ask our sales manager to check the parking and go over the dates with you.</p>
+      <p><strong>Coordinator</strong>February 8 to 11. Ask them to call me Tuesday at ten.</p>
+    </div>{{ guide.copy('hotel-script','Copy sample call') }}</div>
+    <div>{{ guide.movie(briefKey) }}</div>
+  </div>
+  <div class="bg-note"><h3>If the coordinator doesn’t pick up</h3><p>“Hi Sam, Alex calling for [Hotel] near [job site]. If your usual hotel fills up, we can check rooms and van parking for your next crew. You can reach me at [number]. Again, that’s [number].”</p>
+  <a href="/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/">Get the corporate account script</a></div>
+</section>
+<section class="bg-band" id="handoff"><div class="bg-wide bg-section bg-split">
+  <div><div class="bg-label">What your hotel receives</div><h2>Enough detail to check availability</h2>
+    <p>In this example, the coordinator agrees to speak with hotel sales. The first visit has dates. Three more are possible. Only the hotel can confirm the rooms.</p>
+    <p>For an event, add the room block, meeting space, decision deadline and any requested concessions. A planner needs to compare more than a nightly rate.</p>
+    <p class="bg-small">Further reading · <a href="https://www.cvent.com/en/blog/hospitality/hotel-room-block">Cvent’s room block guide</a> and <a href="https://global.hsmai.org/insight/hsmai-customer-insights-top-5-sourcing-challenges-meeting-planners-face/">HSMAI’s interviews with planners</a>.</p>
+  </div>
+  <article class="bg-ticket"><h3>Sample hotel CRM note</h3><div id="hotel-note">
+    <p><strong>Buyer</strong> Project coordinator. Can choose an overflow hotel.</p>
+    <p><strong>First visit</strong> 8–11 February 2027. Five rooms for three nights, 15 room nights requested.</p>
+    <p><strong>Possible repeat stays</strong> Three more rotations. Dates unconfirmed.</p>
+    <p><strong>Requirements</strong> Parking for two vans and early breakfast. Check vehicle height.</p>
+    <p><strong>Next step</strong> Sales manager to call Tuesday at 10 a.m. local time with availability and rate options. No rooms reserved.</p>
+  </div>{{ guide.copy('hotel-note','Copy handoff') }}</article>
+</div></section>
+{{ guide.calc(g,"What could a corporate account be worth?", "Enter the first trip alone or include repeat visits. Adjust the percentage to see how cancellations change room revenue.",[
+ ['rooms','Rooms per night',5,10000,'1'],['nights','Nights per visit',3,365,'1'],['visits','Visits, including the first',4,365,'1'],['rate','Nightly room rate',165,100000,'0.01'],['share','Room nights used (%)',100,100,'0.01']
+],true,'C$9,900','Potential gross room revenue','60 possible room nights. At 100% usage, that’s 60 occupied room nights.','Rooms × nights × visits × share used × nightly rate. Excludes taxes, fees, costs and displaced bookings. Currency selection changes the unit only.') }}
+<section class="bg-wide bg-section bg-split" id="scope">
+  <div><div class="bg-label">Scope and pricing</div><h2>What does outsourced hotel sales support cost?</h2>
+  <p>With a call-ready list, managed outreach starts at <a href="/b2b-lead-generation-canada/#canada-pricing">C$4,500 a month in Canada</a> or <a href="/pricing/">US$4,000 a month in the U.S.</a> We quote additional research separately. Bring the dates and room types you want to sell.</p>
+  <p><strong>When to hold off</strong> If the hotel is full on the dates buyers need, target a different period. Wait to start outreach until someone can send quotes promptly.</p></div>
+  <article class="bg-ticket"><div class="bg-label">Sample campaign brief</div><h3>What to bring to the first call</h3><div id="hotel-brief"><p>We want to fill [room types] on [nights] near [worksites]. Exclude [dates and protected accounts]. We can offer [parking, meals or meeting space]. Send qualified enquiries to [sales manager] for a quote within [time frame].</p></div>{{ guide.copy('hotel-brief','Copy hotel brief') }}</article>
+</section>
+{{ guide.close(g,"We introduce qualified travel buyers to hotel sales. Your team sets rates, checks availability and confirms bookings. We also reconnect with past corporate accounts and group enquiries.") }}
+</main>

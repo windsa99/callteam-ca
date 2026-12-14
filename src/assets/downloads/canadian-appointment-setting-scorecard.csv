@@ -1,0 +1,10 @@
+"Canadian appointment setting provider scorecard","CallTeam","BitWide","FiveRings Marketing","Purple Sales","The Sales Factory","Vivin Sales","VoiceLogic","Evidence to request"
+"Language and budget requirements met? Enter yes or no",,,,,,,,"Rule out any provider that misses a required condition."
+"1. Buyer fit",,,,,,,,"Named role and reason the account belongs on your list"
+"2. Language and coverage",,,,,,,,"Caller and callback coverage in each region"
+"3. Qualification",,,,,,,,"A reason to meet and a disqualifying example"
+"4. Attendance and notes",,,,,,,,"A sample CRM entry and rules for missed appointments"
+"5. Written cost",,,,,,,,"Currency and minimum term including setup, data and tools"
+"Total out of 10",=SUM(B3:B7),=SUM(C3:C7),=SUM(D3:D7),=SUM(E3:E7),=SUM(F3:F7),=SUM(G3:G7),=SUM(H3:H7),"Complete all five rows before comparing."
+"Scale","0 = missing","1 = verbal answer","2 = written example",,,,,"Use the same test call and reporting period for every provider."
+"Source","https://www.callteam.ca/resources/best-b2b-appointment-setting-companies-canada/",,,,,,,

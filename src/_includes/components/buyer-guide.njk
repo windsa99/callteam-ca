@@ -1,0 +1,114 @@
+{% from "components/inline-video.njk" import videoPlayer %}
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% macro cta(g,placement) %}
+<a href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="brief-{{ briefKey }}-{{ placement }}" class="btn-primary" target="_blank" rel="noopener">{{ g.primary }}</a>
+{% endmacro %}
+{% macro copy(id,text) %}<div class="bg-copy"><button hidden type="button" data-copy-target="{{ id }}">{{ text }}</button><small role="status"></small></div>{% endmacro %}
+{% macro intro(g) %}
+{% set section = ['/resources/outbound-sales-library/','Outbound Sales Library'] %}
+{% if briefKey == 'hotel' %}{% set section = ['/services/','Services'] %}{% endif %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"{{ canonicalUrl }}#page","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"dateModified":"{{ modified | sitemapDate }}","inLanguage":"en-CA","isPartOf":{"@id":"{{ site.websiteId }}"},"breadcrumb":{"@id":"{{ canonicalUrl }}#trail"},"mainEntity":{"@id":"{{ canonicalUrl }}#main"},"hasPart":{"@id":"{{ canonicalUrl }}#faq"}},
+{"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#trail","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"{{ section[1] }}","item":"{{ site.url }}{{ section[0] }}"},{"@type":"ListItem","position":3,"name":"{{ g.crumb }}","item":"{{ canonicalUrl }}"}]},
+{% if g.providers %}
+{"@type":"Article","@id":"{{ canonicalUrl }}#main","mainEntityOfPage":{"@id":"{{ canonicalUrl }}#page"},"headline":{{ title | json | safe }},"description":{{ description | json | safe }},"datePublished":"{{ date | sitemapDate }}","dateModified":"{{ modified | sitemapDate }}","author":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"image":"{{ socialImage }}","mainEntity":{"@id":"{{ canonicalUrl }}#compare"},"citation":[{% for row in g.providers %}{% if row[1][0]=='/' %}"{{ site.url }}{{ row[1] }}"{% else %}"{{ row[1] }}"{% endif %}{% if not loop.last %},{% endif %}{% endfor %}]},
+{"@type":"ItemList","@id":"{{ canonicalUrl }}#compare","name":{{ title | json | safe }},"itemListOrder":"https://schema.org/ItemListUnordered","numberOfItems":{{ g.providers | length }},"itemListElement":[{% for row in g.providers %}{"@type":"ListItem","position":{{ loop.index }},"name":{{ row[0] | json | safe }},"url":"{{ canonicalUrl }}#company-{{ loop.index }}"}{% if not loop.last %},{% endif %}{% endfor %}]},
+{% else %}
+{"@type":"Service","@id":"{{ canonicalUrl }}#main","name":{{ title | json | safe }},"url":"{{ canonicalUrl }}","serviceType":"Hotel B2B lead generation and appointment setting","provider":{"@id":"{{ site.organizationId }}"},"areaServed":[{"@type":"Country","name":"Canada"},{"@type":"Country","name":"United States"}],"description":{{ description | json | safe }},"image":"{{ socialImage }}"},
+{% endif %}
+{"@type":"FAQPage","@id":"{{ canonicalUrl }}#faq","mainEntity":[{% for f in g.faqs %}{"@type":"Question","name":{{ f[0] | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f[1] | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+]}
+</script>
+<div class="bg-cover">
+  <div class="bg-wide">
+    <nav aria-label="Breadcrumb" class="bg-crumb"><a href="/">Home</a><span>/</span><a href="{{ section[0] }}">{{ section[1] }}</a><span>/</span>{{ g.crumb }}</nav>
+    <div class="bg-hero">
+      <div>
+        <div class="bg-label">{{ g.category }}</div>
+        <h1>{{ g.headline }} <span>{{ g.accent }}</span></h1>
+        <p class="bg-answer">{{ g.answer }}</p>
+        <div class="bg-actions">{{ cta(g,'hero') }}<a href="#{{ g.jump }}">{{ g.secondary }} ↓</a></div>
+        <p class="bg-price"><a href="{{ g.priceUrl }}">{{ g.price }}</a> {{ g.unit }}.</p>
+      </div>
+      <aside class="bg-proof" aria-label="{% if briefKey=='hotel' %}Brokerage results and a separate hotel example{% else %}{{ g.proof[0] }}{% endif %}">
+        {% if briefKey == 'hotel' %}
+        <div class="bg-brand"><img src="/assets/images/experience/maxwell.png" width="132" height="62" alt=""><div><small>Brokerage campaign</small><strong>MaxWell Realty Canada</strong></div></div>
+        <div class="bg-metric"><b>36</b><strong>appointments in six months</strong></div>
+        <p><a href="/case-studies/maxwell-realty-canada-appointment-setting/">Read the real estate case study →</a></p>
+        <div class="bg-hotel-example"><small>Hotel example · crew travel</small>
+          <strong>{{ g.proof[2] }} {{ g.proof[3] }}</strong>
+          <p>{{ g.proof[4] }}</p><a href="{{ g.proof[6] }}">{{ g.proof[5] }} →</a>
+        </div>
+        {% else %}
+        <div class="bg-brand"><img src="/assets/images/experience/{{ g.proof[1] }}" width="132" height="62" alt=""><div><small>Client campaign</small><strong>{{ g.proof[0] }}</strong></div></div>
+        <div class="bg-metric"><b>{{ g.proof[2] }}</b><strong>{{ g.proof[3] }}</strong></div>
+        <p>{{ g.proof[4] }}</p><a href="{{ g.proof[6] }}">{{ g.proof[5] }} →</a>
+        {% endif %}
+      </aside>
+    </div>
+  </div>
+</div>
+<nav class="bg-tabs" aria-label="On this page"><div class="bg-wide">{% for link in g.nav %}<a href="#{{ link[0] }}">{{ link[1] }}</a>{% endfor %}<a href="#faq">FAQs</a><a href="#about">About</a></div></nav>
+{% endmacro %}
+{% macro compare(g,heading,selection) %}
+<section class="bg-wide bg-section" id="compare">
+  <div class="bg-label">Buyer’s guide · Reviewed 13 December 2026</div>
+  <h2>{{ heading }}</h2><p class="bg-lead">{{ selection }}</p>
+  <p class="bg-small">CallTeam publishes this guide. We list ourselves first, then the other providers alphabetically. Each name links to the provider’s offer. Where the page gives no starting rate, we recommend requesting a quote.</p>
+  <div class="bg-table">
+  <table aria-label="{{ heading }}" role="table">
+    <thead role="rowgroup"><tr role="row">{% for label in g.headings %}<th scope="col" role="columnheader">{{ label }}</th>{% endfor %}</tr></thead>
+    <tbody role="rowgroup">{% for r in g.providers %}
+    <tr role="row" id="company-{{ loop.index }}"><th scope="row" role="rowheader"><a href="{{ r[1] }}">{{ r[0] }}</a><small>{{ r[2] }}</small></th>
+      <td role="cell" data-label="{{ g.headings[1] }}">{{ r[3] }}{% if r[7]=='Language coverage' %} <a href="{{ r[6] }}">{{ r[7] }}</a>{% endif %}</td>
+      <td role="cell" data-label="{{ g.headings[2] }}">{{ r[4] }}{% if r[6] and r[7]!='Language coverage' %} <a href="{{ r[6] }}">{{ r[7] }}</a>{% endif %}</td>
+      <td role="cell" data-label="{{ g.headings[3] }}">{{ r[5] }}{% if loop.first %} <a href="#delivery">See what’s included</a>{% endif %}</td>
+    </tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+{% endmacro %}
+{% macro calc(g,heading,explain,fields,currency,amount,main,minor,formula) %}
+<section id="calculator" class="bg-band"><div class="bg-wide bg-section">
+  <div class="bg-label">Interactive calculator · Example inputs</div><h2>{{ heading }}</h2><p class="bg-lead">{{ explain }}</p>
+  <div class="bg-calc" data-calc="{{ briefKey }}">
+    <div class="bg-panel"><div class="bg-fields">
+      {% if currency %}<label>Currency<select name="currency"><option value="CAD">CAD</option><option value="USD"{% if briefKey=="revival" %} selected{% endif %}>USD</option></select></label>{% endif %}
+      {% for x in fields %}<label>{{ x[1] }}<input name="{{ x[0] }}" type="number" inputmode="{% if x[4]=='1' %}numeric{% else %}decimal{% endif %}" min="{% if x[0]=='months' %}1{% else %}0{% endif %}" max="{{ x[3] }}" step="{{ x[4] }}" required value="{{ x[2] }}"></label>{% endfor %}
+    </div><button type="button" class="bg-reset" hidden>Reset example</button></div>
+    <div class="bg-total" aria-live="polite" aria-atomic="true"><small data-caption>{{ main }}</small><output>{{ amount }}</output><p data-detail>{{ minor }}</p><p class="bg-math">{{ formula }}</p></div>
+  </div>
+  <noscript>The figures above show the example. Enable JavaScript to change the calculation.</noscript>
+</div></section>
+{% endmacro %}
+{% macro movie(which) %}
+{% if which=='canada' %}
+<figure class="bg-film"><div>{{ videoPlayer('callteam-appointment-setting-cold-call-demo',1920,1080,'A purchasing manager agrees to meet a parts specialist',{poster:true,captions:true,id:'example-video'}) }}</div><figcaption>Scripted example · 33 seconds · <a href="/videos/b2b-appointment-setting-call/#transcript">Read the transcript</a></figcaption></figure>
+{% elif which=='revival' %}
+<figure class="bg-film bg-tall"><div>{{ videoPlayer('callteam-call-me-next-week',1080,1920,'How to agree on a callback and reopen the conversation',{poster:true,captions:true,id:'example-video'}) }}</div><figcaption>Callback coaching · 30 seconds · <a href="/videos/call-me-next-week/#transcript">Read the transcript</a></figcaption></figure>
+{% else %}
+{{ processVideoPreview("How CallTeam runs a campaign", "Our 78-second process demo uses a software example. The hotel brief below shows what changes for group sales.", "hotel-process") }}
+{% endif %}
+{% endmacro %}
+{% macro delivery(scope,followup,reporting,review) %}
+<section class="bg-wide bg-delivery" id="delivery" aria-labelledby="delivery-title">
+  <div class="bg-label">Managed outreach</div>
+  <h2 id="delivery-title">What you get with CallTeam</h2>
+  <div class="bg-delivery-grid">
+    <div><h3>Targeting and live calls</h3><p>{{ scope }}</p></div>
+    <div><h3>Live voicemails and voicemail drops</h3><p>{{ followup }}</p></div>
+    <div><h3>Dashboard reporting</h3><p>{{ reporting }}</p></div>
+    <div><h3>Weekly meetings</h3><p>{{ review }}</p></div>
+  </div>
+</section>
+{% endmacro %}
+{% macro close(g,about) %}
+<section class="bg-wide bg-section bg-split" id="faq"><div><div class="bg-label">Buyer questions</div><h2>Frequently asked questions</h2></div>
+  <div class="bg-faq">{% for f in g.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ f[0] }}</summary><p>{{ f[1] }}</p></details>{% endfor %}</div>
+</section>
+<section class="bg-ink" id="about"><div class="bg-wide bg-section bg-split">
+  <div><div class="bg-label">Our team in Calgary, Alberta</div><h2>About CallTeam</h2><div class="bg-actions">{{ cta(g,'about') }}<a href="/about/">Meet the team</a></div></div>
+  <div><p>CallTeam is a <a href="/services/b2b-lead-generation/">B2B lead generation agency</a> serving Canada and the U.S. Our <a href="/services/outsourced-sdr/">outsourced SDR team</a> handles prospect research, <a href="/services/b2b-cold-calling/">cold calling</a>, <a href="/services/b2b-lead-qualification/">lead qualification</a> and <a href="/services/b2b-appointment-setting/">appointment setting</a>.</p><p>{{ about }}</p><a href="/videos/">Hear our calls and see the handoff →</a></div>
+</div></section>
+<section class="bg-wide bg-section"><h2>Related guides and services</h2><div class="bg-grid">{% for link in g.related %}<article><h3><a href="{{ link[0] }}">{{ link[1] }}</a></h3><p>{{ link[2] }}</p></article>{% endfor %}</div></section>
+{% endmacro %}
