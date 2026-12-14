@@ -1,0 +1,70 @@
+name: IndexNow after production
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Seed only after confirming the current public release. Preview never sends."
+        type: choice
+        options: [preview, seed, submit]
+        default: preview
+        required: true
+      paths:
+        description: "Optional public paths for a reviewed manual batch. Leave empty for change detection."
+        type: string
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: indexnow-production
+  cancel-in-progress: false
+jobs:
+  notify:
+    if: >-
+      (github.event_name == 'deployment_status' && github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production' && vars.INDEXNOW_ENABLED == 'true') ||
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Restore the previous production snapshot
+        if: inputs.mode != 'seed' && !inputs.paths
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/indexnow-state.json
+          key: ix-v2-${{ github.repository_id }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            ix-v2-${{ github.repository_id }}-
+      - name: Validate published URLs and apply the requested mode
+        env:
+          MODE: ${{ github.event_name == 'deployment_status' && 'submit' || inputs.mode }}
+          PATHS_INPUT: ${{ inputs.paths }}
+          INDEXNOW_ENABLED: ${{ vars.INDEXNOW_ENABLED }}
+        run: |
+          set -euo pipefail
+          case "$MODE" in
+            preview) args=(--verify-live) ;;
+            seed) args=(--seed) ;;
+            submit) args=(--send) ;;
+            *) exit 1 ;;
+          esac
+          if [[ -n "$PATHS_INPUT" ]]; then
+            [[ "$MODE" != seed ]] || exit 1
+            read -ra urls <<< "$PATHS_INPUT"
+            for url in "${urls[@]}"; do [[ "$url" == /* ]] || exit 1; done
+            args+=(--paths "${urls[@]}")
+          else
+            args+=(--state "$RUNNER_TEMP/indexnow-state.json")
+          fi
+          python3 .github/indexnow/notify.py "${args[@]}"
+      - name: Keep only verified production progress
+        if: success() && !inputs.paths && (github.event_name == 'deployment_status' || inputs.mode == 'seed' || inputs.mode == 'submit')
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/indexnow-state.json
+          key: ix-v2-${{ github.repository_id }}-${{ github.run_id }}-${{ github.run_attempt }}
