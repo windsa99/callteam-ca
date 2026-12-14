@@ -203,7 +203,7 @@ If the prospect answers, follow that answer. If the person repeats the no or ask
 
 ### “Send me information.”
 
-A generic brochure rarely improves a generic request. Find out what information would be useful and whether the buyer expects any further contact.
+Before writing the email, find out what the buyer wants to see. [Hear how a caller narrows down the request](/videos/send-me-information/).
 
 > Happy to. Should I focus on the current workflow, the business outcome, or how an evaluation would work?
 

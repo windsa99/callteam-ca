@@ -1,0 +1,35 @@
+{% macro cover(c, feature=false) %}
+<span class="vl-sleeve vl-{{ c.theme }}{% if feature %} vl-feature{% endif %}">
+  <span class="vl-small">{% if feature %}Featured video{% else %}{{ c.kind }}{% endif %}</span>
+  <span class="vl-cover-name">{{ c.cover | escape }}</span>
+  <svg aria-hidden="true" viewBox="0 0 {{ c.wave.length * 5 }} 56"><path d="{{ c.bars }}" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/></svg>
+  <span class="vl-playline"><span class="vl-dot" aria-hidden="true"></span>{% if feature %}Watch the process{% else %}Play clip{% endif %}<span>{{ c.shortTime }}</span></span>
+</span>
+{% endmacro %}
+
+{% macro call(label,placement) %}
+<a class="btn-primary" data-booking-placement="{{ placement }}" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">{{ label }}</a>
+{% endmacro %}
+
+{% macro about() %}
+<section class="vl-about" aria-labelledby="about-videos">
+  <div class="vl-wrap vl-about-grid">
+    <div><div class="vl-kicker">About CallTeam</div><h2 id="about-videos">The people behind the calls</h2>
+      <p>CallTeam is a B2B lead generation agency based in Calgary, Alberta. We help companies in Canada and the U.S. with <a href="/services/b2b-cold-calling/">live cold calling</a>, <a href="/services/b2b-appointment-setting/">appointment setting</a> and <a href="/services/outsourced-sdr/">outsourced SDR services</a>.</p>
+      <p>We research prospects or work from your list. When a call goes to voicemail, we leave a live voicemail or use a prerecorded voicemail drop you’ve approved. When a buyer agrees to meet, we put their reason and next steps in your CRM.</p>
+      <p>You can track calls and appointments in your dashboard. Each week, we meet with you to review buyer feedback and decide what to change.</p>
+      <div class="vl-actions">{{ call("Book an outbound strategy call","library-about") }}<a href="/about/">Meet the team</a></div>
+    </div>
+    <aside class="vl-proof">
+      <div class="vl-client">
+        <img src="/assets/images/experience/homelife.jpg" width="1000" height="391" loading="lazy" alt="">
+        <div><span class="vl-small">Client campaign</span><strong>HomeLife Realty</strong></div>
+      </div>
+      <h3>What happened when we called past leads?</h3>
+      <p>Over six months, we invited past leads to a real estate webinar and booked follow-up calls with people who wanted to discuss their property plans.</p>
+      <dl><div><dt>Webinar registrations</dt><dd>36</dd></div><div><dt>Follow-up appointments</dt><dd>18</dd></div></dl>
+      <a href="/case-studies/homelife-realty-lead-reactivation/">Read the HomeLife case study</a>
+    </aside>
+  </div>
+</section>
+{% endmacro %}

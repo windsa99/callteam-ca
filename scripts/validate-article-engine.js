@@ -101,6 +101,11 @@ for (const resource of callScripts) {
   knownPermalinks.add(`/resources/cold-call-scripts/${resource.slug}/`);
 }
 
+// These watch pages are generated from the catalogue by the paginated template.
+for (const clip of require(path.join(src, "_data", "videoLibrary")).newClips) {
+  knownPermalinks.add(clip.watch);
+}
+
 const articleFiles = fs.readdirSync(articlesDir)
   .filter((file) => file.endsWith(".md"))
   .sort();

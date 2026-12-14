@@ -1,0 +1,84 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: videoLibrary.newClips
+  size: 1
+  alias: clip
+  addAllPagesToCollections: true
+permalink: "{{ clip.watch }}"
+date: "2026-12-13"
+modified: "2026-12-13"
+contentLanguage: "en-CA"
+ogType: video.other
+pageStyles: ["/assets/css/video-library.css"]
+pageScripts: ["/assets/js/video-library.js", "/assets/js/calling-lessons.js"]
+eleventyComputed:
+  title: "{{ clip.title }} | CallTeam"
+  description: "{{ clip.description }}"
+  socialImage: "{{ site.url }}{{ clip.poster }}"
+  socialImageAlt: "{{ clip.title }}"
+  socialImageWidth: "{{ clip.width }}"
+  socialImageHeight: "{{ clip.height }}"
+---
+{% from "components/video-library.njk" import call, cover %}
+{% from "components/inline-video.njk" import videoPlayer %}
+{% from "components/calling-lesson.njk" import copy %}
+<script type="application/ld+json">{{ clip.schema | json | safe }}</script>
+<main class="vl vl-watch" id="main-content" data-key="{{ clip.key }}">
+  <div class="vl-wrap">
+    <nav aria-label="Breadcrumb" class="vl-crumb"><a href="/videos/">← Video library</a><span aria-hidden="true"> / </span>{{ clip.category }}</nav>
+    <div class="vl-playing{% if clip.vertical %} vl-portrait{% endif %}">
+      <figure class="vl-player" id="watch">
+        {% if clip.src[0]=='/' %}
+          {{ videoPlayer(clip.asset,clip.width,clip.height,clip.title,{poster:true,captions:true,id:"lesson-video"}) }}
+        {% else %}
+          <div class="ct-inline-media">
+            <video id="lesson-video" controls playsinline preload="none" poster="{{ clip.poster }}" aria-label="{{ clip.title | escape }}" width="{{ clip.width }}" height="{{ clip.height }}">
+              <source src="{{ clip.src }}" type="video/mp4">
+              <track src="/assets/video/{{ clip.asset }}-en.vtt" kind="captions" srclang="en" label="English">
+              <a href="{{ clip.src }}">Open the video file</a>
+            </video>
+            <button class="ct-inline-start" type="button" data-inline-start aria-label="Play {{ clip.title | escape }}" hidden><span class="vl-dot" aria-hidden="true"></span></button>
+          </div>
+        {% endif %}
+        <figcaption>{{ clip.kind }} · {{ clip.shortTime }} · English captions</figcaption>
+      </figure>
+      <div class="vl-intro">
+        <div class="vl-kicker">{{ clip.category }}</div><h1>{{ clip.title | escape }}</h1>
+        <p>{{ clip.answer | escape }}</p>
+        <div class="vl-actions"><a href="#transcript">Read transcript</a><a href="{{ clip.related }}">{{ clip.label }}</a></div>
+        <div class="vl-actions">{{ call("Book a strategy call","video-watch") }}</div>
+      </div>
+    </div>
+  </div>
+  <section class="vl-study" aria-labelledby="transcript">
+    <div class="vl-wrap vl-study-grid">
+      <div>
+        <h2 id="transcript">Video transcript</h2>
+        <p class="vl-instruction">Select a time to play from that point.</p>
+        <div id="vl-lines">
+        {% for cue in clip.cues %}
+          <div class="vl-line"><a href="?t={{ cue.start }}#watch" data-seek="{{ cue.start }}" aria-label="Play from {{ cue.time }}">{{ cue.time }}</a><p>{% if cue.speaker %}<strong>{{ cue.speaker }}</strong>{% endif %}{{ cue.words | escape }}</p></div>
+        {% endfor %}
+        </div>
+        <div class="vl-copy">{{ copy("vl-lines","Copy transcript") }}</div>
+      </div>
+      <aside>
+        <div class="vl-note"><div class="vl-kicker">CallTeam field notes</div><h2>{{ clip.action | escape }}</h2><p>{{ clip.example | escape }}</p>
+        {% if clip.key=="fleet-repair-cold-call-demo" %}<a href="/resources/how-to-book-b2b-appointments-canada/#measurement">See the Alberta fleet campaign data</a>
+        {% elif clip.key=="cybersecurity-cold-call-demo" %}<a href="/case-studies/manufacturing-cybersecurity-appointment-setting/">Read the manufacturing cybersecurity case study</a>
+        {% elif clip.key=="it-staffing-cold-call-demo" %}<a href="/services/staffing-agency-lead-generation/">Explore staffing agency lead generation</a>
+        {% else %}<a href="/services/b2b-appointment-setting/">See how we qualify meetings</a>{% endif %}
+        </div>
+        <div class="vl-kicker">Watch next</div>
+        <a class="vl-launch" href="{{ clip.upNext.watch }}" aria-label="Watch {{ clip.upNext.title | escape }}">{{ cover(clip.upNext) }}</a>
+        <a class="vl-return" href="/videos/">Browse all {{ videoLibrary.all.length }} videos</a>
+      </aside>
+    </div>
+  </section>
+  <section class="vl-outro">
+    <div class="vl-wrap vl-between"><div><div class="vl-kicker">About CallTeam</div>
+      <p>CallTeam is a Calgary-based B2B lead generation agency. We help companies in Canada and the U.S. find buyers, make live cold calls and book qualified appointments. Our <a href="/services/outsourced-sdr/">outsourced SDR team</a> follows up with prospects and records the buyer’s priorities and next steps in your CRM.</p>
+      <a href="/case-studies/">Explore campaign results</a></div>{{ call("Discuss your campaign","video-next") }}</div>
+  </section>
+</main>

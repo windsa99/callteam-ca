@@ -98,6 +98,11 @@
         "featured": true
       },
       {
+        "label": "Video Library",
+        "url": "/videos/",
+        "description": "Hear cold calls, objections and follow-ups"
+      },
+      {
         "label": "ROI Calculator",
         "url": "/b2b-lead-generation-roi-calculator/",
         "description": "Model campaign costs, returns and break-even"

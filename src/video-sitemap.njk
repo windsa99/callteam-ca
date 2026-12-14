@@ -1,0 +1,21 @@
+---
+permalink: "/video-sitemap.xml"
+layout: false
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+{% for c in videoLibrary.all %}
+  <url>
+    <loc>{{ c.canonical | escape }}</loc>
+    <video:video>
+      <video:thumbnail_loc>{{ c.video.thumbnailUrl[0] | escape }}</video:thumbnail_loc>
+      <video:title>{{ c.title | escape }}</video:title>
+      <video:description>{{ c.description | escape }}</video:description>
+      <video:content_loc>{{ c.video.contentUrl | escape }}</video:content_loc>
+      <video:duration>{{ c.seconds | round }}</video:duration>
+      <video:publication_date>{{ c.uploadDate }}</video:publication_date>
+    </video:video>
+  </url>
+{% endfor %}
+</urlset>
