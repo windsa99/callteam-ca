@@ -44,7 +44,7 @@ title: "How to Choose a B2B Lead Generation Service"
 seoTitle: "How to Choose B2B Lead Generation Services | CallTeam"
 description: "Compare B2B lead generation services, from prospect data to managed calling and outsourced SDRs. Check pricing, qualification and what sales receives."
 date: "2026-07-07"
-modified: "2026-12-01"
+modified: "2026-12-14"
 category: "B2B Lead Generation Services"
 permalink: "/articles/b2b-lead-generation-services/"
 canonicalUrl: "https://www.callteam.ca/articles/b2b-lead-generation-services/"
@@ -83,7 +83,10 @@ faqs:
     answer: "The pilot should be long enough to test the list, message, contact strategy, follow-up, and qualification across a meaningful sample. The right duration depends on market size, contactability, and sales cycle."
   - question: "What are warning signs of a weak provider?"
     answer: "Warning signs include vague targeting, guaranteed revenue claims, hidden data sources, unclear qualification, activity-only reporting, no call review, weak CRM notes, and no process for rejected meetings."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • U.S. campaign outcomes through December 12, 2026"
+    url: "https://doi.org/10.5281/zenodo.25132839"
   - name: "Salesforce: What is lead generation?"
     url: "https://www.salesforce.com/ap/marketing/lead-generation-guide/"
   - name: "Gartner: B2B buying journey"
@@ -242,6 +245,8 @@ Avoid guaranteed revenue claims. A provider can control research quality, activi
 <span id="buyer-proof"></span>
 
 ## Ask for campaign proof you can verify
+
+Look for a date beside the result. In [CallTeam’s one-caller study](/resources/cold-call-to-signed-client-study/#methods), dialing ended on December 9, 2026. By December 12 the team had reported one signed client from {{ callEvidence.solo }} dials. Later sales would fall outside that count.
 
 A case study is more useful when it explains the market, constraint, approach, and outcome. Industry similarity can help, but operating similarity is often more important. A campaign aimed at a small group of technical executives differs from high-volume outreach to local businesses even if both sell software.
 

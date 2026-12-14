@@ -6,7 +6,7 @@ title: "What Is B2B Appointment Setting? Process, Qualification, and Sales Hando
 seoTitle: "What Is B2B Appointment Setting? Process and Handoff"
 description: "Learn how B2B appointment setting reaches the right buyer, qualifies a reason to meet, protects attendance, and creates a useful sales handoff."
 date: "2026-08-15"
-modified: "2026-08-15"
+modified: "2026-12-14"
 category: "B2B Appointment Setting"
 permalink: "/articles/what-is-b2b-appointment-setting/"
 canonicalUrl: "https://www.callteam.ca/articles/what-is-b2b-appointment-setting/"
@@ -45,7 +45,10 @@ faqs:
     answer: "The handoff should include account fit, contact role, current situation, business problem, interest or timing, questions, objections, other stakeholders, commitments made, meeting purpose, and the next owner."
   - question: "Should every interested prospect become an appointment?"
     answer: "No. Interest without fit, a business reason, or an appropriate next step can waste the buyer's time and the seller's calendar. Good appointment setting redirects, nurtures, or disqualifies when a meeting is not yet justified."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • November 2026 Alberta campaign data"
+    url: "https://doi.org/10.5281/zenodo.24771557"
   - name: "US Federal Trade Commission: Complying with the Telemarketing Sales Rule"
     url: "https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule"
   - name: "Canadian Radio-television and Telecommunications Commission: Telemarketing and the National DNCL"
@@ -188,7 +191,7 @@ This is where quality beats quantity. Ten poorly framed meetings can consume mor
 
 ## Attendance is part of appointment setting
 
-A booking does not become useful because an invitation was accepted once. People get busy, priorities shift, and internal context changes. The appointment-setting process should continue until the meeting occurs, is deliberately rescheduled, or is returned to follow-up.
+The [Alberta campaign](/resources/canadian-b2b-cold-calling-report/#meetings) recorded {{ callEvidence.abTotal }} bookings in November. By month-end, {{ callEvidence.abHeld }} meetings were confirmed held and some were scheduled for December. Give future appointments their own column so they don’t show up as missed meetings.
 
 Attendance starts with the original call. A prospect is more likely to remember a meeting when the purpose is specific and personally relevant. The invitation should then repeat that purpose in plain language. Confirmation can be handled at sensible intervals through the channel the prospect expects.
 

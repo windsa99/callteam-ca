@@ -7,7 +7,7 @@ title: "How to Hand Off a Qualified Appointment From SDR to Sales"
 seoTitle: "SDR-to-Sales Handoff for Qualified B2B Appointments"
 description: "Use a practical SDR-to-sales handoff process with acceptance rules, CRM fields, a warm introduction, meeting preparation and a closed feedback loop."
 date: "2026-08-25"
-modified: "2026-10-09"
+modified: "2026-12-14"
 category: "SDR-to-Sales Appointment Handoff"
 permalink: "/articles/how-to-hand-off-qualified-appointment-from-sdr-to-sales/"
 canonicalUrl: "https://www.callteam.ca/articles/how-to-hand-off-qualified-appointment-from-sdr-to-sales/"
@@ -72,7 +72,10 @@ faqs:
     answer: "Outsource the process when a managed appointment-setting partner is already prospecting and qualifying, and the internal team needs consistent routing, confirmation and meeting context. The client and provider must agree on acceptance rules, ownership and feedback before launch. Keep the handoff internal when the provider does not control qualification or when account assignment depends on confidential politics. A calendar booking should never be thrown over the wall without an accountable owner."
   - question: "What does CallTeam give sales after booking a qualified appointment?"
     answer: "CallTeam provides the account reason, contact role, buyer-confirmed problem, current approach, consequence, timing, stakeholders, objections, open questions, meeting job and every promise made. A human campaign team confirms the meeting, introduces the sales owner and records acceptance. We repair incomplete records, reroute ownership mistakes and cancel responsibly when the meeting fails the agreed standard. Sales should enter prepared to continue the conversation, not ask why everyone is there."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • U.S. campaign outcomes through December 12, 2026"
+    url: "https://doi.org/10.5281/zenodo.25132839"
   - name: "Salesforce: What Is a Discovery Call?"
     url: "https://www.salesforce.com/blog/sales/what-is-a-discovery-call/"
   - name: "HubSpot: View and Edit Individual Lead Records"
@@ -224,6 +227,8 @@ CallTeam keeps ownership through qualification, calendar confirmation, warm intr
 **CallTeam field observation:** We have seen solid calls wasted because the handoff said only “interested, booked demo.” When sales received the buyer's problem, objection and meeting purpose instead, the first meeting started deeper and the buyer did not have to repeat the call.
 
 ## Close the feedback loop after the meeting
+
+Ask sales for the next decision on every meeting. In [one CallTeam campaign](/resources/cold-call-to-signed-client-study/#results), the team reported {{ callEvidence.held }} meetings held, {{ callEvidence.quotes }} opportunities quoted and one signed client by December 12, 2026. A booking count alone would have missed that sale.
 
 Sales should record attendance, correct-person fit, problem confirmation, next-step progression and any qualification gap. Review results by campaign, segment, buyer role and caller.
 

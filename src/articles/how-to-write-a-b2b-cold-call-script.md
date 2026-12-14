@@ -7,7 +7,7 @@ title: "How to Write a B2B Cold Call Script That Opens Real Conversations"
 seoTitle: "How to Write a B2B Cold Call Script | CallTeam"
 description: "Learn how to write a B2B cold call script with a relevant opening, discovery questions, objection paths, qualification, and a clear meeting request."
 date: "2026-08-16"
-modified: "2026-08-16"
+modified: "2026-12-14"
 category: "How to Write a B2B Cold Call Script"
 permalink: "/articles/how-to-write-a-b2b-cold-call-script/"
 canonicalUrl: "https://www.callteam.ca/articles/how-to-write-a-b2b-cold-call-script/"
@@ -79,7 +79,10 @@ faqs:
     answer: "Use plain language, short spoken sentences, one question at a time, and vocabulary the buyer uses in real work. Rehearse the purpose rather than memorizing every word, then update awkward sections from call recordings and caller feedback where review is permitted."
   - question: "What is the difference between a cold call script and a cold calling strategy?"
     answer: "The script guides the conversation. The strategy decides which accounts to call, which buyers matter, why the campaign is relevant, how activity is organized, what qualifies a meeting, and how the team measures and improves results."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • U.S. cold calling benchmarks, six reps"
+    url: "https://doi.org/10.5281/zenodo.24895572"
   - name: "HubSpot: The Best Cold Call Script and How to Make Your Own"
     url: "https://blog.hubspot.com/sales/cold-call-script"
   - name: "Gong: How to Cold Call"
@@ -263,7 +266,7 @@ New callers may need a tighter version at first. Experienced representatives can
 
 ## Improve the script from live campaign evidence
 
-The first version is a hypothesis. Buyer conversations show whether the account selection, language, questions, proof, and meeting objective make sense.
+In the [six-rep study](/resources/b2b-cold-calling-report/#call-duration), the middle half of booking calls lasted **{{ callEvidence.low }} to {{ callEvidence.high }}**. Read the opening aloud, then put the script down. How much room have you left for the buyer to explain the problem?
 
 Review calls and outcomes where recording and review are permitted. Look for repeated signals:
 

@@ -7,7 +7,7 @@ title: "Cold Call Coaching: A Practical Scorecard for Sales Managers"
 seoTitle: "Cold Call Coaching Scorecard for Sales Managers | CallTeam"
 description: "Use a practical cold call coaching scorecard to review SDR calls, diagnose weak performance, coach specific behaviors, and improve qualified meeting outcomes."
 date: "2026-08-16"
-modified: "2026-08-16"
+modified: "2026-12-14"
 category: "Cold Call Coaching"
 permalink: "/articles/cold-call-coaching-scorecard/"
 canonicalUrl: "https://www.callteam.ca/articles/cold-call-coaching-scorecard/"
@@ -79,7 +79,10 @@ faqs:
     answer: "Check whether the representative understands the business premise behind the words. Practise short call paths, interruptions, follow up questions, and objections. Score listening and adaptation, not accurate recitation of every line."
   - question: "How can managers tell whether the script or the caller is the problem?"
     answer: "Compare several representatives, buyer segments, and call outcomes. If the same confusion or objection repeats across callers, examine targeting, offer, and script design. If one representative struggles with a section others handle well, focus coaching on that behavior."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • U.S. cold calling benchmarks, six reps"
+    url: "https://doi.org/10.5281/zenodo.24895572"
   - name: "Gong: Call Coaching Practices for Sales Managers"
     url: "https://www.gong.io/blog/call-coaching-practices"
   - name: "Gong: Sales Coaching Guide"
@@ -233,6 +236,8 @@ Before assigning coaching, locate the failure. Several parts of the outbound sys
 Compare several callers and segments before drawing a conclusion. When the same breakdown appears across the team, changing one person's behavior will not repair the system.
 
 ## Run a coaching conversation that produces action
+
+Choose two recordings near the [median booking call of {{ callEvidence.mins }} minutes {{ callEvidence.secs }} seconds](/resources/b2b-cold-calling-report/#call-duration). Compare what each buyer said just before agreeing to meet. Coach the question that prompted the useful answer.
 
 A call review should end with one behavior the representative can practise and one way the manager will check it. Use a simple sequence.
 

@@ -9,7 +9,7 @@ title: "B2B Appointment Setting Cost: Retainers vs Pay per Meeting"
 seoTitle: "B2B Appointment Setting Cost: Retainers vs Pay per Meeting"
 description: "Compare appointment setting retainers and pay-per-meeting quotes. See costs per booked, held and sales-accepted meeting, plus a worksheet for your own quotes."
 date: "2026-08-27"
-modified: "2026-11-14"
+modified: "2026-12-14"
 reviewedBy: "CallTeam Editorial Review"
 category: "B2B Appointment Setting Cost"
 permalink: "/articles/b2b-appointment-setting-cost/"
@@ -62,7 +62,10 @@ faqs:
     answer: "Divide the full campaign cost by the number of held meetings that sales accepted under the rules you agreed. Use the same group of bookings for both quotes."
   - question: "How much does CallTeam appointment setting cost?"
     answer: "Managed programs start at US$4,000 per month for companies ready to launch. Most start with a three-month engagement. New prospect data, additional markets and expanded delivery may raise the quote."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • U.S. campaign outcomes through December 12, 2026"
+    url: "https://doi.org/10.5281/zenodo.25132839"
   - name: "CallTeam: B2B outbound calling and appointment setting pricing"
     url: "https://www.callteam.ca/pricing/"
   - name: "CallTeam: SaaS demo appointment setting case study"
@@ -119,6 +122,8 @@ Fixed projects can work for an event follow-up or a list with a known end date. 
 Decide how long sales has to review the handoff. Give the seller a place to record why a meeting was rejected and share those reasons with the callers. Apply the same rules to both quotes. Use the [qualified appointment standard](/articles/what-makes-b2b-appointment-qualified-practical-standard/) to write the criteria, or run the [meeting quality check](/b2b-meeting-quality-check/) on your own numbers.
 
 ## What should go into the full campaign cost?
+
+One [CallTeam campaign](/resources/cold-call-to-signed-client-study/#results) recorded **{{ callEvidence.flags }} bookings, {{ callEvidence.held }} meetings held and {{ callEvidence.qualified }} qualified opportunities**. For a hypothetical US$4,000 spend, that would be US$400 per booking, US$500 per meeting held and US$1,000 per qualified opportunity. The spend is illustrative.
 
 For named providers and their published billing terms, use the [B2B lead generation agency pricing report](/resources/b2b-lead-generation-pricing-report/).
 

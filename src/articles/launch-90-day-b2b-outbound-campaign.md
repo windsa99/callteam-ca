@@ -6,7 +6,7 @@ title: "How to Launch a 90-Day B2B Outbound Calling Campaign"
 seoTitle: "How to Launch a 90-Day B2B Outbound Campaign"
 description: "Launch a 90-day B2B outbound calling campaign with a practical plan for ICP, data, scripts, human calls, qualification, metrics and scale decisions."
 date: "2026-08-27"
-modified: "2026-08-27"
+modified: "2026-12-14"
 reviewedBy: "CallTeam Editorial Review"
 category: "90-Day B2B Outbound Campaign"
 permalink: "/articles/launch-90-day-b2b-outbound-campaign/"
@@ -63,7 +63,10 @@ faqs:
     answer: "Locate the constrained stage before replacing the whole strategy. Repair data when numbers are invalid, coverage when priority accounts are untouched, caller execution when relevant conversations fail, qualification when sales rejects handoffs, meeting protection when no-shows rise and sales follow-through when accepted meetings stall. If the market repeatedly shows no credible problem, access or commercial path, pause or stop. A documented negative finding can be more valuable than forcing weak meetings to justify sunk cost."
   - question: "Can CallTeam run the complete 90-day campaign?"
     answer: "CallTeam can manage the connected top-of-funnel work, including campaign alignment, Buyer Signal Radar, account and contact research, human cold calling, qualification, approved follow-up, meeting scheduling, confirmation, CRM handoff and quality reporting. Scope depends on campaign readiness, market, data, countries, capacity and system requirements. CallTeam does not promise an arbitrary booking quota. The operating goal is to create qualified, held, sales-ready conversations and useful market evidence."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • U.S. cold calling benchmarks, six reps"
+    url: "https://doi.org/10.5281/zenodo.24895572"
   - name: "Salesforce: State of Sales 2026"
     url: "https://www.salesforce.com/sales/state-of-sales/"
   - name: "Gartner: The B2B buying journey"
@@ -174,6 +177,8 @@ Review held meetings, sales acceptance, rejection reasons, opportunities and ava
 End with one of four written decisions: scale the proven process, revise a defined part and run another controlled phase, pause until a readiness gap is fixed, or stop because the market evidence does not support continued investment.
 
 ## Run a weekly operating rhythm
+
+In [two consecutive weeks](/resources/us-cold-calling-benchmarks/#weekly-results), CallTeam logged {{ callEvidence.first.bookings }} bookings from {{ callEvidence.first.dials }} U.S. dials, then {{ callEvidence.second.bookings }} from {{ callEvidence.second.dials }}. Compare the buyer mix and the calls that booked before changing next week’s dial target.
 
 Use a short weekly meeting with sales and campaign owners. Review the funnel, call samples, market feedback, accepted and rejected meetings, no-shows, compliance signals, CRM completeness and changes proposed for the next week.
 

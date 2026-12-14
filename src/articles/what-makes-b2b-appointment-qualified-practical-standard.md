@@ -7,7 +7,7 @@ title: "What Makes a B2B Appointment Qualified? A Practical Standard"
 seoTitle: "What Makes a B2B Appointment Qualified? Checklist"
 description: "Define a qualified B2B appointment with a practical checklist for account fit, buyer relevance, problem, meeting purpose, attendance and CRM handoff."
 date: "2026-08-25"
-modified: "2026-08-25"
+modified: "2026-12-14"
 category: "Qualified B2B Appointment Standards"
 permalink: "/articles/what-makes-b2b-appointment-qualified-practical-standard/"
 canonicalUrl: "https://www.callteam.ca/articles/what-makes-b2b-appointment-qualified-practical-standard/"
@@ -74,7 +74,10 @@ faqs:
     answer: "Outsource when the internal team needs more meetings but cannot keep prospecting, qualification and follow-up consistent. The company should first define account fit, relevant buyer roles, acceptable business reasons, hard disqualifiers and what sales must receive. A provider is useful when it protects the calendar instead of merely filling it. Keep the work internal when every meeting requires founder-only judgment or sales will not accept a shared qualification standard."
   - question: "What does CallTeam count as a qualified B2B appointment?"
     answer: "CallTeam counts a meeting only when the account can fit, the contact is relevant, the buyer confirms a credible business reason and the next conversation has a defined job. Human callers also document timing, stakeholders, objections, unknowns and every promise made. Sales receives a usable handoff before the meeting. We disqualify hard-fit failures, unsupported requirements and conversations where another meeting would serve no clear buyer or sales decision."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • U.S. campaign outcomes through December 12, 2026"
+    url: "https://doi.org/10.5281/zenodo.25132839"
   - name: "Salesforce: What Is a Discovery Call? Questions and Sample Script"
     url: "https://www.salesforce.com/blog/sales/what-is-a-discovery-call/"
   - name: "HubSpot: View and Edit Individual Lead Records"
@@ -228,6 +231,8 @@ CallTeam agrees with the client on account fit, buyer relevance, business reason
 **CallTeam field observation:** Across managed campaigns, the fastest warning sign is a meeting note built around the word “interested.” When the caller cannot name the problem and the meeting's job, the calendar entry is usually carrying hope instead of qualification.
 
 ## Measure quality after the booking
+
+In one [U.S. campaign](/resources/cold-call-to-signed-client-study/#results), {{ callEvidence.qualified }} of {{ callEvidence.held }} attended meetings became qualified opportunities. Ask the seller which buying need, timeline or decision maker they confirmed before moving each deal forward.
 
 Track sales acceptance, attendance, correct-person attendance, handoff completeness, problem confirmation, next-step progression and disqualification reasons. Review the pattern by campaign, buyer role and caller.
 

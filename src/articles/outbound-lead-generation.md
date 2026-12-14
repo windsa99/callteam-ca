@@ -6,7 +6,7 @@ title: "Outbound Lead Generation: How It Works and When It’s Worth It"
 seoTitle: "Outbound Lead Generation: How It Works | CallTeam"
 description: "Learn how outbound lead generation uses account selection, cold calling, follow-up, qualification, and sales handoff to create pipeline."
 date: "2026-07-08"
-modified: "2026-08-15"
+modified: "2026-12-14"
 category: "Outbound Lead Generation"
 permalink: "/articles/outbound-lead-generation/"
 canonicalUrl: "https://www.callteam.ca/articles/outbound-lead-generation/"
@@ -45,7 +45,10 @@ faqs:
     answer: "A call should confirm the right person, test relevance, learn about the current situation, and agree on a sensible next action. Booking a meeting is one possible outcome, not the only useful one."
   - question: "How should outbound performance be measured?"
     answer: "Track account coverage, live conversations, qualified outcomes, meeting attendance, sales acceptance, opportunities, and disqualification reasons by segment and campaign."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • U.S. cold calling benchmarks, six reps"
+    url: "https://doi.org/10.5281/zenodo.24895572"
   - name: "HubSpot: Cold calling definition and FAQs"
     url: "https://www.hubspot.com/glossary/cold-calling"
   - name: "LinkedIn Sales Navigator"
@@ -167,7 +170,7 @@ If you need the complete words and not only the framework, use CallTeam's [free 
 
 ## Use follow-up to add context
 
-Follow-up should move the conversation, not merely announce persistence.
+An unanswered call is worth a second look. In [CallTeam’s U.S. study](/resources/b2b-cold-calling-report/#follow-up), **{{ callEvidence.after }} of {{ callEvidence.books }} booking calls ({{ callEvidence.follow }})** followed an earlier unanswered attempt in the same sequence. Record when to try again and who to ask for.
 
 Good follow-up can:
 

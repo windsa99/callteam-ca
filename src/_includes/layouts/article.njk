@@ -2,7 +2,7 @@
 layout: layouts/base.njk
 ogType: article
 ---
-{% set articleCanonical = canonicalUrl or (site.url + page.url) %}{% set articleAuthor = authors[authorKey] if authorKey else false %}
+{% if meetingBenchmark %}{% set quickAnswer = callEvidence.fill(quickAnswer) %}{% set cards = callEvidence.cards(cards) %}{% set faqs = callEvidence.answers(faqs) %}{% endif %}{% set articleCanonical = canonicalUrl or (site.url + page.url) %}{% set articleAuthor = authors[authorKey] if authorKey else false %}
 {% set libraryParent = page.fileSlug | librarySectionFor %}
 {% set isObjectionDatabase = page.fileSlug == "cold-call-objection-handling" %}
 <script type="application/ld+json">
@@ -33,7 +33,7 @@ ogType: article
       {% endif %}
       "publisher": { "@id": "{{ site.organizationId }}" },
       "isPartOf": { "@id": "{{ site.websiteId }}" },
-      {% if fieldNote %}"abstract": {{ quickAnswer | json | safe }},
+      {% if fieldNote or primaryResearch %}"abstract": {{ quickAnswer | json | safe }},
       "citation": [{% for source in sources %}{{ source.url | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}],
       {% endif %}"articleSection": {{ (cluster or category or "B2B Sales") | json | safe }},
       "inLanguage": {{ (contentLanguage or "en") | json | safe }}{% if socialImage %},
@@ -112,13 +112,13 @@ ogType: article
 {% if awardAnnouncement %}<nav class="breadcrumb-trail" aria-label="Breadcrumb"><div class="container"><a href="/">Home</a> / <a href="/awards/">Awards & Recognition</a> / <span>{{ awards[awardKey].programme }}</span></div></nav>{% else %}<nav class="breadcrumb-trail" aria-label="Breadcrumb">
   <div class="container">
     <a href="/">Home</a> / <a href="/resources/outbound-sales-library/">Outbound Sales Library</a> /
-    {% if isObjectionDatabase %}<span>Objection Database</span>
+    {% if meetingBenchmark %}<span>Calls per meeting</span>{% elif isObjectionDatabase %}<span>Objection Database</span>
     {% else %}<a href="{{ libraryParent.url }}">{{ libraryParent.label }}</a> / <span>{{ title }}</span>{% endif %}
   </div>
 </nav>{% endif %}
 
 <article class="article-page{% if fieldNote %} fn-page{% endif %}">
-{% if awardAnnouncement %}{% include "awards/announcement-hero.njk" %}{% else %}  <header class="hero article-hero{% if articleIntroInclude or articleHeroEvidence %} article-hero-compact{% endif %}">
+{% if meetingBenchmark %}{% include "components/meeting-benchmark.njk" %}{% elif awardAnnouncement %}{% include "awards/announcement-hero.njk" %}{% else %}  <header class="hero article-hero{% if articleIntroInclude or articleHeroEvidence %} article-hero-compact{% endif %}">
     <div>
       {% if fieldNote %}<div class="fn-intro">{% endif %}{% if category and not articleJumpLinks %}<div class="eyebrow">{{ category }}</div>{% endif %}
       <h1>{{ title }}</h1>

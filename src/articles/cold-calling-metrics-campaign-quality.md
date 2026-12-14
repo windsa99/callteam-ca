@@ -20,7 +20,7 @@ title: "Cold Calling Metrics That Actually Measure Campaign Quality"
 seoTitle: "Cold Calling Metrics That Measure Campaign Quality"
 description: "Build a cold calling metrics scorecard for reachability, conversations, qualification, attendance, sales acceptance, opportunities and pipeline quality."
 date: "2026-08-27"
-modified: "2026-08-27"
+modified: "2026-12-14"
 reviewedBy: "CallTeam Editorial Review"
 category: "Cold Calling Metrics"
 permalink: "/articles/cold-calling-metrics-campaign-quality/"
@@ -77,7 +77,10 @@ faqs:
     answer: "Review operating indicators weekly and use call evidence to diagnose changes. Data accuracy, reachability, conversations, objections, opt-outs, bookings, confirmation and attendance need rapid attention. Review accepted meetings, opportunities and pipeline by cohort over longer windows because sales outcomes lag. Avoid changing the market, offer, list source, script, caller and qualification rule at once. A stable definition and dated cohort view make the scorecard a learning system rather than a collection of moving numbers."
   - question: "How does CallTeam measure campaign quality?"
     answer: "CallTeam examines the complete path from account selection and usable contact data through live conversations, qualification, bookings, confirmation, held meetings, sales acceptance, rejection reasons, opportunities, pipeline evidence and market learning. The exact scorecard is agreed for the campaign and connected to CRM handoff. Dials and bookings remain visible, but they do not receive automatic credit as pipeline. Call evidence and seller feedback help identify whether the next improvement belongs in data, caller execution, qualification, attendance or sales follow-through."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • U.S. cold calling benchmarks, six reps"
+    url: "https://doi.org/10.5281/zenodo.24895572"
   - name: "Salesforce: State of Sales 2026"
     url: "https://www.salesforce.com/sales/state-of-sales/"
   - name: "Gartner: The B2B buying journey"
@@ -132,6 +135,8 @@ Organize metrics by the decision they support. Inputs help plan capacity. Reacha
 Do not collapse these layers into one conversion rate. A weak result at one stage can be hidden by strength somewhere else.
 
 ## Define every metric before reporting it
+
+The same {{ callEvidence.books }} bookings gave CallTeam two useful rates. They represented **{{ callEvidence.rate }} of {{ callEvidence.calls }} U.S. dials** and **{{ callEvidence.convRate }} of {{ callEvidence.conversations }} conversations**. Use the first to [plan call volume](/articles/how-many-cold-calls-book-b2b-meeting/) and the second to [review how conversations ended](/resources/b2b-cold-calling-report/#benchmarks).
 
 Write a short data dictionary. Define a dial, valid attempt, connect, conversation, decision-maker conversation, qualified outcome, booking, confirmation, held meeting, sales acceptance, opportunity and pipeline amount. State who owns each disposition and when it becomes final.
 

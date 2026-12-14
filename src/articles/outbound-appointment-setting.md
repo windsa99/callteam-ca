@@ -7,7 +7,7 @@ title: "Outbound Appointment Setting: How to Book Qualified B2B Meetings That Sh
 seoTitle: "Outbound Appointment Setting: Qualified Meetings That Show Up"
 description: "Learn how outbound appointment setting qualifies real buyer interest, protects meeting attendance, recovers no-shows, and gives sales a useful handoff."
 date: "2026-08-15"
-modified: "2026-08-15"
+modified: "2026-12-14"
 category: "B2B Appointment Setting"
 permalink: "/articles/outbound-appointment-setting/"
 canonicalUrl: "https://www.callteam.ca/articles/outbound-appointment-setting/"
@@ -48,7 +48,10 @@ faqs:
     answer: "The handoff should explain account fit, contact role, the prospect's situation, stated problem or objective, relevant timing, questions, objections, stakeholders, commitments, meeting purpose, and anything still unknown."
   - question: "Should outbound appointment setting be measured by meetings booked?"
     answer: "Booked meetings are one operational measure, not the final result. Teams should also track sales acceptance, attendance, meeting relevance, opportunities created, pipeline progression, and the reasons appointments are rejected, cancelled, nurtured, or disqualified."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • U.S. campaign outcomes through December 12, 2026"
+    url: "https://doi.org/10.5281/zenodo.25132839"
   - name: "US Federal Trade Commission: Complying with the Telemarketing Sales Rule"
     url: "https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule"
   - name: "Canadian Radio-television and Telecommunications Commission: Telemarketing and the National DNCL"
@@ -214,7 +217,7 @@ The seller also has a responsibility. Before attending, sales should review the 
 
 ## Measure outbound appointment setting beyond meetings booked
 
-Booked appointments matter because they reveal production. They become dangerous when they are the only number management sees.
+What share of bookings became sales opportunities? In [one U.S. campaign](/resources/cold-call-to-signed-client-study/#results), {{ callEvidence.qualified }} of {{ callEvidence.flags }} bookings reached that stage. That’s **{{ callEvidence.share }} of bookings** or **{{ callEvidence.heldShare }} of the {{ callEvidence.held }} meetings held**.
 
 A complete operating view follows the meeting through the funnel:
 

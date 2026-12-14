@@ -1,0 +1,29 @@
+{% set e = callEvidence %}
+<div class="mb-hero">
+  <div class="mb-grid">
+    <div class="mb-story">
+      <div class="mb-kicker">CallTeam Research</div>
+      <h1>How many cold calls <br>does it take to <span>book a B2B meeting?</span></h1>
+      <p class="quick-answer">{{ quickAnswer | replace(e.per ~ ' dials', '<b>' ~ e.per ~ ' dials</b>') | replace(e.abPer ~ ' outbound attempts', '<b>' ~ e.abPer ~ ' outbound attempts</b>') | safe }}</p>
+      <div class="mb-data" aria-label="Studies and data downloads">
+        <span><a href="/resources/b2b-cold-calling-report/">U.S. study</a><a class="mb-csv" href="{{ e.usFile }}" download aria-label="Download U.S. study CSV">CSV <span aria-hidden="true">↓</span></a></span>
+        <span><a href="/resources/canadian-b2b-cold-calling-report/">Alberta study</a><a class="mb-csv" href="{{ e.abFile }}" download aria-label="Download Alberta study CSV">CSV <span aria-hidden="true">↓</span></a></span>
+      </div>
+      <div class="article-byline">
+        <span>Written by <a href="{{ articleAuthor.url }}" rel="author">{{ articleAuthor.name }}</a></span><span>Published by <a href="/">CallTeam</a></span><span>Updated <time datetime="{{ modified }}">{{ modified | readableDate }}</time></span>
+      </div>
+    </div>
+    <aside class="mb-plan" aria-label="Call volume planner">
+      <h2>How many bookings do you want?</h2>
+      <div class="mb-targets" role="group" aria-label="Target number of bookings" hidden>
+        {% for plan in e.plans %}<button type="button" data-total="{{ plan.total }}" data-daily="{{ plan.daily }}" aria-pressed="{{ 'true' if plan.n == 5 else 'false' }}">{{ plan.n }}</button>{% endfor %}
+      </div>
+      <div class="mb-result" role="status" aria-live="polite" aria-atomic="true">
+        <p><b data-estimate>{{ e.plans[1].total }}</b> <span>estimated dials</span></p>
+        <p>For <span data-goal>5 bookings</span>, plan on about <strong data-day>{{ e.plans[1].daily }}</strong> dials a day over five days.</p>
+      </div>
+      <p class="mb-method">Based on the U.S. study average of {{ e.exact }} dials per booking. Your results will vary.</p>
+      <a class="mb-action" href="/cold-calling-benchmark-calculator/">Benchmark your calls <span aria-hidden="true">→</span></a>
+    </aside>
+  </div>
+</div>

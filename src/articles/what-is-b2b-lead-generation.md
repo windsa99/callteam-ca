@@ -6,7 +6,7 @@ title: "What Is B2B Lead Generation?"
 seoTitle: "What Is B2B Lead Generation? Complete Guide | CallTeam"
 description: "Learn how B2B lead generation turns target accounts into qualified sales conversations through research, outreach, follow-up, and handoff."
 date: "2026-07-07"
-modified: "2026-08-15"
+modified: "2026-12-14"
 category: "B2B Lead Generation"
 permalink: "/articles/what-is-b2b-lead-generation/"
 canonicalUrl: "https://www.callteam.ca/articles/what-is-b2b-lead-generation/"
@@ -46,7 +46,10 @@ faqs:
     answer: "Track conversion between stages, not activity alone. Useful measures include contact rate, conversation rate, qualified conversation rate, meeting acceptance, attendance, sales acceptance, opportunity creation, and pipeline value."
   - question: "When should B2B lead generation be outsourced?"
     answer: "Outsourcing can make sense when the market and offer are credible but the internal team lacks prospecting capacity, consistent follow-up, calling skill, qualification discipline, or operating oversight."
+primaryResearch: true
 sources:
+  - name: "CallTeam Research • November 2026 Alberta campaign data"
+    url: "https://doi.org/10.5281/zenodo.24771557"
   - name: "HubSpot: Lead generation strategies and beginner guide"
     url: "https://blog.hubspot.com/marketing/beginner-inbound-lead-generation-guide-ht"
   - name: "Salesforce: What is lead generation?"
@@ -218,7 +221,7 @@ That information makes follow-up reliable and reporting credible. It also create
 
 ## How to measure the system
 
-Raw activity explains effort, not quality. Calls, emails, and new contacts are operational inputs. They matter for capacity planning, but they do not prove that the market is responding.
+A buyer who asks for information and later books a meeting is still one person. In [CallTeam’s Alberta campaign](/resources/canadian-b2b-cold-calling-report/#interest), the team counted each interested outbound contact once, even when that person took several steps.
 
 Measure conversion across the path:
 
