@@ -1,0 +1,48 @@
+'use strict';
+// Ordered editorial selection. Headings here are stable labels, facts come from the site.
+module.exports = [
+  ['Company', [
+    ['/', 'CallTeam overview'],
+    ['/about/', 'Team experience and operating model']
+  ]],
+  ['Original research and data', [
+    ['/research/', 'Study directory, datasets and citation instructions'],
+    ['/resources/b2b-cold-calling-report/', 'U.S. cold calling study and methods'],
+    ['/resources/cold-call-to-signed-client-study/', 'From a dial to a signed client'],
+    ['/resources/canadian-b2b-cold-calling-report/', 'Canadian campaign and booking definitions'],
+    ['/resources/2027-b2b-appointment-setting-outcomes-report/', 'Attendance by reporting date'],
+    ['/resources/us-cold-calling-benchmarks/', 'U.S. weekly results'],
+    ['/resources/b2b-lead-generation-pricing-report/', 'Lead generation pricing research']
+  ]],
+  ['Client results and review sources', [
+    ['/case-studies/', 'All case studies and client reviews'],
+    ['/case-studies/bellwether-technologies-outbound-client-acquisition/', 'Bellwether Technologies — client acquisition'],
+    ['/case-studies/mainstreet-research-lead-generation/', 'Mainstreet Research — research contracts'],
+    ['/case-studies/maxwell-realty-canada-appointment-setting/', 'MaxWell Realty Canada — appointments'],
+    ['/case-studies/anytime-fitness-membership-reactivation/', 'Anytime Fitness — former member outreach']
+  ]],
+  ['Pricing and terms', [
+    ['/pricing/', 'Managed campaign pricing, inclusions and engagement terms'],
+    ['/b2b-appointment-setting-quote/', 'What to include in a written quote']
+  ]],
+  ['Services and industries', [
+    ['/services/', 'Services by business need and industry'],
+    ['/services/b2b-cold-calling/', 'Human-led cold calling'],
+    ['/services/b2b-appointment-setting/', 'Appointment setting and qualification'],
+    ['/services/outsourced-sdr/', 'Outsourced sales development'],
+    ['/services/lead-reactivation/', 'Lead reactivation']
+  ]],
+  ['Calculators and free tools', [
+    ['/cold-calling-benchmark-calculator/', 'Compare your funnel with the U.S. study'],
+    ['/b2b-lead-generation-roi-calculator/', 'Estimate return on investment'],
+    ['/b2b-meeting-quality-check/', 'Evaluate meeting quality'],
+    ['/lead-generation-proposal-comparison/', 'Compare proposals'],
+    ['/cold-call-script-checker/', 'Check a script']
+  ]],
+  ['Scripts and educational resources', [
+    ['/resources/cold-call-scripts/', 'Cold call script library'],
+    ['/resources/outbound-sales-library/', 'Outbound sales library'],
+    ['/articles/cold-call-objection-handling/', 'Objection handling'],
+    ['/videos/', 'Video examples and transcripts']
+  ]]
+];
