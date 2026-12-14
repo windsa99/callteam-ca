@@ -1,10 +1,12 @@
 {% macro cover(c, feature=false) %}
+{% if c.chapters %}<span class="ct-poster"><img src="{{ c.poster }}" width="1920" height="1080" loading="lazy" alt="{{ c.title | escape }}"><span>{{ c.shortTime }}</span></span>{% else %}
 <span class="vl-sleeve vl-{{ c.theme }}{% if feature %} vl-feature{% endif %}">
   <span class="vl-small">{% if feature %}Featured video{% else %}{{ c.kind }}{% endif %}</span>
   <span class="vl-cover-name">{{ c.cover | escape }}</span>
   <svg aria-hidden="true" viewBox="0 0 {{ c.wave.length * 5 }} 56"><path d="{{ c.bars }}" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/></svg>
   <span class="vl-playline"><span class="vl-dot" aria-hidden="true"></span>{% if feature %}Watch the process{% else %}Play clip{% endif %}<span>{{ c.shortTime }}</span></span>
 </span>
+{% endif %}
 {% endmacro %}
 
 {% macro call(label,placement) %}

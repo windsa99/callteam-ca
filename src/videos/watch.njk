@@ -24,7 +24,7 @@ eleventyComputed:
 {% from "components/inline-video.njk" import videoPlayer %}
 {% from "components/calling-lesson.njk" import copy %}
 <script type="application/ld+json">{{ clip.schema | json | safe }}</script>
-<main class="vl vl-watch" id="main-content" data-key="{{ clip.key }}">
+<main class="vl vl-watch{% if clip.blocks %} vl-series{% endif %}" id="main-content" data-key="{{ clip.key }}">
   <div class="vl-wrap">
     <nav aria-label="Breadcrumb" class="vl-crumb"><a href="/videos/">← Video library</a><span aria-hidden="true"> / </span>{{ clip.category }}</nav>
     <div class="vl-playing{% if clip.vertical %} vl-portrait{% endif %}">
@@ -41,16 +41,26 @@ eleventyComputed:
             <button class="ct-inline-start" type="button" data-inline-start aria-label="Play {{ clip.title | escape }}" hidden><span class="vl-dot" aria-hidden="true"></span></button>
           </div>
         {% endif %}
-        <figcaption>{{ clip.kind }} · {{ clip.shortTime }} · English captions</figcaption>
+        <figcaption>{{ clip.kind }} · {{ clip.shortTime }} · English captions{% if clip.blocks %} · AI narration{% endif %}</figcaption>
       </figure>
       <div class="vl-intro">
         <div class="vl-kicker">{{ clip.category }}</div><h1>{{ clip.title | escape }}</h1>
         <p>{{ clip.answer | escape }}</p>
         <div class="vl-actions"><a href="#transcript">Read transcript</a><a href="{{ clip.related }}">{{ clip.label }}</a></div>
-        <div class="vl-actions">{{ call("Book a strategy call","video-watch") }}</div>
+        <div class="vl-actions">{{ call(clip.cta or "Book a strategy call","video-watch") }}</div>
       </div>
     </div>
   </div>
+  {% if clip.blocks %}
+  <nav class="ct-chapters vl-wrap" aria-label="Video chapters">{% for marker in clip.chapters %}<a href="?t={{ marker.at }}#watch" data-chapter="{{ marker.at }}"><span>{{ marker.clock }}</span>{{ marker.name | escape }}</a>{% endfor %}</nav>
+  <section class="ct-evidence vl-wrap" aria-labelledby="buyer-detail">
+    <h2 id="buyer-detail">{{ clip.heading | escape }}</h2>
+    <p>{{ clip.intro | escape }}</p>
+    <div class="ct-triplet">{% for row in clip.blocks %}<article><h3>{{ row[0] | escape }}</h3><p>{{ row[1] | escape }}</p></article>{% endfor %}</div>
+    <p class="ct-source">{{ clip.by | escape }}</p>
+    <div class="vl-actions"><a href="{{ clip.link }}">{{ clip.linklabel }}</a></div>
+  </section>
+  {% endif %}
   <section class="vl-study" aria-labelledby="transcript">
     <div class="vl-wrap vl-study-grid">
       <div>
@@ -65,7 +75,8 @@ eleventyComputed:
       </div>
       <aside>
         <div class="vl-note"><div class="vl-kicker">CallTeam field notes</div><h2>{{ clip.action | escape }}</h2><p>{{ clip.example | escape }}</p>
-        {% if clip.key=="fleet-repair-cold-call-demo" %}<a href="/resources/how-to-book-b2b-appointments-canada/#measurement">See the Alberta fleet campaign data</a>
+        {% if clip.blocks %}<a href="{{ clip.extra }}">{{ clip.extralabel }}</a>
+        {% elif clip.key=="fleet-repair-cold-call-demo" %}<a href="/resources/how-to-book-b2b-appointments-canada/#measurement">See the Alberta fleet campaign data</a>
         {% elif clip.key=="cybersecurity-cold-call-demo" %}<a href="/case-studies/manufacturing-cybersecurity-appointment-setting/">Read the manufacturing cybersecurity case study</a>
         {% elif clip.key=="it-staffing-cold-call-demo" %}<a href="/services/staffing-agency-lead-generation/">Explore staffing agency lead generation</a>
         {% else %}<a href="/services/b2b-appointment-setting/">See how we qualify meetings</a>{% endif %}
@@ -78,7 +89,8 @@ eleventyComputed:
   </section>
   <section class="vl-outro">
     <div class="vl-wrap vl-between"><div><div class="vl-kicker">About CallTeam</div>
-      <p>CallTeam is a Calgary-based B2B lead generation agency. We help companies in Canada and the U.S. find buyers, make live cold calls and book qualified appointments. Our <a href="/services/outsourced-sdr/">outsourced SDR team</a> follows up with prospects and records the buyer’s priorities and next steps in your CRM.</p>
-      <a href="/case-studies/">Explore campaign results</a></div>{{ call("Discuss your campaign","video-next") }}</div>
+      {% if clip.about %}<p>{{ clip.about | escape }}</p>{% else %}<p>CallTeam is a Calgary-based B2B lead generation agency. We help companies in Canada and the U.S. find buyers, make live cold calls and book qualified appointments. Our <a href="/services/outsourced-sdr/">outsourced SDR team</a> follows up with prospects and records the buyer’s priorities and next steps in your CRM.</p>
+      {% endif %}
+      <a href="/case-studies/">Explore campaign results</a></div>{{ call("Book a free strategy call" if clip.blocks else "Discuss your campaign","video-next") }}</div>
   </section>
 </main>

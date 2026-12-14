@@ -16,7 +16,7 @@
     if (typeof window.clarity === 'function') window.clarity('event', 'ct_video_' + action + '_' + key);
   };
   const start = (video, seconds) => {
-    if (seconds > 0) video.currentTime = seconds;
+    if (Number.isFinite(seconds) && seconds >= 0) video.currentTime = seconds;
     video.play().catch(error => {
       if (error.name !== 'AbortError') video.focus({preventScroll:true});
     });
@@ -31,11 +31,11 @@
       }, {once:true});
       watch.preload = 'metadata';
     }
-    for (const link of lines) link.addEventListener('click', event => {
+    for (const link of [...lines,...root.querySelectorAll('[data-chapter]')]) link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       history.replaceState(null, '', link.href);
-      start(watch, Number(link.dataset.seek));
+      start(watch, Number(link.dataset.seek ?? link.dataset.chapter));
       watch.scrollIntoView({block:'center'});
       track('seek', root.dataset.key);
     });

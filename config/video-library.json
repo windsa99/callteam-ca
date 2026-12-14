@@ -322,5 +322,218 @@
     "height": 768,
     "published": "2026-11-12T01:42:05Z",
     "wave": [37, 39, 34, 33, 31, 22, 30, 24, 37, 43, 46, 35, 38, 21, 19, 40, 47, 14, 37, 43, 51, 30, 18, 26, 34, 37, 29, 37, 44, 34, 22, 26, 38, 44, 31, 36, 52, 37, 27, 18, 35, 43, 29, 41, 44, 37, 42, 29, 40, 44, 28, 18, 15, 12, 7]
+  },
+  {
+    "key": "canada-appointment-setting-quote",
+    "slug": "b2b-appointment-setting-quote-walkthrough",
+    "category": "Hiring CallTeam",
+    "kind": "Canadian pricing",
+    "card": "What does C$4,500 a month cover?",
+    "cover": "Your quote",
+    "title": "What does C$4,500 a month buy in B2B appointment setting?",
+    "description": "See what CallTeam includes in a C$4,500 monthly appointment setting quote in Canada, from live cold calls to the notes your sales rep gets.",
+    "summary": "See how a caller handles a fleet objection and what goes into the CRM.",
+    "answer": "Canadian campaigns start at C$4,500 a month with a call-ready list. CallTeam makes the calls, follows up and books qualified meetings. One SaaS client saw 11 demos in 90 days, four opportunities and two customers within six months.",
+    "action": "What to bring to your call",
+    "example": "Choose a few accounts, the roles you want to reach and a reason they might need you. If your team needs contact research, ask us to include it in the written scope.",
+    "related": "/case-studies/saas-demo-appointment-setting/",
+    "label": "Read the SaaS case study",
+    "cta": "Book a pricing call",
+    "heading": "What’s included in a CallTeam campaign?",
+    "intro": "Before the first dial, we agree on what qualifies a meeting. For a fleet repair shop, that could mean finding the manager who can approve a backup supplier for urgent repairs.",
+    "blocks": [
+      [
+        "Live calls",
+        "A caller works through objections and asks who approves the work. If the call goes to voicemail, we leave a personal message or use your approved voicemail drop."
+      ],
+      [
+        "CRM handoff",
+        "Sales gets a calendar invite and a note covering buyer needs, timing and the next question. In this example, confirm which vehicles the shop can take on short notice."
+      ],
+      [
+        "Weekly review",
+        "Follow activity in your dashboard. We meet weekly to review conversations, callback dates and the appointments your team accepted."
+      ]
+    ],
+    "link": "/b2b-appointment-setting-quote/",
+    "linklabel": "Request a written quote",
+    "extra": "/services/b2b-appointment-setting/",
+    "extralabel": "Explore appointment setting",
+    "by": "The results come from a location intelligence campaign. The fleet repair call is a separate practice example.",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 59.375,
+    "next": "hotel-corporate-travel-cold-call",
+    "chapters": [
+      {
+        "at": 0,
+        "name": "What C$4,500 a month includes",
+        "clock": "0:00"
+      },
+      {
+        "at": 14,
+        "name": "11 qualified demos and two customers",
+        "clock": "0:14"
+      },
+      {
+        "at": 27,
+        "name": "A fleet buyer already has a shop",
+        "clock": "0:27"
+      },
+      {
+        "at": 39,
+        "name": "Voicemail and follow-up",
+        "clock": "0:39"
+      },
+      {
+        "at": 50,
+        "name": "Weekly review and next steps",
+        "clock": "0:50"
+      }
+    ],
+    "published": "2026-12-13T21:59:09-06:00",
+    "about": "CallTeam is a B2B lead generation agency based in Calgary. We run appointment setting campaigns in Canada and the U.S. Bring a call-ready list or ask us to price prospect research separately."
+  },
+  {
+    "key": "hotel-corporate-travel",
+    "slug": "hotel-corporate-travel-cold-call",
+    "category": "Industry calls",
+    "kind": "Practice call",
+    "card": "“We already have a hotel.”",
+    "cover": "Crew travel",
+    "title": "Hotel lead generation when a company already has a preferred hotel",
+    "description": "Hear a hotel sales cold call for corporate travel. Learn how to handle a preferred hotel objection and confirm dates, van parking and a sales callback.",
+    "summary": "Listen for the question that opens up a conversation about overflow bookings.",
+    "answer": "“When it’s full, can you use another property nearby?” In this practice call, that question uncovers a crew visit, parking for two vans and a Tuesday callback.",
+    "action": "What to say if you reach voicemail",
+    "example": "“Hi Sam, it’s Alex calling from the hotel near the job site. If your regular property fills up, we can check rooms and van parking. You can reach me at [number].”",
+    "related": "/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/",
+    "label": "Get the hotel script",
+    "cta": "Plan a hotel campaign",
+    "heading": "What the hotel sales manager needs before calling back",
+    "intro": "Before quoting a rate, the sales manager needs the stay dates, the number of rooms and a place for the crew to park.",
+    "blocks": [
+      [
+        "February 8–11",
+        "Five travellers staying three nights would need 15 room nights if each person takes a separate room. Confirm the room count and availability."
+      ],
+      [
+        "Two work vans",
+        "Check parking clearance and access before offering the rate. A convenient location only helps if the crew can park on site."
+      ],
+      [
+        "Tuesday at 10 a.m.",
+        "The hotel sales manager owns the callback. Record the decision maker, parking details and dates in the CRM. Keep the proposed stay open until the buyer confirms it."
+      ]
+    ],
+    "link": "/services/hotel-lead-generation/#calculator",
+    "linklabel": "Calculate potential room revenue",
+    "extra": "/services/hotel-lead-generation/",
+    "extralabel": "See our hotel outreach service",
+    "by": "Four identical stays would add up to 60 potential room nights. In this practice call, the buyer agreed only to a callback.",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 64.5,
+    "next": "b2b-cold-calling-results-2841-dials",
+    "chapters": [
+      {
+        "at": 0,
+        "name": "The preferred hotel objection",
+        "clock": "0:00"
+      },
+      {
+        "at": 10,
+        "name": "A call to the travel coordinator",
+        "clock": "0:10"
+      },
+      {
+        "at": 21,
+        "name": "Ask about overflow bookings",
+        "clock": "0:21"
+      },
+      {
+        "at": 34,
+        "name": "Dates and callback",
+        "clock": "0:34"
+      },
+      {
+        "at": 50,
+        "name": "Potential room nights",
+        "clock": "0:50"
+      }
+    ],
+    "published": "2026-12-13T21:59:09-06:00",
+    "about": "CallTeam is a Calgary-based B2B lead generation agency for companies in Canada and the U.S. Our callers reach travel coordinators, follow up by phone or approved voicemail and pass room requests to hotel sales. We review the dashboard with you each week."
+  },
+  {
+    "key": "cold-calling-2841-dials",
+    "slug": "b2b-cold-calling-results-2841-dials",
+    "category": "Campaign results",
+    "kind": "Research walkthrough",
+    "card": "From 2,841 dials to one client",
+    "cover": "U.S. results",
+    "title": "2,841 U.S. cold calls, 10 bookings and one signed client",
+    "description": "See how CallTeam counted 2,841 U.S. cold calls, 10 bookings, eight meetings held, four quotes and one signed client. Watch the video and download the data.",
+    "summary": "Follow one U.S. campaign from repeat attempts to attended meetings and quotes.",
+    "answer": "The dialer marked 10 calls booked. The campaign reported eight meetings held, four qualified opportunities quoted and one signed client by December 12, 2026.",
+    "action": "Which calls led to bookings?",
+    "example": "Six booking flags came on the first observed attempt. The other four followed unanswered calls. Two came on the second attempt and two on the third.",
+    "related": "/resources/cold-call-to-signed-client-study/",
+    "label": "Read the study and get the data",
+    "cta": "Discuss your campaign",
+    "heading": "What happened after the meeting was booked?",
+    "intro": "One caller worked across eight U.S. outreach sequences over 14 active calling days between October 26 and December 9, 2026. Each dial counted once, including repeat attempts.",
+    "blocks": [
+      [
+        "10 calls marked booked",
+        "The dialer recorded a different prospect for each booking. Attendance was tracked separately."
+      ],
+      [
+        "8 meetings held",
+        "Four of the eight buyers qualified as opportunities. Each of those four received a quote."
+      ],
+      [
+        "1 signed client",
+        "By December 12, one buyer had signed. The campaign reported outcomes for the group, so we cannot attribute the sale to a specific dial."
+      ]
+    ],
+    "link": "/b2b-meeting-quality-check/",
+    "linklabel": "Check your own meetings",
+    "extra": "/services/b2b-cold-calling/",
+    "extralabel": "Explore B2B cold calling",
+    "by": "To compare your own results, choose a booking period and a date to check which buyers attended, received a quote or signed.",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 59.833,
+    "next": "b2b-appointment-setting-quote-walkthrough",
+    "chapters": [
+      {
+        "at": 0,
+        "name": "One signed client from 2,841 dials",
+        "clock": "0:00"
+      },
+      {
+        "at": 13,
+        "name": "Counting booking attempts",
+        "clock": "0:13"
+      },
+      {
+        "at": 27,
+        "name": "Attendance, quotes and the sale",
+        "clock": "0:27"
+      },
+      {
+        "at": 39,
+        "name": "What the records can tell us",
+        "clock": "0:39"
+      },
+      {
+        "at": 46,
+        "name": "Questions for your sales review",
+        "clock": "0:46"
+      }
+    ],
+    "published": "2026-12-13T21:59:09-06:00",
+    "about": "CallTeam is a B2B lead generation agency based in Calgary. We run cold calling and appointment setting campaigns in Canada and the U.S. We track calls and bookings in a dashboard and review buyer feedback with your sales team each week."
   }
 ]
