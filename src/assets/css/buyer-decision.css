@@ -91,3 +91,11 @@
 #simple-guide .bd-start .bd-copy h1 span{font-size:inherit;line-height:inherit;color:var(--orange)}
 #simple-guide .bd-start .bd-tool h2{font-size:clamp(25px,2.15vw,32px)}
 @media(max-width:600px){#simple-guide .bd-start .bd-copy h1{font-size:clamp(32px,8.6vw,42px);line-height:1.08}}
+#simple-guide .lp-section:not(.lp-dark) :is(.sg-note,.sg-flow p,.sg-two p,.sg-brand p,.sg-mid-cta p,.lp-verdict p,.lp-sources,.sg-sources,.lp-close-grid>div>p:not(.lp-kicker),.dg-related,.sg-table caption,.sg-table tbody small){color:var(--black)}
+#simple-guide .lp-section:not(.lp-dark) .lp-kicker{color:var(--black);padding-left:12px;border-left:3px solid var(--orange)}
+#simple-guide .lp-section.lp-dark .lp-kicker{color:var(--orange)}
+#simple-guide .lp-section.lp-dark .lp-heading>p:not(.lp-kicker),#simple-guide .lp-section.lp-dark .sg-copy-layout aside p{color:#fff}
+#simple-guide .sg-table td:before{color:var(--black)}
+.bd-tool .bd-plan-list a:not([hidden]){font-size:13px}
+.bd-tool .bd-plan-list b{flex-shrink:0}
+@media(max-width:600px){.bd-tool .bd-plan-list a:not([hidden]){align-items:start;flex-direction:column;gap:4px;padding:10px 0}.bd-tool .bd-plan-list b{font-weight:500}}

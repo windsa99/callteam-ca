@@ -47,7 +47,7 @@
 </div>
 <label>Apply this budget to<select data-field="basis"><option value="team">The whole team</option><option value="person">Each user</option></select></label>
 <output aria-live="polite">Bigin Express fits at US$21 per month, billed annually.</output>
-<div class="bd-plan-list">{% for p in smallBusinessCrm.providers %}<a href="#{{ p.id }}" data-name="{{ p.name }} {{ p.plan }}" data-rate="{{ p.rate }}" data-min="{{ p.minimum }}" data-annual="{{ '1' if 'Annual billing' in p.billing else '0' }}" hidden><span>{{ p.name }}</span><b></b></a>{% endfor %}</div>
+<div class="bd-plan-list">{% for p in smallBusinessCrm.providers %}<a href="#{{ p.id }}" data-rate="{{ p.rate }}" data-min="{{ p.minimum }}" data-annual="{{ '1' if 'Annual billing' in p.billing else '0' }}" hidden><span>{{ p.name }} {{ p.plan }}</span><b></b></a>{% endfor %}</div>
 <p class="bd-hint">Paid plans only. Annual rates show a monthly equivalent. Taxes, calling and optional extras are separate. <a href="#free-crm">See free plans</a>.</p>
 {% elif decisionKey == 'role' %}
 <p class="bd-scenario">Buyer reply &nbsp; “We already have someone doing that.”</p>
@@ -56,11 +56,11 @@
 {% elif decisionKey == 'orum' %}
 <div class="bd-fields">
 <label>Active callers<input type="number" data-field="seats" min="1" max="500" value="5" step="1" required></label>
-<label>Calls to<select data-field="country"><option>United States</option><option>Canada</option><option>United Kingdom</option><option>Other markets</option></select></label>
+<label>Market to check<select data-field="country"><option>United States</option><option>Canada</option><option>United Kingdom</option><option>Other markets</option></select></label>
 </div>
 <label>Extra monthly costs per caller ($)<input type="number" min="0" max="100000" step="0.01" data-field="extras" value="0" required></label>
 <output aria-live="polite">For five callers, request a nine-seat Orum quote. Compare the monthly subscriptions below.</output>
-<p class="bd-hint">Trellus Power + Parallel and CloudTalk Essential + Parallel use monthly rates. Add your number and usage estimates. Coverage needs separate confirmation. <a href="#destinations">Check markets</a>.</p>
+<p class="bd-hint">The estimate uses monthly parallel plans. Enter the same allowance for extras on both. Choose a destination for the local checks. Enter actual charges from your quote. <a href="#destinations">Check markets</a>.</p>
 {% elif decisionKey == 'saas' %}
 <label>Monthly spend including extras ($)<input data-field="budget" type="number" min="0" max="10000000" step="0.01" value="4000" required></label>
 <div class="bd-fields">

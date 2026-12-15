@@ -29,7 +29,7 @@
           if (cost > limit) continue;
           matches++;
           plan.hidden = false;
-          plan.querySelector('b').textContent = usd(cost) + (plan.dataset.annual === '1' ? ' · annual' : ' · monthly');
+          plan.querySelector('b').textContent = usd(cost) + '/mo' + (plan.dataset.annual === '1' ? ' · billed yearly' : ' · monthly plan');
         }
         output.textContent = matches ? matches + (matches === 1 ? ' plan fits' : ' plans fit') + ' your ' + usd(limit) + ' team budget.' :
           'No paid plan here fits ' + usd(limit) + '. Check free plans below.';
