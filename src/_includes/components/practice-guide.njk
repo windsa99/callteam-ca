@@ -1,0 +1,35 @@
+{% from "components/inline-video.njk" import videoPlayer %}
+{% set play = salesPractice[decisionKey] %}
+{% set opening = openingResearch[page.url] %}
+{% set doi = dialToClientStudy.archive.doiUrl if play.solo else "https://doi.org/10.5281/zenodo.24895572" %}
+{% set csv = dialToClientStudy.archive.funnelUrl if play.solo else callEvidence.usFile %}
+<nav class="bd-width bd-mini" aria-label="In this guide"><a href="#call-example">Sample call</a><a href="#discovery-card">Discovery card</a><a href="#callteam-research">Research and video</a><a href="#article-body">Full playbook</a><a href="#faq">FAQs</a></nav>
+<section class="sp-example bd-width" id="call-example" aria-labelledby="example-title">
+ <div class="bd-example">
+  <p class="bd-tag">Illustrative conversation</p>
+  <h2 id="example-title">{{ play.scene }}</h2>
+  <p>{{ play.story }}</p>
+  <blockquote>{{ play.dialogue }}</blockquote>
+  <dl>{% for item in play.compare %}<div><dt>{{ item[0] }}</dt><dd>{{ item[1] }}</dd></div>{% endfor %}</dl>
+ </div>
+ <aside id="discovery-card" aria-labelledby="discovery-title">
+   <p class="bd-tag">Discovery card</p>
+   <h3 id="discovery-title">{{ play.next }}</h3>
+   <ol>{% for item in play.points %}<li>{{ item }}</li>{% endfor %}</ol>
+   <div class="sp-controls"><button type="button" data-print>Print card</button><button type="button" data-save>Save as text ↓</button></div>
+   <a class="bd-link" data-booking-placement="{{ decisionKey }}-discovery" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">Plan a campaign with CallTeam ↗</a>
+ </aside>
+</section>
+<section class="bd-research" id="callteam-research" aria-labelledby="study-heading"><div class="bd-width bd-grid">
+  <div><p class="bd-tag">CallTeam Research</p><h2 id="study-heading">{{ play.research }}</h2>
+   <p>{{ play.finding }}</p><p>{{ play.lesson }}</p>
+   <p class="bd-period">{% if play.solo %}October 26 – December 9, 2026 · U.S. campaign · Outcomes through December 12{% else %}October 23 – December 1, 2026 · U.S. outbound calls · Six callers{% endif %}</p>
+   <div class="bd-sources"><a href="{{ opening.report }}">Read the study</a><a href="{{ doi }}">Dataset DOI</a><a href="{{ csv }}">CSV data</a></div>
+  </div>
+  <div class="sp-clip">
+   <div class="bd-watch">{{ videoPlayer('callteam-'+play.video[0],play.video[3],play.video[4],play.video[2],{poster:true,captions:true,placement:decisionKey+'-practice'}) }}</div>
+   <div><p class="bd-tag">Watch the example</p><h3>{{ play.video[2] }}</h3><a class="bd-link" href="/videos/{{ play.video[1] }}/">Read transcript</a></div>
+  </div>
+</div></section>
+<script type="application/json" id="sp-options">{{ play.options | json | safe }}</script>
+<div id="print-discovery" hidden></div>

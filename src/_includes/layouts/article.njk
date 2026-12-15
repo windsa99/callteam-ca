@@ -3,7 +3,7 @@ layout: layouts/base.njk
 ogType: article
 ---
 {% if meetingBenchmark %}{% set quickAnswer = callEvidence.fill(quickAnswer) %}{% set cards = callEvidence.cards(cards) %}{% set faqs = callEvidence.answers(faqs) %}{% endif %}{% set articleCanonical = canonicalUrl or (site.url + page.url) %}{% set articleAuthor = authors[authorKey] if authorKey else false %}
-{% set libraryParent = page.fileSlug | librarySectionFor %}
+{% set practice = salesPractice[decisionKey] %}{% set libraryParent = page.fileSlug | librarySectionFor %}
 {% set isObjectionDatabase = page.fileSlug == "cold-call-objection-handling" %}
 <script type="application/ld+json">
 {
@@ -33,7 +33,7 @@ ogType: article
       {% endif %}
       "publisher": { "@id": "{{ site.organizationId }}" },
       "isPartOf": { "@id": "{{ site.websiteId }}" },
-      {% if fieldNote or primaryResearch %}"abstract": {{ quickAnswer | json | safe }},
+      {% if fieldNote or primaryResearch or practice %}"abstract": {{ quickAnswer | json | safe }},
       "citation": [{% for source in sources %}{{ source.url | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}],
       {% endif %}"articleSection": {{ (cluster or category or "B2B Sales") | json | safe }},
       "inLanguage": {{ (contentLanguage or "en") | json | safe }}{% if socialImage %},
@@ -117,11 +117,11 @@ ogType: article
   </div>
 </nav>{% endif %}
 
-<article class="article-page{% if fieldNote %} fn-page{% endif %}">
-{% if meetingBenchmark %}{% include "components/meeting-benchmark.njk" %}{% elif awardAnnouncement %}{% include "awards/announcement-hero.njk" %}{% else %}  <header class="hero article-hero{% if articleIntroInclude or articleHeroEvidence %} article-hero-compact{% endif %}">
-    <div>
-      {% if fieldNote %}<div class="fn-intro">{% endif %}{% if category and not articleJumpLinks %}<div class="eyebrow">{{ category }}</div>{% endif %}
-      <h1>{{ title }}</h1>
+<article class="article-page{% if practice %} sp-page{% endif %}{% if fieldNote %} fn-page{% endif %}">
+{% if meetingBenchmark %}{% include "components/meeting-benchmark.njk" %}{% elif awardAnnouncement %}{% include "awards/announcement-hero.njk" %}{% else %}  <header class="hero article-hero{% if articleIntroInclude or articleHeroEvidence %} article-hero-compact{% endif %}{% if practice %} bd-start bd-width sp-hero{% endif %}">
+    <div{% if practice %} class="sp-intro bd-copy"{% endif %}>
+      {% if fieldNote %}<div class="fn-intro">{% endif %}{% if category and not articleJumpLinks %}<div class="eyebrow">{{ practice.badge or category }}</div>{% endif %}
+      <h1>{% if practice %}{{ practice.headline[0] }} <span>{{ practice.headline[1] }}</span>{% else %}{{ title }}{% endif %}</h1>
       {% if not fieldNote %}<p class="article-deck">{{ description }}</p>{% endif %}
       <div class="article-byline">
         {% if articleAuthor and showAuthorByline != false %}<span>Written by <a href="{{ articleAuthor.url }}" rel="author">{{ articleAuthor.name }}</a></span>{% endif %}<span>Published by <a href="/">CallTeam</a></span>
@@ -131,7 +131,7 @@ ogType: article
       </div>
       {% if quickAnswer %}
       <div class="quick-answer">
-        {% if not fieldNote %}<strong>Quick answer:</strong> {% endif %}{{ quickAnswer }}
+        {% if not fieldNote %}<strong>{{ "Quick answer." if practice else "Quick answer:" }}</strong> {% endif %}{{ quickAnswer }}
       </div>
       {% endif %}{% if articleHeroEvidence %}
       {% if openingResearch[page.url] %}{% include "components/opening-research.njk" %}{% endif %}<aside class="buying-guide-proof" aria-label="CallTeam campaign result"><p>{{ articleHeroEvidence.text }}</p><a href="{{ articleHeroEvidence.href }}">{{ articleHeroEvidence.label }} →</a></aside>
@@ -141,7 +141,7 @@ ogType: article
       {% include "field-notes/" + fieldNote + ".njk" %}
       {% endif %}
     </div>
-  </header>{% endif %}
+  {% if practice %}{% include "components/practice-card.njk" %}{% endif %}</header>{% endif %}
 
 {% if articleJumpLinks %}{% from "components/section-jump-menu.njk" import sectionJumpMenu %}
   <div class="reading-layout">
@@ -278,7 +278,7 @@ ogType: article
   <section class="article-connections" aria-labelledby="connections-heading">
     <div class="container-wide">
       <div class="section-label">Connect the answer to the work</div>
-      <h2 id="connections-heading">Relevant service and proof.</h2>
+      <h2 id="connections-heading">{{ "Campaign support and client results" if practice else "Relevant service and proof." }}</h2>
       <div class="service-grid">
         {% if relatedService %}
         <article class="service-card">
@@ -305,7 +305,7 @@ ogType: article
   <section class="article-sources" aria-labelledby="sources-heading">
     <div class="container">
       <div class="section-label">Sources and further reading</div>
-      <h2 id="sources-heading">References used for this guide.</h2>
+      <h2 id="sources-heading">{{ "Sources" if practice else "References used for this guide." }}</h2>
       <ul class="help-list">
         {% for source in sources %}
         <li><a href="{{ source.url }}" class="card-link" target="_blank" rel="noopener">{{ source.name }}</a></li>
@@ -319,7 +319,7 @@ ogType: article
   <section id="faq">
     <div class="container-wide">
       <div class="section-label">FAQ</div>
-      <h2>Questions B2B teams are asking.</h2>
+      <h2>{{ practice.faqHeading or "Questions B2B teams are asking." }}</h2>
       <div class="faq-list">
         {% for item in faqs %}
         <div class="faq-item">
@@ -373,6 +373,6 @@ ogType: article
 <section class="cta-band">
   <h2>{{ ctaHeading or "Need more qualified B2B conversations?" }}</h2>
   <p>{{ ctaText or "Book a free call and let's look at where your outbound pipeline is breaking." }}</p>
-  <a href="{{ ctaUrl or 'https://calendly.com/hello-callteam/new-meeting' }}" class="btn-light" target="_blank" rel="noopener">Book a Free Call</a>
+  <a href="{{ ctaUrl or 'https://calendly.com/hello-callteam/new-meeting' }}" class="btn-light"{% if practice %} data-booking-placement="{{ decisionKey }}-end"{% endif %} target="_blank" rel="noopener">Book a Free Call</a>
 </section>
 {% if isObjectionDatabase %}<script src="/assets/js/outbound-library.js" defer></script>{% endif %}

@@ -1,0 +1,272 @@
+{
+  "erp": {
+    "headline": [
+      "Selling frontline workforce software",
+      "when the buyer has an ERP"
+    ],
+    "seo": "Frontline Workforce Software vs ERP | Sales Questions",
+    "desc": "Selling frontline workforce software to an ERP customer? Try a shift handoff script, compare the two systems and print a discovery card for the next call.",
+    "quick": "Ask a supervisor to walk you through an unfinished job at shift change. The ERP may show the open work order. Find out how the next crew learns what changed, who takes over and where they confirm the work is done.",
+    "badge": "Operations sales",
+    "proof": [
+      "CallTeam booked 9 appointments in 90 days for a manufacturing cybersecurity provider. Three became opportunities.",
+      "Read the manufacturing case"
+    ],
+    "scene": "One work order, two shifts",
+    "story": "At 3 p.m., a supervisor sees an open order for a packaging line. The day crew has already checked the parts. That note lives on the whiteboard, so the next crew starts the check again.",
+    "dialogue": "“When a job carries over to the next shift, where does the incoming supervisor see what the first crew has already checked?”",
+    "compare": [
+      [
+        "The ERP record",
+        "Order 416 is open. It shows the asset, due date and assigned team."
+      ],
+      [
+        "The shift handoff",
+        "The incoming lead needs the last completed check, the remaining work and the person taking it over."
+      ]
+    ],
+    "question": "How do they hand over the job?",
+    "options": [
+      [
+        "Our ERP covers it.",
+        "“If I opened that order at the start of the next shift, how would I see what the first crew had already checked?”",
+        "If the crew can see everything it needs, close the conversation."
+      ],
+      [
+        "We use a whiteboard.",
+        "“Who updates the board when the work changes after the supervisor has left?”",
+        "Ask for a recent example of a missed update and the time it cost."
+      ],
+      [
+        "We send the next lead a message.",
+        "“When that person is away, how does the person covering the shift find the latest instruction?”",
+        "Invite the shift lead and ERP owner to review one handoff together."
+      ]
+    ],
+    "next": "What does the next shift need to see?",
+    "points": [
+      "Which work order can the supervisor show?",
+      "What gets written outside the ERP?",
+      "Who confirms the next crew has accepted the work?",
+      "What would improve in a one-site pilot?"
+    ],
+    "research": "What should the rep ask after the opener?",
+    "finding": "In the U.S. sample, the middle half of 201 calls marked booked lasted between 2 minutes 17 seconds and 4 minutes 20 seconds. That includes the whole conversation.",
+    "lesson": "Keep the first question short. Give the supervisor time to explain the handoff before asking about integration.",
+    "video": [
+      "cold-call-opener",
+      "cold-call-opener-example",
+      "Hear a short call opener",
+      540,
+      960
+    ],
+    "about": "We identify the supervisor who owns the shift and the person responsible for the ERP. A meeting brief records the work order, the missing information and the decision the buyer wants to make.",
+    "cta": "Plan your frontline software campaign",
+    "ctatext": "Tell us the plants, roles and shift problem you want to explore. We’ll map the first conversation with you.",
+    "check": "Compare what the ERP stores with what the next shift actually needs. Try three buyer replies and print the discovery card.",
+    "faqHeading": "Selling to operations teams that use an ERP"
+  },
+  "itsm": {
+    "headline": [
+      "How to sell ITSM software",
+      "to an existing service desk"
+    ],
+    "seo": "How to Sell ITSM Software to an Existing Service Desk",
+    "desc": "Use a service desk sales script to uncover ticket delays, answer a reseller question and agree who should join an ITSM software demo. Try three buyer replies.",
+    "quick": "Ask the service desk manager about the last ticket that changed hands twice. Find out who reassigned it, what information was missing and whether the team can fix the problem in its current system. Use that ticket to decide what a demo should show.",
+    "badge": "IT sales",
+    "proof": [
+      "In a separate B2B software campaign, CallTeam booked 11 qualified demos in 90 days. Four became opportunities.",
+      "See the software campaign"
+    ],
+    "scene": "A ticket gets bounced twice",
+    "story": "A new hire requests access on Monday. The help desk sends the ticket to the application team. It comes back on Tuesday because nobody knows who can approve it.",
+    "dialogue": "“When an access request comes back to the desk, what is the first thing your team has to look up?”",
+    "compare": [
+      [
+        "A change to the current desk",
+        "If a required field is missing, ask the administrator to test an updated request form."
+      ],
+      [
+        "A reason to evaluate software",
+        "If the desk still cannot route the request to the right owner, ask both teams to demonstrate where it stalls."
+      ]
+    ],
+    "question": "What does the manager say?",
+    "options": [
+      [
+        "Our current desk works.",
+        "“Which request goes through cleanly every time, and which one still takes a phone call?”",
+        "Keep the reliable workflow intact. Look for one exception the manager wants to resolve."
+      ],
+      [
+        "We buy through a reseller.",
+        "“Who coordinates a technical review, your reseller or the service owner?”",
+        "Confirm the buying route with procurement and ask whether the reseller should attend."
+      ],
+      [
+        "Can we see a demo?",
+        "“Could we use one anonymized ticket and invite the person who owns its approval?”",
+        "Agree on the ticket, expected routing and who will decide if the test passes."
+      ]
+    ],
+    "next": "Who needs to approve the demo?",
+    "points": [
+      "Which type of request gets reassigned?",
+      "What change has the administrator already tried?",
+      "Who owns approval and procurement?",
+      "What must the demo show to earn a trial?"
+    ],
+    "research": "Separate a booked demo from a useful one",
+    "finding": "One U.S. caller recorded 10 bookings from 2,841 dials. Eight meetings took place. The client reported four qualified opportunities by December 12.",
+    "lesson": "Send the seller the ticket the buyer wants to test. After the demo, ask the service owner what they decided.",
+    "solo": true,
+    "video": [
+      "sales-meeting-handoff",
+      "sales-meeting-handoff",
+      "What to send before a meeting",
+      432,
+      768
+    ],
+    "about": "For an IT service management campaign, we find the service owner, ask where requests stall and send the seller a brief with the proposed demo scenario and attendees.",
+    "cta": "Reach the right service desk buyers",
+    "ctatext": "Bring one recurring ticket problem. We’ll help you identify the buyer and plan the first call.",
+    "check": "Follow one support ticket, test an incumbent objection and see what to ask a reseller or a buyer who wants a demo.",
+    "faqHeading": "Selling IT service management software"
+  },
+  "plant": {
+    "headline": [
+      "Selling plant alarm software",
+      "to operations leaders"
+    ],
+    "seo": "Plant Alarm Notification Software | Sales Discovery Guide",
+    "desc": "Prepare a plant alarm software sales call. Use a shift-change example, ask who owns the review and adapt a follow-up note to the operations manager’s reply.",
+    "quick": "Ask the operations manager about a recent shift change. Find out who took over an open item, what the supervisor could see in the record and what they would want a supplier to demonstrate. Invite the plant’s technical lead to assess proposed changes.",
+    "badge": "Industrial sales",
+    "proof": [
+      "A manufacturing cybersecurity campaign generated 9 qualified appointments in 90 days. It involved plant buyers in a related market.",
+      "See how the calls were qualified"
+    ],
+    "scene": "An open item at shift change",
+    "story": "The outgoing supervisor has a note about an unresolved notification. The incoming lead has a different account of who owns it. The plant manager wants a clearer record for the morning review.",
+    "dialogue": "“When you review a notification that spans two shifts, where can you see who accepted the follow-up?”",
+    "compare": [
+      [
+        "Operations manager",
+        "Ask which detail was hard to establish in the last review. Was it the owner, the time or the next action?"
+      ],
+      [
+        "Plant technical lead",
+        "Ask which records they can share for a supplier discussion and who would have to validate a proposed change."
+      ]
+    ],
+    "question": "What did operations tell you?",
+    "options": [
+      [
+        "We already log every event.",
+        "“During the morning review, what can you establish from that record alone?”",
+        "If the existing record answers every question, ask whether a review is warranted."
+      ],
+      [
+        "Ownership changes at shift end.",
+        "“Who can walk us through the last handoff using an example cleared for discussion?”",
+        "Invite the two shift leads and ask them to describe what each person needed to see."
+      ],
+      [
+        "Engineering evaluates suppliers.",
+        "“Which question should we take to engineering so your team gets a useful answer?”",
+        "Capture the manager’s question and ask for an introduction to the evaluation lead."
+      ]
+    ],
+    "next": "What belongs in the follow-up?",
+    "points": [
+      "Which shift or team raised the issue?",
+      "What was hard to establish in the review?",
+      "Who can approve a sample for discussion?",
+      "Which operations and engineering leads should attend?"
+    ],
+    "research": "Know when to call the reviewer back",
+    "finding": "Among 201 U.S. calls marked booked, 42 followed an earlier unanswered attempt to the same prospect and phone number in that sequence.",
+    "lesson": "A missed attempt gives no indication of the plant’s needs. When a supervisor offers a better time, record their preferred window and the question to revisit.",
+    "video": [
+      "call-me-next-week",
+      "call-me-next-week",
+      "Confirming a callback",
+      432,
+      768
+    ],
+    "about": "For industrial sales teams, we identify operations and technical contacts, confirm who leads the evaluation and pass along the business question that prompted the meeting.",
+    "cta": "Plan an industrial outreach campaign",
+    "ctatext": "Tell us which types of plants you serve and who usually evaluates your software.",
+    "check": "Try an operations manager’s reply, compare the plant and engineering roles and adapt a sample follow-up. The guide stays focused on selling.",
+    "faqHeading": "Plant software sales questions"
+  },
+  "credit": {
+    "headline": [
+      "Selling private credit software",
+      "through a valuation demo"
+    ],
+    "seo": "Selling Private Credit Software | Fund Manager Demo Guide",
+    "desc": "Plan a private credit software demo around a fund manager’s valuation review. Ask investment and operations teams about data ownership, exceptions and sign-off.",
+    "quick": "Ask the fund manager to pick one valuation review to demonstrate with sample data. Find out where operations gets its inputs and who reviews changes. Build the demo around the handoff that costs those two teams the most time.",
+    "badge": "Financial software sales",
+    "proof": [
+      "CallTeam booked 15 qualified demos in 90 days for a payments platform. Three deals closed in that separate fintech campaign.",
+      "Read the payments case"
+    ],
+    "scene": "Two versions of the same review",
+    "story": "An analyst updates a sample borrower record after the reporting pack has gone out. Operations has the new file. The investment lead is still looking at the previous version.",
+    "dialogue": "“When an input changes after the review pack goes out, how does the person signing off know which version to use?”",
+    "compare": [
+      [
+        "Ask the fund manager",
+        "What needs to be visible before you accept a revision? Who can send it back for clarification?"
+      ],
+      [
+        "Ask fund operations",
+        "Who supplies the revised file? Where do you record the reason for the change and its review status?"
+      ]
+    ],
+    "question": "Who is coming to the demo?",
+    "options": [
+      [
+        "The investment team will join.",
+        "“Which decision gets delayed when the team has two versions of the same file?”",
+        "Show the earlier and revised records together. Ask the reviewer to identify which one they can approve."
+      ],
+      [
+        "Only operations can make it.",
+        "“How do you find out that the pack has changed after it leaves your team?”",
+        "Walk a sample record from receipt to review. Mark every manual re-entry and the person responsible."
+      ],
+      [
+        "Both teams will be there.",
+        "“Could we agree on one change that operations makes and the investment lead needs to review?”",
+        "Have operations submit a sample revision. Ask the reviewer to locate the change, its owner and the approved version."
+      ]
+    ],
+    "next": "What should the demo prove?",
+    "points": [
+      "Which sample record will both teams recognise?",
+      "Who owns the original input and the revision?",
+      "What does the reviewer need to see?",
+      "Who decides whether to take the next step?"
+    ],
+    "research": "Which demos progress to proposals?",
+    "finding": "In a separate U.S. campaign, four of eight held meetings became qualified opportunities. All four reached a quote or proposal by December 12.",
+    "lesson": "Use this as a reporting example. For fund software, record which team requested the next review and what it still needs to verify.",
+    "solo": true,
+    "video": [
+      "sales-meeting-handoff",
+      "sales-meeting-handoff",
+      "Prepare the meeting brief",
+      432,
+      768
+    ],
+    "about": "On a financial software campaign, our callers identify the investment and operations contacts and confirm which process a buyer wants to see before arranging a demonstration.",
+    "cta": "Discuss your fund software campaign",
+    "ctatext": "Share the type of fund you serve and the workflow your product supports. We’ll map the buyer roles and first conversation.",
+    "check": "Plan a valuation demo for investment, operations or both groups. The example uses sample records and keeps the original software sales focus.",
+    "faqHeading": "Private credit software demo questions"
+  }
+}

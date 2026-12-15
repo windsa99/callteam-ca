@@ -19,8 +19,13 @@ const pages = {
   'case-studies/financial-services-appointment-setting': 'finance',
   'resources/instantly-vs-smartlead': 'email',
   'resources/phantombuster-alternatives': 'phantom',
-  'resources/apollo-vs-clay': 'clay'
+  'resources/apollo-vs-clay': 'clay',
+  'articles/sell-frontline-workforce-software-existing-erp': 'erp',
+  'articles/sell-itsm-software-existing-service-desk': 'itsm',
+  'articles/sell-industrial-alarm-software-operations-leaders': 'plant',
+  'articles/how-to-sell-private-credit-software-to-investment-and-operations-teams': 'credit'
 };
+const playbooks=new Set(['erp','itsm','plant','credit']);
 const clean = s => String(s || '').replace(/\s+/g,' ').trim();
 const text = el => el ? clean(dom.textContent(el)) : '';
 const attr = (el,key) => el?.attribs?.[key] || '';
@@ -65,7 +70,16 @@ function check({route,key,html,md,record}) {
   need(text(research).includes('CallTeam Research') && /20\d\d/.test(text(research)) &&
     /\d/.test(sample) && study && doi && studyLinks.some(u=>/\.csv(\?|$)/.test(u)) && md.includes(doi) && md.includes(study),
     '04 dated finding, report, DOI and CSV');
-  if(key==='cloud') {
+  if(playbooks.has(key)) {
+    const card=nodes(main,n=>attr(n,'id')==='discovery-card')[0];
+    need(tag(card,'li').length===4 && tag(card,'button').some(b=>Object.hasOwn(b.attribs,'data-print')) &&
+      tag(card,'button').some(b=>Object.hasOwn(b.attribs,'data-save')),'05 printable discovery card');
+    need(tag(byClass(main,'bd-example'),'dt').length===2 && tag(tool,'option').length===3 &&
+      tag(tool,'button').some(b=>Object.hasOwn(b.attribs,'data-copy')),'06 buyer roles or approaches and three responses');
+    const article=graph.find(n=>n['@type']==='BlogPosting');
+    need(article?.citation?.includes(study) && article?.citation?.includes(doi) && article?.author?.name==='Harj Singh',
+      '12 article research references and author');
+  } else if(key==='cloud') {
     need(links(main).some(n=>attr(n,'href').endsWith('/CallTeam-Cloud-Migration-Discovery.csv')) &&
       tag(byClass(main,'bd-sample'),'dt').length>=3,'05–06 technical worksheet and completed example');
   } else if(key==='finance') {
@@ -79,7 +93,7 @@ function check({route,key,html,md,record}) {
     need(tag(main,'table').some(t=>tag(t,'tr').length>=3),'06 comparison table');
   }
   need(tag(tool,'input').length+tag(tool,'select').length>=1 && tag(tool,'output').length &&
-    tag(tool,'button').some(n=>Object.hasOwn(n.attribs,'data-bd-reset')) && script(['crm','role','orum','cloud','saas'].includes(key) ? 'buyer-decision' : 'buyer-next'),'07 working tool markup, controller and reset');
+    tag(tool,'button').some(n=>Object.hasOwn(n.attribs,'data-bd-reset')) && script(playbooks.has(key)?'sales-practice':['crm','role','orum','cloud','saas'].includes(key) ? 'buyer-decision' : 'buyer-next'),'07 working tool markup, controller and reset');
   need(text(tag(byClass(main,'bd-example'),'blockquote')[0]).length>20,'08 practical example');
   need(tag(main,'video').some(v=>tag(v,'track').some(n=>attr(n,'kind')==='captions') && tag(v,'source').length) &&
     links(main).some(a=>/transcript/i.test(text(a)) && attr(a,'href').startsWith('/videos/')),'09 captioned video and transcript');

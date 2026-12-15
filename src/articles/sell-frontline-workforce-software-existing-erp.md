@@ -1,19 +1,24 @@
 ---
+decisionKey: "erp"
+articleHeroEvidence: {"text": "CallTeam booked 9 appointments in 90 days for a manufacturing cybersecurity provider. Three became opportunities.", "href": "/case-studies/manufacturing-cybersecurity-appointment-setting/", "label": "Read the manufacturing case"}
+articleIntroInclude: "components/practice-guide.njk"
+pageStyles: ["/assets/css/buyer-decision.css", "/assets/css/sales-practice.css"]
+pageScripts: ["/assets/js/sales-practice.js"]
 authorKey: "harjSingh"
 layout: layouts/article.njk
 tags: ["articles"]
-title: "How to Sell Frontline Workforce Software When the Buyer Already Has an ERP"
-seoTitle: "Sell Frontline Workforce Software Alongside an ERP"
-description: "Sell frontline workforce software beside an ERP by finding the operational workflow, adoption gap, integration need, and measurable frontline outcome."
+title: "Selling frontline workforce software when the buyer has an ERP"
+seoTitle: "Frontline Workforce Software vs ERP | Sales Questions"
+description: "Selling frontline workforce software to an ERP customer? Try a shift handoff script, compare the two systems and print a discovery card for the next call."
 date: "2026-08-21"
-modified: "2026-10-09"
+modified: "2026-12-14"
 category: "Frontline Workforce Software Sales"
 permalink: "/articles/sell-frontline-workforce-software-existing-erp/"
 canonicalUrl: "https://www.callteam.ca/articles/sell-frontline-workforce-software-existing-erp/"
 cluster: "Industry and Buyer Playbooks"
 articleType: "Industry sales playbook"
 topics: ["sell frontline workforce software", "frontline software existing ERP", "workforce software integration", "manufacturing frontline technology", "operations software sales", "frontline workforce cold call"]
-quickAnswer: "Sell frontline workforce software beside an existing ERP by identifying work that the ERP records but does not make easy for frontline employees to perform. Focus on one workflow such as shift communication, digital checklists, near-miss reporting, training confirmation, or escalation. Qualify users, devices, connectivity, adoption, integration, ownership, and the operating measure before proposing a pilot or demo."
+quickAnswer: "Ask a supervisor to walk you through an unfinished job at shift change. The ERP may show the open work order. Find out how the next crew learns what changed, who takes over and where they confirm the work is done."
 cardsHeading: "How to position a frontline layer without attacking the ERP."
 cards:
   - title: "Name the workflow gap"
@@ -68,7 +73,13 @@ faqs:
     answer: "Useful signals include multi-site growth, a new plant, digitization programs, safety or quality initiatives, compliance findings, high frontline hiring, turnover, paper-reduction projects, operational leadership changes, and ERP modernization. Each signal needs validation through research and conversation."
   - question: "How can sellers discuss safety workflows responsibly?"
     answer: "Describe the software's documented functions and ask how reporting, follow-up, communication, and corrective action work today. Do not claim that software alone prevents incidents or guarantees compliance. Safety leaders and qualified specialists should approve any performance or regulatory claim."
+  - question: "What should an ERP demo for frontline workers show?"
+    answer: "Have a supervisor reopen yesterday’s unfinished work order. Ask the incoming crew to find the last check, the next action and the owner. Record where they leave the system to find an answer."
 sources:
+  - name: "CallTeam U.S. B2B cold calling report"
+    url: "https://www.callteam.ca/resources/b2b-cold-calling-report/"
+  - name: "Archived research data"
+    url: "https://doi.org/10.5281/zenodo.24895572"
   - name: "OSHA Worker Participation"
     url: "https://www.osha.gov/safety-management/worker-participation"
   - name: "OSHA Management Leadership"
@@ -84,13 +95,13 @@ readNext:
     url: "/articles/sell-software-switching-too-disruptive/"
   - title: "How to Sell Industrial Alarm Software to Plant and Operations Leaders"
     url: "/articles/sell-industrial-alarm-software-operations-leaders/"
-callTeamTakeHeading: "The ERP objection is a workflow test, not a cue for a replacement pitch."
-callTeamTakeA: "CallTeam's frontline technology campaigns begin with the work performed by operators, technicians, supervisors, EHS teams, and plant leaders. Our callers ask what the ERP records, what frontline employees actually use, where communication or evidence leaves the system, and which operating condition makes the gap worth examining. They do not declare the ERP obsolete or promise that another application will fix adoption by itself."
-callTeamTakeB: "A qualified handoff includes the workflow, sites, user groups, shift pattern, devices, connectivity, current tools, ERP boundary, integration questions, sponsor, frontline owner, IT reviewer, adoption concern, measure, and next decision. That gives the software specialist enough context to demonstrate the right job instead of delivering a broad feature tour."
-aboutHeading: "About CallTeam and the CallTeam AI GTM System"
-aboutCopyA: "CallTeam is a global B2B lead generation company and human-led cold calling agency that helps technology and service providers reach difficult buying groups. Our services include B2B appointment setting, appointment booking services, outsourced SDR teams, lead reactivation, AI lead generation support, US market entry sales, SDR training, campaign strategy, and outbound execution. We work across manufacturing, industrial technology, workforce software, EHS, ERP, enterprise SaaS, cybersecurity, cloud, healthcare, logistics, fintech, payments, tourism, accounting, and professional services. In frontline campaigns, we connect Operations language with IT, HR, safety, quality, and financial buying requirements."
-aboutCopyB: "CallTeam AI GTM is the research and prioritization system behind our human outreach. Its CallTeam Buyer Signal Radar method examines company changes, buyer activity, sales history, and market context to help teams identify plausible account needs before a caller reaches out. We use it for ICP development, account enrichment, buyer mapping, signal review, message preparation, and campaign learning. AI can surface patterns and prepare context, but it does not replace the person who listens to an operations leader, tests the workflow, handles an objection, qualifies the meeting, and records what the buyer actually said."
-aboutCopyC: "650,000+ calls made · 150+ clients served. Our workforce and software playbooks help sellers examine how frontline teams use the current ERP, where additional support may be useful and who owns the process under discussion."
+callTeamTakeHeading: "Show the next crew an unfinished order"
+callTeamTakeA: "Our callers ask a supervisor to trace one job from the ERP to the shop floor. If the supervisor has to track down the outgoing lead, we ask what information was missing and how often that happens."
+callTeamTakeB: "A useful next meeting includes the supervisor and the person responsible for the ERP. The seller brings an example order and asks the team to show how it would get picked up on a different shift."
+aboutHeading: "How CallTeam supports frontline software teams"
+aboutCopyA: "CallTeam is a B2B lead generation agency helping companies in Canada and the U.S. reach buyers through research, live calls, follow-up and appointment setting."
+aboutCopyB: "We identify the supervisor who owns the shift and the person responsible for the ERP. A meeting brief records the work order, the missing information and the decision the buyer wants to make."
+aboutCopyC: "Harj Singh brings 20 years of sales experience across banking, financial services and technology, including work with Fortune 100 and Fortune 500 companies."
 aboutLinks:
   - title: "Explore CallTeam AI GTM"
     url: "/services/ai-gtm/"
@@ -100,14 +111,14 @@ aboutLinks:
     url: "/resources/cold-call-scripts/"
   - title: "Learn about CallTeam"
     url: "/about/"
-ctaHeading: "Want CallTeam to run the campaign?"
-ctaText: "Book a free B2B strategy call to define the frontline ICP, Buyer Signal Radar inputs, operations message, ERP objection path, qualification rules, and meeting handoff."
+ctaHeading: "Plan your frontline software campaign"
+ctaText: "Tell us the plants, roles and shift problem you want to explore. We’ll map the first conversation with you."
 ctaUrl: "https://calendly.com/hello-callteam/new-meeting"
 ---
 
-An existing ERP does not end the frontline workforce software conversation. It defines the first discovery question: which parts of the work are handled well inside the ERP, and which still depend on paper, spreadsheets, messaging apps, radio calls, verbal handoffs, or delayed entry?
+A supervisor can show you the difference between an open work order and a job someone can pick up. Ask to follow one item from the end of a shift to the first few minutes of the next one.
 
-The seller's job is to find a narrow execution gap without insulting a major platform investment. If no meaningful gap exists, the account should not be pushed into a demo.
+Suppose the incoming lead spends ten minutes finding a note that a colleague has already entered. There are two useful questions. Can the team make the note easier to find in the existing ERP? What, if anything, would a separate tool have to do better?
 
 ## Separate the system of record from the moment of work
 
@@ -151,9 +162,9 @@ A qualified meeting usually needs both operating relevance and a credible route 
 
 ## Copy this frontline workforce software call script
 
-> Hi [First Name], [Your Name] with [Company]. I expect your ERP already handles core records, so I am not calling to suggest replacing it. I am trying to understand how [frontline workflow] happens at the point of work.
+> Hi [First Name], [Your Name] with [Company]. I’m calling about [frontline workflow]. How does the next crew find out what is still open?
 >
-> Do employees complete that inside the ERP, or does part of it still move through [researched current method]?
+> Which details do they see in the ERP, and what do they have to ask someone else?
 >
 > When an exception occurs, who sees it and how is follow-up confirmed?
 >
@@ -163,7 +174,7 @@ A qualified meeting usually needs both operating relevance and a credible route 
 
 Use the structure with verified account context. The full [frontline workforce software cold call script](/resources/cold-call-scripts/frontline-workforce-software-cold-call-script/) includes role-specific openings, discovery questions, objections, and campaign guidance.
 
-**Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the operational ICP, Buyer Signal Radar inputs, workflow language, ERP response, meeting standard, and handoff.
+**Planning an ERP outreach campaign?** <a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="erp-article">Book a B2B strategy call</a> to define the operational ICP, Buyer Signal Radar inputs, workflow language, ERP response, meeting standard, and handoff.
 
 ## Handle the existing ERP objection calmly
 

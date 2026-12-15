@@ -66,4 +66,12 @@ add('/resources/apollo-vs-clay/',us,
   'When testing phone data, distinguish wrong numbers from unanswered calls.');
 add('/services/partner-recruitment-outreach/',us,
   e.follow+' of booking calls in a separate U.S. study followed an unanswered attempt. Give each potential partner a follow-up date.');
+add('/articles/sell-frontline-workforce-software-existing-erp/',us,
+  'the median U.S. booking call lasted '+e.mins+' minutes and '+e.secs+' seconds. Give the supervisor time to describe one shift change.');
+add('/articles/sell-itsm-software-existing-service-desk/',solo,
+  'one U.S. campaign produced '+e.qualified+' qualified opportunities from '+e.held+' meetings held. Confirm a specific ticket problem before scheduling a demo.');
+add('/articles/sell-industrial-alarm-software-operations-leaders/',us,
+  e.follow+' of U.S. booking calls followed an unanswered attempt. If a plant lead requests a callback, agree on a time that suits their shift.');
+add('/articles/how-to-sell-private-credit-software-to-investment-and-operations-teams/',solo,
+  'one U.S. campaign moved '+e.quotes+' of '+e.held+' held meetings to a quote or proposal. Agree on the decision a demo should support.');
 module.exports = facts;

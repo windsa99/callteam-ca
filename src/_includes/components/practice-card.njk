@@ -1,0 +1,11 @@
+{% set play = salesPractice[decisionKey] %}
+<div class="bd-tool sp-tool" id="practice" data-buyer-tool="{{ decisionKey }}" role="group" aria-labelledby="sp-heading">
+  <div class="bd-top"><span>Practise the call</span><span aria-hidden="true">01 &nbsp; / &nbsp; 03</span></div>
+  <h2 id="sp-heading">{{ play.question }}</h2>
+  <label>Choose the buyer’s reply<select data-field="scenario">{% for option in play.options %}<option value="{{ loop.index0 }}">{{ option[0] }}</option>{% endfor %}</select></label>
+  <div class="sp-mini">Your next question</div>
+  <output aria-live="polite" aria-atomic="true">{{ play.options[0][1] }}</output>
+  <p class="bd-hint" data-brief>{{ play.options[0][2] }}</p>
+  <div class="sp-controls"><button type="button" data-copy>Copy response</button><button type="button" data-bd-reset>Reset</button><span data-status role="status"></span></div>
+  <noscript><p>Other ways to follow up</p>{% for opt in play.options %}{% if not loop.first %}<p>{{ opt[0] }} {{ opt[1] }} {{ opt[2] }}</p>{% endif %}{% endfor %}</noscript>
+</div>
