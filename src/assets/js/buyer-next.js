@@ -31,7 +31,9 @@
         const steps=levels.slice(1).map((n,i)=>levels[i]-n);
         if (steps.some(n=>n<0)) return show('Each count must be equal to or smaller than the previous one. Start with 25 accounts.');
         const loss=Math.max(...steps);
-        return show(v.numbers+' of 25 ready to call ('+4*v.numbers+'%).',loss ? 'Largest drop of '+loss+' at '+['account matching','signal freshness','buyer identification','number verification'][steps.indexOf(loss)]+'.' : 'All 25 have a recent signal, a buyer and a usable number.');
+        const bottlenecks=['account matching','signal freshness','buyer identification','number verification'].filter((name,i)=>steps[i]===loss);
+        const note=loss ? 'Biggest drop at '+bottlenecks.join(' and ')+' ('+loss+(bottlenecks.length>1?' each':'')+').' : 'All 25 have a recent signal, a buyer and a usable number.';
+        return show(v.numbers+' of 25 ready to call ('+4*v.numbers+'%).',note);
       }
       if (kind==='tele') {
         if (v.held>v.booked) return show('Meetings held cannot exceed bookings for this group.');

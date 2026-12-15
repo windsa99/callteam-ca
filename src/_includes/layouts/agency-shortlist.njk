@@ -95,6 +95,6 @@ layout: layouts/base.njk
   {% if decisionKey == 'contractor' %}{% include "components/buyer-about.njk" %}{% endif %}
   <section class="lp-section shortlist-close"><div class="lp-wrap">
     <div class="lp-heading"><h2>{{ guide.ctaHeading }}</h2><p>{{ guide.ctaCopy }}</p></div>
-    <div class="lp-actions"><a class="lp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="{{ shortlistKey }}-agency-shortlist">Book a free 30-minute call</a><a class="lp-text-link" href="{{ guide.service[1] }}">{{ guide.service[0] }}</a></div>
+    <div class="lp-actions"><a class="lp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="{% if decisionKey == 'contractor' %}contractor-final{% else %}{{ shortlistKey }}-agency-shortlist{% endif %}">Book a free 30-minute call</a><a class="lp-text-link" href="{{ guide.service[1] }}">{{ guide.service[0] }}</a></div>
   </div></section>
 </main>

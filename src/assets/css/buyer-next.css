@@ -29,3 +29,9 @@ main.cs26 .bd-width :is(h2,h3){font-family:Archivo,Arial,sans-serif}
 main.cs26 .bd-width p.bd-answer{color:var(--black)}
 @media(max-width:760px){.bn-choices>div{grid-template-columns:1fr}.bn-choices{padding:35px 0}main.cs26>.bd-start{padding-block:25px 30px}}
 
+
+main:is(#nooks-guide,#telemarketing-service,#main,.mp-page) .bd-start .bd-copy h1{font:900 clamp(40px,3.6vw,54px)/1.06 Archivo,Arial,sans-serif;letter-spacing:-.035em;word-spacing:.025em;text-wrap:balance}
+main:is(#nooks-guide,#telemarketing-service,#main,.mp-page) .bd-start .bd-copy h1 span{font-size:inherit;line-height:inherit;letter-spacing:inherit}
+main .bd-copy .bd-actions a, main .bd-tool :is(label,button,input,select){scroll-margin-top:112px}
+#nooks-guide .bn-phone a{color:var(--black);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){main:is(#nooks-guide,#telemarketing-service,#main,.mp-page) .bd-start .bd-copy h1{font-size:clamp(32px,8.6vw,42px);line-height:1.08}}

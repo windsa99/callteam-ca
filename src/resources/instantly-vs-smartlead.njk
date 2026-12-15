@@ -19,7 +19,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-next.js"]
 {% include "components/buyer-next.njk" %}
 <section class="lp-section" id="comparison"><div class="lp-wrap">
     <p class="bn-dated">Prices and product details checked {{ guide.reviewed }}. Confirm usage and plan terms with the vendor before buying.</p>
-{{ g.heading('01','The useful differences','Instantly vs Smartlead:<br>which fits your campaign?','Both connect email accounts, run sequences and help manage replies. The differences show up in plan limits, team access and the extra products you buy.') }}
+{{ g.heading('01','The useful differences','Which sending platform fits your campaign?','Both connect email accounts, run sequences and help manage replies. The differences show up in plan limits, team access and the extra products you buy.') }}
 {{ g.table('Instantly and Smartlead: monthly-billed plans and buying differences',['Buying question','Instantly','Smartlead'],guide.comparisonRows) }}
 {{ g.sources([['Instantly plan comparison','https://help.instantly.ai/en/articles/7920548-outbound-plans-comparison'],['Smartlead plans','https://helpcenter.smartlead.ai/en/articles/439-smartlead-pricing-plans'],['Smartlead team access','https://helpcenter.smartlead.ai/en/articles/14-how-do-i-add-team-members']]) }}
 <p class="dg-related">Want other options? Compare Apollo, lemlist, Reply.io, Saleshandy, Snov.io and more in our <a href="/resources/best-cold-email-software/">best cold email software guide</a>.</p>
@@ -32,7 +32,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-next.js"]
 <div class="dg-callout"><h3>The entry price is a solo price.</h3><p>Instantly Growth and Smartlead Base leave out independent team invitations. A team that shares campaign work should budget from Hypergrowth or Pro, respectively.</p></div>
 </div></section>
 <section class="lp-section" id="real-cost"><div class="lp-wrap">
-{{ g.heading('03','Add the actual sending setup','What will the full setup cost?','Example: one team workspace, ten fresh Google mailboxes and two domains. Software uses monthly billing. Data and optional testing products cost extra.') }}
+{{ g.heading('03','Mailboxes and domains','What will the full setup cost?','This example includes one team workspace, ten new Google mailboxes and two domains. Software uses monthly billing. Data and optional testing products cost extra.') }}
 {{ g.table('Illustrative setup using each provider’s published mailbox and domain prices',['Cost','Instantly Hypergrowth','Smartlead Pro'],guide.budgetRows) }}
 <p class="lp-small">Mailbox prices use Instantly’s Google setup and SmartSenders’ Zapmail Standard option. Other mailbox providers have different prices.</p>
 {{ g.sources([['Instantly Google mailbox setup','https://help.instantly.ai/en/articles/9361043-done-for-you-google-email-setup'],['SmartSenders mailbox prices','https://helpcenter.smartlead.ai/en/articles/266-smartsenders-pricing']]) }}
@@ -41,7 +41,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-next.js"]
 {{ g.midcta(guide,'Already emailing suitable prospects?','CallTeam can add the calls, follow up with the right people and book qualified meetings.') }}
 </div></section>
 <section class="lp-section lp-paper" id="verdict"><div class="lp-wrap">
-{{ g.heading('04','The CallTeam verdict','Which one would<br>we shortlist for your team?','Pay for the capacity and access the campaign needs. Buying the largest plan does not improve the offer or the list.') }}
+{{ g.heading('04','The CallTeam verdict','Which plan fits your team?','Pay for the capacity and access the campaign needs. Buying the largest plan does not improve the offer or the list.') }}
 <div class="sg-brand-grid">{% for d in guide.decisions %}<article class="sg-brand"><p class="lp-kicker">{{ d[0] }}</p><h3>{{ d[1] }}</h3><p>{{ d[2] }}</p></article>{% endfor %}</div>
 <div class="lp-note"><strong>Run a small campaign before buying a year.</strong><p>Test authentication, contact handling, reply assignment, exports and suppression of people who opt out. Choose the workflow your team can run consistently.</p></div>
 </div></section>

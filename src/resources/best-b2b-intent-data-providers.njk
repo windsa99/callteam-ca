@@ -224,7 +224,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-next.js"]
   <section class="lp-section lp-paper" id="verdicts">
     <div class="lp-wrap">
       <div class="lp-heading">
-        <h2>10 intent data providers and our verdicts</h2>
+        <h2>Which provider fits your sales process?</h2>
       </div>
       <div class="dg-reviews">
         {% for provider in guide.providers %}
@@ -256,7 +256,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-next.js"]
     <div class="lp-wrap">
       <div class="lp-heading">
         <h2>Test the same 25 accounts before you buy</h2>
-        <p>Use accounts you would actually call. Ask each vendor to show the event date, the buyer or company it identified, and what your reps can export.</p>
+        <p>For account scoring, start with companies that fit your market. Give priority to recent activity and a buyer you can reach. Ask each vendor to show the event date, the buyer or company it identified, and what your reps can export.</p>
       </div>
       <div class="sg-copy-layout">
         <pre id="sg-resource-text" tabindex="0" aria-label="Five questions for intent data providers">{% for question in guide.questions %}{{ loop.index }}. {{ question }}{% if not loop.last %}{{ "\n\n" }}{% endif %}{% endfor %}</pre>
