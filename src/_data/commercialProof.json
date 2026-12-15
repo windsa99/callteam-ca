@@ -1,0 +1,768 @@
+{
+  "ai": {
+    "key": "ai",
+    "title": "AI Lead Generation Services for B2B | Human-Led Outreach",
+    "heading": [
+      "AI lead generation",
+      "for B2B sales"
+    ],
+    "answer": "CallTeam uses AI to research accounts and identify likely buyers. A human caller checks the need, follows up and books a meeting with a clear agenda.",
+    "proof": [
+      "B2B software",
+      "11",
+      "qualified demos in 90 days",
+      "A real estate data provider changed its pitch. Buyers heard how to compare locations before they heard a list of features.",
+      "4 opportunities",
+      "2 customers within six months"
+    ],
+    "research": [
+      "How much calling follows the research?",
+      "124",
+      "dials per booking",
+      "According to CallTeam Research, six reps made 24,901 U.S. dials, logged 1,023 conversations and recorded 201 booking calls. That works out to about 124 dials per booking.",
+      "A shortlist still needs someone to work it. Budget time for calls and callbacks. This study measured calling activity and did not test the effect of AI.",
+      "six"
+    ],
+    "tool": [
+      "AI software or a managed team?",
+      "Compare monthly costs in US dollars. Include the time your team spends checking data, calling and following up.",
+      [
+        "Software and data ($)",
+        500
+      ],
+      [
+        "Staff hours per month",
+        80
+      ],
+      [
+        "Total hourly cost ($)",
+        50
+      ],
+      [
+        "Managed monthly quote ($)",
+        4000
+      ]
+    ],
+    "table": [
+      "What does AI do before a cold call?",
+      [
+        "Task",
+        "AI helps with",
+        "A person checks"
+      ],
+      [
+        "Find prospects",
+        "Sort accounts by market, size and recent changes.",
+        "Does this company actually buy what you sell?"
+      ],
+      [
+        "Find the buyer",
+        "Identify likely roles and draft a short brief.",
+        "Who owns this process at this location?"
+      ],
+      [
+        "Prepare the call",
+        "Suggest a question based on a public source.",
+        "Is the source current? What needs confirmation?"
+      ],
+      [
+        "Qualify the meeting",
+        "Organize the notes for review.",
+        "Confirm the problem, attendees, timing and next step with the buyer."
+      ]
+    ],
+    "example": [
+      "A distributor opens a third branch",
+      "An invoice software company wants distributors with multiple locations. A branch announcement gives the caller a reason to check how approvals work. The controller is the first contact.",
+      "I saw you opened a third branch. Do invoices still go to head office for approval, or does each location handle its own?",
+      "The controller confirms delays between branches. Record who approves exceptions, invite the accounts payable lead and agree to walk through one delayed invoice on Thursday."
+    ],
+    "comparison": [
+      "Who will work the list?",
+      "AI prospecting software",
+      "Choose software when your reps have time to check each lead, make the calls and maintain the CRM. Include management and data costs.",
+      "Managed AI lead generation",
+      "Choose CallTeam when your team can run demos but needs someone to own research, outreach, callbacks and qualified bookings."
+    ],
+    "faq": [
+      [
+        "Do you use an AI caller for B2B lead generation?",
+        "A person makes the sales calls. AI helps prepare the account brief and organize information for the caller."
+      ],
+      [
+        "Can you start with our CRM?",
+        "Yes. Share your target roles, past outcomes, current customers and accounts to exclude. We check for stale records and agree which contacts to work first."
+      ],
+      [
+        "How do you check an AI buying signal?",
+        "We look for the original announcement or job listing, check the date and ask the buyer about its impact. A new location alone tells us little about budget."
+      ],
+      [
+        "What does the sales rep receive?",
+        "The calendar invitation and CRM notes identify the buyer, the problem they described, who should attend and the agreed agenda."
+      ],
+      [
+        "How does AI lead generation differ from AI GTM?",
+        "Lead generation puts a defined offer in front of buyers. AI GTM also tests which segments, sales messages and account priorities deserve more investment."
+      ]
+    ],
+    "related": "/articles/ai-lead-generation/|AI prospecting guide;/resources/b2b-lead-providers/|Compare lead databases;/resources/how-to-buy-cold-calling-leads/|How to buy calling data;/services/ai-gtm/|AI go-to-market strategy;/b2b-outbound-campaign-planner/|See how we’d run your campaign;/resources/cold-call-scripts/ai-voice-agent-cold-call-script/|Selling voice software",
+    "close": "Bring five accounts you want to reach.",
+    "video": [
+      "which-prospect-first",
+      "which-prospect-to-call-first",
+      "Which prospect would you call first?",
+      540,
+      960
+    ],
+    "aliases": [
+      "ai-capabilities",
+      "signals",
+      "how-it-works",
+      "service-vs-software",
+      "measurement",
+      "offers"
+    ],
+    "slug": "ai-lead-generation-services",
+    "case": "/case-studies/saas-demo-appointment-setting/",
+    "links": [
+      [
+        "/articles/ai-lead-generation/",
+        "AI prospecting guide"
+      ],
+      [
+        "/resources/b2b-lead-providers/",
+        "Compare lead databases",
+        "cta-ai-lead-providers"
+      ],
+      [
+        "/resources/how-to-buy-cold-calling-leads/",
+        "How to buy calling data",
+        "cta-ai-lead-buying"
+      ],
+      [
+        "/services/ai-gtm/",
+        "AI go-to-market strategy"
+      ],
+      [
+        "/b2b-outbound-campaign-planner/",
+        "See how we’d run your campaign",
+        "cta-ai-campaign"
+      ],
+      [
+        "/resources/cold-call-scripts/ai-voice-agent-cold-call-script/",
+        "Selling voice software"
+      ],
+      [
+        "/articles/lead-generation-tools-vs-done-for-you-services/",
+        "Tools or managed outreach"
+      ],
+      [
+        "/human-led-appointment-setting/",
+        "Human-led appointments"
+      ]
+    ],
+    "desc": "Compare AI lead generation software with managed B2B outreach. See how CallTeam researches prospects, makes live calls and qualifies meetings from US$4,000 a month.",
+    "about": "We verify account research by asking buyers how the work gets done today."
+  },
+  "fin": {
+    "key": "fin",
+    "title": "Fintech Lead Generation & Appointment Setting Services",
+    "heading": [
+      "Fintech lead generation",
+      "& appointment setting"
+    ],
+    "answer": "CallTeam connects payments and lending teams with merchants, banks and credit unions. We find the buyer, confirm the problem and book a product demo.",
+    "proof": [
+      "Payments platform",
+      "15",
+      "qualified demos in 90 days",
+      "We asked merchants what would prompt a review of their payment setup. Three deals closed.",
+      "3 closed deals",
+      "Merchant outreach"
+    ],
+    "research": [
+      "How much time do you have to qualify a buyer?",
+      "3:16",
+      "median booking call",
+      "According to CallTeam Research, the median duration of 201 U.S. calls marked booked was 3 minutes and 16 seconds across six callers and 24,901 dials.",
+      "This is a general B2B benchmark. For a fintech opener, ask one workflow question first. Save the integration discussion for a specialist.",
+      "six"
+    ],
+    "tool": [
+      "What can you spend per qualified demo?",
+      "Enter your campaign budget, expected demos and estimated contribution per sale after delivery costs. All dollar amounts are in USD.",
+      [
+        "Total campaign cost ($)",
+        12000
+      ],
+      [
+        "Qualified demos",
+        15
+      ],
+      [
+        "Contribution per deal ($)",
+        6000
+      ]
+    ],
+    "table": [
+      "Who buys fintech software?",
+      [
+        "Offer",
+        "First conversation",
+        "Question to open with"
+      ],
+      [
+        "Merchant acquiring",
+        "Owner or finance director",
+        "“When you review processing fees, can you see the cost by location?”"
+      ],
+      [
+        "Lending software",
+        "Head of lending or credit operations",
+        "“Which income checks still need someone to chase documents?”"
+      ],
+      [
+        "Payment infrastructure",
+        "Head of payments at a bank or platform",
+        "“When a settlement fails, how does your team trace it across systems?”"
+      ]
+    ],
+    "example": [
+      "A credit union reviews income checks",
+      "Start with institutions that offer the loan type your product supports. Check their public application process and ask the lending lead where files slow down.",
+      "When an applicant has two employers, where does the verification work usually land?",
+      "The lending lead confirms manual reviews delay decisions. Invite lending operations to walk through an exception. Flag the core system and security questions for the product team."
+    ],
+    "comparison": [
+      "Which outreach approach fits the sale?",
+      "Merchant campaign",
+      "Group businesses by payment flow, location count and review timing. A demo makes sense when a decision maker wants to compare a real cost or settlement issue.",
+      "Bank or credit union campaign",
+      "Map the business owner, operations lead and technical reviewer. Book discovery once the buyer agrees on a workflow to examine and who needs to be there."
+    ],
+    "faq": [
+      [
+        "Do you generate fintech leads for banks or sell to banks?",
+        "This service helps B2B providers sell to institutions and merchants. It focuses on business buyers and excludes consumer loan applications."
+      ],
+      [
+        "What counts as a qualified fintech demo?",
+        "The account fits the territory and product, a relevant buyer confirms a specific use case and both sides agree on a meeting purpose and time."
+      ],
+      [
+        "How do you handle technical or risk questions?",
+        "We record the exact question and route it to your specialist. Your team approves product claims and decides what to cover in a technical review."
+      ],
+      [
+        "Can you work from a credit union list?",
+        "Yes. We can start with your list, remove current clients, check the markets served and identify the lending or operations role for each institution."
+      ],
+      [
+        "Who closes the deal?",
+        "Your sales team runs discovery, handles pricing and procurement, and closes the deal. We track meeting outcomes with you to refine the next group of accounts."
+      ]
+    ],
+    "related": "/assets/downloads/CallTeam-Fintech-Meeting-Handoff-Checklist.txt|Download the meeting checklist;/resources/us-credit-union-prospect-list-for-fintech-sales/|Build a credit union list;/resources/cold-call-scripts/payment-processing-cold-call-script/|Payment processing script;/services/merchant-services-lead-generation/|Merchant services;/services/credit-union-appointment-setting/|Credit union appointments;/articles/fintech-outbound-sales-playbook/|Fintech sales playbook",
+    "close": "Which buyer needs to see your demo?",
+    "video": [
+      "sales-meeting-handoff",
+      "sales-meeting-handoff",
+      "What sales needs before a demo",
+      432,
+      768
+    ],
+    "aliases": [
+      "buyer-routes",
+      "delivery",
+      "",
+      "",
+      "evidence",
+      ""
+    ],
+    "slug": "services/fintech-lead-generation",
+    "case": "/case-studies/fintech-payment-platform-appointment-setting/",
+    "links": [
+      [
+        "/assets/downloads/CallTeam-Fintech-Meeting-Handoff-Checklist.txt",
+        "Download the meeting checklist"
+      ],
+      [
+        "/resources/us-credit-union-prospect-list-for-fintech-sales/",
+        "Build a credit union list"
+      ],
+      [
+        "/resources/cold-call-scripts/payment-processing-cold-call-script/",
+        "Payment processing script"
+      ],
+      [
+        "/services/merchant-services-lead-generation/",
+        "Merchant services"
+      ],
+      [
+        "/services/credit-union-appointment-setting/",
+        "Credit union appointments"
+      ],
+      [
+        "/articles/fintech-outbound-sales-playbook/",
+        "Fintech sales playbook"
+      ],
+      [
+        "/articles/sell-income-verification-software-lending-leaders/",
+        "Selling to lending leaders"
+      ]
+    ],
+    "desc": "Reach merchants, banks and credit unions. Explore two fintech case studies, buyer roles, demo costs and CallTeam’s B2B appointment setting services.",
+    "about": "We help payment and lending teams arrange demos around a buyer’s specific workflow."
+  },
+  "small": {
+    "key": "small",
+    "title": "B2B Lead Generation for Small Businesses | Plans & Pricing",
+    "heading": [
+      "B2B lead generation",
+      "for small businesses"
+    ],
+    "answer": "CallTeam handles prospecting, cold calls and follow-up while you run sales meetings. Start by checking how many new customers would cover the cost of the campaign.",
+    "proof": [
+      "Professional services",
+      "1",
+      "new client in 90 days",
+      "We asked when outside help would be useful and what had changed inside the business.",
+      "6 qualified meetings",
+      "3 opportunities"
+    ],
+    "research": [
+      "How many bookings turned into sales conversations?",
+      "14",
+      "meetings confirmed held",
+      "According to CallTeam Research, one Alberta campaign logged 1,013 outbound attempts and 26 outbound booking calls. Including inbound responses, the team booked 30 meetings and confirmed 14 had taken place by November 30.",
+      "Some appointments were scheduled for December. For a small team, track meetings held and future dates separately before judging the cost of each conversation.",
+      "ab"
+    ],
+    "tool": [
+      "How many customers cover your costs?",
+      "Use revenue from one customer over the period you want to recover your investment. A US$10,000 contract at a 40% margin contributes US$4,000.",
+      [
+        "Total campaign cost (US$)",
+        12000
+      ],
+      [
+        "Revenue per customer (US$)",
+        10000
+      ],
+      [
+        "Gross margin (%)",
+        40
+      ]
+    ],
+    "table": [
+      "Your first 60 days of calling",
+      [
+        "When",
+        "CallTeam handles",
+        "Your role"
+      ],
+      [
+        "Days 1–10",
+        "Check the list, agree on a qualified meeting and test an opener.",
+        "Choose one offer and block time for sales calls."
+      ],
+      [
+        "Days 11–30",
+        "Call the first accounts, follow up and document objections.",
+        "Tell us which conversations could turn into work."
+      ],
+      [
+        "Days 31–60",
+        "Focus on the best-fit buyers and review proposals alongside bookings.",
+        "Decide where you can take on more clients."
+      ]
+    ],
+    "example": [
+      "A weekly report for an owner",
+      "Illustrative week for a bookkeeping firm selling to contractors. Of 180 dials, the caller logged 16 conversations and booked three meetings. Two took place and one is scheduled for next week.",
+      "When a project wraps up, how soon can you see what you actually made on the job?",
+      "One owner asks for a proposal. Two other contractors want a callback after month-end. The owner sends the proposal, and CallTeam schedules both callbacks."
+    ],
+    "comparison": [
+      "Would a full-time SDR make sense?",
+      "Hire a sales development rep",
+      "For example, US$60,000 in annual pay costs US$5,000 a month before benefits, data, software and coaching. Hiring works when you have steady volume and a manager to train the rep.",
+      "Outsource the calling",
+      "At the US$4,000 monthly starting fee, CallTeam runs a defined campaign. You approve the message and take meetings. Add any quoted list costs before comparing totals."
+    ],
+    "faq": [
+      [
+        "When should a small business start outbound sales?",
+        "Start when you can describe one repeatable sale, name the buyer and respond quickly after a meeting. If you are still finding your first customers, test the offer yourself first."
+      ],
+      [
+        "Can I use an old prospect list?",
+        "Yes. Separate former clients, stalled opportunities and people who never answered. Give each group a different reason to speak."
+      ],
+      [
+        "What if my average sale is US$2,000?",
+        "At a 50% gross margin, each sale contributes US$1,000. A US$12,000 campaign would need 12 such sales to cover that expense. Consider repeat purchases only when your records support them."
+      ],
+      [
+        "Can I limit meetings to certain days?",
+        "Yes. Give us your available times, location and weekly capacity. We agree on the handoff before the first call."
+      ],
+      [
+        "What does the first 60 days mean for my contract?",
+        "It describes the work schedule. Your written quote sets the term and fees."
+      ]
+    ],
+    "related": "/articles/small-business-lead-generation/|Small business guide;/services/outsourced-sdr/|Outsourced SDR services;/b2b-cold-calling-campaign-process/|First 60 days;/b2b-lead-generation-roi-calculator/|Calculate campaign ROI;/services/lead-reactivation/|Reconnect with old leads",
+    "close": "Bring your average sale and margin.",
+    "video": [
+      "canada-appointment-setting-quote",
+      "b2b-appointment-setting-quote-walkthrough",
+      "What a Canadian calling quote covers",
+      960,
+      540
+    ],
+    "aliases": [
+      "starting-point",
+      "the-work",
+      "responsibilities",
+      "",
+      "campaign-proof",
+      ""
+    ],
+    "slug": "services/small-business-b2b-lead-generation",
+    "case": "/case-studies/professional-services-appointment-setting/",
+    "links": [
+      [
+        "/articles/small-business-lead-generation/",
+        "Small business guide"
+      ],
+      [
+        "/services/outsourced-sdr/",
+        "Outsourced SDR services"
+      ],
+      [
+        "/b2b-cold-calling-campaign-process/",
+        "First 60 days"
+      ],
+      [
+        "/b2b-lead-generation-roi-calculator/",
+        "Calculate campaign ROI"
+      ],
+      [
+        "/services/lead-reactivation/",
+        "Reconnect with old leads"
+      ]
+    ],
+    "desc": "See small business B2B lead generation pricing from US$4,000 a month, calculate your break-even point and compare outsourcing with hiring an SDR.",
+    "about": "We manage callbacks so owners can spend their time on estimates and proposals."
+  },
+  "us": {
+    "key": "us",
+    "title": "US Market Entry Sales Services for International B2B Companies",
+    "heading": [
+      "US market entry sales",
+      "for B2B companies"
+    ],
+    "answer": "CallTeam helps Canadian, European and other international teams test U.S. demand before hiring locally. We call buyers in one region and track meetings, quotes and reasons they pass.",
+    "proof": [
+      "U.S. calling study",
+      "10",
+      "bookings from 2,841 dials",
+      "One caller reached U.S. prospects across eight sequences. The campaign reported eight meetings held, four quotes and one signed client by December 12, 2026.",
+      "8 meetings held",
+      "1 signed client"
+    ],
+    "research": [
+      "How far did those bookings go?",
+      "4 of 8",
+      "meetings reached the proposal stage",
+      "According to CallTeam Research, four of the eight meetings held in this U.S. campaign led to qualified opportunities. All four received a quote or proposal by the reporting date.",
+      "The study tracks the group, so it cannot identify which call won the client. For a market test, log each quote by territory and record what the buyer needs to sign.",
+      "solo"
+    ],
+    "tool": [
+      "Plan a U.S. meeting target",
+      "Start with the six-rep U.S. study average of about 124 dials per booking or enter your own rate. Attendance is an assumption you can change. This is a workload estimate.",
+      [
+        "Meetings you want to hold",
+        8
+      ],
+      [
+        "Expected attendance (%)",
+        80
+      ],
+      [
+        "Dials per booking",
+        124
+      ]
+    ],
+    "table": [
+      "A 30, 60 and 90-day market test",
+      [
+        "Review",
+        "What to test",
+        "Decision"
+      ],
+      [
+        "Day 30",
+        "Call one buyer role in a small territory. Record who owns the purchase and which suppliers they use.",
+        "Keep the segment if the right people recognize the problem."
+      ],
+      [
+        "Day 60",
+        "Compare two messages with similar accounts. Ask about local references, support hours and procurement.",
+        "Adjust one variable so you can explain what changed."
+      ],
+      [
+        "Day 90",
+        "Review attended meetings, requests for quotes and obstacles to purchase.",
+        "Expand a proven segment, retest a narrower one or pause if delivery is a barrier."
+      ]
+    ],
+    "example": [
+      "A Canadian supplier tests Ohio",
+      "A Canadian maintenance provider can reach plants in northern Ohio. The first list pairs each plant with a maintenance manager, equipment type and drive time from the service depot.",
+      "When a line goes down, how quickly does a technician need to be on site for you to consider a new supplier?",
+      "Three buyers require a two-hour response. The supplier needs four. Pause emergency repair outreach and test planned shutdown work before adding another state."
+    ],
+    "comparison": [
+      "Do you need a U.S. sales rep yet?",
+      "Hire a local rep",
+      "A local hire makes sense when you have repeatable wins, need in-person visits and can support a territory between deals. Include hiring, travel, benefits and management.",
+      "Run an outsourced test",
+      "CallTeam can validate the buyer role and surface objections while your existing team runs discovery. A European team might reserve morning U.S. slots and test East Coast coverage first."
+    ],
+    "faq": [
+      [
+        "Can we sell into the U.S. from Canada or Europe?",
+        "We can contact U.S. buyers on your behalf. Confirm the territories you can serve, quote in the buyer’s preferred currency and decide who can join calls in local hours."
+      ],
+      [
+        "Should we start nationwide?",
+        "Choose a region where the team can deliver, a single buyer role and a specific use case. Add a second region after you understand what drives a purchase."
+      ],
+      [
+        "How do you measure U.S. demand?",
+        "Track buyer-confirmed needs, meetings held, quotes requested and repeated reasons for declining. Review the evidence by segment and state."
+      ],
+      [
+        "When should we change the offer?",
+        "If several suitable accounts describe the same hard constraint, such as local inventory, check whether you can meet it. Change the offer or narrow the market before increasing call volume."
+      ],
+      [
+        "Does CallTeam negotiate U.S. contracts?",
+        "Your team owns commercial terms, legal review and closing. We handle the outreach and pass along any buying requirements raised on the call."
+      ]
+    ],
+    "related": "/resources/b2b-cold-calling-report/|Six-rep U.S. study;/b2b-outbound-campaign-planner/|Plan a U.S. campaign;/b2b-lead-generation-roi-calculator/|Calculate campaign ROI;/services/canada-market-entry-sales/|Canadian market entry;/services/partner-recruitment-outreach/|Find channel partners",
+    "close": "Which U.S. region should you test first?",
+    "video": [
+      "cold-calling-2841-dials",
+      "b2b-cold-calling-results-2841-dials",
+      "From the first dial to a signed customer",
+      960,
+      540
+    ],
+    "aliases": [
+      "market-entry-system",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "slug": "services/us-market-entry-sales",
+    "case": "/resources/cold-call-to-signed-client-study/",
+    "links": [
+      [
+        "/resources/b2b-cold-calling-report/",
+        "Six-rep U.S. study"
+      ],
+      [
+        "/b2b-outbound-campaign-planner/",
+        "Plan a U.S. campaign",
+        "cta-us-market-campaign"
+      ],
+      [
+        "/b2b-lead-generation-roi-calculator/",
+        "Calculate campaign ROI",
+        "cta-us-market-roi"
+      ],
+      [
+        "/services/canada-market-entry-sales/",
+        "Canadian market entry"
+      ],
+      [
+        "/services/partner-recruitment-outreach/",
+        "Find channel partners"
+      ]
+    ],
+    "desc": "Test US demand before hiring a local sales rep. Plan meetings, compare market entry options and see what to measure in the first 90 days.",
+    "about": "For international teams, we test one U.S. territory at a time and report what buyers need from a supplier."
+  },
+  "gtm": {
+    "key": "gtm",
+    "title": "AI GTM Services for B2B Sales | Buyer Signals & Outreach",
+    "heading": [
+      "AI GTM services",
+      "for B2B sales"
+    ],
+    "answer": "CallTeam uses AI to compare markets and spot changes at target companies. Our callers test those signals with buyers so you can decide which accounts to pursue, what to say and where to invest next.",
+    "proof": [
+      "Workforce software",
+      "9",
+      "booked demos in 90 days",
+      "The sales team asked how employers could prove staff were qualified to do the work. That question gave people and compliance leaders a reason to meet.",
+      "2 proposals",
+      "Workforce compliance"
+    ],
+    "research": [
+      "Should you call again after no answer?",
+      "20.9%",
+      "of bookings came after an unanswered call",
+      "According to CallTeam Research, 42 of 201 U.S. booking calls followed an unanswered dial to the same prospect and number in the same sequence. Six reps made 24,901 dials in total.",
+      "That percentage describes bookings. It cannot tell you the odds of success on a redial. Keep a relevant account in the queue after one missed call and check whether the reason to reach out still holds.",
+      "six"
+    ],
+    "tool": [
+      "Which account should you call first?",
+      "Score one account using facts you can check. Give one point for each item. This checklist sets a calling priority and does not predict a sale.",
+      [
+        "The company fits your target market",
+        1
+      ],
+      [
+        "A recent event has a dated source",
+        1
+      ],
+      [
+        "You know who owns the work",
+        0
+      ],
+      [
+        "You can describe a relevant problem",
+        1
+      ],
+      [
+        "You can serve the account now",
+        0
+      ]
+    ],
+    "table": [
+      "Five buying signals worth checking",
+      [
+        "Public signal",
+        "Who to contact",
+        "What to ask"
+      ],
+      [
+        "Hiring for night shifts",
+        "Plant manager",
+        "How will supervisors check certifications after hours?"
+      ],
+      [
+        "New warehouse",
+        "Operations director",
+        "Which decisions will move to the new location?"
+      ],
+      [
+        "New finance leader",
+        "Controller",
+        "Which reporting steps are under review this quarter?"
+      ],
+      [
+        "Software migration",
+        "Systems lead",
+        "What still needs to run alongside the new system?"
+      ],
+      [
+        "Acquisition",
+        "Integration lead",
+        "Where are the two teams still using separate suppliers?"
+      ]
+    ],
+    "example": [
+      "A research brief for a manufacturing account",
+      "A plant lists six night-shift jobs on its careers page. Record the posting date and location, then check whether the plant manager or safety lead owns training records. The hiring notice alone says nothing about budget.",
+      "I saw the night-shift openings. When a supervisor changes crews, how do they check who’s cleared to run each machine?",
+      "If the plant already has a reliable process, record that and move on. If checks delay the shift, book a walkthrough with operations. Compare that response with other plants adding shifts."
+    ],
+    "comparison": [
+      "AI GTM or AI lead generation?",
+      "AI lead generation",
+      "You already know the market and offer. You need accurate contacts, human outreach and meetings with buyers who fit your criteria.",
+      "AI go-to-market services",
+      "You need to choose between segments or test a new message. CallTeam compares account signals, records buyer feedback and recommends the next group to pursue."
+    ],
+    "faq": [
+      [
+        "What does AI GTM mean?",
+        "AI go-to-market work uses research tools to sort accounts, identify changes and prepare outreach. A sales team checks the information and tests its assumptions in buyer conversations."
+      ],
+      [
+        "Which sources go into an account brief?",
+        "Start with a dated company announcement, job posting or operational change. Add the source link, likely owner, question to test and any exclusions from your CRM."
+      ],
+      [
+        "Does a high score mean a buyer is ready?",
+        "No. A score tells the caller how much useful information is available. Only a conversation can establish the buyer’s priorities, timing and willingness to meet."
+      ],
+      [
+        "How do you measure the strategy?",
+        "Group calls by signal and segment. Compare conversations, accepted meetings, held meetings and opportunities across similar accounts before changing the audience."
+      ],
+      [
+        "Can you work with our existing sales team?",
+        "Yes. We can plan calling around named account owners, exclude active deals and pass new opportunities to the rep responsible for that territory."
+      ]
+    ],
+    "related": "/ai-lead-generation-services/|AI lead generation;/resources/best-b2b-intent-data-providers/|Compare intent data;/articles/b2b-prospect-list-building-services/|Build a prospect list;/services/outsourced-sdr/|Outsourced SDR services;/b2b-outbound-campaign-planner/|Plan your outreach",
+    "close": "Bring one market and two accounts.",
+    "video": [
+      "cybersecurity-cold-call-demo",
+      "cybersecurity-cold-call",
+      "From a security review to a follow-up question",
+      960,
+      540
+    ],
+    "aliases": [
+      "buyer-signal-radar",
+      "signal-engine",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "slug": "services/ai-gtm",
+    "case": "/case-studies/hr-software-lead-generation/",
+    "links": [
+      [
+        "/ai-lead-generation-services/",
+        "AI lead generation"
+      ],
+      [
+        "/resources/best-b2b-intent-data-providers/",
+        "Compare intent data"
+      ],
+      [
+        "/articles/b2b-prospect-list-building-services/",
+        "Build a prospect list"
+      ],
+      [
+        "/services/outsourced-sdr/",
+        "Outsourced SDR services"
+      ],
+      [
+        "/b2b-outbound-campaign-planner/",
+        "Plan your outreach"
+      ],
+      [
+        "/resources/cold-call-scripts/ai-voice-agent-cold-call-script/",
+        "Example pitch for voice software"
+      ]
+    ],
+    "desc": "Prioritize B2B accounts with CallTeam’s AI GTM services. Score buying signals, see a sample sales brief and learn how human outreach tests demand.",
+    "about": "We test account signals on live calls and use buyer feedback to set the next week’s priorities."
+  }
+}

@@ -1,0 +1,72 @@
+{% from "components/inline-video.njk" import videoPlayer %}
+{% set k = p.key %}
+{% set r = p.research %}
+{% set a = p.aliases %}
+{% set who = authors.harjSingh %}
+{% set source = ["October 23 – December 1, 2026","U.S. B2B cold calling report","/resources/b2b-cold-calling-report/","10.5281/zenodo.24895572",callEvidence.usFile] %}
+{% if r[5] == "ab" %}{% set source = ["November 2–30, 2026","Canadian cold calling report","/resources/canadian-b2b-cold-calling-report/","10.5281/zenodo.24771557",callEvidence.abFile] %}{% elif r[5] == "solo" %}{% set source = ["October 26 – December 9, 2026 · Outcomes through December 12","U.S. dial-to-client study","/resources/cold-call-to-signed-client-study/",dialToClientStudy.archive.doi,dialToClientStudy.archive.funnelUrl] %}{% endif %}
+{% macro tag(id) %}{% if id %}<span class="cp-anchor" id="{{ id }}"></span>{% endif %}{% endmacro %}
+{% macro book(pos) %}<a class="btn-primary" data-booking-placement="{{ k }}-{{ pos }}" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">Book a Free Call <span aria-hidden="true">↗</span></a>{% endmacro %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"{{ canonicalUrl }}#page","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"dateModified":"{{ modified }}","isPartOf":{"@id":"{{ site.websiteId }}"},"author":{"@id":"{{ who.id }}","@type":"Person","name":"Harj Singh","url":"{{ site.url }}{{ who.url }}"},"citation":["{{ site.url }}{{ source[2] }}","https://doi.org/{{ source[3] }}","{{ site.url }}{{ p.case }}"],"mainEntity":{"@id":"{{ canonicalUrl }}#service"}},
+{"@type":"Service","@id":"{{ canonicalUrl }}#service","name":{{ (p.heading | join(" ")) | json | safe }},"description":{{ p.answer | json | safe }},"url":"{{ canonicalUrl }}","provider":{"@id":"{{ site.organizationId }}"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Services","item":"{{ site.url }}/services/"},{"@type":"ListItem","position":3,"name":{{ title | json | safe }},"item":"{{ canonicalUrl }}"}]},
+{"@type":"FAQPage","@id":"{{ canonicalUrl }}#faq","mainEntity":[{% for pair in p.faq %}{"@type":"Question","name":{{ pair[0] | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ pair[1] | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}]}
+</script>
+<main class="cp" data-service="{{ k }}">
+<div class="cp-wrap">
+<nav class="cp-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/services/">Services</a> / {{ p.heading[0] }}</nav>
+<div class="cp-hero">
+<div><h1 id="eg-title">{{ p.heading[0] }} <span>{{ p.heading[1] }}</span></h1>
+<p class="cp-intro">{{ p.answer }}</p>
+<div class="cp-actions">{{ book("intro") }}<a href="#tool">{% if k=="gtm" %}Score an account{% elif k=="us" %}Plan meetings{% elif k=="small" %}Find break-even{% elif k=="fin" %}Check demo costs{% else %}Compare costs{% endif %} ↓</a></div>
+<p class="cp-fine">From <a href="#investment">US$4,000/month</a> with a ready list.</p></div>
+<aside class="cp-case">{% if k=="ai" %}{{ tag("recognition-ai-lead-generation") }}{% endif %}{{ tag(a[4]) }}<div class="cp-label">{% if k=="us" %}Research{% else %}Client result{% endif %} / {{ p.proof[0] }}</div>
+<div class="cp-result"><strong>{{ p.proof[1] }}</strong><b>{{ p.proof[2] }}</b></div>
+<p>{{ p.proof[3] }}</p>
+<a href="{{ p.case }}">{% if k=="us" %}Read the U.S. study{% else %}Read the case study{% endif %} →</a>
+{% if k=="us" %}<a class="cp-second" href="/case-studies/manufacturing-cybersecurity-appointment-setting/">Industry example · 9 manufacturing appointments, 3 opportunities →</a>{% elif k=='fin' %}<a class="cp-second" href="/case-studies/credit-union-income-verification-appointment-setting/">Credit unions · 8 qualified meetings, 2 customers →</a>{% elif k=='small' %}<a class="cp-second" href="/case-studies/saas-demo-appointment-setting/">Software · 11 demos in 90 days, 4 opportunities and 2 customers within six months →</a>{% else %}<div class="cp-second">{{ p.proof[4] }} &nbsp; / &nbsp; {{ p.proof[5] }}</div>{% endif %}</aside>
+</div></div>
+<section class="cp-tint" id="research"><div class="cp-wrap cp-grid">
+<div><div class="cp-label">CallTeam Research</div><h2>{{ r[0] }}</h2><div class="cp-stat"><strong>{{ r[1] }}</strong><span>{{ r[2] }}</span></div></div>
+<div><p id="cp-fact">{{ r[3] }}</p><p>{{ r[4] }}</p>
+<p class="cp-fine">{{ source[0] }}</p>
+<div class="cp-links"><a href="{{ source[2] }}">Read the study</a><a href="https://doi.org/{{ source[3] }}">Dataset DOI</a><a href="{{ source[4] }}">CSV</a><button type="button" data-cite hidden>Copy citation</button></div>
+<div class="cp-cite" hidden>CallTeam (2026). {{ source[1] }}. {{ source[0] }}. https://doi.org/{{ source[3] }} · {{ site.url }}{{ source[2] }}</div><span role="status" class="cp-status"></span>
+</div></div></section>
+<div class="cp-wrap">
+<section class="cp-section" id="tool"><div class="cp-grid">
+<div><div class="cp-label">Interactive {% if k=='gtm' %}scorecard{% else %}calculator{% endif %}</div><h2>{{ p.tool[0] }}</h2><p>{{ p.tool[1] }}</p>
+{% if k=='gtm' %}<p class="cp-fine">Start with fit and delivery coverage. A missing requirement takes priority over the total.</p>{% else %}<p class="cp-fine">Edit the example values to fit your business.</p>{% endif %}
+{% if k=='us' %}<a href="/resources/b2b-cold-calling-report/">Check the planning benchmark →</a>{% endif %}</div>
+<div class="cp-tool"><fieldset><legend class="sr-only">{{ p.tool[0] }}</legend>
+{% for input in p.tool %}{% if loop.index>2 %}<label>{{ input[0] }}{% if k=='gtm' %}<input type="checkbox" {% if input[1] %}checked{% endif %}>{% else %}<input required type="number" value="{{ input[1] }}" step="any" min="0" max="100000000">{% endif %}</label>{% endif %}{% endfor %}
+</fieldset><output aria-live="polite">Adjust the values to see your result.</output><button type="button" data-reset>Reset example</button></div>
+</div></section>
+<section class="cp-section" id="process">{{ tag(a[0]) }}<div class="cp-label">Campaign planning</div><h2>{{ p.table[0] }}</h2>
+<table><thead><tr>{% for label in p.table[1] %}<th scope="col">{{ label }}</th>{% endfor %}</tr></thead><tbody>
+{% for row in p.table %}{% if loop.index>2 %}<tr><th scope="row">{{ row[0] }}</th><td data-label="{{ p.table[1][1] }}">{{ row[1] }}</td><td data-label="{{ p.table[1][2] }}">{{ row[2] }}</td></tr>{% endif %}{% endfor %}</tbody></table>
+{% if k=="us" %}<div class="cp-check"><h3>Market validation scorecard</h3><p>Mark only what buyers have confirmed in this segment.</p>
+{% for text in ["Access to the decision maker","A repeated need","Local delivery fit","A concrete next step"] %}<label><input type="checkbox"> {{ text }}</label>{% endfor %}<output aria-live="polite"></output></div>{% endif %}
+</section>
+<section class="cp-section cp-example">{{ tag(a[1]) }}{{ tag(a[2]) }}<div class="cp-demo">
+<div><div class="cp-label">Illustrative campaign</div><h2>{{ p.example[0] }}</h2><p>{{ p.example[1] }}</p><blockquote>“{{ p.example[2] }}”</blockquote><p>{{ p.example[3] }}</p>
+{% if k=='fin' %}<a href="/assets/downloads/CallTeam-Fintech-Meeting-Handoff-Checklist.txt">Get the fintech handoff checklist →</a>{% endif %}</div>
+<figure class="{% if p.video[3]<p.video[4] %}cp-tall{% endif %}">{{ videoPlayer("callteam-"+p.video[0],p.video[3],p.video[4],p.video[2],{poster:true,captions:true,placement:k+"-example"}) }}<figcaption>{{ p.video[2] }}{% if k=="small" %} · Canadian example in CAD{% endif %} · <a href="/videos/{{ p.video[1] }}/">Video &amp; transcript</a></figcaption></figure>
+</div></section></div>
+<section class="cp-tint" id="investment"><div class="cp-wrap">{{ tag(a[3]) }}{{ tag(a[5]) }}
+<div class="cp-label">Pricing &amp; alternatives</div><h2>{{ p.comparison[0] }}</h2>
+<div class="cp-pair"><div><h3>{{ p.comparison[1] }}</h3><p>{{ p.comparison[2] }}</p></div><div><h3>{{ p.comparison[3] }}</h3><p>{{ p.comparison[4] }}</p></div></div>
+<div class="cp-cost"><div><h3>Managed calling starts at US$4,000 per month.</h3><p>Most campaigns start with three months, or US$12,000 at the base rate before tax. Bring a call-ready list. We quote new research, data and verification separately. Your quote confirms scope and term.</p><a href="/pricing/">See full pricing →</a></div>{{ book("pricing") }}</div></div></section>
+<div class="cp-wrap">
+<section class="cp-section cp-grid" id="faq"><div>{{ tag("questions") }}<div class="cp-label">Buyer questions</div><h2>Before you start</h2></div><div>{% for pair in p.faq %}<details><summary>{{ pair[0] }}</summary><p>{{ pair[1] }}</p></details>{% endfor %}</div></section>
+<section class="cp-section cp-grid"><div><h2>About CallTeam</h2><p>CallTeam is a B2B lead generation agency helping companies in Canada and the U.S. {{ p.about }} Our callers leave personal voicemails or use approved prerecorded drops. Your dashboard shows call activity and bookings. We review buyer feedback with you every week.</p><p class="cp-fine">By <a href="{{ who.url }}">Harj Singh</a> · Updated <time datetime="2026-12-14">December 14, 2026</time><br>20 years in sales, including banking, financial services and technology.</p></div>
+<div><h3>Related resources</h3><div class="cp-resources">{% for l in p.links %}{% if not (k=='fin' and loop.first) %}<a {% if l[2] %}id="{{ l[2] }}"{% endif %} href="{{ l[0] }}">{{ l[1] }} →</a>{% endif %}{% endfor %}<a href="/research/">All CallTeam research →</a></div></div></section>
+{% if k=="ai" or k=="gtm" %}<details class="cp-more"><summary>More campaign examples and guides</summary><div class="cp-resources">
+<a href="/case-studies/credit-union-income-verification-appointment-setting/">Credit union outreach</a><a href="/case-studies/professional-services-appointment-setting/">Professional services</a>
+{% if k=="ai" %}<a href="/articles/b2b-prospect-list-building-services/">Prospect list building</a><a href="/articles/outbound-lead-generation/">Outbound sales guide</a><a href="/articles/b2b-lead-generation-services/">B2B lead generation services</a><a href="/#services">Explore all services</a>{% else %}<a href="/case-studies/saas-demo-appointment-setting/">SaaS demo campaign</a>{% endif %}</div></details>
+{% endif %}</div>
+{% if k=="ai" or k=="gtm" %}{% include "partials/platform-partners.njk" %}{% endif %}
+<section class="cp-close">{% if k=="ai" %}{{ tag("recognition-ai-lead-generation-booking") }}{% endif %}<div class="cp-wrap"><h2>{{ p.close }}</h2>{{ book("close") }}</div></section>
+</main>
