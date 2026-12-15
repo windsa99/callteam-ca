@@ -43,7 +43,7 @@
     ],
     [
       "verdicts",
-      "Blunt verdicts"
+      "Dialer reviews"
     ],
     [
       "trial",
@@ -65,8 +65,8 @@
   "resourceNote": "Recording and AI notes are useful only if your team uses them. Keep optional features separate so you can see what removing them saves.",
   "ctaTitle": "Have the leads?<br>Let CallTeam make the calls.",
   "ctaText": "CallTeam can prepare the list, reach the right people, handle follow-up and book qualified meetings. Bring your offer and target market, and we will map out the calling work.",
-  "reviewed": "10 November 2026",
-  "reviewedIso": "2026-11-10",
+  "reviewed": "14 December 2026",
+  "reviewedIso": "2026-12-14",
   "providers": [
     {
       "id": "trellus",
@@ -351,8 +351,8 @@
       "a": "Yes, if one call at a time fits your list and sales process. Power dialers move through the queue without placing several calls for one rep at once. Compare the time saved with the quality of conversations and follow-up."
     },
     {
-      "q": "Does a parallel dialer guarantee more meetings?",
-      "a": "No. It can reduce time spent waiting for answers, but the list, offer, conversation and follow-up still determine the result. Compare qualified conversations, callbacks and held meetings during the trial."
+      "q": "Should I choose Orum or Trellus for international calling?",
+      "a": "Orum publishes broad country coverage and a nine-seat minimum. Trellus can start at one seat. Ask both to demonstrate calls to your target country, local caller ID and callback routing, then compare the total quote at your expected usage."
     },
     {
       "q": "Can CallTeam make the calls instead?",

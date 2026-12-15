@@ -1,0 +1,140 @@
+{
+  "crm": {
+    "name": "Small-business CRM",
+    "label": "CRM buying guide",
+    "title": "9 small business CRMs",
+    "accent": "Which fit $25 a month?",
+    "lead": "For three people sharing a US$25 monthly budget, Bigin Express comes to US$21 a month when billed annually. Freshsales Growth comes to US$27. If each person has US$25 to spend, you have more options.",
+    "primary": [
+      "#comparison",
+      "Compare all 9 CRMs"
+    ],
+    "secondary": [
+      "#first-week",
+      "Get the setup plan"
+    ],
+    "proof": [
+      "42 booking calls followed an unanswered attempt.",
+      "/resources/b2b-cold-calling-report/",
+      "Check that a callback keeps its owner and due date."
+    ],
+    "tool": "Find plans in budget",
+    "eyebrow": "Monthly cost · USD",
+    "example": "Can a teammate pick up the callback?",
+    "quote": "“We review vendors in March. Call me in the last week of February.”",
+    "action": "During a trial, assign that call to a teammate for February 23. Ask them to find the buyer, reason for calling and due date without opening your inbox. Check that the task survives an export.",
+    "video": [
+      "call-me-next-week",
+      "call-me-next-week",
+      "Agreeing on a callback",
+      432,
+      768
+    ],
+    "about": "When a prospect asks for a call next month, our caller records who asked, why the timing matters and who will follow up. Your team receives that context with the next action.",
+    "cta": "Discuss your CRM handoff"
+  },
+  "role": {
+    "name": "AI cold call roleplay",
+    "label": "SDR coaching guide",
+    "title": "4 AI roleplay tools for",
+    "accent": "cold call openers",
+    "lead": "Start with Hyperbound for a ready-made buyer objection or Yoodli for individual practice. Try PitchMonster for assigned team exercises. If you have Gong Enable, check AI Trainer before paying for another tool.",
+    "primary": [
+      "#comparison",
+      "Compare 4 tools"
+    ],
+    "secondary": [
+      "#field-check",
+      "Copy the scorecard"
+    ],
+    "proof": [
+      "3 minutes 16 seconds",
+      "/resources/b2b-cold-calling-report/",
+      "The median length of a booking call in our U.S. study. Practise what happens after the opener."
+    ],
+    "tool": "Score a practice call",
+    "eyebrow": "Coach’s scorecard",
+    "example": "Run this same exercise in every trial",
+    "quote": "“When a demo gets moved, who makes sure the new date sticks?”",
+    "action": "Have the buyer say, “Our account executive does.” A useful follow-up would be, “What happens if the prospect misses the second invite?” Listen for a pause and a question that uses the buyer’s answer.",
+    "about": "In SDR training we listen to a real call, practise the next question and agree on one change the manager can check on the next recording.",
+    "cta": "Plan an SDR coaching session"
+  },
+  "orum": {
+    "name": "Orum alternatives",
+    "label": "Dialer buying guide",
+    "title": "8 Orum alternatives for",
+    "accent": "US and global calls",
+    "lead": "Orum lists a nine-seat minimum. For a smaller team, compare Trellus and CloudTalk first. If you call overseas, test the destination, the number shown to the buyer and where a return call lands.",
+    "primary": [
+      "#comparison",
+      "Compare 8 alternatives"
+    ],
+    "secondary": [
+      "#buying-questions",
+      "Copy five questions"
+    ],
+    "proof": [
+      "1,023 conversations from 24,901 dials",
+      "/resources/b2b-cold-calling-report/",
+      "Use conversations per caller as one test of a dialer trial."
+    ],
+    "tool": "Compare calling costs",
+    "eyebrow": "Parallel dialing · USD",
+    "example": "What happens when a buyer calls back?",
+    "quote": "“Our team calls London from Toronto. Can you show me the number a buyer sees and let me return the call during the demo?”",
+    "action": "Call a colleague in the target market. Ask them to call the displayed number back. Check which rep receives the call and where the outcome appears in your CRM. Ask for a written rate for that route.",
+    "video": [
+      "which-prospect-first",
+      "which-prospect-to-call-first",
+      "Choosing the first prospect to call",
+      540,
+      960
+    ],
+    "about": "We plan calling lists, make live calls and follow up on buyer requests. Our weekly reviews separate dialing activity, conversations and qualified meetings so the team can see where a campaign loses buyers.",
+    "cta": "Discuss managed calling"
+  },
+  "saas": {
+    "name": "SaaS appointment setting",
+    "label": "SaaS buying guide",
+    "title": "5 SaaS appointment setting companies",
+    "accent": "or booking software?",
+    "lead": "Choose scheduling software if buyers already want a demo and need a time. Hire an agency if someone needs to find the right accounts, reach the buyer and confirm what the demo should cover.",
+    "primary": [
+      "#comparison",
+      "Compare 5 agencies"
+    ],
+    "secondary": [
+      "#demo-handoff",
+      "See a CRM handoff"
+    ],
+    "proof": [
+      "11 qualified demos booked in 90 days",
+      "#callteam-proof",
+      "Four became opportunities. Two customers signed within six months."
+    ],
+    "tool": "Cost per held demo",
+    "eyebrow": "Monthly scenario · USD",
+    "example": "Who does the work before a demo?",
+    "quote": "“Our operations lead needs to see the map. Can your technical lead join to explain how the data gets into our CRM?”",
+    "action": "A scheduling link gives both people a time. An appointment setter can confirm the workflow, invite the technical reviewer and send the account executive the questions before the call.",
+    "about": "We reach software buyers by phone and confirm the problem they want to solve. Our callers can leave a live voicemail or use an approved prerecorded drop. Sales receives the buyer’s priorities and any open questions before the demo.",
+    "cta": "Plan a SaaS campaign"
+  },
+  "cloud": {
+    "name": "Cloud migration discovery",
+    "label": "Technical discovery",
+    "tool": "Build the meeting brief",
+    "eyebrow": "Cloud discovery worksheet",
+    "example": "Start with a single workload",
+    "quote": "“What stops working if the order portal is unavailable at month-end?”",
+    "action": "In this example, the application owner names an inventory feed. The architect still needs to confirm when it runs. Record that open question, who will answer it and the decision it could delay.",
+    "video": [
+      "sales-meeting-handoff",
+      "sales-meeting-handoff",
+      "What to include in a sales handoff",
+      432,
+      768
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{% set d = buyerDecisions[decisionKey] %}
+{% set cloud = decisionKey == "cloud" %}
+{% set solo = cloud or decisionKey == "saas" %}
+{% set report = "/resources/cold-call-to-signed-client-study/" if solo else "/resources/b2b-cold-calling-report/" %}
+{% set doi = dialToClientStudy.archive.doiUrl if solo else "https://doi.org/10.5281/zenodo.24895572" %}
+{% set csv = dialToClientStudy.archive.funnelUrl if solo else callEvidence.usFile %}
+{% if decisionKey == 'role' or decisionKey == 'crm' %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{% if decisionKey == 'role' %}
+{"@type":"FAQPage","@id":"{{ canonicalUrl }}#questions","mainEntity":[{% for faq in guide.faqs %}{"@type":"Question","name":{{ faq.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ faq.a | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+{% else %}
+{"@type":"Article","@id":"{{ canonicalUrl }}#guide","headline":{{ title | json | safe }},"description":{{ description | json | safe }},"dateModified":"{{ modified }}","mainEntityOfPage":{"@id":"{{ canonicalUrl }}#webpage"},"citation":["{{ site.url }}{{ report }}","{{ doi }}"],"author":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"}}
+{% endif %}
+]}
+</script>
+{% endif %}
+{% if not cloud %}
+<nav class="bd-crumb bd-width" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span>/</span>{{ d.name }}</nav>
+{% endif %}
+<section class="bd-start bd-width" aria-labelledby="{% if cloud %}bd-tool-title{% else %}bd-title{% endif %}">
+<div class="bd-copy">
+{% if cloud %}
+<div class="bd-tag">Completed example</div><h2>What should the architect receive?</h2>
+<dl class="bd-sample">
+  <div><dt>Workload</dt><dd>Order portal, owned by the commerce team.</dd></div>
+  <div><dt>Dependency</dt><dd>Nightly inventory feed. Confirm the cut-off with operations.</dd></div>
+  <div><dt>Recovery</dt><dd>Proposed targets of two hours to restore service and 15 minutes of data loss. Approval pending.</dd></div>
+  <div><dt>Next decision</dt><dd>The application owner and architect will decide whether the portal can move in the pilot.</dd></div>
+</dl>
+<a class="bd-action" href="/assets/downloads/CallTeam-Cloud-Migration-Discovery.csv" download>Download the worksheet <span aria-hidden="true">↓</span></a>
+{% else %}
+<p class="bd-tag">{{ d.label }}</p>
+<h1 id="bd-title">{{ d.title }} <span>{{ d.accent }}</span></h1>
+<p class="bd-answer">{{ d.lead }}</p>
+<div class="bd-actions"><a class="bd-action" href="{{ d.primary[0] }}">{{ d.primary[1] }} <span aria-hidden="true">↓</span></a><a class="bd-link" href="{{ d.secondary[0] }}">{{ d.secondary[1] }}</a></div>
+<div class="bd-proof"{% if decisionKey == "saas" %} id="saas-buy-for"{% endif %}><a href="{{ d.proof[1] }}">{{ d.proof[0] }}</a> {{ d.proof[2] }}</div>
+{% endif %}
+</div>
+<div class="bd-tool" data-buyer-tool="{{ decisionKey }}" id="decision-tool">
+<div class="bd-top"><span>{{ d.eyebrow }}</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h8m5 0h5M3 12h3m5 0h10M3 18h11m5 0h2"/><circle cx="13.5" cy="6" r="2"/><circle cx="8.5" cy="12" r="2"/><circle cx="16.5" cy="18" r="2"/></svg></div>
+<h2 id="bd-tool-title">{{ d.tool }}</h2>
+{% if decisionKey == "crm" %}
+<div class="bd-fields">
+<label>Paid users<select data-field="seats"><option value="1">1 user</option><option value="3" selected>3 users</option><option value="5">5 users</option></select></label>
+<label>Monthly budget ($)<input data-field="budget" type="number" inputmode="decimal" min="0" max="100000" step="0.01" value="25" required></label>
+</div>
+<label>Apply this budget to<select data-field="basis"><option value="team">The whole team</option><option value="person">Each user</option></select></label>
+<output aria-live="polite">Bigin Express fits at US$21 per month, billed annually.</output>
+<div class="bd-plan-list">{% for p in smallBusinessCrm.providers %}<a href="#{{ p.id }}" data-name="{{ p.name }} {{ p.plan }}" data-rate="{{ p.rate }}" data-min="{{ p.minimum }}" data-annual="{{ '1' if 'Annual billing' in p.billing else '0' }}" hidden><span>{{ p.name }}</span><b></b></a>{% endfor %}</div>
+<p class="bd-hint">Paid plans only. Annual rates show a monthly equivalent. Taxes, calling and optional extras are separate. <a href="#free-crm">See free plans</a>.</p>
+{% elif decisionKey == 'role' %}
+<p class="bd-scenario">Buyer reply &nbsp; “We already have someone doing that.”</p>
+<div class="bd-options">{% for part in ["Gave a specific reason for calling","Asked one clear question","Paused for the buyer’s answer","Used the reply in the next question","Agreed on a next step or respected a no"] %}<label><input type="checkbox" data-field="step{{ loop.index }}">{{ part }}</label>{% endfor %}</div>
+<output aria-live="polite">0 of 5 observed. Start with a specific reason for calling.</output>
+{% elif decisionKey == 'orum' %}
+<div class="bd-fields">
+<label>Active callers<input type="number" data-field="seats" min="1" max="500" value="5" step="1" required></label>
+<label>Calls to<select data-field="country"><option>United States</option><option>Canada</option><option>United Kingdom</option><option>Other markets</option></select></label>
+</div>
+<label>Extra monthly costs per caller ($)<input type="number" min="0" max="100000" step="0.01" data-field="extras" value="0" required></label>
+<output aria-live="polite">For five callers, request a nine-seat Orum quote. Compare the monthly subscriptions below.</output>
+<p class="bd-hint">Trellus Power + Parallel and CloudTalk Essential + Parallel use monthly rates. Add your number and usage estimates. Coverage needs separate confirmation. <a href="#destinations">Check markets</a>.</p>
+{% elif decisionKey == 'saas' %}
+<label>Monthly spend including extras ($)<input data-field="budget" type="number" min="0" max="10000000" step="0.01" value="4000" required></label>
+<div class="bd-fields">
+<label>Demos booked<input type="number" data-field="booked" min="0" max="100000" step="1" value="10" required></label>
+<label>Demos held<input type="number" data-field="held" min="0" max="100000" step="1" value="8" required></label>
+</div>
+<output aria-live="polite">US$500 per held demo in this example.</output>
+<p class="bd-hint">Example only. Use the same group of bookings for both counts. CallTeam starts at US$4,000 per month with a ready list. Research and extra coverage cost more.</p>
+{% elif cloud %}
+<p class="bd-scenario">Mark each item once the owner has confirmed it.</p>
+<div class="bd-options">{% for part in ["Workload and accountable owner","Systems and data dependencies","Downtime and data loss limits","Data access and operating constraints","Pilot decision, deadline and next owner"] %}<label><input type="checkbox" data-field="step{{ loop.index }}">{{ part }}</label>{% endfor %}</div>
+<output aria-live="polite">0 of 5 confirmed. Start by naming the workload and its owner.</output>
+{% endif %}
+<button type="button" data-bd-reset>Reset</button>
+</div>
+</section>
+{% if decisionKey == 'orum' %}
+<aside id="destinations" class="bd-note bd-width"><strong>Orum or Trellus for international calls?</strong> <a href="https://www.orum.com/pricing">Orum lists the U.S., Canada and 160+ other countries and regions</a>. <a href="https://www.trellus.ai/pricing">Trellus lets you start with one seat</a>. Ask both vendors for the exact destinations, included minutes, local numbers and callback routing in writing before comparing quotes.</aside>
+{% endif %}
+{% if decisionKey == 'role' %}
+<nav class="bd-width bd-mini" aria-label="On this page"><a href="#comparison">Compare tools</a><a href="#field-check">Trial scorecard</a><a href="#questions">FAQs</a><a href="#hire-callteam">SDR training</a></nav>
+{% elif decisionKey == 'orum' %}
+<nav class="lp-jump" aria-label="On this page"><div class="lp-wrap">{% for item in guide.jump %}<a href="#{{ item[0] }}">{{ item[1] }}</a>{% endfor %}</div></nav>
+{% endif %}

@@ -1,19 +1,24 @@
 ---
+articleHeroEvidence: {"text": "In a manufacturing cybersecurity campaign, CallTeam booked nine qualified appointments in 90 days. Three became opportunities.", "href": "/case-studies/manufacturing-cybersecurity-appointment-setting/", "label": "Read the technical sales case"}
+articleIntroInclude: "components/cloud-discovery.njk"
+pageScripts: ["/assets/js/buyer-decision.js"]
+pageStyles: ["/assets/css/buyer-decision.css"]
+decisionKey: "cloud"
 authorKey: "harjSingh"
 layout: layouts/article.njk
 tags: ["articles"]
-title: "Cloud Migration Discovery Questions for Architects and Technical Buyers"
-seoTitle: "Cloud Migration Discovery Questions for Technical Buyers"
-description: "Use cloud migration discovery questions for architects and technical buyers to qualify workloads, dependencies, security, operations, migration waves, and readiness."
+title: "Cloud migration discovery questions and technical checklist"
+seoTitle: "Cloud Migration Discovery Questions & Technical Checklist"
+description: "Collect workloads, dependencies, recovery targets and owners in one cloud migration checklist. See a filled example for an enterprise discovery call."
 date: "2026-08-20"
-modified: "2026-08-20"
+modified: "2026-12-14"
 category: "Cloud Migration Discovery"
 permalink: "/articles/cloud-migration-discovery-questions/"
 canonicalUrl: "https://www.callteam.ca/articles/cloud-migration-discovery-questions/"
 cluster: "Industry and Buyer Playbooks"
 articleType: "Technical buyer playbook"
 topics: ["cloud migration discovery questions", "cloud migration assessment questions", "cloud discovery workshop", "cloud migration questionnaire", "technical discovery questions", "cloud architect sales discovery"]
-quickAnswer: "Cloud migration discovery should establish the business driver, application and infrastructure scope, dependencies, data movement, performance needs, security controls, recovery requirements, target architecture, migration strategy, operating ownership, skills, sequencing, and success criteria. Ask only the questions appropriate to the buyer and stage. A cold call qualifies the technical problem; a working session builds the detailed assessment."
+quickAnswer: "Start with one workload. Ask who owns it, which systems it depends on, how long it can be offline and how much data the business can afford to lose. Record what still needs checking and who will approve the pilot."
 cardsHeading: "Four discovery outcomes that make a technical cloud meeting useful."
 cards:
   - title: "The scope is bounded"
@@ -56,6 +61,10 @@ relatedResources:
     label: "Security guide"
     linkText: "Prepare the security path"
 faqs:
+  - question: "What technical information should I collect for an enterprise cloud migration?"
+    answer: "Record the application owner, business deadline, workload size, upstream and downstream systems, data locations, access requirements and recovery targets. Flag any missing evidence and assign someone to confirm it before the pilot."
+  - question: "How can we get business teams involved in migration discovery?"
+    answer: "Ask the sponsor to name one owner for each critical process. Invite them to validate a specific workflow, agree on a test window and decide what a successful pilot would look like."
   - question: "What questions should you ask during cloud migration discovery?"
     answer: "Ask about business drivers, workload scope, application and infrastructure inventory, dependencies, data, performance, availability, recovery, security, compliance, target state, migration strategy, operating ownership, internal skills, timing, sequencing, economics, and the evidence required for the next decision."
   - question: "How many discovery questions should a cloud seller ask on a cold call?"
@@ -69,6 +78,8 @@ faqs:
   - question: "How is technical cloud discovery different from CIO discovery?"
     answer: "CIO discovery focuses on business outcomes, portfolio priorities, risk, investment logic, governance, and executive sponsorship. Technical discovery examines workload scope, dependencies, architecture, controls, operating requirements, migration patterns, sequencing, and validation. The two paths should inform each other."
 sources:
+  - name: "CallTeam dial-to-client study and campaign outcomes"
+    url: "https://www.callteam.ca/resources/cold-call-to-signed-client-study/"
   - name: "AWS Detailed Application Assessment"
     url: "https://docs.aws.amazon.com/prescriptive-guidance/latest/application-portfolio-assessment-guide/detailed-application-assessment.html"
   - name: "AWS Establishing an Application Portfolio Baseline"
@@ -84,13 +95,13 @@ readNext:
     url: "/articles/sell-complex-software-implementation/"
   - title: "How to Map the Buying Committee for a Complex B2B Sale"
     url: "/articles/map-b2b-buying-committee/"
-callTeamTakeHeading: "Technical discovery should expose uncertainty, not reward the seller for sounding technical."
-callTeamTakeA: "CallTeam does not ask cold callers to impersonate cloud architects. The caller's role is to locate a credible environment, determine whether the buyer owns or influences it, identify the migration stage, surface one material technical or operating question, and book the right working session. Approved terminology can make the conversation precise, but every unknown remains an unknown until a qualified specialist validates it."
-callTeamTakeB: "Our handoff format separates facts, buyer statements, seller inferences, and open technical questions. It captures the workload group, current environment, project trigger, dependencies mentioned, migration stage, security involvement, operations owner, timing, and meeting purpose. That structure gives technical sellers useful context without manufacturing an architecture from public account data."
-aboutHeading: "CallTeam combines global B2B lead generation with disciplined technical-sales qualification."
-aboutCopyA: "CallTeam is a global B2B lead generation company, cold calling agency, and appointment booking partner for businesses selling complex technology and professional services. We support founders, revenue executives, sales leaders, and technical go-to-market teams through B2B appointment setting, human-led outbound calling, outsourced SDR programs, lead reactivation, AI lead generation support, AI GTM services, US market entry sales, SDR training, and the design of repeatable sales processes. AI assists with account research, buyer mapping, relevant signals, and campaign analysis. Trained people remain responsible for live discovery, objection handling, qualification, follow-up, meeting confirmation, and CRM handoff."
-aboutCopyB: "CallTeam supports North American and global campaigns across cloud and IT infrastructure, cybersecurity, enterprise SaaS, ITSM, ERP, fintech, payments, healthcare technology, medical devices, manufacturing, industrial systems, logistics, travel and tourism software, HR technology, corporate learning, accounting, legal support, and other B2B services. Our operating practices reflect international delivery and experience developed in Fortune 100 and Fortune 500 sales environments. When technical, financial, security, procurement, legal, operations, and executive buyers share a decision, CallTeam builds distinct messages and discovery paths for each role while preserving one coherent opportunity story."
-aboutCopyC: "The CallTeam resource center is expanding toward more than 100 practical B2B sales resources for company buyers, founders, cold callers, SDRs, sales managers, and subject-matter experts. It includes original industry cold call scripts, technical discovery guides, buyer playbooks, objection responses, qualification frameworks, campaign plans, founder resources, and commercial decision articles. The purpose is not to publish generic sales advice. Each resource demonstrates how a real campaign can move from account selection and responsible messaging to a qualified conversation, documented buyer context, and an actionable next step."
+callTeamTakeHeading: "What the architect needs from the sales call"
+callTeamTakeA: "Our caller asks which application is changing, why the timing matters and who knows the dependencies. That gives the architect a starting point for the workshop."
+callTeamTakeB: "We separate what the buyer confirmed from the questions the technical team still needs to answer. In the handoff, each open question gets a name and a due date."
+aboutHeading: "How CallTeam qualifies technical sales meetings"
+aboutCopyA: "CallTeam is a B2B lead generation agency helping companies in Canada and the U.S. reach technology buyers through prospect research, live calls and appointment setting."
+aboutCopyB: "Our callers identify the workload, decision makers and open questions. Your sales engineer receives a CRM note and an agreed agenda before the meeting."
+aboutCopyC: "Harj Singh brings 20 years of experience across banking, financial services, SaaS, outbound sales and sales training."
 aboutLinks:
   - title: "Explore outsourced SDR services"
     url: "/services/outsourced-sdr/"

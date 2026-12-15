@@ -1,8 +1,8 @@
 {
   "slug": "best-ai-cold-call-roleplay-tools",
   "shortTitle": "AI Cold Call Roleplay",
-  "checkedIso": "2026-11-16",
-  "checkedDate": "November 16, 2026",
+  "checkedIso": "2026-12-14",
+  "checkedDate": "December 14, 2026",
   "intro": "Compare Hyperbound, Yoodli, PitchMonster and Gong AI Trainer for SDR practice. See what you can try, what needs a quote and how to tell whether the feedback is worth paying for.",
   "verdict": "Try Hyperbound’s free outbound scenarios first. Start with Yoodli if one rep needs delivery practice. Compare PitchMonster for assigned onboarding. Ask about Gong AI Trainer if your team already works in Gong and has access to Enable.",
   "comparisonJump": "Compare four tools",
@@ -95,6 +95,8 @@
   "checkText": ["Buyer and scenario:", "Did the rep state a relevant reason for the call?", "Did the rep pause and listen after the first question?", "Did the response address what the buyer actually said?", "Did the rep agree a next step or end the call cleanly?", "One line or pause to change:", "Second attempt: what improved?"],
   "checkButton": "Copy the scorecard",
   "faqs": [
+    {"q":"Which AI roleplay tool should SDRs use for cold call openers?","a":"Start with a short opener in Hyperbound or Yoodli. Repeat the same exercise in your other shortlisted tools. Check whether the feedback identifies the line that got the buyer talking and suggests a specific change for the next call."},
+    {"q":"Which roleplay tools integrate with Gong?","a":"PitchMonster lists a Gong integration on its plan with call analysis. Gong also offers its own AI Trainer through Enable. Ask for a demonstration of how recordings and feedback move between the tools before buying."},
     {"q":"What is AI cold call roleplay?","a":"A rep speaks to a simulated buyer and practices how to open, handle objections and end the call. Some products grade the attempt against a team rubric."},
     {"q":"What is the best free AI tool to practice cold calls?","a":"Start with Hyperbound’s free prebuilt outbound scenarios or Yoodli Starter’s five lifetime sessions. Try the same exercise and compare the feedback before choosing a paid plan."},
     {"q":"Does Gong have AI sales roleplay?","a":"Yes. Gong documents AI Trainer on Enable. Check access and pricing with your administrator or Gong."},

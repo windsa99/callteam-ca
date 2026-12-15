@@ -1,6 +1,6 @@
 {
-  "reviewed": "8 November 2026",
-  "reviewedIso": "2026-11-08",
+  "reviewed": "14 December 2026",
+  "reviewedIso": "2026-12-14",
   "providers": [
     {
       "id": "bigin",
@@ -218,8 +218,8 @@
   "resource": "FIRST CRM: FIRST-WEEK SETUP\n1. Import 20 real contacts before moving the full list.\n2. Give every active enquiry one owner and a dated next action.\n3. Use a short pipeline: New enquiry, Conversation started, Quote sent, Won, Lost. Adjust it to your actual sales process.\n4. Connect email and check that a real interaction lands on the right record.\n5. Save an overdue-follow-up view. Open it every working day.\n6. Export the sample records and check contacts, notes and open tasks.\n7. Review the week's missing follow-ups before adding more fields or automation.",
   "faqs": [
     {
-      "q": "What is the best CRM for a small business?",
-      "a": "Shortlist Bigin or Less Annoying CRM for a simple first setup, Pipedrive for active deal management, and HubSpot for connected enquiries and sales. Close suits teams that sell mainly by phone."
+      "q": "Which small business CRM can I get for under $25 a month?",
+      "a": "For one paid user, compare Bigin Express at US$7 or Freshsales Growth at US$9 a month with annual billing. For three users sharing a US$25 budget, Bigin Express comes to US$21 a month, paid as US$252 a year."
     },
     {
       "q": "What is the best free CRM for a small business?",

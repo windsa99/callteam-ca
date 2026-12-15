@@ -94,8 +94,22 @@ function mock(clipboard, fallback) {
     const all=pred=>walk(dom,pred),main=all(n=>n.name==='main')[0];
     assert.equal(all(n=>n.name==='h1').length,1);
     assert.equal(walk(main,n=>n.name==='details').length,8);
-    assert.equal(walk(main,n=>n.name==='button').length,1);
-    assert.equal(walk(main,n=>['input','select','textarea','form'].includes(n.name)).length,0);
+    const tool = i===1;
+    const fields = walk(main,n=>['input','select','textarea','form'].includes(n.name));
+    const fieldKeys = fields.map(n=>[n.name, n.attribs['data-field']]);
+    assert.deepEqual(fieldKeys,tool ? [["select","seats"],["input","budget"],["select","basis"]] : []);
+    const box = walk(main,n=>n.attribs?.['data-buyer-tool']==='crm');
+    assert.equal(box.length,tool?1:0);
+    const buttons = walk(main,n=>n.name==='button');
+    assert.equal(buttons.length,tool?3:1);
+    assert.equal(buttons.filter(n=>n.attribs.id==='sg-copy-resource').length,1);
+    if(tool){
+      assert.deepEqual(walk(box[0],n=>['input','select'].includes(n.name)),fields);
+      assert.equal(walk(box[0],n=>n.name==='output' && n.attribs['aria-live']==='polite').length,1);
+      assert.equal(walk(box[0],n=>n.name==='button' && 'data-bd-reset' in n.attribs).length,1);
+      assert.equal(buttons.filter(n=>'data-inline-start' in n.attribs).length,1);
+      assert.equal(all(n=>n.name==='script'&&n.attribs.src==='/assets/js/buyer-decision.js').length,1);
+    }
     assert.equal(text(all(n=>n.attribs&&n.attribs.id==='sg-resource-text')[0]),g.resource);
     assert.equal(all(n=>n.name==='link'&&n.attribs.rel==='canonical')[0].attribs.href,'https://www.callteam.ca/resources/'+slug+'/');
     const ids=all(n=>n.attribs&&n.attribs.id).map(n=>n.attribs.id);assert.equal(ids.length,new Set(ids).size);

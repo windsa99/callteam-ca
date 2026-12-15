@@ -19,7 +19,8 @@
       "@id": "{{ canonicalUrl }}#guide",
       "headline": {{ title | json | safe }},
       "description": {{ description | json | safe }},
-      "dateModified": "{{ guide.checkedIso }}",
+      "dateModified": "{{ guide.checkedIso }}",{% if decisionKey == "role" %}
+      "citation": ["https://www.callteam.ca/resources/b2b-cold-calling-report/", "https://doi.org/10.5281/zenodo.24895572"],{% endif %}
       "author": { "@id": "{{ site.organizationId }}" },
       "publisher": { "@id": "{{ site.organizationId }}" },
       "mainEntityOfPage": { "@id": "{{ canonicalUrl }}#webpage" },
@@ -39,6 +40,7 @@
 }
 </script>
 <main class="lp-page dg-page po-guide" id="simple-guide">
+  {% if decisionKey == "role" %}{% include "components/buyer-decision.njk" %}{% else %}
   <header class="lp-hero-shell">
     <div class="lp-wrap">
       <nav class="lp-breadcrumb" aria-label="Breadcrumb">
@@ -58,15 +60,17 @@
       </div>
     </div>
   </header>
+  {% endif %}
 
   <section class="lp-section" id="comparison">
     <div class="lp-wrap">
       <div class="lp-heading"><h2>{{ guide.comparisonTitle }}</h2><p>{{ guide.comparisonIntro }}</p></div>
       {{ g.table(guide.caption, guide.headers, guide.rows) }}
-      {% if guide.video.position == 'early' %}{% include "components/practical-outbound-video.njk" %}{% endif %}
+      {% if guide.video.position == 'early' %}{% include "components/practical-outbound-video.njk" %}{% if decisionKey == "role" %}<p class="bd-transcript"><a href="{{ guide.video.url }}">Read the opener transcript →</a></p>{% endif %}{% endif %}
     </div>
   </section>
 
+  {% if decisionKey == "role" %}{% include "components/buyer-evidence.njk" %}{% endif %}
   <section class="lp-section lp-paper" id="details">
     <div class="lp-wrap">
       <div class="lp-heading"><h2>{{ guide.detailTitle }}</h2></div>
@@ -114,6 +118,7 @@
     </div>
   </section>
 
+  {% if decisionKey == "role" %}{% include "components/buyer-about.njk" %}{% endif %}
   <section class="lp-section lp-paper lp-close" id="hire-callteam">
     <div class="lp-wrap">
       <div class="lp-close-grid">

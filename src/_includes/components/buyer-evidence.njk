@@ -1,0 +1,32 @@
+{% from "components/inline-video.njk" import videoPlayer %}
+{% set d = buyerDecisions[decisionKey] %}
+{% set solo = decisionKey == "cloud" or decisionKey == "saas" %}
+{% set report = "/resources/cold-call-to-signed-client-study/" if solo else "/resources/b2b-cold-calling-report/" %}
+{% set doi = dialToClientStudy.archive.doiUrl if solo else "https://doi.org/10.5281/zenodo.24895572" %}
+{% set csv = dialToClientStudy.archive.funnelUrl if solo else callEvidence.usFile %}
+<section class="bd-research" id="callteam-research" aria-labelledby="bd-research-title"><div class="bd-width bd-grid">
+<div>
+<p class="bd-tag">According to CallTeam Research</p>
+{% if decisionKey == "crm" %}
+<h2 id="bd-research-title">{{ callEvidence.follow }} of booking calls came after a missed attempt</h2>
+<p>In our U.S. study, {{ callEvidence.after }} of {{ callEvidence.books }} calls marked booked followed an unanswered call in the same sequence. Try finding that earlier attempt in your CRM when the buyer finally picks up.</p>
+{% elif decisionKey == "role" %}
+<h2 id="bd-research-title">What happens after the first 15 seconds?</h2>
+<p>Across {{ callEvidence.books }} U.S. calls marked booked, the median length was {{ callEvidence.mins }} minutes and {{ callEvidence.secs }} seconds. Score the rep on how they use the first answer. A longer call alone earns no extra points.</p>
+{% elif decisionKey == "orum" %}
+<h2 id="bd-research-title">Measure conversations as well as dials</h2>
+<p>Six reps logged {{ callEvidence.conversations }} conversations across {{ callEvidence.calls }} U.S. dials. During a trial, give each dialer a similar list and the same number of caller hours. Compare live conversations, callbacks and booked meetings.</p>
+{% elif decisionKey == "saas" %}
+<h2 id="bd-research-title">Count the meetings that take place</h2>
+<p>In a separate U.S. campaign, one caller recorded {{ callEvidence.flags }} booking calls. The client reported {{ callEvidence.held }} meetings attended and {{ callEvidence.qualified }} qualified opportunities by December 12. Ask agencies to report all three stages for the same group of bookings.</p>
+{% else %}
+<h2 id="bd-research-title">What qualified the meeting?</h2>
+<p>In one U.S. outbound campaign across {{ callEvidence.solo }} dials, {{ callEvidence.qualified }} of {{ callEvidence.held }} attended meetings became qualified opportunities. For a migration call, record which workload is in scope and who can approve the next assessment. The campaign covered other sales work and provides context for the handoff.</p>
+{% endif %}
+<p class="bd-period">{% if solo %}October 26 – December 9, 2026 · Outcomes through December 12{% else %}October 23 – December 1, 2026 · Six U.S. callers{% endif %}</p>
+<div class="bd-sources"><a href="{{ report }}">Read the study</a><a href="{{ doi }}">Dataset DOI</a><a href="{{ csv }}">CSV data</a></div>
+</div>
+<div class="bd-example">
+<div><p class="bd-tag">Worked example</p><h3>{{ d.example }}</h3><blockquote>{{ d.quote }}</blockquote><p>{{ d.action }}</p></div>
+{% if d.video %}<div class="bd-watch">{{ videoPlayer('callteam-'+d.video[0],d.video[3],d.video[4],d.video[2],{poster:true,captions:true,placement:decisionKey+'-example'}) }}<a href="/videos/{{ d.video[1] }}/">Read transcript</a></div>{% endif %}
+</div></div></section>

@@ -1,0 +1,11 @@
+Workload,Discovery question,Example answer for the order portal,Your answer,Evidence to check,Owner,Due date,Status
+,Why move now?,Support agreement ends next quarter,,Contract and deadline,,,Open
+,Who owns the process?,Commerce team,,Service register,,,Open
+,What is in scope?,Order portal and its API,,Application inventory,,,Open
+,What depends on it?,Nightly inventory feed,,Interface map and job schedule,,,Open
+,What downtime can the business accept?,Two hours proposed,,Owner approval,,,Open
+,How much recent data can be lost?,15 minutes proposed,,Recovery test and approval,,,Open
+,Who needs access?,Commerce and operations teams,,Role inventory,,,Open
+,Where must data stay?,Confirm with data owner,,Data policy,,,Open
+,Who supports the service after migration?,Operations lead to confirm,,Support rota,,,Open
+,Who approves the pilot and when?,Application owner and architect at the next workshop,,Pilot scope and decision log,,,Open

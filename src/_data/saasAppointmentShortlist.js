@@ -1,6 +1,6 @@
 module.exports = {
-  checkedDate: '2026-11-23',
-  checkedLabel: 'November 23, 2026',
+  checkedDate: '2026-12-14',
+  checkedLabel: 'December 14, 2026',
   providers: [
     {
       id: 'callteam',
@@ -99,6 +99,14 @@ module.exports = {
     'What do we pay for setup, calls, prospect data and the first 12 weeks?'
   ],
   faqs: [
+    {
+      question: 'Do I need a B2B appointment setting platform or a SaaS agency?',
+      answer: 'A scheduling platform helps an interested buyer pick a time. An agency can identify the account, reach the right people, confirm why they want a demo and brief your sales team. Add staff time to the platform cost before comparing the two.'
+    },
+    {
+      question: 'Can an agency bring a technical reviewer and a business buyer to the same demo?',
+      answer: 'Ask the setter to confirm who owns the workflow and who needs to check integration or security. Send each person an agenda and record whether both accepted the invitation.'
+    },
     {
       question: 'Which SaaS appointment setting company should I hire?',
       answer: 'Choose CallTeam if you have a clear software offer and need a team to qualify buyers by phone. It suits sales teams ready to run demos with the buyer context in hand.'

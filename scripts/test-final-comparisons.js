@@ -12,7 +12,22 @@ for(const [key,guide]of Object.entries(guides)){
  assert.equal(all(n=>n.name==='link'&&n.attribs.rel==='canonical')[0].attribs.href,canonical);
  const title=text(all(n=>n.name==='title')[0]),description=all(n=>n.name==='meta'&&n.attribs.name==='description')[0].attribs.content;
  assert.ok(title.length<=65,title);assert.ok(description.length<=165,description);
- assert.equal(nodes(main,n=>n.name==='button').length,1);assert.equal(nodes(main,n=>['input','select','form','textarea'].includes(n.name)).length,0);
+ const tool = key==='orum';
+    const fields = nodes(main,n=>['input','select','textarea','form'].includes(n.name));
+    const fieldKeys = fields.map(n=>[n.name, n.attribs['data-field']]);
+    assert.deepEqual(fieldKeys,tool ? [["input","seats"],["select","country"],["input","extras"]] : []);
+    const box = nodes(main,n=>n.attribs?.['data-buyer-tool']==='orum');
+    assert.equal(box.length,tool?1:0);
+    const buttons = nodes(main,n=>n.name==='button');
+    assert.equal(buttons.length,tool?3:1);
+    assert.equal(buttons.filter(n=>n.attribs.id==='sg-copy-resource').length,1);
+    if(tool){
+      assert.deepEqual(nodes(box[0],n=>['input','select'].includes(n.name)),fields);
+      assert.equal(nodes(box[0],n=>n.name==='output' && n.attribs['aria-live']==='polite').length,1);
+      assert.equal(nodes(box[0],n=>n.name==='button' && 'data-bd-reset' in n.attribs).length,1);
+      assert.equal(buttons.filter(n=>'data-inline-start' in n.attribs).length,1);
+      assert.equal(all(n=>n.name==='script'&&n.attribs.src==='/assets/js/buyer-decision.js').length,1);
+    }
  const ids=all(n=>n.attribs?.id).map(n=>n.attribs.id);assert.equal(ids.length,new Set(ids).size,'Duplicate ids');
  const graph=all(n=>n.name==='script'&&n.attribs.type==='application/ld+json').flatMap(n=>{const j=JSON.parse(text(n));return j['@graph']||[j]});
  assert.equal(graph.find(n=>n['@type']==='WebPage').url,canonical);assert.equal(graph.find(n=>n['@type']==='Article').dateModified,guide.reviewedIso);
@@ -41,7 +56,7 @@ for(const [key,guide]of Object.entries(guides)){
  const sentences=prose.split(/[.!?](?:\s|$)/).map(s=>s.trim().toLowerCase()).filter(s=>s.split(/\s+/).length>=10);
  assert.deepEqual(sentences.filter((s,i)=>sentences.indexOf(s)!==i),[],'Repeated long sentence');
  assert.ok(fs.readFileSync(path.join(site,'sitemap.xml'),'utf8').includes(canonical));
- rows.push({page:guide.slug,words:text(main).trim().split(/\s+/).length,links:links.length,faqs:8,copyButtons:1,inputs:0,titleLength:title.length,descriptionLength:description.length});
+ rows.push({page:guide.slug,words:text(main).trim().split(/\s+/).length,links:links.length,faqs:8,copyButtons:1,inputs:fields.length,titleLength:title.length,descriptionLength:description.length});
 }
 assert.deepEqual(guides.salesforce.costRows[0],['Salesforce Core','$2,340','$7,020','$11,700']);
 assert.deepEqual(guides.salesforce.costRows.find(r=>r[0].startsWith('HubSpot')),['HubSpot Sales Hub Professional','$2,580','$4,740','$6,900']);
