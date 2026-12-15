@@ -1,4 +1,4 @@
-{# Only the clients with a published campaign appear in this list. #}
+{# Link only the six companies with published campaign results. #}
 {% set featuredCases = collections.namedCaseStudies | groupby("fileSlug") %}
 <ul class="experience-brand-grid client-case-links" aria-label="Companies we’ve worked with">
   {% for slug in ["mainstreet-research-lead-generation", "bellwether-technologies-outbound-client-acquisition", "maxwell-realty-canada-appointment-setting", "homelife-realty-lead-reactivation", "anytime-fitness-membership-reactivation", "maxsold-partnership-outreach"] %}
@@ -7,11 +7,9 @@
       <img src="{{ '/assets/images/experience/maxsold-home.png' if slug == 'maxsold-partnership-outreach' else study.data.client.logo }}" alt="{{ study.data.client.name }}" loading="lazy" decoding="async">
     </a></li>
   {% endfor %}
+  {% if page.url == "/" %}
+    <li><img class="logo-chase" src="/assets/images/experience/chase.svg" alt="Chase Bank" loading="lazy" decoding="async"></li>
+  {% endif %}
+  <li><img class="logo-cibc" src="/assets/images/experience/cibc.png" alt="CIBC" loading="lazy" decoding="async"></li>
+  <li><img class="logo-visa" src="/assets/images/experience/visa.png" alt="Visa" loading="lazy" decoding="async"></li>
 </ul>
-<div class="career-logos">
-  <div>
-    {% if page.url == "/" %}<img src="/assets/images/experience/chase.svg" alt="Chase Bank" loading="lazy" decoding="async">{% endif %}
-    <img src="/assets/images/experience/cibc.png" alt="CIBC" loading="lazy" decoding="async">
-    <img src="/assets/images/experience/visa.png" alt="Visa" loading="lazy" decoding="async">
-  </div>
-</div>

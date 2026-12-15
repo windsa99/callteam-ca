@@ -1,40 +1,39 @@
-.experience-brand-grid.client-case-links {
+.home-client-proof .client-case-links {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-
-.client-case-links li { padding: 0; }
-.client-case-links li a {
-  display: grid;
-  width: 100%;
-  min-width: 0;
-  min-height: 64px;
-  place-items: center;
-  border-radius: 6px;
+.experience-brands-section .client-case-links {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
-.client-case-links li a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
-.client-case-links li:hover { border-color: var(--orange); }
-.client-case-links li a img { width: min(88%, 158px); height: 50px; object-fit: contain; }
-.career-logos, .career-logos > div {
+.experience-brand-grid.client-case-links li {
+  min-height: clamp(72px, 7vw, 96px);
+  padding: 0;
+}
+.home-client-proof .client-case-links li:last-child { grid-column: auto; }
+.client-case-links li a {
   display: flex;
+  align-self: stretch;
   align-items: center;
   justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px 28px;
+  width: 100%;
+  min-width: 0;
+  border-radius: 7px;
 }
-.career-logos {
-  margin-top: 20px;
-  padding: 16px;
-  background: #f6f7f8;
-  border-radius: 8px;
-  color: #242d35;
-  text-align: center;
-  font-size: 14px;
-  line-height: 1.45;
+.client-case-links li a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.client-case-links a:hover { box-shadow: inset 0 0 0 2px var(--orange); }
+.experience-brand-grid.client-case-links img {
+  width: min(82%, 170px);
+  height: 52px;
+  max-height: none;
+  object-fit: contain;
 }
-.career-logos img { width: 72px; height: 32px; object-fit: contain; mix-blend-mode: multiply; }
-@media (max-width: 680px) {
-  .experience-brand-grid.client-case-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .home-client-proof .client-case-links li:last-child { grid-column: auto; }
-  .career-logos > div { gap: 14px; }
-  .career-logos img { width: 56px; height: 30px; }
+.client-case-links li img[src$="/maxwell.png"] { width: min(96%, 196px); height: 70px; }
+.client-case-links li img.logo-chase { width: min(78%, 152px); }
+.client-case-links li img.logo-cibc { width: min(68%, 122px); }
+.client-case-links li img.logo-visa { width: min(62%, 106px); }
+@media (max-width: 640px) {
+  .experience-brands-section .client-case-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-client-proof .client-case-links { gap: 6px; }
+  .experience-brand-grid.client-case-links li { min-height: 62px; }
+  .experience-brand-grid.client-case-links img { height: 38px; }
+  .client-case-links li img[src$="/maxwell.png"] { height: 54px; }
 }
