@@ -10,6 +10,8 @@ contentLanguage: "en-CA"
 date: "2026-12-12"
 pageStyles:
   - "/assets/css/outbound-pillars.css"
+pageScripts:
+  - "/assets/js/research-citations.js"
 ---
 {% from "components/outbound-pillar.njk" import breadcrumbs %}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "CallTeam Research", "url": "https://www.callteam.ca/research/", "publisher": {"@type": "Organization", "name": "CallTeam", "url": "https://www.callteam.ca/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "2027 B2B Cold Calling Report", "url": "https://www.callteam.ca/resources/b2b-cold-calling-report/"}, {"@type": "ListItem", "position": 2, "name": "From 2,841 U.S. Cold Dials to One Signed Client", "url": "https://www.callteam.ca/resources/cold-call-to-signed-client-study/"}, {"@type": "ListItem", "position": 3, "name": "2027 Canadian Cold Calling Report", "url": "https://www.callteam.ca/resources/canadian-b2b-cold-calling-report/"}, {"@type": "ListItem", "position": 4, "name": "Alberta fleet calling update", "url": "https://www.callteam.ca/resources/how-to-book-b2b-appointments-canada/"}, {"@type": "ListItem", "position": 5, "name": "2027 B2B Appointment Setting Outcomes Report", "url": "https://www.callteam.ca/resources/2027-b2b-appointment-setting-outcomes-report/"}, {"@type": "ListItem", "position": 6, "name": "2027 B2B Lead Generation Pricing Report", "url": "https://www.callteam.ca/resources/b2b-lead-generation-pricing-report/"}]}}</script>
@@ -39,25 +41,43 @@ pageStyles:
 #ct-research .rh-benchmarks .op-source-note{margin-top:10px}
 #ct-research .rh-citations dd{min-width:0;overflow-wrap:anywhere}
 #ct-research .rh-citations p{margin:0}
-#ct-research .rh-citations .rh-links{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:5px}
+#ct-research .rh-citations .rh-links{margin-top:5px}
 #ct-research .rh-citations .rh-links a{display:inline-flex;align-items:center;min-height:32px}
 @media(max-width:600px){ #ct-research .rh-citations>div{grid-template-columns:1fr;gap:5px}}
+#ct-research .rh-highlights{display:flex;gap:20px;margin-top:20px;max-width:31rem}
+#ct-research .rh-highlights p{flex:1;margin:0;color:var(--op-muted);font-size:14px;line-height:1.4}
+#ct-research .rh-highlights p+p{border-left:1px solid var(--op-line);padding-left:20px}
+#ct-research .rh-highlights strong{display:block;margin-bottom:4px;color:var(--op-ink);font:900 clamp(24px,2.2vw,30px)/1.1 Archivo,sans-serif}
+#ct-research .rh-links,#ct-research .rh-report{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
+#ct-research .rh-report p{margin:0}
+#ct-research .rh-copy{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:white;color:var(--op-ink);border:1px solid #92928e;border-radius:6px;min-width:141px;min-height:38px;padding:7px 12px;font:600 14px/1.35 Inter,sans-serif}
+#ct-research .rh-copy{margin-left:auto}
+#ct-research .rh-copy:hover,#ct-research .rh-copy:focus-visible{border-color:var(--orange);box-shadow:inset 0 0 0 1px var(--orange)}
+#ct-research .rh-manual{flex-basis:100%;min-width:0}
+#ct-research .rh-manual textarea{display:block;box-sizing:border-box;width:100%;padding:8px;margin-top:6px;font:400 16px/1.4 Inter,sans-serif}
+@media(max-width:600px){ #ct-research .rh-highlights{gap:12px}#ct-research .rh-highlights p+p{padding-left:12px}#ct-research .rh-copy{width:100%;min-height:44px;margin-top:3px}}
 </style>
+{% set e = callEvidence %}
+{% set ab = appointmentOutcomes.latest %}
 <main class="op-page" id="ct-research">
 <header class="op-hero"><div class="op-wrap">
 {{ breadcrumbs("Outbound Sales Library", "/resources/outbound-sales-library/", "Research") }}
 <div class="op-hero-grid"><div>
 <h1>B2B cold calling <span>research</span></h1>
-<p class="op-intro">How many calls lead to a meeting? What happens after the buyer says yes? Explore CallTeam’s U.S. and Canadian campaign data from the first dial through the sales handoff.</p>
+<p class="op-intro">Across <strong>{{ e.calls }} outbound calls</strong> to U.S. prospects, six CallTeam reps averaged <strong>{{ e.per }} dials per logged booking</strong>.</p>
+<div class="rh-highlights">
+  <p><strong>{{ e.follow }}</strong> of booking calls followed an unanswered dial</p>
+  <p><strong><time datetime="PT{{ e.mins }}M{{ e.secs }}S">{{ e.median }}</time></strong> median booking call duration (min:sec)</p>
+</div>
 <div class="op-actions"><a href="#studies" class="op-button">Explore the studies</a><a href="#cite">Cite the data</a></div>
 </div><aside class="op-panel op-panel--dark rh-benchmarks" aria-labelledby="booking-benchmark">
 <h2 id="booking-benchmark">How many cold calls does it take to book a meeting?</h2>
 <dl>
-<div><dt>One Alberta campaign <small>1,013 attempts ÷ 26 calls marked booked</small></dt><dd>39</dd></div>
-<div><dt>Six U.S. callers <small>24,901 dials ÷ 201 calls marked booked</small></dt><dd>124</dd></div>
+<div><dt>Six U.S. callers <small>{{ e.calls }} dials ÷ {{ e.books }} calls marked booked</small></dt><dd>{{ e.per }}</dd></div>
+<div><dt>Alberta campaign in November <small>{{ e.tries }} attempts ÷ {{ e.outbound }} calls marked booked</small></dt><dd>{{ e.abPer }}</dd></div>
 <div><dt>One U.S. caller <small>2,841 dials ÷ 10 calls marked booked</small></dt><dd>284</dd></div>
 </dl>
-<p class="op-source-note">Rounded attempts per logged outbound booking in three samples, not a universal benchmark. Alberta’s 30 total bookings also included inbound responses.</p></aside></div></div></header>
+<p class="op-source-note">Dials per booking are rounded for each sample. The Alberta figure excludes inbound responses.</p></aside></div></div></header>
 <section id="research-platforms" aria-labelledby="platform-heading">
   <div class="op-wrap rp-line">
     <h2 id="platform-heading">Research available on</h2>
@@ -81,9 +101,9 @@ pageStyles:
 </section>
 <section id="studies" class="op-section"><div class="op-wrap"><div class="op-heading"><h2>Choose a research question</h2><p>Planning your calling week? <a href="/articles/how-many-cold-calls-book-b2b-meeting/">Estimate dials for your meeting target</a> using the six-rep U.S. study.</p></div>
 <div class="op-grid">
-<article><h3>Should you try again after no answer?</h3><p>42 of 201 U.S. booking calls followed an unanswered dial to the same prospect and number in the same sequence. This is a share of bookings, not the chance a redial will work.</p><a href="/resources/b2b-cold-calling-report/">Read the six-rep study</a></article>
+<article><h3>Should you try again after no answer?</h3><p>{{ e.after }} of {{ e.books }} U.S. booking calls followed an unanswered dial to the same prospect and number in the same sequence. The study did not measure the odds of booking on a redial.</p><a href="/resources/b2b-cold-calling-report/">Read the six-rep study</a></article>
 <article><h3>How many bookings reached a quote?</h3><p>One caller logged 10 bookings in 2,841 dials. The campaign reported eight meetings held, four quotes or proposals and one signed client by December 12.</p><a href="/resources/cold-call-to-signed-client-study/">Follow the ten bookings</a></article>
-<article><h3>What counts as attendance?</h3><p>An Alberta campaign recorded 30 bookings in November, including inbound responses. The tracker confirmed 14 held by month-end. Some meetings were still ahead.</p><a href="/resources/2027-b2b-appointment-setting-outcomes-report/">Compare reporting dates</a></article>
+<article><h3>How many meetings took place?</h3><p>The Alberta campaign logged <strong>{{ ab.booked }} bookings</strong>, including inbound responses. By <time datetime="{{ ab.cutoff }}">{{ ab.cutoff | readableDate }}</time>, the tracker confirmed <strong>{{ ab.held }} meetings had taken place</strong>. Some were scheduled for later.</p><a href="/resources/2027-b2b-appointment-setting-outcomes-report/">Compare reporting dates</a></article>
 </div></div></section>
 <section id="cite" class="op-section op-alt"><div class="op-wrap"><div class="op-heading"><h2>Download and cite CallTeam data</h2>
 <p>Use the report for context and its dataset DOI for a number. Include the sample, measurement period and denominator. The two Alberta releases overlap, so adding them would count November twice.</p></div>
@@ -100,7 +120,18 @@ pageStyles:
 <div><dt>1,400 attempts · Alberta update</dt><dd>
 <p>CallTeam (2026). <cite>{{ albertaFleetUpdate.title }}</cite>. November 2 to December 3, 2026. Zenodo. <a href="https://doi.org/{{ albertaFleetUpdate.doi }}">{{ albertaFleetUpdate.doi }}</a>.</p>
 <div class="rh-links"><a href="{{ albertaFleetUpdate.pagePath }}">Read the Alberta update</a><a href="{{ albertaFleetUpdate.csvPath }}" download>Download updated Alberta CSV</a></div></dd></div>
-</dl><p class="op-note">For the original U.S. report itself, cite <a href="https://doi.org/10.5281/zenodo.24771482">the archived report</a>.</p></div></section>
+</dl>
+<div class="op-note rh-report">
+  <p>CallTeam (2026). <cite>2027 B2B Cold Calling Report</cite>. Zenodo. <a href="https://doi.org/10.5281/zenodo.24771482">Original U.S. report</a>.</p>
+</div>
+<template id="rh-copy-control">
+  <button type="button" class="rh-copy">
+    <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg>
+    <span>Copy citation</span>
+  </button>
+</template>
+<div class="sr-only" id="rh-copy-status" role="status" aria-live="polite" aria-atomic="true"></div>
+</div></section>
 <section class="op-section"><div class="op-wrap op-split"><div><h2>About CallTeam Research</h2>
 <p>CallTeam is a Calgary-based B2B lead generation and appointment setting agency serving Canada and the United States. We publish aggregate results from our outbound campaigns, not prospect lists, individual call logs or recordings.</p>
 <p>Attempts and booking flags come from call records. Held meetings, quotes and signed clients come from separate campaign records or reporting where available. See how we counted the <a href="/resources/b2b-cold-calling-report/#methodology">six-rep U.S. sample</a>, the <a href="/resources/canadian-b2b-cold-calling-report/#methodology">Alberta campaign</a> and the <a href="/resources/cold-call-to-signed-client-study/#methods">dial-to-client funnel</a>.</p>
