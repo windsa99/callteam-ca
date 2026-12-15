@@ -133,10 +133,10 @@
   },
   "contractor": {
     "name": "Commercial contractors",
-    "label": "Agency comparison for estimators",
+    "label": "For estimators",
     "title": "5 lead generation companies",
     "accent": "for commercial contractors",
-    "lead": "Choose CallTeam for booked walkthroughs with facilities managers. Compare Lead Engine for roofing inspections and Sourci if your team can turn interested email replies into appointments. Before sending an estimator, confirm the trade, site, scope and bid deadline.",
+    "lead": "Choose CallTeam for booked walkthroughs, Lead Engine for roofing inspections or Sourci for email replies. Confirm the site, scope and bid deadline before sending an estimator.",
     "primary": [
       "#compare",
       "Compare 5 companies"
@@ -148,7 +148,7 @@
     "proof": [
       "36 appointments for MaxWell Realty Canada",
       "/case-studies/maxwell-realty-canada-appointment-setting/",
-      "This six-month commercial property campaign involved brokerage teams. For contractors, ask each agency for an example of a bid invitation or confirmed site visit."
+      "This six-month campaign served real estate brokerages. Ask for a sample walkthrough brief for your trade."
     ],
     "eyebrow": "Bid qualification",
     "tool": "Is this job worth a site visit?",
@@ -264,10 +264,10 @@
   },
   "finance": {
     "name": "Financial services",
-    "label": "Client case study · Analyst support",
+    "label": "Case study · Analyst support",
     "title": "Financial services appointment setting",
     "accent": "18 meetings booked in 90 days",
-    "lead": "CallTeam helped a financial research firm reach investment banking and advisory teams. We asked which models, research or deal materials their analysts needed help completing, then arranged conversations about that work.",
+    "lead": "CallTeam booked meetings for a financial research firm by asking investment bankers and advisory teams which models or deal materials they needed help completing.",
     "primary": [
       "#approach",
       "See the opening question"
@@ -279,7 +279,7 @@
     "proof": [
       "What the campaign measured",
       "#campaign-result",
-      "The research firm reported 18 bookings and withheld its name. Attendance and revenue are unknown."
+      "The anonymous firm reported 18 bookings. Attendance and revenue are unknown."
     ],
     "eyebrow": "Meeting handoff checklist",
     "tool": "Is the brief ready for sales?",
