@@ -1,0 +1,57 @@
+.cp.wave{text-align:left;background:#fff;letter-spacing:normal}
+.cp.wave h2,.cp.wave h3,.cp.wave p,.cp.wave figure{margin-left:0;margin-right:0;text-align:left}
+.cp.wave .cp-stat{flex-wrap:wrap;gap:10px 18px}
+.cp.wave .cp-stat strong{font-size:clamp(48px,4.7vw,70px)}
+.cp.wave .cp-stat span{max-width:205px}
+.cp.wave .cp-section.cp-grid{padding:58px 0}
+.cp.wave .cp-section.cp-demo{padding:46px 0}
+.cp.wave .cp-fine{margin:12px 0;font-size:14px}
+.cp.wave .wave-quote{border-top:1px solid #ccc;margin:0;padding:22px 0 0}
+.cp.wave .wave-download{display:inline-block;margin-top:10px}
+.cp.wave select{display:block;width:100%;max-width:100%;margin-top:8px;color:#111;background:white;font:500 16px Inter,Arial,sans-serif;padding:11px 8px;border-radius:5px;border:1px solid #aaa}
+.cp.wave[data-review="lab"] label{display:block}
+.cp.wave .cp-tool input[type="number"]{width:120px;max-width:44%}
+.cp.wave .cp-tool>button{min-height:36px}
+.cp.wave .cp-tall{max-width:210px}
+.cp.wave .cp-tall video{object-fit:contain}
+.cp.wave .cp-grid,.cp.wave .cp-demo{scroll-margin-top:106px}
+.cp.wave .cp-cite{overflow-wrap:anywhere}
+.wave-jump{color:#111;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.wave-jump:hover{color:var(--orange)}
+.wave-jump{font-size:15px;display:inline-block;margin:12px 0 0}
+.cp.wave-card{background:#141414;color:white;border-radius:14px;padding:32px;display:block}
+.cp.wave-card h2,.cp.wave-card h3{color:white;letter-spacing:-.025em;font-size:25px;line-height:1.18;margin:6px 0 12px}
+.cp.wave-card p{font-size:16px;color:#eee;line-height:1.5;margin-bottom:16px}
+.cp.wave-card .cp-label{color:var(--orange)}
+.cp.wave-card .wave-number{display:block;font:900 68px/1 Archivo,sans-serif;color:var(--orange);letter-spacing:-.06em}
+.cp.wave-card a{font-size:15px}
+.cp.wave-card .wave-note{font-size:14px;border-top:1px solid #444;padding-top:16px;margin:18px 0 0}
+@media(max-width:780px){.cp.wave-card{padding:24px}.cp.wave .cp-section.cp-grid,.cp.wave .cp-section.cp-demo{padding:34px 0}.cp.wave .cp-tool input[type=number]{width:90px}.cp.wave .cp-stat strong{font-size:48px}.cp.wave .cp-stat span{font-size:17px}}
+#reactivation-case-studies,#appointment-setting-pillar #appointment-proof{border:0;border-radius:14px;background:#151515;color:#fff}
+#reactivation-case-studies h2,#reactivation-case-studies h3,#appointment-proof h2,#appointment-proof h3{color:#fff}
+#reactivation-case-studies p,#appointment-proof p{color:#f3f3f3}
+#reactivation-case-studies strong,#appointment-proof strong,#appointment-proof h3,#reactivation-case-studies h3{color:var(--orange)}
+#reactivation-case-studies strong,#appointment-proof strong{color:white}
+#reactivation-case-studies article,#appointment-setting-pillar #appointment-proof .appointment-proof-result{border-color:#444}
+#reactivation-case-studies a,#appointment-proof a{color:white;display:block;width:fit-content;margin-top:7px;font-size:14px}
+#reactivation-case-studies a:hover,#appointment-proof a:hover{color:var(--orange)}
+#appointment-setting-pillar .appointment-answer .mp-label{color:#111}
+#appointment-setting-pillar .mp-hero-shell{background:#fff}
+main .hero .btn-primary{color:#111}
+main .hero .btn-primary:hover{color:white;background:#111}
+main .hero .wave-jump{line-height:1.5;margin-top:15px}
+main .hero .cp.wave-card{max-width:510px}
+@media(max-width:780px){
+main .hero:is(.reactivation-hero,.sdr-hero,.training-hero,.lab-hero),#appointment-setting-pillar .mp-hero{padding-top:16px;padding-bottom:32px;gap:26px}
+main .hero h1,#appointment-setting-pillar .mp-hero h1{font-size:clamp(32px,9vw,43px);margin:8px 0 16px}
+main .hero>div>p,main .hero .reactivation-hero-lead,#appointment-setting-pillar .appointment-answer p:last-child{font-size:16px;line-height:1.5;margin:10px 0}
+main .hero .btn-primary,main .hero .btn-secondary{padding:12px 14px;font-size:14px;max-width:100%;text-align:center}
+main .hero .btn-secondary{border:0;min-height:auto;padding:0;text-decoration:underline;text-underline-offset:4px}
+main .hero :is(.sdr-cta-row,.lab-cta-row,.reactivation-cta-row,.training-cta-row){margin:18px 0 0;gap:12px;align-items:flex-start}
+main .hero :is(.lab-hero-proof,.sdr-hero-note,.training-hero-note){margin:10px 0 0}
+main .hero .wave-jump{margin-top:10px}
+#appointment-setting-pillar .mp-actions{margin:18px 0 0;gap:9px}
+}
+main.sdr-page .section-jump-menu > p,main.training-page .training-modules-section h3{color:var(--black)}
+main .reactivation-hero .reactivation-quick-answer p.reactivation-hero-lead{text-wrap:pretty}
+main .hero .highlight{word-spacing:normal}

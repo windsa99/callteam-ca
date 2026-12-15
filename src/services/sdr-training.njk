@@ -1,6 +1,7 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/extension-video.css", "/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css"]
+pageScripts: ["/assets/js/service-review.js"]
+pageStyles: ["/assets/css/extension-video.css", "/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/commercial-proof.css", "/assets/css/service-review.css"]
 permalink: "/services/sdr-training/"
 title: "SDR Training Services"
 seoTitle: "SDR Training Services and Cold Call Coaching | CallTeam"
@@ -15,6 +16,10 @@ faqSchema: |
     "@graph": [
       {
         "@type": "WebPage",
+        "author": {"@type": "Person", "@id": "https://www.callteam.ca/authors/harj-singh/#person", "name": "Harj Singh", "url": "https://www.callteam.ca/authors/harj-singh/"},
+        "citation": ["https://www.callteam.ca/resources/b2b-cold-calling-report/", "https://doi.org/10.5281/zenodo.24895572"],
+        "dateModified": "2026-12-14",
+
         "@id": "https://www.callteam.ca/services/sdr-training/#webpage",
         "url": "https://www.callteam.ca/services/sdr-training/",
         "name": "SDR Training Services and Cold Call Coaching | CallTeam",
@@ -26,7 +31,7 @@ faqSchema: |
         "@type": "Service",
         "@id": "https://www.callteam.ca/services/sdr-training/#service",
         "name": "SDR Training Services",
-        "serviceType": "SDR training, BDR training, cold calling training, outbound sales coaching, cold call scripts, objection handling, qualification, appointment setting, call review, role play, scorecards, and SDR manager coaching",
+        "serviceType": "SDR training and cold call coaching",
         "provider": { "@id": "https://www.callteam.ca/#organization" },
         "areaServed": "Worldwide",
         "url": "https://www.callteam.ca/services/sdr-training/",
@@ -43,6 +48,8 @@ faqSchema: |
       {
         "@type": "FAQPage",
         "mainEntity": [
+          {"@type": "Question", "name": "How do I score an SDR cold call?", "acceptedAnswer": {"@type": "Answer", "text": "Write down the opener, the first buyer answer, the follow-up question, the qualification detail and the agreed next step. Use the same five checks when you review another call."}},
+          {"@type": "Question", "name": "How can a manager tell whether SDR training worked?", "acceptedAnswer": {"@type": "Answer", "text": "Compare a similar sample of calls before and after practice. Track the behaviour you coached and sales acceptance of the meetings. Check for list or offer changes before attributing a difference to training."}},
           {
             "@type": "Question",
             "name": "What is SDR training?",
@@ -91,48 +98,37 @@ faqSchema: |
     <div>
       <div class="training-eyebrow">SDR training and cold call coaching</div>
       <h1>Train your SDRs for the moment <span class="highlight">the buyer answers.</span></h1>
-      <p class="training-hero-lead">More leads will not repair weak sales conversations. CallTeam trains SDRs to open calls, communicate value, listen, handle resistance, qualify properly, and book useful meetings.</p>
-      <p>The work is built around your offer, buyers, scripts, real calls, objections, qualification standard, and managers.</p>
+      <p class="training-hero-lead">CallTeam coaches SDRs and BDRs using their own sales calls. We practise the opener, the next question and the handoff, then give managers a scorecard for the next call.</p>
       <div class="training-cta-row">
-        <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener">Train Your SDR Team</a>
+        <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="train-hero">Train Your SDR Team</a>
         <a href="#field-coaching-loop" class="btn-secondary">See the Coaching System</a>
       </div>
-      <div class="training-hero-note"><span></span>Review the evidence. Practice the moment. Change the next call.</div>
+      <a class="wave-jump" href="#service-tool">Score a sales call ↓</a>
+      <div class="training-hero-note"><span></span>Pricing depends on team size, review time and practice sessions.</div>
     </div>
 
-    <div class="training-console" role="img" aria-label="CallTeam SDR coaching system reviews calls, diagnoses skill gaps, builds practical language, creates practice, scores field behaviour, and reinforces improvement">
-      <div class="training-console-head"><span><i></i> SDR PERFORMANCE LAB</span><strong>COACHING ACTIVE</strong></div>
-      <div class="training-console-call"><small>REAL CALL EVIDENCE</small><strong>Opening · tone · questions · objections · qualification</strong></div>
-      <div class="training-console-arrow">↓</div>
-      <div class="training-console-score">
-        <article><small>DIAGNOSE</small><strong>Find the break</strong></article>
-        <article><small>PRACTICE</small><strong>Build the response</strong></article>
-        <article><small>APPLY</small><strong>Use it live</strong></article>
-      </div>
-      <div class="training-console-arrow">↓</div>
-      <div class="training-console-result"><span><small>FIELD RESULT</small><strong>Stronger conversation</strong></span><b>↻</b><span><small>MANAGER RESULT</small><strong>Repeatable standard</strong></span></div>
-    </div>
+    <aside class="cp wave-card">
+      <div class="cp-label">Campaign example · Cybersecurity</div><strong class="wave-number">9</strong>
+      <h2>appointments in 90 days</h2><p>A cybersecurity campaign focused on factory downtime and recovery. Three conversations advanced to opportunities.</p>
+      <a href="/case-studies/manufacturing-cybersecurity-appointment-setting/">Read the campaign case study →</a>
+      <p class="wave-note">Ask what a shutdown costs the plant before explaining a security service.</p>
+    </aside>
   </section>
+  {% set rev = serviceReviews.train %}
+  {% include "commercial/service-review.njk" %}
+
 
   <section class="training-proof-strip" aria-label="CallTeam in numbers">
     <div class="container-wide">
       <div><strong>650,000+</strong><span>calls made</span></div>
       <div><strong>150+</strong><span>clients served</span></div>
-      <div><strong>Nearly 20 years</strong><span>sales experience</span></div>
+      <div><strong>20 years</strong><span>sales experience</span></div>
     </div>
   </section>
 
   <div class="ctev-training container-wide" id="chrome-sdr-training">{{ extensionLesson("prepare", "sdr-training") }}</div>
 
-  <section class="training-pain-section">
-    <div class="container">
-      <div class="section-label">The expensive truth</div>
-      <h2>You can keep buying leads. Your people can keep losing them.</h2>
-      <p>A company can invest in better data, expensive dialers, email systems, intent tools, automation, appointment setting, and new SDR hires. None of it repairs a salesperson who loses the buyer in the first fifteen seconds.</p>
-      <p>If the SDR sounds scripted, explains too much, misses the objection, asks weak questions, or books a meeting without a business reason, the problem is no longer lead generation. The problem is sales execution.</p>
-      <div class="training-pain-line">The list creates the opportunity to call. The salesperson decides what happens after the buyer answers.</div>
-    </div>
-  </section>
+
 
   <section class="training-definition-section">
     <div class="container-wide">
@@ -147,22 +143,7 @@ faqSchema: |
     </div>
   </section>
 
-  <section class="training-symptoms-section">
-    <div class="container-wide">
-      <div class="section-label">Does your SDR team need training?</div>
-      <h2>The numbers usually show a symptom. The calls reveal the cause.</h2>
-      <div class="training-symptoms-grid">
-        <article><span>01</span><h3>Immediate rejection</h3><p>Buyers shut the call down before the SDR establishes relevance, permission, or a reason to continue.</p></article>
-        <article><span>02</span><h3>Script voice</h3><p>The words may be approved, but pacing, delivery, and sentence structure make the SDR sound automated.</p></article>
-        <article><span>03</span><h3>Product dumping</h3><p>The rep explains features before learning whether the buyer recognizes the problem or cares about the outcome.</p></article>
-        <article><span>04</span><h3>Objection collapse</h3><p>One version of “not interested” ends the call because the SDR cannot explore what the resistance means.</p></article>
-        <article><span>05</span><h3>Weak qualification</h3><p>The SDR books anyone willing to meet or interrogates the buyer so aggressively that useful interest disappears.</p></article>
-        <article><span>06</span><h3>Poor meeting quality</h3><p>The calendar fills with contacts who lack fit, reason, context, authority, timing, or a clear purpose.</p></article>
-        <article><span>07</span><h3>Inconsistent follow up</h3><p>Promises, referrals, later dates, voicemail, unanswered questions, and next actions are not worked properly.</p></article>
-        <article><span>08</span><h3>Manager guesswork</h3><p>Coaching focuses on activity because leaders lack a shared standard for what strong call behaviour sounds like.</p></article>
-      </div>
-    </div>
-  </section>
+
 
   <section id="field-coaching-loop" class="training-loop-section">
     <div class="container-wide">
@@ -251,7 +232,7 @@ faqSchema: |
   <section class="training-scripts-section">
     <div class="container-wide">
       <div class="section-label">Cold call scripts and talk tracks</div>
-      <h2>A script should support judgment, not replace it.</h2>
+      <h2>How to adapt a script during a call</h2>
       <div class="training-scripts-board">
         <article class="weak"><span>WEAK SCRIPT BEHAVIOUR</span><h3>Read the page and hope.</h3><ul><li>Long introduction</li><li>Company history first</li><li>Feature list</li><li>False familiarity</li><li>Generic problem claim</li><li>One rigid objection response</li></ul></article>
         <div class="training-scripts-core"><small>CALLTEAM BUILDS</small><strong>A conversation system</strong><p>Opening options, relevance, proof, questions, objection paths, qualification, meeting asks, voicemail, and follow up.</p></div>
@@ -267,21 +248,7 @@ faqSchema: |
     </div>
   </section>
 
-  <section class="training-quiet-section">
-    <div class="container-wide">
-      <div class="section-label">Quiet Power on the phone</div>
-      <h2>Call control is calm, not loud.</h2>
-      <div class="training-quiet-grid">
-        <article><span>01</span><strong>Slow down.</strong><p>Speed often reveals nerves and makes even good language sound rehearsed.</p></article>
-        <article><span>02</span><strong>Do not fight the objection.</strong><p>Resistance is information. Explore it before deciding whether a response is useful.</p></article>
-        <article><span>03</span><strong>Do not explain from fear.</strong><p>More words rarely repair a buyer who does not yet understand the reason for the call.</p></article>
-        <article><span>04</span><strong>Ask one useful question.</strong><p>A focused question creates more control than a speech filled with assumptions.</p></article>
-        <article><span>05</span><strong>Let silence work.</strong><p>The SDR does not need to fill every pause or rescue the buyer from thinking.</p></article>
-        <article><span>06</span><strong>Exit weak calls cleanly.</strong><p>Respect the buyer, record the truth, and protect time when no useful path exists.</p></article>
-      </div>
-      <div class="training-quiet-line">The strongest SDR is not the person who talks the most. It is the person who remains useful while the conversation becomes uncomfortable.</div>
-    </div>
-  </section>
+
 
   <section class="training-practice-section">
     <div class="container-wide">
@@ -357,20 +324,7 @@ faqSchema: |
     </div>
   </section>
 
-  <section class="training-fit-section">
-    <div class="container-wide">
-      <div class="section-label">Who this is for</div>
-      <h2>Built for teams where the first sales conversation matters.</h2>
-      <div class="training-fit-grid">
-        <article><h3>New SDR teams</h3><p>Create a shared operating standard before weak habits become the normal way calls are made.</p></article>
-        <article><h3>Experienced SDR teams</h3><p>Use current calls to correct drift, sharpen relevance, improve qualification, and raise meeting quality.</p></article>
-        <article><h3>SDRs and BDRs</h3><p>Strengthen prospecting, calling, objections, qualification, meeting setting, follow up, and handoff.</p></article>
-        <article><h3>Founders building outbound</h3><p>Translate product knowledge into a call system that another person can understand, practice, and use.</p></article>
-        <article><h3>SDR managers</h3><p>Replace general feedback with call evidence, scorecards, clear priorities, and repeatable coaching.</p></article>
-        <article><h3>Global teams selling into the US</h3><p>Improve buyer language, call presence, relevance, objection handling, qualification, and US market conversations.</p></article>
-      </div>
-    </div>
-  </section>
+
 
   <section class="training-not-fit-section">
     <div class="container">
@@ -417,6 +371,8 @@ faqSchema: |
       <div class="section-label">SDR training FAQ</div>
       <h2>Questions sales leaders ask before training an SDR or BDR team.</h2>
       <div class="training-faq-list">
+        <details><summary>How do I score an SDR cold call?</summary><p>Write down the opener, the first buyer answer, the follow-up question, the qualification detail and the agreed next step. Use the same five checks when you review another call.</p></details>
+        <details><summary>How can a manager tell whether SDR training worked?</summary><p>Compare a similar sample of calls before and after practice. Track the behaviour you coached and sales acceptance of the meetings. Check for list or offer changes before attributing a difference to training.</p></details>
         <details><summary>What is SDR training?</summary><p>SDR training develops the skills sales development representatives need to research accounts, prepare outreach, open cold calls, communicate relevance, listen, ask questions, handle objections, qualify interest, book useful meetings, record context, and follow up properly.</p></details>
         <details><summary>What should an SDR training program include?</summary><p>A practical program can include offer and buyer knowledge, prospecting, call preparation, openings, tone, pacing, value language, listening, questions, objections, qualification, appointment setting, voicemail, follow up, CRM notes, handoff, role play, call review, scorecards, and manager reinforcement.</p></details>
         <details><summary>Can CallTeam train both SDRs and BDRs?</summary><p>Yes. Companies use the titles differently, but both roles can require stronger outbound prospecting, cold calling, buyer relevance, objection handling, qualification, meeting setting, follow up, and handoff. The work is scoped around the actual responsibilities.</p></details>
@@ -444,10 +400,11 @@ faqSchema: |
     </div>
   </section>
 
+  {% set companyService = rev %}{% include "commercial/agency-profile.njk" %}
   <section class="cta-band training-final-cta">
     <div class="section-label">Change the next real call</div>
     <h2>Give your SDRs more than a script. Give them a <span class="highlight">repeatable way to perform.</span></h2>
     <p>Tell us where the calls are breaking, what your SDRs are hearing, and which behaviour needs to change.</p>
-    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book an SDR Training Diagnostic</a>
+    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener" data-booking-placement="train-call2">Book an SDR Training Diagnostic</a>
   </section>
 </main>

@@ -1,15 +1,18 @@
 ---
 layout: layouts/base.njk
+pageScripts: ["/assets/js/service-review.js"]
 pageStyles:
   - /assets/css/contextual-tools.css
   - /assets/css/section-jump-menu.css
+  - /assets/css/commercial-proof.css
+  - /assets/css/service-review.css
 permalink: "/services/lead-reactivation/"
 title: "B2B Lead Reactivation Services"
 seoTitle: "B2B Lead Reactivation Services | CallTeam"
 description: "Reopen conversations with old B2B leads. CallTeam works your CRM list, follows up, qualifies buyers and books meetings. See campaign results."
 canonicalUrl: "https://www.callteam.ca/services/lead-reactivation/"
 contentLanguage: "en-CA"
-modified: "2026-12-04"
+modified: "2026-12-14"
 socialTitle: "B2B Lead Reactivation Services | CallTeam"
 socialDescription: "Put your old CRM leads back to work with live calls, follow-up and qualified meetings from CallTeam."
 reactivationJumpLinks:
@@ -25,12 +28,15 @@ faqSchema: |
     "@graph": [
       {
         "@type": "WebPage",
+        "author": {"@type": "Person", "@id": "https://www.callteam.ca/authors/harj-singh/#person", "name": "Harj Singh", "url": "https://www.callteam.ca/authors/harj-singh/"},
+        "citation": ["https://www.callteam.ca/resources/b2b-cold-calling-report/", "https://doi.org/10.5281/zenodo.24895572"],
+        "dateModified": "2026-12-14",
+
         "@id": "https://www.callteam.ca/services/lead-reactivation/#webpage",
         "url": "https://www.callteam.ca/services/lead-reactivation/",
         "name": "B2B Lead Reactivation Services | CallTeam",
         "description": "Reopen conversations with old B2B leads. CallTeam works your CRM list, follows up, qualifies buyers and books meetings. See campaign results.",
         "inLanguage": "en-CA",
-        "dateModified": "2026-12-01",
         "isPartOf": { "@id": "https://www.callteam.ca/#website" },
         "about": { "@id": "https://www.callteam.ca/services/lead-reactivation/#service" }
       },
@@ -38,7 +44,7 @@ faqSchema: |
         "@type": "Service",
         "@id": "https://www.callteam.ca/services/lead-reactivation/#service",
         "name": "B2B Lead Reactivation Services",
-        "serviceType": "B2B lead reactivation, CRM lead follow up, dormant opportunity recovery, inbound lead follow up, event lead follow up, human cold calling, lead qualification and appointment booking",
+        "serviceType": "B2B lead reactivation",
         "provider": { "@id": "https://www.callteam.ca/#organization" },
         "areaServed": "Worldwide",
         "url": "https://www.callteam.ca/services/lead-reactivation/",
@@ -55,6 +61,8 @@ faqSchema: |
       {
         "@type": "FAQPage",
         "mainEntity": [
+          {"@type": "Question", "name": "What B2B telemarketing services can help reconnect with inactive prospects?", "acceptedAnswer": {"@type": "Answer", "text": "CallTeam’s lead reactivation service uses live calls to follow up on old inquiries, past quotes and stalled deals. We check what changed, book qualified conversations and update the original CRM record."}},
+          {"@type": "Question", "name": "Where can I find an SDR agency to revive conversations with unresponsive leads?", "acceptedAnswer": {"@type": "Answer", "text": "CallTeam works with existing CRM lists in Canada and the U.S. Ask for a sample call opening, a written follow-up plan and a report that separates callbacks, meetings and records to retire."}},
           {
             "@type": "Question",
             "name": "What are B2B lead reactivation services?",
@@ -1288,6 +1296,7 @@ faqSchema: |
         <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="hero">Book a Free 30-Minute Strategy Call</a>
         <a href="#recovery-engine" class="btn-secondary">See How We Work Your List</a>
       </div>
+      <a class="wave-jump" href="#service-tool">Try the database recovery calculator ↓</a>
     </div>
 
     <aside class="reactivation-results" id="reactivation-case-studies" aria-labelledby="reactivation-results-title">
@@ -1305,12 +1314,15 @@ faqSchema: |
       </article>
     </aside>
   </section>
+  {% set rev = serviceReviews.recover %}
+  {% include "commercial/service-review.njk" %}
+
 
   <section class="reactivation-proof-strip" aria-label="CallTeam in numbers">
     <div class="container-wide">
       <div><strong>650,000+</strong><span>calls made</span></div>
       <div><strong>300M+</strong><span>business contact universe</span></div>
-      <div><strong>Human led</strong><span>live follow up</span></div>
+      <div><strong>Human-led</strong><span>live follow-up</span></div>
       <div><strong>Clear outcomes</strong><span>for every record</span></div>
     </div>
   </section>
@@ -1330,8 +1342,8 @@ faqSchema: |
   <section class="reactivation-problem-section">
     <div class="container-wide">
       <div class="section-label">Where pipeline quietly disappears</div>
-      <h2>You may not need more leads first. You may need somebody to work the ones you already have.</h2>
-      <p class="reactivation-section-intro">Companies keep paying for demand while useful contacts sit untouched. The problem is rarely the CRM itself. The problem is ownership, timing, capacity and follow through.</p>
+      <h2>Which leads are still waiting for a call?</h2>
+      <p class="reactivation-section-intro">Look for overdue callbacks, unanswered enquiries and quotes without a next step. Give each group a clear owner.</p>
       <div class="reactivation-problem-grid">
         <article><span>01</span><h3>Nobody owns the follow up</h3><p>The campaign ended, a seller moved on or the record entered the CRM without a clear person responsible for the next action.</p></article>
         <article><span>02</span><h3>One attempt became a conclusion</h3><p>The contact missed one call or did not answer one email, and the lead was treated as dead before a real conversation happened.</p></article>
@@ -1612,6 +1624,8 @@ faqSchema: |
       <div class="section-label">B2B lead reactivation FAQ</div>
       <h2>Questions companies ask before working an old or neglected lead pool.</h2>
       <div class="reactivation-faq-list">
+        <details><summary>What B2B telemarketing services can help reconnect with inactive prospects?</summary><p>CallTeam’s lead reactivation service uses live calls to follow up on old inquiries, past quotes and stalled deals. We check what changed, book qualified conversations and update the original CRM record.</p></details>
+        <details><summary>Where can I find an SDR agency to revive conversations with unresponsive leads?</summary><p>CallTeam works with existing CRM lists in Canada and the U.S. Ask for a sample call opening, a written follow-up plan and a report that separates callbacks, meetings and records to retire.</p></details>
         <details><summary>What are B2B lead reactivation services?</summary><p>B2B lead reactivation services reconnect with old, dormant, unresponsive or neglected business leads. The work can include auditing and cleaning the data, segmenting the lead pool, preparing the message, human calling, structured follow up, qualification, appointment booking and recording a clear next action.</p></details>
         <details><summary>What is CRM lead reactivation?</summary><p>CRM lead reactivation is the process of identifying inactive contacts and opportunities inside a customer relationship management system, deciding which records still deserve attention, reconnecting with them and returning useful outcomes to the CRM.</p></details>
         <details><summary>What types of leads can CallTeam reactivate?</summary><p>CallTeam can work with old CRM leads, dormant opportunities, previous inquiries, unresponsive inbound leads, event and webinar contacts, past proposals, no decision opportunities, target accounts, referral lists and previous prospecting campaigns.</p></details>
@@ -1642,6 +1656,7 @@ faqSchema: |
     </div>
   </div>
 
+  {% set companyService = rev %}{% include "commercial/agency-profile.njk" %}
   <section class="cta-band reactivation-final-cta">
     <div class="section-label">Recover the pipeline you already earned</div>
     <h2>Stop letting useful leads disappear after the <span class="highlight">first missed follow up.</span></h2>

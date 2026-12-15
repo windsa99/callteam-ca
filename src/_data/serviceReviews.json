@@ -1,0 +1,442 @@
+{
+  "recover": {
+    "key": "recover",
+    "slug": "services/lead-reactivation",
+    "tool": [
+      "Database recovery calculator",
+      "How many meetings could your old leads produce?",
+      "Use one group of leads and your own rates. Start with contacts you can call after removing duplicates, active deals and exclusions. The percentages below are editable examples.",
+      "We multiply eligible contacts by the share you reach, then by the share of conversations that lead to a booking."
+    ],
+    "inputs": [
+      [
+        "Eligible contacts",
+        500,
+        "count"
+      ],
+      [
+        "Contacts reached (%)",
+        20,
+        "pct"
+      ],
+      [
+        "Conversations that book (%)",
+        10,
+        "pct"
+      ],
+      [
+        "Bookings that attend (%)",
+        80,
+        "pct"
+      ]
+    ],
+    "study": [
+      "U.S. B2B cold calling report",
+      "October 23 – December 1, 2026",
+      "/resources/b2b-cold-calling-report/",
+      "10.5281/zenodo.24895572",
+      "/assets/downloads/2027-cold-calling-benchmark-data.csv"
+    ],
+    "research": [
+      "Should you try again after no answer?",
+      "20.9%",
+      "of booking calls followed an unanswered dial",
+      "According to CallTeam Research, 42 of 201 U.S. booking calls came after an unanswered attempt to the same prospect and number in the same sequence. Six reps made 24,901 dials.",
+      "A missed call gives you a reason to try again. It tells you little about the buyer’s interest. This figure describes bookings across U.S. campaigns, so use your own CRM history for the calculator."
+    ],
+    "example": [
+      "Reopening a quote after a budget freeze",
+      "A commercial cleaning company has 80 stalled quotes. Twelve are duplicates, five prospects have opted out and three are already speaking with sales. That leaves 60 contacts to review. Start with buyers who gave a budget date.",
+      "You asked me to check back when the new budget opened. Are you still looking at evening cleaning for both locations?",
+      "The facilities manager asks for a call on Tuesday at 10 a.m. Eastern. Save the time, reason and owner as a callback. Count a meeting only when the buyer agrees to review the scope with sales."
+    ],
+    "video": [
+      "call-me-next-week",
+      "call-me-next-week",
+      "How to agree on a callback",
+      432,
+      768
+    ],
+    "choices": [
+      "Which list should you work first?",
+      "Reactivate existing leads",
+      "Start with a previous inquiry, quote or real conversation. Sort prospects by the reason the deal paused and when a decision was expected.",
+      "Start a new campaign",
+      "Prospect for new accounts if most records are outside your market or you cannot confirm why they are on the list.",
+      "Managed calling starts at US$4,000 a month with a call-ready list. We quote extensive cleanup, enrichment and new research separately.",
+      "/pricing/",
+      "Check what the base rate covers"
+    ],
+    "faq": [
+      [
+        "What B2B telemarketing services can help reconnect with inactive prospects?",
+        "CallTeam’s lead reactivation service uses live calls to follow up on old inquiries, past quotes and stalled deals. We check what changed, book qualified conversations and update the original CRM record."
+      ],
+      [
+        "Where can I find an SDR agency to revive conversations with unresponsive leads?",
+        "CallTeam works with existing CRM lists in Canada and the U.S. Ask for a sample call opening, a written follow-up plan and a report that separates callbacks, meetings and records to retire."
+      ]
+    ],
+    "about": "We reconnect with people who asked for a quote, attended an event or stopped responding. Our callers check the last CRM note, ask what changed and record a callback, a qualified appointment or a reason to close the record.",
+    "cta": "Review your list with us",
+    "serviceName": "B2B lead reactivation",
+    "proofLabel": "How HomeLife booked 18 follow-up appointments and generated 36 webinar registrations",
+    "proofLink": "/case-studies/homelife-realty-lead-reactivation/"
+  },
+  "hire": {
+    "key": "hire",
+    "slug": "services/outsourced-sdr",
+    "tool": [
+      "SDR cost comparison",
+      "Hire an SDR or outsource the work?",
+      "Compare one month in US dollars. Include employer costs, data and coaching time. Change every figure to match your quote and compare similar hours, territories and responsibilities.",
+      "Annual pay plus employer costs, divided by 12, plus monthly tools and manager time. Managed cost includes the fee and extras you enter."
+    ],
+    "inputs": [
+      [
+        "Annual salary (US$)",
+        60000,
+        "money"
+      ],
+      [
+        "Employer costs (% of salary)",
+        20,
+        "pct"
+      ],
+      [
+        "Tools and data per month (US$)",
+        400,
+        "money"
+      ],
+      [
+        "Monthly management time (US$)",
+        600,
+        "money"
+      ],
+      [
+        "Managed monthly fee (US$)",
+        4000,
+        "money"
+      ],
+      [
+        "Monthly agency extras (US$)",
+        0,
+        "money"
+      ]
+    ],
+    "study": [
+      "U.S. B2B cold calling report",
+      "October 23 – December 1, 2026",
+      "/resources/b2b-cold-calling-report/",
+      "10.5281/zenodo.24895572",
+      "/assets/downloads/2027-cold-calling-benchmark-data.csv"
+    ],
+    "research": [
+      "What should an SDR report show?",
+      "124",
+      "dials per recorded booking",
+      "According to CallTeam Research, six reps logged 24,901 U.S. dials, 1,023 conversations and 201 booking calls. Dividing dials by bookings gives about 124.",
+      "Ask for all three counts by buyer group. If one group rarely answers, check the contact data. If people answer but few agree to meet, listen to the pitch and the questions."
+    ],
+    "example": [
+      "A weekly SDR report your sales manager can use",
+      "Illustrative week for a software campaign. The SDR made 360 calls, had 24 conversations and booked three demos. Two buyers attended. One demo is scheduled for next week.",
+      "The controller said invoices get stuck between branches. She wants to walk through one recent exception with your product lead on Thursday.",
+      "The SDR adds the buyer’s words and the agreed agenda to the CRM. The account executive owns the demo and records whether it becomes an opportunity. Review those outcomes with CallTeam each week."
+    ],
+    "video": [
+      "sales-meeting-handoff",
+      "sales-meeting-handoff",
+      "Four details to pass to sales",
+      432,
+      768
+    ],
+    "choices": [
+      "Who should manage the day-to-day work?",
+      "Hire in-house",
+      "A full-time rep can learn a complex product alongside your team. You recruit, train, provide data and coach the rep between calls.",
+      "Use a managed team",
+      "CallTeam runs prospecting, live calls, follow-up, qualification and reporting. Your team approves the offer and handles discovery and closing.",
+      "Use the written scope to compare list preparation, calls, management and CRM updates.",
+      "/pricing/",
+      "Review managed calling prices"
+    ],
+    "faq": [
+      [
+        "How do I compare an outsourced SDR quote with a salary?",
+        "Add employer costs, software, data and management time to the salary. Compare that monthly total with the quoted service fee, paid extras and any work your managers will still own."
+      ],
+      [
+        "What belongs in an outsourced SDR weekly report?",
+        "Ask for dials, conversations, callbacks due, meetings booked, attendance, objections and a named owner for each follow-up. Separate future meetings from those already due."
+      ]
+    ],
+    "about": "We manage prospecting, cold calling and appointment setting for sales teams. Your rep receives a calendar invitation and CRM notes with the buyer’s priorities, timing and decision makers.",
+    "cta": "Compare SDR options with us",
+    "serviceName": "Outsourced SDR and BDR services",
+    "proofLabel": "How we reached manufacturing buyers for a cybersecurity provider",
+    "proofLink": "/case-studies/manufacturing-cybersecurity-appointment-setting/"
+  },
+  "meet": {
+    "key": "meet",
+    "slug": "services/b2b-appointment-setting",
+    "tool": [
+      "Meeting quality check",
+      "What did a qualified meeting cost?",
+      "Use one group of bookings. Remove meetings scheduled for a later date before calculating attendance. Count a rescheduled meeting once and use the same spending period throughout.",
+      "Attendance is meetings held divided by meetings due. Cost per qualified meeting is spend divided by attended meetings that met your criteria."
+    ],
+    "inputs": [
+      [
+        "Campaign spend (US$)",
+        4000,
+        "money"
+      ],
+      [
+        "Meetings booked",
+        12,
+        "count"
+      ],
+      [
+        "Still scheduled for later",
+        2,
+        "count"
+      ],
+      [
+        "Confirmed held",
+        8,
+        "count"
+      ],
+      [
+        "Held and qualified",
+        5,
+        "count"
+      ]
+    ],
+    "study": [
+      "Alberta fleet calling update",
+      "November 2 – December 3, 2026",
+      "/resources/2027-b2b-appointment-setting-outcomes-report/",
+      "10.5281/zenodo.24898461",
+      "/assets/downloads/2027-b2b-appointment-setting-outcomes.csv"
+    ],
+    "research": [
+      "How many bookings have taken place?",
+      "14 of 35",
+      "confirmed held by December 3",
+      "According to CallTeam Research, one Alberta campaign grew from 30 bookings on November 30 to 35 on December 3. Confirmed attendance was 14 at both cutoffs. The counts include inbound responses.",
+      "Some meetings were scheduled for later. You cannot count the remaining 21 as no-shows. A fair attendance report separates future dates from appointments already due."
+    ],
+    "example": [
+      "Would you send this meeting to sales?",
+      "A fleet manager says, “Send me your shop rates.” The company fits, but the reason for a meeting is still unclear.",
+      "When your regular shop is full, who chooses the backup shop and what turnaround would you need?",
+      "A request for a price list stays in follow-up. If the manager wants to compare repair times on Friday, book the review and include vehicle type, location, decision maker and agreed agenda."
+    ],
+    "video": [
+      "canada-appointment-setting-quote",
+      "b2b-appointment-setting-quote-walkthrough",
+      "How to read a Canadian quote · CAD",
+      960,
+      540
+    ],
+    "choices": [
+      "Which appointment setting fee fits?",
+      "Pay per meeting",
+      "Ask what triggers a charge, who replaces a missed appointment and how you can challenge an off-target booking.",
+      "Managed monthly programme",
+      "The team covers prospecting, qualification and follow-up throughout the month. Track what you spend per qualified meeting held.",
+      "Compare both offers against the same qualification rules.",
+      "/lead-generation-proposal-comparison/",
+      "Compare written proposals"
+    ],
+    "faq": [
+      [
+        "What is a good B2B appointment attendance rate?",
+        "Start with your own completed booking periods. Compare similar buyer groups and divide meetings held by those due. Keep future bookings separate and update rescheduled meetings when their new date arrives."
+      ],
+      [
+        "How should we handle a meeting that sales rejects?",
+        "Record the missing qualification detail, such as authority, territory or a real project. Review the call against your agreed rules and update the next handoff."
+      ]
+    ],
+    "about": "We book qualified sales meetings for Canadian and U.S. businesses. Before sending an invitation, we confirm who should attend, what the buyer wants to discuss and when both sides can meet.",
+    "cta": "Talk through your meeting criteria",
+    "serviceName": "B2B appointment setting",
+    "proofLabel": "Read Robert Fyfe’s review of our work with MaxWell Realty Canada",
+    "proofLink": "/case-studies/maxwell-realty-canada-appointment-setting/#client-testimonial"
+  },
+  "train": {
+    "key": "train",
+    "slug": "services/sdr-training",
+    "tool": [
+      "SDR coaching scorecard",
+      "What should your rep practise next?",
+      "Listen to one connected call. Check only the behaviours you heard. The first missing step becomes the next practice exercise. No recording or contact details are needed.",
+      "One point per observed behaviour. Save the score with the exact words the rep used and compare a similar call next week."
+    ],
+    "inputs": [
+      [
+        "Explained the reason for calling",
+        0,
+        "check"
+      ],
+      [
+        "Asked a clear question and paused",
+        0,
+        "check"
+      ],
+      [
+        "Used the buyer’s answer in a follow-up",
+        0,
+        "check"
+      ],
+      [
+        "Confirmed the problem and who owns it",
+        0,
+        "check"
+      ],
+      [
+        "Agreed on a next step or closed the call clearly",
+        0,
+        "check"
+      ]
+    ],
+    "study": [
+      "U.S. B2B cold calling report",
+      "October 23 – December 1, 2026",
+      "/resources/b2b-cold-calling-report/",
+      "10.5281/zenodo.24895572",
+      "/assets/downloads/2027-cold-calling-benchmark-data.csv"
+    ],
+    "research": [
+      "How much can you learn from a short sales call?",
+      "2:17–4:20",
+      "middle half of booking call durations",
+      "According to CallTeam Research, the 25th and 75th percentiles for 201 U.S. booking calls were 2 minutes 17 seconds and 4 minutes 20 seconds.",
+      "Use the recording to find the first useful buyer answer. Check what the rep did next. Call length alone cannot tell you how well a rep sold or how much a training programme helped."
+    ],
+    "example": [
+      "Coach the second question",
+      "The buyer says, “Our reps do their own prospecting.” A rep who immediately asks for a demo misses a chance to learn when prospecting slips.",
+      "When your reps are busy closing deals, who follows up with the companies they called last week?",
+      "Have the rep pause and repeat one detail the buyer gives. On the next five calls, tally how often the rep uses a buyer’s answer before introducing the service."
+    ],
+    "video": [
+      "cold-call-opener",
+      "cold-call-opener-example",
+      "A cold call opener and follow-up question",
+      540,
+      960
+    ],
+    "choices": [
+      "How much coaching do you need?",
+      "One team workshop",
+      "Use a focused session when everyone needs the same opener, objection response or qualification question. Ask for live practice and a revised script.",
+      "Ongoing call reviews",
+      "Choose repeat reviews when reps can do it in practice but miss it on live calls. Agree on the calls sampled and when managers will check progress.",
+      "Training is quoted by team size, call reviews, practice sessions and manager support. Ask for a separate price for additional sessions.",
+      "/articles/cold-call-coaching-scorecard/",
+      "See the full coaching guide"
+    ],
+    "faq": [
+      [
+        "How do I score an SDR cold call?",
+        "Write down the opener, the first buyer answer, the follow-up question, the qualification detail and the agreed next step. Use the same five checks when you review another call."
+      ],
+      [
+        "How can a manager tell whether SDR training worked?",
+        "Compare a similar sample of calls before and after practice. Track the behaviour you coached and sales acceptance of the meetings. Check for list or offer changes before attributing a difference to training."
+      ]
+    ],
+    "about": "We coach sales development reps on the calls they make every day. A manager and rep review a recording, rewrite one question, practise the response and score the same skill on the next five calls.",
+    "cta": "Plan a coaching session",
+    "serviceName": "SDR training and cold call coaching",
+    "proofLabel": "See the cold call coaching scorecard",
+    "proofLink": "/articles/cold-call-coaching-scorecard/"
+  },
+  "lab": {
+    "key": "lab",
+    "slug": "sales-execution-lab",
+    "tool": [
+      "Sales performance diagnostic",
+      "Where do your deals stall?",
+      "Pick the last step that repeatedly goes wrong. Then choose the evidence you have available. Get a specific exercise for your next coaching session.",
+      "This exercise suggests what to inspect first. Compare similar accounts before changing the whole sales process."
+    ],
+    "inputs": [
+      [
+        "What keeps happening?",
+        [
+          "Few buyers answer",
+          "Conversations end early",
+          "Meetings lack a clear purpose",
+          "Proposals stall after discovery",
+          "The team skips follow-up"
+        ],
+        "select"
+      ],
+      [
+        "What can you review?",
+        [
+          "A call recording or transcript",
+          "CRM notes and activity dates",
+          "No recent example yet"
+        ],
+        "select"
+      ]
+    ],
+    "study": [
+      "From 2,841 U.S. cold dials to one signed client",
+      "October 26 – December 9, 2026 · Outcomes through December 12",
+      "/resources/cold-call-to-signed-client-study/",
+      "10.5281/zenodo.25132839",
+      "https://zenodo.org/records/25132839/files/callteam-dial-to-client-funnel-v1.0.0.csv?download=1"
+    ],
+    "research": [
+      "What happens between a meeting and a proposal?",
+      "4 of 8",
+      "held meetings became qualified opportunities",
+      "According to CallTeam Research, one U.S. caller logged 10 bookings from 2,841 dials. Eight meetings took place, four opportunities received quotes and one client signed by December 12.",
+      "Review the difference between a meeting that earned a proposal and one that ended without a next step. This was a calling campaign. Its results provide a coaching example and do not measure training impact."
+    ],
+    "example": [
+      "A proposal is sitting with procurement",
+      "A buyer asks for information after a promising meeting. The rep sends a deck and sets a reminder to check in. The manager asks what decision the material is meant to support.",
+      "For the procurement review, would a cost breakdown or an example of the rollout be more useful?",
+      "If the buyer chooses a cost breakdown, confirm who needs it and when the decision will be reviewed. Inspect the next five opportunities for an agreed action, owner and date."
+    ],
+    "video": [
+      "send-me-information",
+      "send-me-information",
+      "Responding to a request for information",
+      540,
+      960
+    ],
+    "choices": [
+      "Choose the right sales support",
+      "SDR training",
+      "Focus on the first conversation when reps struggle with openers, objections or qualifying buyers.",
+      "Sales Execution Lab",
+      "Work across SDRs, account executives and managers when leads move between teams or deals stall after discovery.",
+      "The Lab is quoted by scope. A proposal should list roles, call and deal reviews, practice sessions, manager follow-up and the cost of extra reviews.",
+      "/services/sdr-training/",
+      "Compare SDR training"
+    ],
+    "faq": [
+      [
+        "How do we know whether we need sales coaching or better leads?",
+        "First check whether the accounts fit and the contact details work. If reps reach the right people but repeatedly lose the conversation at the same point, review that moment together."
+      ],
+      [
+        "What does Sales Execution Lab cost?",
+        "CallTeam prepares a quote based on the roles involved, number of calls and deals to review, practice format and manager support. Bring one current example so we can scope the work."
+      ]
+    ],
+    "about": "In Sales Execution Lab, founders, account executives and managers review calls and open deals together. If a proposal stalls, we check which decision is pending, who owns it and what the buyer agreed to do next.",
+    "cta": "Book a sales diagnostic",
+    "serviceName": "B2B sales coaching and deal reviews",
+    "proofLabel": "See how we track meetings, proposals and signed business",
+    "proofLink": "/resources/cold-call-to-signed-client-study/"
+  }
+}

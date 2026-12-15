@@ -163,7 +163,10 @@
       ]
     ],
     "desc": "Compare AI lead generation software with managed B2B outreach. See how CallTeam researches prospects, makes live calls and qualifies meetings from US$4,000 a month.",
-    "about": "We verify account research by asking buyers how the work gets done today."
+    "about": "We use AI to research accounts and check buying signals. A caller verifies who owns the problem, asks about the current process and books a meeting with a clear agenda.",
+    "serviceName": "AI-assisted B2B lead generation",
+    "proofLabel": "How a real estate data company booked 11 demos",
+    "proofLink": "/case-studies/saas-demo-appointment-setting/"
   },
   "fin": {
     "key": "fin",
@@ -313,7 +316,10 @@
       ]
     ],
     "desc": "Reach merchants, banks and credit unions. Explore two fintech case studies, buyer roles, demo costs and CallTeam’s B2B appointment setting services.",
-    "about": "We help payment and lending teams arrange demos around a buyer’s specific workflow."
+    "about": "We help payments and lending software companies reach merchants, banks and credit unions. Our callers identify who handles the work, ask where it slows down and pass product or integration questions to your team.",
+    "serviceName": "Fintech lead generation and appointment setting",
+    "proofLabel": "How a credit union outreach campaign led to two customers",
+    "proofLink": "/case-studies/credit-union-income-verification-appointment-setting/"
   },
   "small": {
     "key": "small",
@@ -455,7 +461,10 @@
       ]
     ],
     "desc": "See small business B2B lead generation pricing from US$4,000 a month, calculate your break-even point and compare outsourcing with hiring an SDR.",
-    "about": "We manage callbacks so owners can spend their time on estimates and proposals."
+    "about": "We run prospecting and follow-up for business owners who handle their own sales meetings. You get the buyer’s reason for meeting, who will attend and the next step to discuss.",
+    "serviceName": "Small business B2B lead generation",
+    "proofLabel": "How a professional services firm signed a new client in 90 days",
+    "proofLink": "/case-studies/professional-services-appointment-setting/"
   },
   "us": {
     "key": "us",
@@ -599,7 +608,10 @@
       ]
     ],
     "desc": "Test US demand before hiring a local sales rep. Plan meetings, compare market entry options and see what to measure in the first 90 days.",
-    "about": "For international teams, we test one U.S. territory at a time and report what buyers need from a supplier."
+    "about": "We help international B2B teams test demand in a U.S. territory before they hire locally. Our callers find out who buys, which local requirements matter and why a prospect would request a quote.",
+    "serviceName": "US market entry sales",
+    "proofLabel": "Follow one U.S. campaign from 2,841 dials to a signed client",
+    "proofLink": "/resources/cold-call-to-signed-client-study/"
   },
   "gtm": {
     "key": "gtm",
@@ -763,6 +775,9 @@
       ]
     ],
     "desc": "Prioritize B2B accounts with CallTeam’s AI GTM services. Score buying signals, see a sample sales brief and learn how human outreach tests demand.",
-    "about": "We test account signals on live calls and use buyer feedback to set the next week’s priorities."
+    "about": "We use AI to spot changes such as a new location, a hiring push or a software migration. Our callers test those signals with buyers. We compare responses across accounts to decide which market and message to pursue next.",
+    "serviceName": "AI go-to-market strategy and outreach",
+    "proofLabel": "How a workforce software team turned buyer questions into demos",
+    "proofLink": "/case-studies/hr-software-lead-generation/"
   }
 }

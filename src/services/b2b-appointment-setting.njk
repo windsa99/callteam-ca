@@ -1,5 +1,6 @@
 ---
 layout: layouts/base.njk
+pageScripts: ["/assets/js/service-review.js"]
 permalink: "/services/b2b-appointment-setting/"
 title: "B2B Appointment Setting Services in Canada"
 seoTitle: "B2B Appointment Setting Services in Canada | CallTeam"
@@ -13,8 +14,14 @@ pageStyles:
   - "/assets/css/appointment-setting-pillar.css"
   - "/assets/css/process-video-preview.css"
   - "/assets/css/contextual-tools.css"
+  - /assets/css/commercial-proof.css
+  - /assets/css/service-review.css
 awardPlacements: true
 appointmentFaqs:
+  - question: "What is a good B2B appointment attendance rate?"
+    answer: "Start with your own completed booking periods. Compare similar buyer groups and divide meetings held by those due. Keep future bookings separate and update rescheduled meetings when their new date arrives."
+  - question: "How should we handle a meeting that sales rejects?"
+    answer: "Record the missing qualification detail, such as authority, territory or a real project. Review the call against your agreed rules and update the next handoff."
   - question: "What is B2B appointment setting?"
     answer: "B2B appointment setting means reaching business buyers, checking whether they have a reason to speak with your sales team and booking that conversation. Lead generation also covers building and developing the pool of potential buyers."
   - question: "Can CallTeam work in our CRM?"
@@ -36,6 +43,9 @@ appointmentFaqs:
   "@graph": [
     {
       "@type": "WebPage",
+        "author": {"@type": "Person", "@id": "https://www.callteam.ca/authors/harj-singh/#person", "name": "Harj Singh", "url": "https://www.callteam.ca/authors/harj-singh/"},
+        "citation": ["https://www.callteam.ca/resources/2027-b2b-appointment-setting-outcomes-report/", "https://doi.org/10.5281/zenodo.24898461"],
+
       "@id": "{{ canonicalUrl }}#webpage",
       "url": "{{ canonicalUrl }}",
       "name": {{ title | json | safe }},
@@ -108,6 +118,7 @@ appointmentFaqs:
             <a class="mp-button" href="{{ bookingUrl }}" target="_blank" rel="noopener" data-booking-placement="hero">Book a Free 30-Minute Strategy Call</a>
             <a class="mp-text-link" href="#appointment-setting-pricing">From US$4,000 per month with a campaign-ready list</a>
           </div>
+      <a class="wave-jump" href="#service-tool">Calculate cost per qualified meeting ↓</a>
         </div>
 
         <aside class="appointment-proof" id="appointment-proof" aria-labelledby="appointment-proof-title">
@@ -132,7 +143,10 @@ appointmentFaqs:
     </div>
   </div>
 
-  <div class="mp-wrap appointment-layout">
+
+  {% set rev = serviceReviews.meet %}
+  {% include "commercial/service-review.njk" %}
+<div class="mp-wrap appointment-layout">
     <nav class="appointment-rail" aria-label="On this page">
       <p>On this page</p>
       <ul>
@@ -282,6 +296,7 @@ appointmentFaqs:
     </div>
   </div>
 
+  {% set companyService = rev %}{% include "commercial/agency-profile.njk" %}
   <section class="mp-final">
     <div class="mp-wrap">
       <h2>Let’s talk about the buyers you need to reach</h2>

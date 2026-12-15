@@ -1,0 +1,23 @@
+{% set profile = companyService %}
+<section class="ct-profile" id="about-callteam" aria-labelledby="ct-profile-title">
+  <div class="ct-profile-inner">
+    <div class="ct-profile-body">
+      <h2 id="ct-profile-title">About CallTeam</h2>
+      <p>CallTeam is a B2B lead generation agency based in Calgary, Alberta. We help companies in Canada and the U.S. {% if profile.key == "train" or profile.key == "lab" %}train their sales teams and improve how they handle buyer conversations.{% else %}reach business buyers through live cold calling, follow-up and appointment setting.{% endif %}</p>
+      <p>{{ profile.about }}</p>
+      {% if profile.key == "train" or profile.key == "lab" %}
+      <p>Our coaching draws on CallTeam’s outbound work across more than 150 campaigns. We publish our <a href="/research/">calling research and methods</a> so managers can see how we measure sales activity.</p>
+      {% elif profile.key == "meet" %}
+      <p>We track bookings and attendance separately in your dashboard. Each week, we review buyer feedback with your team and agree on the next calls.</p>
+      {% else %}
+      <p>We work from your list or research prospects for you. Callers can leave personal voicemails or approved prerecorded drops. We review your call dashboard, meetings and buyer feedback with you each week.</p>
+      {% endif %}
+    </div>
+    <aside class="ct-profile-source" aria-label="Experience and evidence">
+      <h3>About the author</h3>
+      <p><a href="{{ authors.harjSingh.url }}">{{ authors.harjSingh.name }}</a> brings 20 years of sales experience across banking, financial services and technology, including work with Fortune 100 and Fortune 500 companies.</p>
+      <a class="ct-profile-proof" href="{{ profile.proofLink }}">{{ profile.proofLabel }} <span aria-hidden="true">→</span></a>
+      <p class="ct-profile-date">Updated <time datetime="{{ modified | sitemapDate }}">{{ modified | readableDate }}</time> · <a href="/about/">Meet CallTeam</a></p>
+    </aside>
+  </div>
+</section>

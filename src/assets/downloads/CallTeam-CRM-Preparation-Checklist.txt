@@ -1,0 +1,43 @@
+CALLTEAM    /    CRM PREPARATION CHECKLIST
+Lead reactivation • www.callteam.ca/services/lead-reactivation/
+
+Campaign ___________________________    Owner ___________________
+List date __________________________    Next review _____________
+
+1   CHOOSE ONE STARTING GROUP
+[ ] Pick an offer, territory, lead source and date range.
+[ ] Separate missed inquiries, past quotes, former clients and event leads.
+[ ] Define what would make this conversation useful for the buyer today.
+
+2   KEEP THE FIELDS THAT HELP THE CALLER
+[ ] Stable record ID, company, contact, role and correct phone number.
+[ ] Location, time zone, lead source, record owner and last contact date.
+[ ] Last outcome, reason for the pause, promised follow-up and due date.
+[ ] Contact restrictions, exclusion flags and existing account status.
+[ ] Remove unrelated personal notes and information the caller does not need.
+
+3   PREPARE THE CALL LIST
+[ ] Keep an original export. Work on a dated copy.
+[ ] Merge duplicates without losing notes or contact restrictions.
+[ ] Exclude opt-outs, restricted contacts, wrong numbers and poor-fit accounts.
+[ ] Set aside open deals, current clients and records another rep is handling.
+[ ] Confirm any changed roles and company details before the call.
+[ ] Check a sample with the account owner before sharing the approved list.
+
+Starting records _____  Duplicates _____  Excluded _____  Already active _____
+Remaining for review _____  Verified and ready _____
+Count each record once. Review missing information separately.
+
+4   AGREE ON THE HANDOFF
+[ ] Decide who owns each callback and what makes a meeting qualified.
+[ ] Prepare a specific opening question for each group.
+[ ] Separate no answer, wrong contact, follow-up, booked and do not contact.
+[ ] For callbacks, record the reason, date, local time, time zone and owner.
+[ ] For meetings, record attendees, confirmed need, agenda and invitation.
+[ ] Test one CRM update and confirm it reaches the right owner.
+
+5   REVIEW EACH WEEK
+[ ] Count unique contacts worked separately from total dials.
+[ ] Count conversations, bookings, meetings held and qualified opportunities.
+[ ] Review future dates, overdue tasks and new exclusions before the next call.
+[ ] Compare results by list source and pause reason before expanding.

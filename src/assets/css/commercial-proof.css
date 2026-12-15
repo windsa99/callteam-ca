@@ -8,8 +8,8 @@
 .cp .btn-primary{white-space:nowrap;color:var(--black);padding:14px 22px;background:var(--orange)}
 .cp .btn-primary span{padding-left:15px;font-size:18px}
 .cp .btn-primary:hover{background:var(--black);color:white}
-.cp p{margin:0 0 16px;color:#414141;line-height:1.62}
-.cp .cp-crumb{display:flex;gap:11px;align-items:center;flex-wrap:wrap;padding-top:24px;color:#535353;font-size:13px}
+.cp p{margin:0 0 16px;color:var(--black);line-height:1.62}
+.cp .cp-crumb{display:flex;gap:11px;align-items:center;flex-wrap:wrap;padding-top:24px;color:var(--black);font-size:13px}
 .cp-hero,.cp-grid,.cp-pair,.cp-demo,.cp-cost{display:grid;grid-template-columns:1.25fr 1fr;gap:6%;align-items:center;padding:46px 0 60px}
 .cp h1,.cp h2,.cp h3{margin:0 0 20px;line-height:1.04;letter-spacing:-.043em;text-wrap:balance;color:inherit}
 .cp h1{font-size:clamp(44px,4.75vw,68px)}
@@ -19,7 +19,7 @@
 .cp .cp-intro{font-size:clamp(17px,1.4vw,20px);max-width:585px;line-height:1.55}
 .cp-actions,.cp-links,.cp-close .cp-wrap{display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap;font-size:15px}
 .cp-actions{margin:26px 0 13px}
-.cp .cp-fine,.cp figcaption,.cp-status,.cp-cite{font-size:14px;color:#575757;margin:12px 0 0}
+.cp .cp-fine,.cp figcaption,.cp-status,.cp-cite{font-size:14px;color:var(--black);margin:12px 0 0}
 .cp-case{background:#151515;color:white;padding:clamp(24px,2.7vw,39px);border-radius:14px;position:relative}
 .cp .cp-label{font-size:12px;letter-spacing:.105em;font-weight:700;text-transform:uppercase;display:flex;gap:10px;align-items:center;margin-bottom:16px}
 .cp-label:before{content:'';width:24px;height:3px;background:var(--orange);flex:none}
@@ -80,3 +80,116 @@
 .cp-more .cp-resources{padding:5px 0 22px}
 .cp .platform-partners a{text-decoration:none}
 @media(max-width:500px){.cp-stat{flex-wrap:wrap;gap:10px}.cp-stat span{max-width:190px}.cp .cp-crumb{gap:5px}.cp-case .cp-label{letter-spacing:.06em;font-size:10px}.cp .cp-hero h1{text-wrap:initial}}
+
+/* The ten service templates share this stylesheet. Leave site navigation and other pages alone. */
+main:is(.cp,.reactivation-page,.sdr-page,.mp-page,.training-page,.sales-lab-page) {
+  --grey-text:var(--black);
+  --mp-muted:var(--black);
+  --service-text:var(--black);
+  --intro-size:clamp(18px,1.4vw,20px);
+  --intro-pad:40px;
+  font-family:'Inter',sans-serif;
+  font-optical-sizing:none;
+  color:var(--black);
+}
+main.cp .cp-hero,
+main:is(.reactivation-page,.training-page,.sales-lab-page,.sdr-page) > section.hero,
+#appointment-setting-pillar .mp-hero {
+  min-height:0;
+  align-items:start;
+  padding-block:var(--intro-pad) 52px;
+}
+main:is(.cp,.reactivation-page,.sdr-page,.training-page,.sales-lab-page) :is(.cp-hero,.hero) > div:first-child,
+#appointment-setting-pillar .mp-hero > div:first-child {min-width:0}
+main:is(.cp,.reactivation-page,.sdr-page,.training-page,.sales-lab-page) :is(.cp-hero,.hero) h1,
+#appointment-setting-pillar .mp-hero h1 {
+  font-family:'Archivo',sans-serif;
+  font-size:clamp(42px,4.2vw,60px);
+  font-weight:900;
+  line-height:1.06;
+  letter-spacing:-.028em;
+  word-spacing:.035em;
+  color:var(--black);
+  margin:0 0 20px;
+  text-wrap:balance;
+}
+main.cp .cp-hero p.cp-intro,
+main.reactivation-page .hero .reactivation-quick-answer p.reactivation-hero-lead,
+main.training-page .hero p.training-hero-lead,
+main.sdr-page .sdr-hero p.sdr-hero-lead,
+main.sales-lab-page .hero > div:first-child > p,
+#appointment-setting-pillar .appointment-answer p:last-child {
+  font:400 var(--intro-size)/1.55 'Inter',sans-serif;
+  letter-spacing:normal;
+  color:var(--black);
+  max-width:600px;
+  margin:0;
+}
+main .hero .reactivation-quick-answer .reactivation-eyebrow,
+#appointment-setting-pillar .appointment-answer .mp-label,
+main .hero :is(.training-eyebrow,.sdr-eyebrow) {
+  font:600 12px/1.35 'Inter',sans-serif;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  color:var(--black);
+  margin:0 0 10px;
+}
+main .hero :is(.training-hero-note,.sdr-hero-note,.lab-hero-proof),
+main.sdr-page .sdr-hero > div > p:not(.sdr-hero-lead),
+main.cp .cp-hero .cp-fine {
+  font:400 14px/1.55 'Inter',sans-serif;
+  margin-top:14px;
+  color:var(--black);
+}
+main .hero .lab-hero-proof {font-weight:500}
+main .hero :is(.training-hero-note,.sdr-hero-note) span{margin-top:6px;align-self:start}
+main .hero .btn-primary,main.cp .cp-hero .btn-primary,#appointment-setting-pillar .mp-hero .mp-button {
+  font:600 15px/1.45 'Inter',sans-serif;
+  color:var(--black);
+  background:var(--orange);
+  text-align:center;
+  padding:15px 21px;
+  min-height:52px;
+  max-width:100%;
+  white-space:normal;
+  border:0;
+}
+main .hero .btn-primary:hover,main.cp .cp-hero .btn-primary:hover,#appointment-setting-pillar .mp-hero .mp-button:hover{background:var(--black);color:white}
+main .section-jump-menu>p,main .lab-proof-strip p,main .lab-proof-strip p a,
+main .training-script-note,main .training-delivery-note,
+main .ctev-copy :is(h2,li,p:not(.ctev-eyebrow)),main .ctev-transcript :is(p,summary),
+main.sdr-page :is(.sdr-evidence-note,.sdr-section-intro,.sdr-inline-reading,.sdr-evidence-card p,.sdr-evidence-outcome span,.sdr-definition-grid p,.sdr-two-column>div>p,.sdr-account-path p,.sdr-handoff-board dd,.sdr-price-explainer p,.sdr-fit-grid p,.sdr-readiness p,.sdr-reading-grid p,.sdr-faq-list details p) {color:var(--black)}
+main.cp .cp-reading {padding:34px 0 46px}
+main section.ct-profile,main.sdr-page > section.ct-profile:not(.sdr-proof-strip) {
+  background:var(--grey-bg);
+  color:var(--black);
+  border-block:1px solid #e3e3df;
+  padding:48px 0;
+  text-align:left;
+  scroll-margin-top:98px;
+}
+main .ct-profile-inner{width:min(1140px,90%);margin:auto;display:grid;grid-template-columns:1.55fr 1fr;gap:6%;align-items:start}
+main .ct-profile-body,main .ct-profile-source{min-width:0}
+main .ct-profile .ct-profile-body h2{font:900 clamp(32px,3vw,42px)/1.06 'Archivo',sans-serif;letter-spacing:-.035em;margin:0 0 18px;color:var(--black)}
+main .ct-profile .ct-profile-source{padding:4px 0 4px 30px;border-left:3px solid var(--orange)}
+main .ct-profile .ct-profile-source h3{font:700 22px/1.2 'Archivo',sans-serif;letter-spacing:-.025em;color:var(--black);margin:0 0 14px}
+main .ct-profile .ct-profile-inner p{font:400 16px/1.62 'Inter',sans-serif;color:var(--black);margin:0 0 12px;max-width:68ch}
+main .ct-profile .ct-profile-inner p:last-child{margin:0}
+main .ct-profile a,main.cp .ct-profile a:not(.btn-primary){color:var(--black);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+main .ct-profile .ct-profile-proof{display:inline-block;line-height:1.5;margin-bottom:14px}
+main .ct-profile .ct-profile-inner p.ct-profile-date{font-size:14px}
+main .ct-profile .ct-profile-inner a:hover,main.cp .ct-profile a:not(.btn-primary):hover{color:var(--orange)}
+@media(max-width:990px){
+  main:is(.reactivation-page,.training-page,.sales-lab-page,.sdr-page) > section.hero,#appointment-setting-pillar .mp-hero,main.cp .cp-hero{grid-template-columns:minmax(0,1fr);gap:26px}
+  main .hero .cp.wave-card{max-width:100%}
+  main:is(.cp,.reactivation-page,.sdr-page,.mp-page,.training-page,.sales-lab-page){--intro-size:17px;--intro-pad:26px}
+}
+@media(max-width:780px){
+  main:is(.cp,.reactivation-page,.sdr-page,.mp-page,.training-page,.sales-lab-page){--intro-size:16px;--intro-pad:20px}
+  main:is(.cp,.reactivation-page,.sdr-page,.training-page,.sales-lab-page) :is(.cp-hero,.hero) h1,
+  #appointment-setting-pillar .mp-hero h1{font-size:clamp(32px,9vw,44px);margin:0 0 14px}
+  main .ct-profile-inner{grid-template-columns:1fr;gap:24px;width:89%}
+  main section.ct-profile,main.sdr-page>section.ct-profile:not(.sdr-proof-strip){padding:32px 0}
+  main .ct-profile .ct-profile-source{padding:0 0 0 16px}
+  main .hero .btn-primary,main.cp .cp-hero .btn-primary,#appointment-setting-pillar .mp-hero .mp-button{padding:13px 14px;font-size:14px;min-height:46px}
+}

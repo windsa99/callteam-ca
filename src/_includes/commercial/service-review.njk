@@ -1,0 +1,33 @@
+{% from "components/inline-video.njk" import videoPlayer %}
+{% set s = rev.study %}{% set r = rev.research %}{% set v = rev.video %}
+<div class="cp wave" data-review="{{ rev.key }}">
+<section class="cp-tint" id="campaign-research"><div class="cp-wrap cp-grid">
+<div><div class="cp-label">CallTeam Research</div><h2>{{ r[0] }}</h2><div class="cp-stat"><strong>{{ r[1] }}</strong><span>{{ r[2] }}</span></div></div>
+<div><p class="wave-finding">{{ r[3] }}</p><p>{{ r[4] }}</p>
+<p class="cp-fine">{{ s[1] }}</p>
+<div class="cp-links"><a href="{{ s[2] }}">Read the study</a><a href="https://doi.org/{{ s[3] }}">{% if rev.key=="meet" %}December dataset{% else %}Dataset DOI{% endif %}</a><a href="{{ s[4] }}">CSV</a><button type="button" data-copy-ref hidden>Copy citation</button></div>
+<div class="cp-cite" hidden>CallTeam (2026). {{ s[0] }}. {{ s[1] }}. {{ site.url }}{{ s[2] }} · https://doi.org/{{ s[3] }}</div><span class="cp-status" role="status"></span>
+</div></div></section>
+<div class="cp-wrap">
+<section class="cp-section cp-grid" id="service-tool">
+<div><div class="cp-label">{{ rev.tool[0] }}</div><h2>{{ rev.tool[1] }}</h2><p>{{ rev.tool[2] }}</p>
+<p class="cp-fine">{{ rev.tool[3] }}</p>
+{% if rev.key=="recover" %}<a class="wave-download" href="/assets/downloads/CallTeam-CRM-Preparation-Checklist.txt" download>Download the CRM preparation checklist ↓</a>{% endif %}</div>
+<div class="cp-tool"><fieldset><legend class="sr-only">{{ rev.tool[0] }}</legend>
+{% for x in rev.inputs %}<label>{{ x[0] }}
+{% if x[2]=="check" %}<input type="checkbox">
+{% elif x[2]=="select" %}<select>{% for o in x[1] %}<option>{{ o }}</option>{% endfor %}</select>
+{% else %}<input type="number" required min="0" max="{% if x[2]=='pct' %}100{% else %}100000000{% endif %}" step="{% if x[2]=='count' %}1{% else %}0.01{% endif %}" value="{{ x[1] }}">{% endif %}</label>{% endfor %}
+</fieldset><output aria-live="polite">Change an example to see the result.</output><button type="button" data-reset>Reset example</button></div>
+</section>
+<section class="cp-section cp-demo" id="service-example">
+<div><div class="cp-label">Illustrative example</div><h2>{{ rev.example[0] }}</h2><p>{{ rev.example[1] }}</p>
+<blockquote>“{{ rev.example[2] }}”</blockquote><p>{{ rev.example[3] }}</p>
+<a href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="{{ rev.key }}-example" target="_blank" rel="noopener">{{ rev.cta }} →</a></div>
+<figure{% if v[3]<v[4] %} class="cp-tall"{% endif %}>{{ videoPlayer("callteam-"+v[0],v[3],v[4],v[2],{poster:true,captions:true,placement:rev.key+"-example"}) }}<figcaption>{{ v[2] }} · <a href="/videos/{{ v[1] }}/">Video &amp; transcript</a></figcaption></figure>
+</section>
+</div>
+<section class="cp-tint" id="buying-options"><div class="cp-wrap"><div class="cp-label">Pricing &amp; options</div><h2>{{ rev.choices[0] }}</h2>
+<div class="cp-pair"><div><h3>{{ rev.choices[1] }}</h3><p>{{ rev.choices[2] }}</p></div><div><h3>{{ rev.choices[3] }}</h3><p>{{ rev.choices[4] }}</p></div></div>
+<p class="wave-quote">{{ rev.choices[5] }} <a href="{{ rev.choices[6] }}">{{ rev.choices[7] }} →</a></p></div></section>
+</div>

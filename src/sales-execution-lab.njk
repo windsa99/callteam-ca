@@ -1,11 +1,13 @@
 ---
 layout: layouts/base.njk
+pageScripts: ["/assets/js/service-review.js"]
+pageStyles: ["/assets/css/commercial-proof.css", "/assets/css/service-review.css"]
 permalink: "/sales-execution-lab/"
 title: "Sales Execution Lab"
 seoTitle: "B2B Sales Training & Coaching | Sales Execution Lab"
 description: "Practical B2B sales training and coaching for SDRs, AEs, founders, and sales teams across calls, discovery, objections, follow-up, and pipeline."
 canonicalUrl: "https://www.callteam.ca/sales-execution-lab/"
-modified: "2026-08-14"
+modified: "2026-12-14"
 socialTitle: "B2B Sales Training & Coaching | Sales Execution Lab"
 socialDescription: "Human-led sales coaching built around real calls, active outreach, live opportunities, and AI-assisted practice."
 faqSchema: |
@@ -14,6 +16,10 @@ faqSchema: |
     "@graph": [
       {
         "@type": "WebPage",
+        "author": {"@type": "Person", "@id": "https://www.callteam.ca/authors/harj-singh/#person", "name": "Harj Singh", "url": "https://www.callteam.ca/authors/harj-singh/"},
+        "citation": ["https://www.callteam.ca/resources/cold-call-to-signed-client-study/", "https://doi.org/10.5281/zenodo.25132839"],
+        "dateModified": "2026-12-14",
+
         "@id": "https://www.callteam.ca/sales-execution-lab/#webpage",
         "url": "https://www.callteam.ca/sales-execution-lab/",
         "name": "B2B Sales Training & Coaching | Sales Execution Lab",
@@ -31,8 +37,9 @@ faqSchema: |
         "@type": "Service",
         "@id": "https://www.callteam.ca/sales-execution-lab/#service",
         "name": "Sales Execution Lab",
-        "serviceType": "B2B sales training, sales coaching, SDR training, AE coaching, founder sales coaching, call coaching, and AI-assisted sales practice",
+        "serviceType": "B2B sales coaching and deal reviews",
         "provider": {
+          "@id": "https://www.callteam.ca/#organization",
           "@type": "Organization",
           "name": "CallTeam",
           "url": "https://www.callteam.ca/"
@@ -51,6 +58,8 @@ faqSchema: |
       {
         "@type": "FAQPage",
         "mainEntity": [
+          {"@type": "Question", "name": "How do we know whether we need sales coaching or better leads?", "acceptedAnswer": {"@type": "Answer", "text": "First check whether the accounts fit and the contact details work. If reps reach the right people but repeatedly lose the conversation at the same point, review that moment together."}},
+          {"@type": "Question", "name": "What does Sales Execution Lab cost?", "acceptedAnswer": {"@type": "Answer", "text": "CallTeam prepares a quote based on the roles involved, number of calls and deals to review, practice format and manager support. Bring one current example so we can scope the work."}},
           {
             "@type": "Question",
             "name": "What is B2B sales training?",
@@ -154,37 +163,27 @@ faqSchema: |
 
   <section class="hero lab-hero">
     <div>
-      <div class="eyebrow">B2B sales training. Built for execution.</div>
-      <h1>B2B sales training that changes how your team performs <span class="highlight">when the buyer answers.</span></h1>
-      <p>Sales Execution Lab combines live call coaching, SDR and AE training, founder sales coaching, AI-assisted practice, message rewrites, objection handling, follow-up, and active-deal coaching.</p>
-      <p>The work is built around your offer, your buyers, and the conversations your team is having now.</p>
-      <div class="lab-hero-proof">Real sales evidence in. Better execution back in the field.</div>
+      <div class="eyebrow">Sales Execution Lab · B2B sales training</div>
+      <h1>B2B sales coaching for <span class="highlight">stalled deals</span></h1>
+      <p>Sales Execution Lab helps founders, sales managers and reps find where deals slow down. We review real calls and open opportunities, practise a better response and check what changes in the next sales conversation.</p>
+      <div class="lab-hero-proof">Custom quote based on roles, deal reviews and coaching sessions.</div>
       <div class="cta-row lab-cta-row">
-        <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener">Book a Sales Execution Diagnostic →</a>
+        <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="lab-hero">Book a Sales Execution Diagnostic →</a>
         <a href="#execution-loop" class="btn-secondary">See Inside the Lab</a>
       </div>
+      <a class="wave-jump" href="#service-tool">Try the performance diagnostic ↓</a>
     </div>
 
-    <div class="lab-hero-model" aria-label="Sales Execution Lab coaching model">
-      <div class="lab-model-topline">
-        <span>Sales Execution Lab</span>
-        <strong>FIELD SYSTEM</strong>
-      </div>
-      <div class="lab-model-stage">
-        <span class="lab-model-index">01</span>
-        <div><small>Inspect</small><strong>Real calls and active deals</strong></div>
-      </div>
-      <div class="lab-model-stage featured">
-        <span class="lab-model-index">02</span>
-        <div><small>Sharpen</small><strong>Coach. Practice. Apply.</strong></div>
-      </div>
-      <div class="lab-model-stage">
-        <span class="lab-model-index">03</span>
-        <div><small>Measure</small><strong>Buyer behavior and pipeline movement</strong></div>
-      </div>
-      <div class="lab-model-signal"><span></span> New evidence strengthens the next coaching cycle</div>
-    </div>
+    <aside class="cp wave-card">
+      <div class="cp-label">Campaign example · Professional services</div><strong class="wave-number">6</strong>
+      <h2>qualified meetings in 90 days</h2><p>Three opportunities advanced and one client signed. The team asked what had changed in the business and why outside help might be needed.</p>
+      <a href="/case-studies/professional-services-appointment-setting/">Read the campaign case study →</a>
+      <p class="wave-note">Review the buyer’s explanation of timing. What made one opportunity worth pursuing?</p>
+    </aside>
   </section>
+  {% set rev = serviceReviews.lab %}
+  {% include "commercial/service-review.njk" %}
+
 
   <section class="lab-proof-strip" aria-label="CallTeam in numbers">
     <div class="lab-proof-grid">
@@ -206,40 +205,9 @@ faqSchema: |
     </div>
   </section>
 
-  <section class="lab-market-shift">
-    <div class="container-wide">
-      <div class="section-label">Why the model is changing</div>
-      <h2>Sales training is moving from one-time instruction to continuous practice.</h2>
-      <div class="lab-stat-grid">
-        <div class="lab-stat-card">
-          <strong>More practice</strong>
-          <span>Teams can rehearse calls and objections more often when practice is built into the working week.</span>
-        </div>
-        <div class="lab-stat-card">
-          <strong>Faster review</strong>
-          <span>Recordings, transcripts, and scorecards make patterns easier to find and coach with precision.</span>
-        </div>
-        <div class="lab-stat-card statement">
-          <strong>Practice wins</strong>
-          <span>AI can expand repetition and analysis. Experienced coaching gives the practice a commercial standard.</span>
-        </div>
-      </div>
-      <div class="lab-market-copy">
-        <p>The old model delivered information, ran a workshop, and hoped the behavior survived contact with a live buyer. Modern teams can review more calls, simulate more objections, personalize practice, and identify patterns faster.</p>
-        <p>Technology expands the training surface. It does not decide what good selling looks like for your market, offer, buyer, and sales cycle. That standard still requires experience, judgment, and a clear connection to commercial outcomes.</p>
-      </div>
-    </div>
-  </section>
 
-  <section class="problem lab-problem">
-    <div class="container">
-      <div class="section-label">The execution gap</div>
-      <h2>Your team can know the methodology and still lose the moment.</h2>
-      <p>A rep knows they should ask questions. Then the prospect challenges the price and the rep starts defending. A founder knows discovery matters. Then they spend twelve minutes explaining the product. An SDR knows follow-up matters. Then the next email says, “Just checking in.”</p>
-      <p>The gap is rarely a total lack of knowledge. It is the ability to recall, adapt, and execute the right behavior while the conversation is moving.</p>
-      <div class="punch">Sales Execution Lab works on the moment the buyer actually experiences.</div>
-    </div>
-  </section>
+
+
 
   <section class="lab-loop-section" id="execution-loop">
     <div class="container-wide">
@@ -420,20 +388,7 @@ faqSchema: |
     </div>
   </section>
 
-  <section class="lab-quiet-section">
-    <div class="container">
-      <div class="section-label">Quiet Power under pressure</div>
-      <h2>Control is calm, not loud.</h2>
-      <p>Strong sellers do not rush to fill silence, argue with resistance, dump features, or chase approval. They stay present. They hear what changed. They ask the next useful question. They guide the conversation without forcing it.</p>
-      <p>Quiet Power is the human layer inside the Lab: composure, clarity, confidence, restraint, and commercial courage when the conversation becomes uncomfortable.</p>
-      <div class="lab-quiet-code">
-        <span>Listen before reacting</span>
-        <span>Clarify before defending</span>
-        <span>Diagnose before pitching</span>
-        <span>Confirm before advancing</span>
-      </div>
-    </div>
-  </section>
+
 
   <section class="lab-failure-section" id="why-sales-training-fails">
     <div class="container-wide">
@@ -549,26 +504,12 @@ faqSchema: |
     </div>
   </section>
 
-  <section class="lab-fit-section">
-    <div class="container-wide">
-      <div class="section-label">Who it is for</div>
-      <h2>Built for B2B selling environments where the conversation matters.</h2>
-      <div class="lab-fit-grid">
-        <div><strong>SaaS and technology</strong><span>Outbound, discovery, demos, multi-stakeholder deals, and competitive markets.</span></div>
-        <div><strong>Professional services</strong><span>Consultative selling, expertise translation, trust, scope, value, and founder-led sales.</span></div>
-        <div><strong>Agencies and consultants</strong><span>Prospecting, differentiation, discovery, objections, follow-up, and proposal movement.</span></div>
-        <div><strong>IT and cybersecurity</strong><span>Technical value, risk conversations, crowded categories, and complex buying groups.</span></div>
-        <div><strong>Manufacturing and logistics</strong><span>Account development, operational value, incumbent resistance, and longer sales cycles.</span></div>
-        <div><strong>Other complex B2B offers</strong><span>Any team where seller judgment and conversation quality influence the next step.</span></div>
-      </div>
-      <p class="lab-fit-note">Delivery can be virtual for distributed teams and adapted for focused workshops, ongoing coaching, role-specific groups, leaders, or a blended engagement.</p>
-    </div>
-  </section>
+
 
   <section class="lab-experience-section">
     <div class="container">
       <div class="section-label">Experience behind the Lab</div>
-      <h2>Sales coaching shaped by the field, not a theory-only career.</h2>
+      <h2>Sales experience behind the coaching</h2>
       <p>Our coaches bring sales and leadership experience from Fortune 100 and Fortune 500 environments.</p>
       <p>That range matters because the same technique does not fit every seller, buyer, market, or sales cycle. Coaching needs a clear standard and enough field judgment to adapt that standard without losing the commercial objective.</p>
       <div class="lab-experience-quote">The goal is simple: make the next real sales conversation better than the last one.</div>
@@ -582,7 +523,7 @@ faqSchema: |
       <div class="lab-routing-grid">
         <article><span>Need more qualified leads</span><h3>AI Lead Generation Services</h3><p>Build better-fit prospect lists, use available signals and research, and connect modern intelligence to human calling.</p><a href="/ai-lead-generation-services/">Explore AI lead generation →</a></article>
         <article><span>Have leads that need follow-up</span><h3>Done-for-You Services</h3><p>Use CallTeam for calling, lead follow-up, qualification, appointment setting, and practical outbound execution.</p><a href="/#services">Explore done-for-you services →</a></article>
-        <article class="featured"><span>Your people need to sell better</span><h3>Sales Execution Lab</h3><p>Improve calls, messages, discovery, objections, qualification, follow-up, confidence, and deal behavior.</p><a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">Book a Sales Execution Diagnostic →</a></article>
+        <article class="featured"><span>Your people need to sell better</span><h3>Sales Execution Lab</h3><p>Improve calls, messages, discovery, objections, qualification, follow-up, confidence, and deal behavior.</p><a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="lab-call2">Book a Sales Execution Diagnostic →</a></article>
         <article><span>The whole pipeline system is messy</span><h3>90-Day Revenue Engine</h3><p>Fix ICP, targeting, list process, tools, CRM workflow, reporting, follow-up rules, and the wider revenue rhythm.</p><a href="/90-day-revenue-engine/">Explore the Revenue Engine →</a></article>
       </div>
       <div class="lab-related-reading">Need focused SDR and BDR cold calling coaching? Explore <a href="/services/sdr-training/">SDR Training Services</a>. Sales Execution Lab remains the broader coaching system for founders, SDRs, AEs, managers, and the full sales conversation.</div>
@@ -595,6 +536,8 @@ faqSchema: |
       <div class="section-label">Sales training FAQ</div>
       <h2>Questions buyers ask about B2B sales training and coaching.</h2>
       <div class="faq-list lab-faq-list">
+        <article class="faq-item"><h3>How do we know whether we need sales coaching or better leads?</h3><p>First check whether the accounts fit and the contact details work. If reps reach the right people but repeatedly lose the conversation at the same point, review that moment together.</p></article>
+        <article class="faq-item"><h3>What does Sales Execution Lab cost?</h3><p>CallTeam prepares a quote based on the roles involved, number of calls and deals to review, practice format and manager support. Bring one current example so we can scope the work.</p></article>
         <article class="faq-item"><h3>What is B2B sales training?</h3><p>B2B sales training develops the skills sellers need to prospect, open conversations, ask useful questions, communicate value, handle objections, qualify opportunities, follow up, and move business buyers toward a clear next step. Strong programs connect learning to the company’s offer, buyers, sales process, and real selling situations.</p></article>
         <article class="faq-item"><h3>What is Sales Execution Lab?</h3><p>Sales Execution Lab is CallTeam’s practical B2B sales training and coaching service. It uses real sales evidence, targeted coaching, live practice, AI-assisted analysis where appropriate, and field application to improve the conversations and behaviors buyers experience.</p></article>
         <article class="faq-item"><h3>Who is Sales Execution Lab for?</h3><p>Sales Execution Lab is built for founders, SDRs, BDRs, account executives, full-cycle sellers, sales managers, and B2B teams that need sharper prospecting, discovery, objection handling, qualification, follow-up, and pipeline execution.</p></article>
@@ -617,9 +560,10 @@ faqSchema: |
     </div>
   </section>
 
+  {% set companyService = rev %}{% include "commercial/agency-profile.njk" %}
   <section class="cta-band lab-final-cta">
     <h2>Turn the next real sales conversation into <span class="highlight">better evidence.</span></h2>
     <p>Tell us where execution is breaking: prospecting, calls, discovery, objections, qualification, follow-up, active deals, or manager coaching.</p>
-    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book a Sales Execution Diagnostic</a>
+    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener" data-booking-placement="lab-call3">Book a Sales Execution Diagnostic</a>
   </section>
 </main>

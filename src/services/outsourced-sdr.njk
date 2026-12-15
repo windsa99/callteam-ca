@@ -1,9 +1,12 @@
 ---
 layout: layouts/base.njk
+pageScripts: ["/assets/js/service-review.js"]
 pageStyles:
   - /assets/css/contextual-tools.css
   - /assets/css/outsourced-sdr-page.css
   - /assets/css/section-jump-menu.css
+  - /assets/css/commercial-proof.css
+  - /assets/css/service-review.css
 sdrJumpLinks:
   - { href: "#sdr-results", label: "Campaign results" }
   - { href: "#sdr-process", label: "Who does what" }
@@ -38,11 +41,14 @@ faqSchema: |
     "@graph": [
       {
         "@type": "WebPage",
+        "author": {"@type": "Person", "@id": "https://www.callteam.ca/authors/harj-singh/#person", "name": "Harj Singh", "url": "https://www.callteam.ca/authors/harj-singh/"},
+        "citation": ["https://www.callteam.ca/resources/b2b-cold-calling-report/", "https://doi.org/10.5281/zenodo.24895572"],
+        "dateModified": "2026-12-14",
+
         "@id": "https://www.callteam.ca/services/outsourced-sdr/#webpage",
         "url": "https://www.callteam.ca/services/outsourced-sdr/",
         "name": "Outsourced SDR Services: Pricing, Scope and Results | CallTeam",
         "description": "See what an outsourced SDR team handles, what your sellers own and what reaches your CRM. Managed B2B calling starts at US$4,000/month with a campaign-ready list.",
-        "dateModified": "{{ modified }}",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://www.callteam.ca/#website"
@@ -58,7 +64,7 @@ faqSchema: |
         "@type": "Service",
         "@id": "https://www.callteam.ca/services/outsourced-sdr/#service",
         "name": "Outsourced SDR and BDR Services",
-        "serviceType": "Managed B2B sales development and business development services",
+        "serviceType": "Outsourced SDR and BDR services",
         "provider": {
           "@id": "https://www.callteam.ca/#organization"
         },
@@ -106,6 +112,8 @@ faqSchema: |
         "@type": "FAQPage",
         "@id": "https://www.callteam.ca/services/outsourced-sdr/#faq",
         "mainEntity": [
+          {"@type": "Question", "name": "How do I compare an outsourced SDR quote with a salary?", "acceptedAnswer": {"@type": "Answer", "text": "Add employer costs, software, data and management time to the salary. Compare that monthly total with the quoted service fee, paid extras and any work your managers will still own."}},
+          {"@type": "Question", "name": "What belongs in an outsourced SDR weekly report?", "acceptedAnswer": {"@type": "Answer", "text": "Ask for dials, conversations, callbacks due, meetings booked, attendance, objections and a named owner for each follow-up. Separate future meetings from those already due."}},
           {
             "@type": "Question",
             "name": "What are outsourced SDR services?",
@@ -269,25 +277,24 @@ awardPlacements: true
       <div class="sdr-eyebrow">Managed B2B sales development</div>
       <h1>Outsourced SDR services <span class="highlight">for B2B sales teams.</span></h1>
       <p class="sdr-hero-lead">We research accounts or work from your list, make the calls, handle callbacks and qualify buyers. Your sales team gets the appointment and CRM notes, then owns discovery, proposals and closing.</p>
-      <p><a href="/case-studies/saas-demo-appointment-setting/">11 qualified demos in 90 days</a> for a location intelligence company. Four became opportunities and two became customers within six months.</p>
+      <p>Managed calling starts at <a href="/pricing/">US$4,000 a month</a> with a ready list.</p>
       <div class="sdr-cta-row">
-        <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener">Book a Free Strategy Call</a>
+        <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="hire-hero">Book a Free Strategy Call</a>
         <a href="#sdr-pricing" class="btn-secondary">See pricing and scope</a>
       </div>
+      <a class="wave-jump" href="#service-tool">Compare hiring and outsourcing costs ↓</a>
       <div class="sdr-hero-note"><span aria-hidden="true"></span>Canada · United States · International B2B markets</div>
     </div>
-    <div class="sdr-console" role="img" aria-label="Your offer, target buyers, proof, and sales calendar feed a managed process of research, calling, follow-up, and qualification. The output is a qualified meeting with buyer context and market feedback.">
-      <div class="sdr-console-head"><span><i aria-hidden="true"></i> YOUR SALES DEVELOPMENT FUNCTION</span><strong>MANAGED BY CALLTEAM</strong></div>
-      <div class="sdr-console-inputs"><span>Your offer</span><span>Target buyers</span><span>Your proof</span><span>Sales calendar</span></div>
-      <div class="sdr-console-core">
-        <small>WE RUN THE WORK BEFORE THE MEETING</small>
-        <strong>From target account to sales conversation</strong>
-        <div class="sdr-console-flow"><span>Research</span><b>→</b><span>Call</span><b>→</b><span>Follow up</span><b>→</b><span>Qualify</span></div>
-      </div>
-      <div class="sdr-console-output"><div><small>YOUR SALES HANDOFF</small><strong>A qualified meeting. The reason behind it.</strong></div><b>✓</b></div>
-      <div class="sdr-console-feedback"><span>↻</span><p><small>FEEDBACK THAT IMPROVES THE CAMPAIGN</small><strong>Buyer needs · objections · referrals · timing</strong></p></div>
-    </div>
+    <aside class="cp wave-card">
+      <div class="cp-label">Location intelligence software</div><strong class="wave-number">11</strong>
+      <h2>qualified demos in 90 days</h2><p>The campaign led to four opportunities. Two buyers became customers within six months.</p>
+      <a href="/case-studies/saas-demo-appointment-setting/">Read the campaign case study →</a>
+      <p class="wave-note">CallTeam managed the outreach. The software company ran the demos and closed the sales.</p>
+    </aside>
   </section>
+  {% set rev = serviceReviews.hire %}
+  {% include "commercial/service-review.njk" %}
+
 
   {% from "components/section-jump-menu.njk" import sectionJumpMenu %}
   <div class="reading-layout sdr-reading-layout">
@@ -297,7 +304,7 @@ awardPlacements: true
     <div class="container-wide">
       <div><strong>650,000+</strong><span>calls made</span></div>
       <div><strong>150+</strong><span>clients served</span></div>
-      <div><strong>Nearly 20 years</strong><span>sales experience</span></div>
+      <div><strong>20 years</strong><span>sales experience</span></div>
     </div>
   </section>
 
@@ -493,6 +500,8 @@ awardPlacements: true
       <div class="section-label">Outsourced SDR and BDR FAQ</div>
       <h2>Direct answers before you outsource sales development.</h2>
       <div class="sdr-faq-list">
+        <details><summary>How do I compare an outsourced SDR quote with a salary?</summary><p>Add employer costs, software, data and management time to the salary. Compare that monthly total with the quoted service fee, paid extras and any work your managers will still own.</p></details>
+        <details><summary>What belongs in an outsourced SDR weekly report?</summary><p>Ask for dials, conversations, callbacks due, meetings booked, attendance, objections and a named owner for each follow-up. Separate future meetings from those already due.</p></details>
         <details open><summary>What are outsourced SDR services?</summary><p>Outsourced SDR services give a company a managed sales development function. CallTeam handles agreed targeting, research, calling, follow-up, qualification, meeting scheduling, CRM handoff, and reporting. Your team owns discovery, proposals, negotiation, and closing.</p></details>
         <details><summary>What are outsourced BDR services?</summary><p>Outsourced BDR services focus on finding and developing new business opportunities. CallTeam identifies suitable companies and buyers, opens outbound conversations, follows up, qualifies the response, and arranges an agreed next step with your sales team.</p></details>
         <details><summary>What is the difference between an SDR and a BDR?</summary><p>SDR means sales development representative. BDR means business development representative. Companies use the titles differently: SDR can cover inbound or outbound development, while BDR often refers to new-business outbound prospecting. Responsibilities overlap, so CallTeam defines the work and meeting standard before launch.</p></details>
@@ -518,12 +527,13 @@ awardPlacements: true
 
     </div>
   </div>
-<section class="cta-band sdr-final-cta">
+{% set companyService = rev %}{% include "commercial/agency-profile.njk" %}
+  <section class="cta-band sdr-final-cta">
     <div class="section-label">Build your next campaign with CallTeam</div>
     <h2>Give your salespeople more time to <span class="highlight">sell.</span></h2>
     <p>Tell us what you sell, who you need to reach, and where prospecting is slowing you down. Let’s work out how CallTeam can help you move forward.</p>
     <p>Review the <a href="/human-led-appointment-setting/">human-led delivery model</a> for live calling and qualification. Comparing providers? Explore <a href="/compare/memoryblue-alternatives/">memoryBlue alternatives for outsourced SDR services</a>.</p>
     {{ bookingRecognition("recognition-outsourced-sdr-booking") }}
-    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book a Free Strategy Call</a>
+    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener" data-booking-placement="hire-call2">Book a Free Strategy Call</a>
   </section>
 </main>
