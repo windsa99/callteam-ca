@@ -51,3 +51,15 @@ article.sp-page .sp-tool p.bd-hint{color:#fff;font-size:15px;margin:16px 0}
   #print-discovery[hidden]{display:block!important;visibility:visible!important;position:absolute;inset:0 auto auto 0;width:100%;white-space:pre-wrap;overflow-wrap:anywhere;color:#111;background:#fff;padding:10pt 16pt;font:11pt/1.38 Arial,sans-serif;border-top:4pt solid var(--orange);box-sizing:border-box}
   #print-discovery::first-line{font-weight:800;font-size:16pt}
 }
+.sp-page .bd-grid>*,.sp-page .sp-clip>div{min-width:0}
+.sp-page .sp-clip h3{overflow-wrap:anywhere}
+.sp-page .sp-tool .bd-top span:last-child{flex-shrink:0}
+.sp-page .sp-tool select{max-width:100%;padding-left:10px}
+.sp-page .sp-hero .sp-intro .quick-answer strong{color:var(--black);font-weight:700}
+.sp-page .bd-width [data-save]:hover{text-decoration-color:var(--orange)}
+.sp-page .sp-tool button[data-bd-reset]:hover{color:white;text-decoration-color:var(--orange)}
+article.sp-page .sp-hero .sp-intro .article-byline{flex-direction:row;text-align:left;justify-content:flex-start;gap:4px 13px;margin:0 0 16px}
+article.sp-page .sp-hero .sp-intro .article-byline span{line-height:1.45}
+.breadcrumb-trail:has(+.sp-page) .container{width:min(1180px,90%);max-width:none;margin:auto;color:var(--black)}
+.breadcrumb-trail:has(+.sp-page) .container a,.breadcrumb-trail:has(+.sp-page) .container span{color:var(--black)}
+@media(max-width:390px){.sp-page .sp-clip{flex-direction:column;align-items:flex-start}.sp-page .sp-clip .bd-watch{width:128px}.sp-page .sp-tool select{font-size:15px}.sp-page .sp-tool .bd-top{font-size:11px}}

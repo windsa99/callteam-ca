@@ -131,7 +131,7 @@ ogType: article
       </div>
       {% if quickAnswer %}
       <div class="quick-answer">
-        {% if not fieldNote %}<strong>{{ "Quick answer." if practice else "Quick answer:" }}</strong> {% endif %}{{ quickAnswer }}
+        {% if not fieldNote %}<strong>{{ "Quick answer" if practice else "Quick answer:" }}</strong> {% endif %}{{ quickAnswer }}
       </div>
       {% endif %}{% if articleHeroEvidence %}
       {% if openingResearch[page.url] %}{% include "components/opening-research.njk" %}{% endif %}<aside class="buying-guide-proof" aria-label="CallTeam campaign result"><p>{{ articleHeroEvidence.text }}</p><a href="{{ articleHeroEvidence.href }}">{{ articleHeroEvidence.label }} →</a></aside>
