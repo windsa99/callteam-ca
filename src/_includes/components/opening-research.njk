@@ -1,0 +1,1 @@
+{% set opening = openingResearch[page.url] %}{% if opening %}<p class="ct-research-note" data-ct-opening><a href="{{ opening.report }}">According to CallTeam Research</a>, {{ opening.finding }}{% if opening.takeaway %} {{ opening.takeaway }}{% endif %}</p>{% endif %}

@@ -107,7 +107,7 @@
     ],
     "fallback": "Divide the campaign spend by the number of meetings that took place.",
     "study": "Why track attendance separately?",
-    "finding": "CallTeam Research counted 201 calls marked booked across 24,901 U.S. dials. Those records show when a buyer agreed to meet. The seller can confirm who attended.",
+    "finding": "CallTeam Research logged 1,023 conversations in the U.S. sample. A booking entered by the caller still needs an attendance update from the seller.",
     "application": "Have the seller mark each appointment held, rescheduled or missed. Keep a rescheduled meeting on the original record so you can calculate the true cost per meeting held.",
     "example": "A buyer asks about service coverage",
     "quote": "“You mentioned the contract comes up in June. Which locations do you need the new agreement to cover?”",
@@ -178,7 +178,7 @@
     "finish": "Ready for estimator review. Send the site details and bid package.",
     "fallback": "Confirm each item to prepare the estimator’s brief.",
     "study": "When does a lead become a visit?",
-    "finding": "In one U.S. campaign, a caller logged 10 bookings and the client reported 8 attended meetings. Those figures cover a different market.",
+    "finding": "In one U.S. calling campaign, 4 of 8 attended meetings became qualified opportunities. A contractor can make the same distinction by tracking whether a visit led to a request for an estimate.",
     "solo": true,
     "application": "Track bid invitations, scheduled walks and completed visits separately. An estimator can quote a desk bid without ever visiting the site.",
     "example": "Bid invitation or site visit?",
@@ -200,11 +200,6 @@
     "secondary": [
       "#team-cost",
       "All team costs"
-    ],
-    "proof": [
-      "42 booking calls followed an unanswered attempt",
-      "/resources/b2b-cold-calling-report/",
-      "The U.S. study followed repeat attempts to the same number. In a dialer trial, check whether a rep can see the previous attempt."
     ],
     "eyebrow": "Monthly cost by team size",
     "tool": "What would your team pay?",
@@ -282,9 +277,9 @@
       "Explore financial services outreach"
     ],
     "proof": [
-      "What the 18 bookings represent",
+      "What the campaign measured",
       "#campaign-result",
-      "The client reported scheduled meetings only. Attendance and sales outcomes remain unknown. We’ve withheld the firm’s name."
+      "The research firm reported 18 bookings and withheld its name. Attendance and revenue are unknown."
     ],
     "eyebrow": "Meeting handoff checklist",
     "tool": "Is the brief ready for sales?",
@@ -313,7 +308,7 @@
     "finish": "Send the brief to the person leading the meeting.",
     "fallback": "Confirm the five details a seller needs before a first meeting.",
     "study": "How do you measure what happens next?",
-    "finding": "A separate CallTeam study followed 2,841 U.S. dials through to 8 attended meetings and 4 qualified opportunities.",
+    "finding": "CallTeam Research followed a different U.S. campaign beyond booking. The client confirmed 8 meetings held and one signed customer by December 12.",
     "application": "For an analyst engagement, ask the account owner to record whether the buyer attended, which deliverable they discussed and whether they requested a proposal.",
     "solo": true,
     "example": "Illustrative analyst handoff",
@@ -342,11 +337,6 @@
     "secondary": [
       "#real-cost",
       "See setup costs"
-    ],
-    "proof": [
-      "10 bookings and 8 meetings held",
-      "/resources/cold-call-to-signed-client-study/",
-      "CallTeam measured those outcomes in a phone campaign. For an email campaign, give each interested reply an owner and track whether it led to a meeting."
     ],
     "eyebrow": "Monthly cost calculator · USD",
     "tool": "What will you spend?",
@@ -426,11 +416,6 @@
       "#switching-checklist",
       "Copy the checklist"
     ],
-    "proof": [
-      "One campaign, 2,841 dials",
-      "/resources/cold-call-to-signed-client-study/",
-      "CallTeam followed one U.S. campaign through to a signed customer. Keep the original account ID when switching tools so you can trace each outcome back to its source."
-    ],
     "eyebrow": "Task and cost check",
     "tool": "What are you replacing?",
     "selects": [
@@ -481,7 +466,7 @@
     "hint": "Sample costs in USD. Include subscriptions and credits for this batch. Count unique records that match your target buyer and have the details you need.",
     "fallback": "Select a task and enter your own export costs.",
     "study": "Keep the history when you switch",
-    "finding": "In the U.S. call records, 42 of 201 booking calls followed a previous unanswered attempt to the same number. An export containing only names and phone numbers would lose that context.",
+    "finding": "To count those 42 cases, we matched the same prospect and number within the same call sequence. Exporting only names and numbers would lose that history.",
     "application": "Keep the last attempt date, owner and contact preferences. Test a previously called record and a suppressed record before you move the rest of the file.",
     "example": "A migration test for one account",
     "quote": "“We agreed to reconnect after your October review. Has the new territory plan been approved?”",
@@ -509,11 +494,6 @@
     "secondary": [
       "#costs",
       "Compare plans"
-    ],
-    "proof": [
-      "1,023 conversations across 24,901 dials",
-      "/resources/b2b-cold-calling-report/",
-      "Those are CallTeam’s campaign totals. To measure either vendor’s accuracy, separate wrong numbers from unanswered calls in your own sample."
     ],
     "eyebrow": "25-contact test · Your data",
     "tool": "What does a valid number cost?",
@@ -606,7 +586,7 @@
     "finish": "Send the introduction with the contact, customer fit and agreed action.",
     "fallback": "Confirm each point before passing a partner to your team.",
     "study": "Which firms deserve a follow-up?",
-    "finding": "According to CallTeam Research, 42 of 201 U.S. booking calls followed a previous unanswered attempt. This was a separate outbound study.",
+    "finding": "CallTeam Research checked 201 U.S. booking calls. In 42 cases the earlier unanswered attempt involved the same prospect, phone number and calling sequence.",
     "application": "If a firm fits the partner profile and the first call goes unanswered, keep the reason for contacting it in the record. Schedule a follow-up with the person responsible for referrals.",
     "example": "A referral introduction",
     "quote": "“When a client needs help clearing an estate, how does your firm decide which local providers to recommend?”",

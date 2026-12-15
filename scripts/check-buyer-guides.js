@@ -1,4 +1,5 @@
 'use strict';
+const openingOK=require('./opening-research');
 // These editorial pages have Article/FAQ markup. The separate Service check remains intact.
 const fs = require('node:fs');
 const path = require('node:path');
@@ -57,7 +58,10 @@ function check({route,key,html,md,record}) {
   need(title && title.length<=65 && description.length>=90 && description.length<=165 &&
     tag(main,'h1').length===1 && text(tag(main,'h1')[0]),'01 headline and metadata');
   need(answer.split(' ').length>=8 && answer.split(' ').length<=80,'02 concise opening answer');
-  need(links(proof).length && /\d|\bnine\b/i.test(text(proof)),'03 linked evidence near the opening');
+  const hero=byClass(main,'article-hero','bd-start');
+  need(nodes(hero,n=>n===proof).length && links(proof).length && /\d|\bnine\b/i.test(text(proof)),'03 linked evidence near the opening');
+  need(openingOK({route:'/'+route+'/',main,hero,report:study,markdown:md}),
+    '04 Research opening — use the linked CallTeam Research finding in the hero and matching Markdown.');
   need(text(research).includes('CallTeam Research') && /20\d\d/.test(text(research)) &&
     /\d/.test(sample) && study && doi && studyLinks.some(u=>/\.csv(\?|$)/.test(u)) && md.includes(doi) && md.includes(study),
     '04 dated finding, report, DOI and CSV');

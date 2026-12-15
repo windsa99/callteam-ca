@@ -12,7 +12,7 @@
       {% else %}<a class="bd-action" href="{{ d.primary[0] }}">{{ d.primary[1] }} <span aria-hidden="true">↓</span></a>{% endif %}
       <a class="bd-link" href="{{ d.secondary[0] }}">{{ d.secondary[1] }}</a>
     </div>
-    <div class="bd-proof"{% if isService %} data-ct-section="proof"{% endif %}><a href="{{ d.proof[1] }}">{{ d.proof[0] }}</a>{{ d.proof[2] }}</div>
+{% if openingResearch[page.url].takeaway %}<div class="bd-proof">{% include "components/opening-research.njk" %}</div>{% else %}    <div class="bd-proof"{% if isService %} data-ct-section="proof"{% endif %}><a href="{{ d.proof[1] }}">{{ d.proof[0] }}</a>{{ d.proof[2] }}</div>{% include "components/opening-research.njk" %}{% endif %}
   </div>
   <div class="bd-tool" data-buyer-tool="{{ decisionKey }}" id="decision-tool" role="group" aria-labelledby="{{ d.toolId or 'bd-tool-title' }}"{% if isService %} data-ct-section="tool" data-tool-script="/assets/js/buyer-next.js"{% endif %}>
     <div class="bd-top"><span>{{ d.eyebrow }}</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h8m5 0h5M3 12h3m5 0h10M3 18h11m5 0h2"/><circle cx="13.5" cy="6" r="2"/><circle cx="8.5" cy="12" r="2"/><circle cx="16.5" cy="18" r="2"/></svg></div>

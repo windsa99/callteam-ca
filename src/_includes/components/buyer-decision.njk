@@ -34,7 +34,7 @@
 <h1 id="bd-title">{{ d.title }} <span>{{ d.accent }}</span></h1>
 <p class="bd-answer">{{ d.lead }}</p>
 <div class="bd-actions"><a class="bd-action" href="{{ d.primary[0] }}">{{ d.primary[1] }} <span aria-hidden="true">↓</span></a><a class="bd-link" href="{{ d.secondary[0] }}">{{ d.secondary[1] }}</a></div>
-<div class="bd-proof"{% if decisionKey == "saas" %} id="saas-buy-for"{% endif %}><a href="{{ d.proof[1] }}">{{ d.proof[0] }}</a> {{ d.proof[2] }}</div>
+{% if openingResearch[page.url].takeaway %}<div class="bd-proof">{% include "components/opening-research.njk" %}</div>{% else %}<div class="bd-proof"{% if decisionKey == "saas" %} id="saas-buy-for"{% endif %}><a href="{{ d.proof[1] }}">{{ d.proof[0] }}</a> {{ d.proof[2] }}</div>{% include "components/opening-research.njk" %}{% endif %}
 {% endif %}
 </div>
 <div class="bd-tool" data-buyer-tool="{{ decisionKey }}" id="decision-tool">

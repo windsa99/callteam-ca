@@ -41,7 +41,7 @@
       "Should you try again after no answer?",
       "20.9%",
       "of booking calls followed an unanswered dial",
-      "According to CallTeam Research, 42 of 201 U.S. booking calls came after an unanswered attempt to the same prospect and number in the same sequence. Six reps made 24,901 dials.",
+      "CallTeam Research checked the call history of 201 U.S. bookings. The earlier attempt had to be in the same sequence, for the same prospect and number.",
       "A missed call gives you a reason to try again. It tells you little about the buyer’s interest. This figure describes bookings across U.S. campaigns, so use your own CRM history for the calculator."
     ],
     "example": [
@@ -135,7 +135,7 @@
       "What should an SDR report show?",
       "124",
       "dials per recorded booking",
-      "According to CallTeam Research, six reps logged 24,901 U.S. dials, 1,023 conversations and 201 booking calls. Dividing dials by bookings gives about 124.",
+      "CallTeam Research recorded 1,023 conversations and 201 booking calls across 24,901 U.S. dials. Those three counts help a manager see where a campaign loses potential buyers.",
       "Ask for all three counts by buyer group. If one group rarely answers, check the contact data. If people answer but few agree to meet, listen to the pitch and the questions."
     ],
     "example": [
@@ -224,7 +224,7 @@
       "How many bookings have taken place?",
       "14 of 35",
       "confirmed held by December 3",
-      "According to CallTeam Research, one Alberta campaign grew from 30 bookings on November 30 to 35 on December 3. Confirmed attendance was 14 at both cutoffs. The counts include inbound responses.",
+      "CallTeam Research tracked one Alberta campaign from November 30 to December 3. Total bookings rose from 30 to 35 while confirmed attendance stayed at 14. The figures include inbound responses.",
       "Some meetings were scheduled for later. You cannot count the remaining 21 as no-shows. A fair attendance report separates future dates from appointments already due."
     ],
     "example": [
@@ -313,7 +313,7 @@
       "How much can you learn from a short sales call?",
       "2:17–4:20",
       "middle half of booking call durations",
-      "According to CallTeam Research, the 25th and 75th percentiles for 201 U.S. booking calls were 2 minutes 17 seconds and 4 minutes 20 seconds.",
+      "CallTeam Research measured the duration of 201 booking calls in the U.S. sample. A quarter lasted about 2 minutes 17 seconds or less. Another quarter ran about 4 minutes 20 seconds or longer.",
       "Use the recording to find the first useful buyer answer. Check what the rep did next. Call length alone cannot tell you how well a rep sold or how much a training programme helped."
     ],
     "example": [
@@ -397,7 +397,7 @@
       "What happens between a meeting and a proposal?",
       "4 of 8",
       "held meetings became qualified opportunities",
-      "According to CallTeam Research, one U.S. caller logged 10 bookings from 2,841 dials. Eight meetings took place, four opportunities received quotes and one client signed by December 12.",
+      "CallTeam Research followed one caller through 2,841 U.S. dials and 10 bookings. Four opportunities received quotes and one client signed by December 12.",
       "Review the difference between a meeting that earned a proposal and one that ended without a next step. This was a calling campaign. Its results provide a coaching example and do not measure training impact."
     ],
     "example": [

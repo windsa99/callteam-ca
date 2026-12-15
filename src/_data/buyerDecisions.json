@@ -13,11 +13,6 @@
       "#first-week",
       "Get the setup plan"
     ],
-    "proof": [
-      "42 booking calls followed an unanswered attempt.",
-      "/resources/b2b-cold-calling-report/",
-      "Check that a callback keeps its owner and due date."
-    ],
     "tool": "Find plans in budget",
     "eyebrow": "Monthly cost · USD",
     "example": "Can a teammate pick up the callback?",
@@ -47,11 +42,6 @@
       "#field-check",
       "Copy the scorecard"
     ],
-    "proof": [
-      "3 minutes 16 seconds",
-      "/resources/b2b-cold-calling-report/",
-      "That was the median length of a booking call in our U.S. study. Practise the second question, too."
-    ],
     "tool": "Score a practice call",
     "eyebrow": "Coach’s scorecard",
     "example": "Run this same exercise in every trial",
@@ -73,11 +63,6 @@
     "secondary": [
       "#buying-questions",
       "Copy five questions"
-    ],
-    "proof": [
-      "1,023 conversations from 24,901 dials",
-      "/resources/b2b-cold-calling-report/",
-      "Compare how many people your team reaches in an hour."
     ],
     "tool": "Compare calling costs",
     "eyebrow": "Parallel dialing · USD",

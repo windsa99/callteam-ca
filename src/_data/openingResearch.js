@@ -1,0 +1,69 @@
+'use strict';
+// Keep campaign outcomes and research cohorts separate. Every row is scoped to one permanent URL.
+const e = require('./callEvidence');
+const outcomes = require('./appointmentOutcomes').latest;
+const us = '/resources/b2b-cold-calling-report/';
+const solo = '/resources/cold-call-to-signed-client-study/';
+const canada = '/resources/canadian-b2b-cold-calling-report/';
+const attendance = '/resources/2027-b2b-appointment-setting-outcomes-report/';
+const facts = {};
+function add(path, report, finding, takeaway) {
+  if (facts[path] || !finding.match(/\d/) || !report) throw Error('Check opening research for '+path);
+  facts[path] = {report,finding,takeaway};
+}
+add('/ai-lead-generation-services/',us,
+  'six reps logged '+e.conversations+' conversations in '+e.calls+' U.S. dials. Plan caller time alongside list building.');
+add('/services/fintech-lead-generation/',us,
+  'the median U.S. booking call lasted '+e.mins+' minutes and '+e.secs+' seconds. Start with one question about the payment process.');
+add('/services/small-business-b2b-lead-generation/',canada,
+  'one Alberta campaign averaged '+e.abPer+' outbound attempts per booking call. Use your own costs to plan a small pilot.');
+add('/services/us-market-entry-sales/',solo,
+  'one U.S. campaign produced '+e.qualified+' qualified opportunities from '+e.held+' meetings held. Track which markets reach that stage.');
+add('/services/ai-gtm/',us,
+  e.follow+' of U.S. booking calls followed an unanswered attempt. Keep promising accounts on the follow-up list.');
+add('/services/lead-reactivation/',us,
+  e.after+' of '+e.books+' U.S. booking calls came after an unanswered attempt. Check the last call before reopening a lead.');
+add('/services/outsourced-sdr/',us,
+  'six callers averaged '+e.per+' U.S. dials per booking. Ask your SDR team to report conversations alongside dials.');
+add('/services/b2b-appointment-setting/',attendance,
+  'one Alberta campaign had '+outcomes.booked+' bookings and '+outcomes.held+' confirmed meetings held by December 3. Some dates were still ahead.');
+add('/services/sdr-training/',us,
+  'the middle half of '+e.books+' U.S. booking calls lasted '+e.low+' to '+e.high+'. Listen for the question that got the buyer talking.');
+add('/sales-execution-lab/',solo,
+  e.qualified+' of '+e.held+' meetings held in one U.S. campaign became qualified opportunities. Review what moved those deals forward.');
+add('/resources/best-crm-for-small-businesses/',us,
+  e.after+' U.S. booking calls followed an unanswered attempt.',
+  'Check whether the CRM keeps the callback owner and due date together.');
+add('/resources/best-ai-cold-call-roleplay-tools/',us,
+  'the median booking call in a U.S. study lasted '+e.mins+' minutes and '+e.secs+' seconds.',
+  'Practise the follow-up question as well as the opener.');
+add('/resources/orum-alternatives/',us,
+  'six callers logged '+e.conversations+' conversations from '+e.calls+' U.S. dials.',
+  'Compare how many people a rep reaches in an hour with each dialer.');
+add('/articles/cloud-migration-discovery-questions/',solo,
+  'one U.S. campaign turned '+e.held+' held meetings into '+e.qualified+' qualified opportunities. For a migration, record who approves the assessment.');
+add('/resources/best-saas-appointment-setting-companies/',solo,
+  'a separate U.S. campaign saw '+e.held+' of '+e.flags+' booked meetings take place. Ask agencies for attendance figures.');
+add('/resources/best-b2b-intent-data-providers/',us,
+  'six reps averaged '+e.per+' dials per booking in a U.S. study. Check how many matched accounts give you a buyer you can call.');
+add('/services/b2b-telemarketing/',us,
+  'callers recorded '+e.books+' bookings across '+e.calls+' U.S. dials. Confirm attendance separately to calculate the cost per meeting held.');
+add('/resources/best-commercial-contractor-lead-generation-companies/',solo,
+  'a separate U.S. campaign recorded '+e.flags+' bookings and '+e.held+' meetings held. For construction, count completed site visits separately.');
+add('/resources/nooks-alternatives/',us,
+  e.after+' of '+e.books+' U.S. booking calls followed a missed attempt.',
+  'Check whether a rep can see the earlier attempt when the prospect calls back.');
+add('/case-studies/financial-services-appointment-setting/',solo,
+  'a separate U.S. study tracked '+e.solo+' dials through to '+e.qualified+' qualified opportunities. Use the checklist to prepare each handoff.');
+add('/resources/instantly-vs-smartlead/',solo,
+  'one phone campaign recorded '+e.flags+' bookings and '+e.held+' meetings held.',
+  'When your team calls an interested email prospect, track whether the meeting happens.');
+add('/resources/phantombuster-alternatives/',us,
+  e.follow+' of U.S. booking calls came after an unanswered attempt.',
+  'Carry the last call date and outcome into your new export.');
+add('/resources/apollo-vs-clay/',us,
+  'a U.S. calling study logged '+e.conversations+' conversations across '+e.calls+' dials.',
+  'When testing phone data, distinguish wrong numbers from unanswered calls.');
+add('/services/partner-recruitment-outreach/',us,
+  e.follow+' of booking calls in a separate U.S. study followed an unanswered attempt. Give each potential partner a follow-up date.');
+module.exports = facts;

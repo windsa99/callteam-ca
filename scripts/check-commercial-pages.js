@@ -1,4 +1,5 @@
 'use strict';
+const openingOK=require('./opening-research');
 
 // Read-only, post-render release check. Run after the site-wide link, form and AI checks.
 const fs = require('node:fs');
@@ -124,6 +125,8 @@ function inspect({route,html,markdown,record,studies,asset,fee,read}) {
     '03 Proof','Show a measurable result with a specific case study or report inside the hero.');
   const links=anchors(research).map(n=>url(attr(n,'href')));
   const study=studies.find(s=>links.includes(s.source));
+  check(openingOK({route,main,hero,report:study?.source,markdown}),
+    '04 Research opening','Use the exact, visible, linked CallTeam Research finding in the hero, matching the study and Markdown.');
   check(/CallTeam Research/i.test(finding) && /\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\b/i.test(finding) && /\b20\d\d\b/.test(text(research)) &&
     tags(research,'p').some(n=>text(n)!==finding && text(n).split(/\s+/).length>=8),
     '04 Research','Give a dated numerical finding from CallTeam Research and a separate practical interpretation.');

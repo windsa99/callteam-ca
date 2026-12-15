@@ -6,6 +6,12 @@ Use this for each new or refreshed service landing page. Start from the shared t
 
 Choose the buyer and the decision they must make. Record the query source in the change description, such as a Search Console query or a real buyer question. Identify one decision a competing page leaves unanswered. Give the buyer evidence or a working tool to answer it. Keep client results separate from research samples and illustrative scenarios.
 
+## Opening research on services, buying guides and playbooks
+
+Keep the result or case study close to the answer. Give the reader one useful numerical finding in the opening, linked on **According to CallTeam Research**. Use the study population and time frame that fit the claim. Explain its use briefly. Keep campaign evidence distinct from a separate study and label adjacent markets clearly. A general calling study cannot establish a vendor’s effectiveness.
+
+Register each refreshed URL and its evidence in `src/_data/openingResearch.js` using a measured value. Use the shared opening component. Keep the detailed study further down with the method, report, DOI and data. The two checks verify the exact attribution once in visible opening text, a matching report, the registered finding and the Markdown link. Check how it reads on a phone and a desktop before release. A future page without suitable evidence needs editorial review.
+
 ## Release checklist
 
 | # | Build check | Editor review |
@@ -28,7 +34,7 @@ Check at phone and desktop widths. Look at the hero gap, Archivo headings, black
 
 ## Scope and operation
 
-Register each new permanent path in `config/commercial-pages.json` so accidental removal fails the build. All ten upgraded URLs stay covered. New pages under `/services/`, common service URLs and Service schema on eligible landing pages are detected automatically. Articles, utilities and other editorial sections have separate rules. Mark an unusual commercial layout with `data-commercial-page` on main. An older service page qualifies for a temporary exception only while its published Markdown matches the recorded fingerprint. Remove that entry and register the URL when upgrading. Never regenerate fingerprints to bypass a failure.
+Register each new permanent path in `config/commercial-pages.json` so accidental removal fails the build. All registered URLs stay covered. New pages under `/services/`, common service URLs and Service schema on eligible landing pages are detected automatically. Articles, utilities and other editorial sections have separate rules. Mark an unusual commercial layout with `data-commercial-page` on main. An older service page qualifies for a temporary exception only while its published Markdown matches the recorded fingerprint. Remove that entry and register the URL when upgrading. Never regenerate fingerprints to bypass a failure.
 
 A custom layout can identify sections with `data-ct-section` on hero, answer, proof, research, pricing, comparison, tool, example, video, faq and about. Put proof inside the hero. Use the shared CSS. For custom tools specify `data-tool-script="/assets/js/…"` on the tool and load that script. Extend the shared mode and field-count checks when adding a shared controller mode.
 

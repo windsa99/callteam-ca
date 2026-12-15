@@ -1,0 +1,33 @@
+/* Scoped to the opening. The linked finding and client result remain separate. */
+:where(main,article.article-page) :is(.hero,.cp-hero,.mp-hero,.bd-start) p.ct-research-note[data-ct-opening]{
+  border-left:3px solid var(--orange);padding:1px 0 1px 14px;margin:18px 0 0;
+  color:var(--black);font:400 15px/1.5 Inter,Arial,sans-serif;letter-spacing:normal;
+  max-width:65ch;text-align:left;text-transform:none
+}
+:where(main,article.article-page) :is(.hero,.cp-hero,.mp-hero,.bd-start) p.ct-research-note[data-ct-opening] a[href]{
+  display:inline;color:var(--black);margin:0;padding:0;font:inherit;font-weight:600;
+  text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--orange);
+  text-decoration-thickness:2px;background:transparent
+}
+:where(main,article.article-page) p.ct-research-note[data-ct-opening] a[href]:is(:focus-visible,:hover){
+  text-decoration-color:var(--black);outline-offset:4px
+}
+main .bd-start .bd-copy .bd-proof:has(>p.ct-research-note){padding:0;border:0}
+main .bd-start .bd-copy .bd-proof>p.ct-research-note[data-ct-opening]{margin-top:0}
+main .bd-start .bd-proof+.ct-research-note[data-ct-opening]{padding-left:0;border:0;margin-top:14px}
+article.article-page .article-hero.article-hero-compact .ct-research-note[data-ct-opening]{margin-top:14px;max-width:82ch}
+@media(max-width:600px){
+  :where(main,article.article-page) :is(.hero,.cp-hero,.mp-hero,.bd-start) p.ct-research-note[data-ct-opening]{font-size:14px;line-height:1.45;margin-top:14px}
+}
+
+#reactivation-list p a[href], .article-page #article-body .article-content :is(p,li,blockquote) a[href]{
+  color:inherit;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:4px;text-decoration-thickness:2px
+}
+@media(max-width:600px){
+  .article-page .hero.article-hero.article-hero-compact{padding-top:15px}
+  .article-page .article-hero.article-hero-compact .article-byline{display:flex;flex-wrap:wrap;gap:3px 12px;line-height:1.4;font-size:13px}
+  .article-page .article-hero.article-hero-compact .article-byline span{margin:0}
+  .article-page .article-hero.article-hero-compact .quick-answer{font-size:16px;line-height:1.5;padding:14px 16px}
+  .cs26 .bd-start .bd-copy .bd-proof{font-size:14px}
+  .cs26 .bd-start .bd-copy .bd-actions{gap:10px}
+}

@@ -2,12 +2,12 @@
 {% from "components/inline-video.njk" import videoPlayer %}
 <section class="bd-research" id="callteam-research" aria-labelledby="bd-research-title"{% if d.compare %} data-ct-section="research"{% endif %}><div class="bd-width bd-grid">
   <div>
-    {% if d.compare %}<p class="bd-tag">Campaign data</p>{% else %}<p class="bd-tag">According to CallTeam Research</p>{% endif %}
+    {% if d.compare %}<p class="bd-tag">Campaign data</p>{% else %}<p class="bd-tag">CallTeam Research</p>{% endif %}
     <h2 id="bd-research-title">{{ d.study }}</h2>
     <p class="wave-finding">{{ d.finding }}</p>
     <p>{{ d.application }}</p>
     <p class="bd-period">{% if d.solo %}October 26 – December 9, 2026 · One caller · Outcomes through December 12{% else %}October 23 – December 1, 2026 · U.S. campaign · Six callers{% endif %}</p>
-    <div class="bd-sources"><a href="{{ '/resources/cold-call-to-signed-client-study/' if d.solo else '/resources/b2b-cold-calling-report/' }}">Read the study</a><a href="{{ dialToClientStudy.archive.doiUrl if d.solo else 'https://doi.org/10.5281/zenodo.24895572' }}">Dataset DOI</a><a href="{{ dialToClientStudy.archive.funnelUrl if d.solo else callEvidence.usFile }}">CSV data</a></div>
+    <div class="bd-sources"><a href="{{ '/resources/cold-call-to-signed-client-study/' if d.solo else '/resources/b2b-cold-calling-report/' }}">Read the study</a><a href="{{ dialToClientStudy.archive.doiUrl if d.solo else 'https://doi.org/10.5281/zenodo.24895572' }}">Dataset DOI</a><a href="{{ dialToClientStudy.archive.funnelUrl if d.solo else callEvidence.usFile }}">CSV data</a>{% if decisionKey == 'phantom' %}<a href="/resources/cold-call-to-signed-client-study/">Follow a list through to a signed client</a>{% endif %}</div>
   </div>
   <div class="bd-example"{% if d.compare %} data-ct-section="example"{% endif %}>
     <div><p class="bd-tag">Worked example</p>{% if d.compare %}<h2>{{ d.example }}</h2>{% else %}<h3>{{ d.example }}</h3>{% endif %}<blockquote>{{ d.quote }}</blockquote><p>{{ d.action }}</p></div>

@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 <link rel="stylesheet" href="/assets/css/award-placements.css">
-{% for stylesheet in pageStyles %}<link rel="stylesheet" href="{{ stylesheet }}">{% endfor %}
+{% for stylesheet in pageStyles %}<link rel="stylesheet" href="{{ stylesheet }}">{% endfor %}{% if openingResearch[page.url] %}<link rel="stylesheet" href="/assets/css/opening-research.css">{% endif %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

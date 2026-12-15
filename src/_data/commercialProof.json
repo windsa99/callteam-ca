@@ -19,7 +19,7 @@
       "How much calling follows the research?",
       "124",
       "dials per booking",
-      "According to CallTeam Research, six reps made 24,901 U.S. dials, logged 1,023 conversations and recorded 201 booking calls. That works out to about 124 dials per booking.",
+      "CallTeam Research identified 201 calls marked booked from 24,901 U.S. dials by six callers. Divide total dials by bookings to estimate how much time a list will need.",
       "A shortlist still needs someone to work it. Budget time for calls and callbacks. This study measured calling activity and did not test the effect of AI.",
       "six"
     ],
@@ -188,7 +188,7 @@
       "How much time do you have to qualify a buyer?",
       "3:16",
       "median booking call",
-      "According to CallTeam Research, the median duration of 201 U.S. calls marked booked was 3 minutes and 16 seconds across six callers and 24,901 dials.",
+      "CallTeam Research measured the full duration of 201 U.S. calls marked booked, including the discussion after the opener. Six callers made 24,901 dials across the study.",
       "This is a general B2B benchmark. For a fintech opener, ask one workflow question first. Save the integration discussion for a specialist.",
       "six"
     ],
@@ -341,7 +341,7 @@
       "How many bookings turned into sales conversations?",
       "14",
       "meetings confirmed held",
-      "According to CallTeam Research, one Alberta campaign logged 1,013 outbound attempts and 26 outbound booking calls. Including inbound responses, the team booked 30 meetings and confirmed 14 had taken place by November 30.",
+      "CallTeam Research recorded 26 outbound booking calls in 1,013 attempts. Including inbound responses, the Alberta team scheduled 30 meetings and confirmed 14 had taken place by November 30.",
       "Some appointments were scheduled for December. For a small team, track meetings held and future dates separately before judging the cost of each conversation.",
       "ab"
     ],
@@ -486,7 +486,7 @@
       "How far did those bookings go?",
       "4 of 8",
       "meetings reached the proposal stage",
-      "According to CallTeam Research, four of the eight meetings held in this U.S. campaign led to qualified opportunities. All four received a quote or proposal by the reporting date.",
+      "CallTeam Research followed the U.S. campaign through December 12. All four qualified opportunities received a quote or proposal by that date.",
       "The study tracks the group, so it cannot identify which call won the client. For a market test, log each quote by territory and record what the buyer needs to sign.",
       "solo"
     ],
@@ -633,7 +633,7 @@
       "Should you call again after no answer?",
       "20.9%",
       "of bookings came after an unanswered call",
-      "According to CallTeam Research, 42 of 201 U.S. booking calls followed an unanswered dial to the same prospect and number in the same sequence. Six reps made 24,901 dials in total.",
+      "CallTeam Research found 42 bookings with a previous unanswered attempt among 201 U.S. booking calls. The caller had tried the same prospect and number in the same sequence.",
       "That percentage describes bookings. It cannot tell you the odds of success on a redial. Keep a relevant account in the queue after one missed call and check whether the reason to reach out still holds.",
       "six"
     ],

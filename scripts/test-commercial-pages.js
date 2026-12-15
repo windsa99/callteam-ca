@@ -30,7 +30,12 @@ function run(site) {
   change('no answer','02',/<p class="cp-intro">.*?<\/p>/);
   change('hidden proof','03','class="cp-case"','class="cp-case" hidden');
   change('generic case link','03',/href="\/case-studies\/[^"]+"/,'href="/case-studies/"');
-  change('uncited research','04 Research','According to CallTeam Research','An estimate');
+  change('uncited research','04 Research','id="cp-fact">CallTeam Research','id="cp-fact">An estimate');
+  change('unattributed hero','04 Research opening','According to CallTeam Research','Our team');
+  change('hidden hero research','04 Research opening','data-ct-opening','data-ct-opening hidden');
+  change('wrong opening report','04 Research opening',/href="[^"]+">According to CallTeam Research/,'href="/research/">According to CallTeam Research');
+  change('wrong opening figure','04 Research opening',/(According to CallTeam Research<\/a>, [^<]*?)\d[\d,]*/,'$1'+'99999');
+  change('duplicate opening attribution','04 Research opening','data-ct-opening','data-ct-opening></p><p data-ct-opening');
   change('unrelated DOI','04 Citation',/href="https:\/\/doi\.org\/[^"]+"/,'href="https://doi.org/10.0000/incorrect"');
   change('missing dataset','04 Citation',/<a [^>]+>CSV<\/a>/);
   change('no copy action','04 Copy','data-cite','data-unused');

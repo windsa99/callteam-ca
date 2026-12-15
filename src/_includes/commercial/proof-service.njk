@@ -21,7 +21,7 @@
 <div><h1 id="eg-title">{{ p.heading[0] }} <span>{{ p.heading[1] }}</span></h1>
 <p class="cp-intro">{{ p.answer }}</p>
 <div class="cp-actions">{{ book("intro") }}<a href="#tool">{% if k=="gtm" %}Score an account{% elif k=="us" %}Plan meetings{% elif k=="small" %}Find break-even{% elif k=="fin" %}Check demo costs{% else %}Compare costs{% endif %} ↓</a></div>
-<p class="cp-fine">From <a href="#investment">US$4,000/month</a> with a ready list.</p></div>
+<p class="cp-fine">From <a href="#investment">US$4,000/month</a> with a ready list.</p>{% include "components/opening-research.njk" %}</div>
 <aside class="cp-case">{% if k=="ai" %}{{ tag("recognition-ai-lead-generation") }}{% endif %}{{ tag(a[4]) }}<div class="cp-label">{% if k=="us" %}Research{% else %}Client result{% endif %} / {{ p.proof[0] }}</div>
 <div class="cp-result"><strong>{{ p.proof[1] }}</strong><b>{{ p.proof[2] }}</b></div>
 <p>{{ p.proof[3] }}</p>
