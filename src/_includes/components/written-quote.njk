@@ -1,0 +1,15 @@
+{% set q = quotePlacements[page.url] %}
+<div class="ctw-panel" data-nosnippet data-quote-panel="{{ q.id }}">
+  <div class="ctw-body">
+    {% if q.id == "calling-prices" or q.id == "pay-per-appointment" %}<h2 class="ctw-heading">{{ q.heading }}</h2>{% else %}<h3 class="ctw-heading">{{ q.heading }}</h3>{% endif %}
+    <p class="ctw-copy"{% if q.id == "roi-calculator" %} id="roi-result-cta-copy"{% endif %}>{{ q.copy }}</p>
+  </div>
+  <div class="ctw-actions">
+    <a class="ctw-primary" href="/b2b-appointment-setting-quote/?via={{ q.id }}#quote-builder" target="_blank" rel="noopener" aria-label="Get a Written Quote (opens in a new tab)">Get a Written Quote <span aria-hidden="true">→</span></a>
+    {% if q.id == 'case-studies' %}
+    <a class="ctw-alt" href="/b2b-outbound-campaign-planner/">See How We’d Run Your Campaign</a>
+    {% else %}
+    <a class="ctw-alt" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="{{ q.booking or q.id + '-quote' }}"{% if q.id == 'campaign-planner' %} id="cp-booking" data-cp-booking{% elif q.id == 'roi-calculator' %} data-roi-booking{% endif %}>Book a call instead <span aria-hidden="true">↗</span></a>
+    {% endif %}
+  </div>
+</div>

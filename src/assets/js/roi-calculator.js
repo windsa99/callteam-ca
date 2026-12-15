@@ -114,7 +114,7 @@
       byId('error').textContent = error || failure.message;
       root.querySelectorAll('[data-roi-output]').forEach(node => { node.textContent = '—'; });
       byId('result-summary').textContent = 'Complete the highlighted inputs to see your result.';
-      byId('result-cta-copy').textContent = 'Need help choosing your assumptions? Book a time with CallTeam and let’s work through your campaign.';
+      byId('result-cta-copy').textContent = 'Check the highlighted inputs or book a call to discuss your assumptions.';
       byId('scenarios').replaceChildren();
       byId('improvement').replaceChildren();
       byId('improvement').hidden = true;
@@ -139,7 +139,9 @@
     const state = r.totalCost === 0 ? 'zero-cost' : r.contribution > 0 ? 'positive' : r.contribution < 0 ? 'negative' : 'break-even';
     byId('results').dataset.state = state;
     byId('result-summary').textContent = r.totalCost === 0 ? 'Add your campaign investment to calculate percentage ROI.' : r.breakEvenCustomers === null ? 'These inputs produce no gross profit per customer. Update your deal value or margin to find a break-even point.' : number(r.breakEvenCustomers) + ' new ' + (r.breakEvenCustomers === 1 ? 'customer would' : 'customers would') + ' cover your campaign investment under these assumptions.';
-    byId('result-cta-copy').textContent = state === 'positive' ? 'Your numbers show room for a profitable campaign. Book a time with CallTeam. Let us show you how we can help you get there.' : state === 'break-even' ? 'Your scenario covers the campaign cost. Book a time with CallTeam and let’s build a plan with more room for return.' : state === 'negative' ? 'Now you know the target. Book a time with CallTeam. Let’s sharpen the market, offer and campaign economics before you invest.' : 'Put a clear investment behind your growth plan. Book a time with CallTeam and let’s scope the right campaign.';
+    byId('result-cta-copy').textContent = state === 'negative'
+      ? 'Confirm the campaign fee before deciding whether your target is within reach.'
+      : 'Use our written price to recalculate your break-even point.';
     renderScenarios(r);
     renderImprovement(r);
     if (interacted) {

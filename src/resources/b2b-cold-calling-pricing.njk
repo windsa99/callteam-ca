@@ -10,10 +10,12 @@ ogType: "article"
 date: "2026-12-10"
 modified: "2026-12-10"
 pageStyles:
+  - "/assets/css/written-quote.css"
   - "/assets/css/commercial-services.css"
   - "/assets/css/process-video-preview.css"
   - "/assets/css/b2b-cold-calling-pricing.css"
 pageScripts:
+  - "/assets/js/written-quote.js"
   - "/assets/js/calling-lessons.js"
 pricingQuestions:
   - q: "How much does 1,000 cold calls cost?"
@@ -312,11 +314,9 @@ pricingQuestions:
     </div>
   </section>
 
-  <section class="mp-final" aria-labelledby="pricing-booking-heading">
+  <section class="mp-final" aria-label="Market pricing">
     <div class="mp-wrap">
-      <h2 id="pricing-booking-heading">Get a quote for your market</h2>
-      <p>Bring your offer and target list. We’ll show what the campaign can cover and what it costs.</p>
-      <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="cold-calling-pricing-final">Book a campaign pricing call</a>
+      {% include "components/written-quote.njk" %}
     </div>
   </section>
 </main>

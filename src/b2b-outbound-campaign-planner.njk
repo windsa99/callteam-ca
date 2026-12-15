@@ -8,8 +8,10 @@ canonicalUrl: "https://www.callteam.ca/b2b-outbound-campaign-planner/"
 socialTitle: "See how your next sales conversation could start | CallTeam"
 socialDescription: "Five quick questions. A practical outbound starting point. Explore the buyers, conversation angle and qualification behind a CallTeam campaign."
 pageStyles:
+  - "/assets/css/written-quote.css"
   - "/assets/css/campaign-preview.css"
 pageScripts:
+  - "/assets/js/written-quote.js"
   - "/assets/js/campaign-data.js"
   - "/assets/js/campaign-model.js"
   - "/assets/js/campaign-preview.js"
@@ -91,7 +93,7 @@ modified: "2026-10-12"
         <div id="cp-result-content" class="cp-result-content"></div>
         <div class="cp-result-tools" aria-label="Save or discuss your preview"><button id="cp-copy" type="button" disabled>Copy preview</button><button id="cp-print" type="button" disabled>Print preview</button><button id="cp-inquiry" type="button" disabled>Send this with a message <span aria-hidden="true">→</span></button></div>
         <label for="cp-copy-text" class="sr-only">Your campaign preview, ready to copy</label><textarea id="cp-copy-text" class="cp-copy-text" readonly hidden data-clarity-mask="true"></textarea>
-        <div class="cp-result-next"><div><h3>Now put a team behind it.</h3><p>Bring this preview to CallTeam. Let us show you how we can turn the starting point into a campaign built around your business.</p></div><a id="cp-booking" href="https://calendly.com/hello-callteam/new-meeting" class="cp-button cp-button-orange" target="_blank" rel="noopener" data-cp-booking>Book a time with CallTeam <span aria-hidden="true">↗</span></a></div>
+        {% include "components/written-quote.njk" %}
       </div>
       <p id="cp-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
     </div>

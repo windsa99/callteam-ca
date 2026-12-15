@@ -2,6 +2,16 @@
   const form = document.getElementById('quote-intake');
   if (!form) return;
 
+  // Only pass published page labels to Formspree. Never copy user input or a referrer URL.
+  const sources = JSON.parse(document.getElementById('quote-sources').textContent);
+  const via = new URLSearchParams(window.location.search).get('via');
+  const origin = sources.find(item => item.id === via);
+  if (origin) {
+    form.elements.namedItem('quote_source').value = origin.name;
+    form.elements.namedItem('quote_source_page').value = origin.path;
+    form.elements.namedItem('quote_placement').value = origin.placement;
+  }
+
   const market = document.getElementById('quote-market');
   const buyer = document.getElementById('quote-buyer');
   const list = document.getElementById('quote-list');

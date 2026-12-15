@@ -9,7 +9,8 @@ date: "2026-11-17"
 modified: "2026-11-17"
 contentLanguage: "en-CA"
 ogType: "article"
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/decision-guides.css", "/assets/css/process-video-preview.css", "/assets/css/lead-generation-pricing-report.css"]
+pageScripts: ["/assets/js/written-quote.js"]
+pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/decision-guides.css", "/assets/css/process-video-preview.css", "/assets/css/lead-generation-pricing-report.css", "/assets/css/written-quote.css"]
 ---
 {% set report = leadGenerationPricingReport %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
@@ -163,7 +164,7 @@ pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.
       <div><h3>The work your team inherits</h3><p>Check who supplies the data, handles replies and logs the CRM record. Give sales a sample meeting note to review.</p></div>
     </div>
     <div class="lp-actions lpr-quote-actions"><a class="lp-button" href="/lead-generation-proposal-comparison/">Compare your agency proposals →</a><a class="lp-text-link" href="/b2b-meeting-quality-check/">Check your own meeting quality →</a></div>
-    <div class="sg-mid-cta"><p><strong>Already have target accounts?</strong> Tell us who you want to reach and what your sales team needs to know before a meeting.</p><a class="lp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="lead-generation-pricing-report">Get a CallTeam quote ↗</a></div>
+    {% include "components/written-quote.njk" %}
   </div></section>
 
   <section class="lp-section lp-paper" id="questions"><div class="lp-wrap lp-faq-wrap">

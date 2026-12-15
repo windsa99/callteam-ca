@@ -4,8 +4,8 @@ permalink: "/case-studies/"
 canonicalUrl: "https://www.callteam.ca/case-studies/"
 contentLanguage: "en-CA"
 modified: "2026-12-14"
-pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/case-results.css"]
-pageScripts: ["/assets/js/case-results.js"]
+pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/case-results.css", "/assets/css/written-quote.css"]
+pageScripts: ["/assets/js/case-results.js", "/assets/js/written-quote.js"]
 ---
 {% from "components/inline-video.njk" import videoPlayer %}
 {% set book = caseBook %}
@@ -89,9 +89,8 @@ pageScripts: ["/assets/js/case-results.js"]
         <p>Six clients are named. Eight studies protect the client’s identity. Each timeframe applies to that campaign.</p>
         <a class="cr-link" href="/should-you-hire-callteam/">See appointment setting benchmarks {{ arrow() }}</a>
       </div>
-      <aside class="cr-planner" id="cta-case-studies-campaign" data-context-tool-cta="cta-case-studies-campaign" aria-label="Preview a campaign for your market">
-        <div><h3>Who would we call for you?</h3><p>Choose your market to see the buyers, opening question and meeting criteria.</p></div>
-        <a class="btn-primary" href="/b2b-outbound-campaign-planner/">See How We’d Run Your Campaign {{ arrow() }}</a>
+      <aside id="cta-case-studies-campaign" data-context-tool-cta="cta-case-studies-campaign" aria-label="Plan or price your campaign">
+        {% include "components/written-quote.njk" %}
       </aside>
     </div>
   </section>

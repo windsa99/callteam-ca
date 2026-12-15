@@ -8,8 +8,8 @@ date: "2026-11-23"
 modified: "2026-11-23"
 contentLanguage: "en-CA"
 ogType: "article"
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/msp-agency-shortlist.css"]
-pageScripts: ["/assets/js/simple-buying-guide.js"]
+pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/msp-agency-shortlist.css", "/assets/css/written-quote.css"]
+pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/written-quote.js"]
 ---
 {% set guide = mspAgencyShortlist %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
@@ -121,6 +121,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
       </div>
       <p class="msp-inline">Use the <a href="/resources/best-pay-per-appointment-companies/">pay-per-appointment guide</a> to see how setup fees and a different billing trigger can change the invoice.</p>
     </div>
+  {% include "components/written-quote.njk" %}
   </div></section>
 
   <section class="lp-section lp-paper" id="verdicts"><div class="lp-wrap">

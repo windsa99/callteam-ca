@@ -8,8 +8,8 @@ date: "2026-11-23"
 modified: "2026-11-23"
 contentLanguage: "en-CA"
 ogType: "article"
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/pay-per-appointment.css"]
-pageScripts: ["/assets/js/simple-buying-guide.js"]
+pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/pay-per-appointment.css", "/assets/css/written-quote.css"]
+pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/written-quote.js"]
 ---
 {% set guide = payPerAppointmentGuide %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
@@ -151,10 +151,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
   </div></section>
 
   <section class="lp-section"><div class="lp-wrap">
-    <div class="lp-heading">
-      <h2>Get a quote for a phone-led campaign</h2>
-      <p>Tell us who you want to reach and what makes a meeting worth taking. We’ll quote the calling plan and any list research up front.</p>
-    </div>
-    <div class="lp-actions"><a class="lp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="pay-per-appointment-guide">Book a free 30-minute call</a><a class="lp-text-link" href="/services/b2b-appointment-setting/">Explore managed appointment setting</a></div>
+    {% include "components/written-quote.njk" %}
+    <a class="lp-text-link ctw-service" href="/services/b2b-appointment-setting/">Explore managed appointment setting</a>
   </div></section>
 </main>

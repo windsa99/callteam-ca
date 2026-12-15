@@ -2,8 +2,8 @@
 layout: layouts/base.njk
 permalink: "/b2b-appointment-setting-quote/"
 title: "Get a B2B appointment setting quote"
-seoTitle: "B2B Lead Generation & Appointment Setting Quote | CallTeam"
-description: "Comparing B2B lead generation companies? See CallTeam’s starting price and client results. Preview your campaign and request a written quote."
+seoTitle: "B2B Appointment Setting Quote | US & Canada | CallTeam"
+description: "Get a written quote for B2B lead generation. With a ready list, plans start at US$4,000/month in the US or C$4,500/month in Canada. Preview without email."
 canonicalUrl: "https://www.callteam.ca/b2b-appointment-setting-quote/"
 date: "2026-12-05"
 modified: "2026-12-15"
@@ -107,6 +107,10 @@ pageScripts:
         <input id="quote-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
       </div>
       <input type="hidden" name="source" value="B2B appointment setting quote">
+      <input type="hidden" name="quote_source" value="Direct or unknown">
+      <input type="hidden" name="quote_source_page" value="">
+      <input type="hidden" name="quote_placement" value="">
+      <script type="application/json" id="quote-sources">{{ quoteSources | json | safe }}</script>
 
       <div class="quote-builder-grid">
         <fieldset class="quote-fields">
@@ -123,7 +127,7 @@ pageScripts:
           </div>
           <div class="quote-field">
             <label for="quote-buyer">Who should we reach?</label>
-            <input name="target_buyer" type="text" id="quote-buyer" maxlength="120" pattern=".*\S.*" placeholder="e.g. Fleet managers at delivery companies" required>
+            <input name="target_buyer" type="text" id="quote-buyer" maxlength="120" pattern=".*\S.*" placeholder="e.g. Fleet managers" required>
           </div>
           <div class="quote-field">
             <label for="quote-list">Do you have a prospect list?</label>

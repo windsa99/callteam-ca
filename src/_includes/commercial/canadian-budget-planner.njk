@@ -44,9 +44,7 @@
       <p>At {{ canadianBudget.monthlyLabel }} per month, three months cost {{ canadianBudget.threeMonthLabel }} before extras. Divide by {{ canadianBudget.held }} held meetings in this example to get {{ canadianBudget.examplePerMeeting }} per meeting.</p>
       <p>Enter setup and list research under one-time fees. Add recurring charges to the monthly fee. <a href="/resources/canadian-b2b-cold-calling-report/">See how we tracked booked and held meetings in Alberta.</a></p>
     </details>
-    <div class="mp-actions budget-actions">
-      <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="canadian-budget-review" target="_blank" rel="noopener">Review my Canadian campaign budget</a>
-    </div>
+    {% include "components/written-quote.njk" %}
     <p class="budget-roi">Have a revenue target? <a href="/b2b-lead-generation-roi-calculator/">Calculate how many clients would cover your costs.</a></p>
   </div>
 </section>

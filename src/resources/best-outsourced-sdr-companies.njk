@@ -9,8 +9,8 @@ date: "2026-11-23"
 modified: "2026-11-23"
 contentLanguage: "en-CA"
 ogType: "article"
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/agency-shortlist.css"]
-pageScripts: ["/assets/js/simple-buying-guide.js"]
+pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/agency-shortlist.css", "/assets/css/written-quote.css"]
+pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/written-quote.js"]
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 
@@ -67,4 +67,5 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
     <p class="shortlist-note">The SalesRoads calculation assumes continuous coverage for 52 weeks. Most CallTeam campaigns begin with an initial three-month engagement. Ask each provider for the cancellation terms and total bill for the period you plan to buy.</p>
   </div>
   <div class="shortlist-feature"><h3>Compare the outcomes sales accepts</h3><p>Ask the agency to report bookings, held meetings and meetings your sales team accepted. If a $6,000 month produces eight held meetings that sales accepts, the cost is $750 per accepted meeting. Use your own numbers in the <a href="/articles/b2b-appointment-setting-cost/">B2B appointment setting cost guide</a>.</p></div>
+  {% include "components/written-quote.njk" %}
 </div></section>

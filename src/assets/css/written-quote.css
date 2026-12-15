@@ -1,0 +1,53 @@
+/* One purchase decision per section. The ROI results column stays narrow on desktop. */
+main .ctw-panel[data-quote-panel] {
+  display:flex; align-items:center; justify-content:space-between; gap:28px;
+  margin:28px 0 0; padding:clamp(22px,3vw,36px); background:#111;
+  text-align:left; color:#fff; box-sizing:border-box; min-width:0;
+}
+main .ctw-panel .ctw-body {min-width:0;flex:1}
+main .ctw-panel :is(h2,h3).ctw-heading {
+  margin:0; color:#fff; font:900 clamp(23px,2.1vw,30px)/1.13 Archivo,sans-serif;
+  letter-spacing:-.035em; text-wrap:balance; overflow-wrap:anywhere;
+}
+main .ctw-panel p.ctw-copy {
+  margin:11px 0 0; max-width:58ch; font:400 16px/1.55 Inter,sans-serif;
+  letter-spacing:0; text-wrap:pretty; color:#eee;
+}
+main .ctw-panel .ctw-actions {display:grid; min-width:0; gap:5px; flex:0 0 auto;max-width:min(100%,275px)}
+main .ctw-panel a.ctw-primary,main .ctw-panel a.ctw-alt {
+  display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;
+  text-align:center;box-sizing:border-box;margin:0;letter-spacing:0;white-space:normal;
+  border:0; box-shadow:none; text-transform:none; text-wrap:balance;
+}
+main .ctw-panel a.ctw-primary {
+  font:700 15px/1.35 Inter,sans-serif; background:var(--orange,#FF5A1F); color:#111;
+  padding:14px 21px; text-decoration:none; border-radius:7px;
+}
+main .ctw-panel .ctw-primary span {color:inherit;font:700 20px/1 Inter,sans-serif}
+main .ctw-panel a.ctw-alt {
+  gap:6px; padding:6px 3px; font:500 14px/1.4 Inter,sans-serif; color:#fff;
+  text-decoration:underline; text-underline-offset:4px; text-decoration-color:#aaa;
+}
+main .ctw-panel a.ctw-primary:hover {background:white;color:#111}
+main .ctw-panel a.ctw-alt:hover {color:var(--orange,#FF5A1F);text-decoration-color:currentColor}
+main .ctw-panel a:focus-visible {outline:3px solid white;outline-offset:3px}
+main .ctw-panel[data-quote-panel="roi-calculator"] {display:grid;gap:18px;margin:0;padding:24px}
+main .ctw-panel[data-quote-panel="roi-calculator"] .ctw-actions {max-width:100%}
+main .ctw-panel[data-quote-panel="roi-calculator"] .ctw-heading {font-size:23px}
+.roi-page .roi-result-cta:has(.ctw-panel) {padding:0}
+.roi-page .roi-result-cta #roi-inquiry {padding:12px 18px;margin:0}
+.roi-page #roi-results[data-state="invalid"] + .roi-result-cta .ctw-primary {display:none}
+main .ctw-panel[data-quote-panel="calling-prices"],main .ctw-panel[data-quote-panel="pay-per-appointment"] {margin-top:0}
+main .ctw-panel + .ctw-service {display:inline-block;margin-top:20px}
+@media(max-width:800px) {
+  main .ctw-panel[data-quote-panel] {display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding:23px 20px 15px}
+  main .ctw-panel .ctw-actions {max-width:100%}
+  main .ctw-panel a.ctw-primary {padding:14px 10px}
+}
+@media(max-width:420px) {
+  main .ctw-panel[data-quote-panel] {padding:21px 16px 12px}
+  main .ctw-panel p.ctw-copy {font-size:15px}
+  main .ctw-panel a.ctw-primary {font-size:14px;gap:6px}
+}
+@media print {main .ctw-panel[data-quote-panel] {display:none}}
+main .ctw-panel[data-quote-panel="canada-budget"] {margin-bottom:20px}

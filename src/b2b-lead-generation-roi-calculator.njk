@@ -8,8 +8,10 @@ canonicalUrl: "https://www.callteam.ca/b2b-lead-generation-roi-calculator/"
 socialTitle: "How many customers would cover your campaign cost? | CallTeam"
 socialDescription: "Run your numbers in CallTeam’s free B2B lead generation ROI calculator. Compare three close rates and see your break-even point."
 pageStyles:
+  - "/assets/css/written-quote.css"
   - "/assets/css/roi-calculator.css"
 pageScripts:
+  - "/assets/js/written-quote.js"
   - "/assets/js/roi-model.js"
   - "/assets/js/roi-calculator.js"
 date: "2026-10-11"
@@ -178,8 +180,7 @@ modified: "2026-12-12"
             <p id="roi-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
           </div>
           <div class="roi-result-cta">
-            <p id="roi-result-cta-copy">These numbers deserve a conversation. Book a time with CallTeam. Let us show you how we can help you get there.</p>
-            <a class="roi-button roi-button-dark" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-roi-booking>Book a time with CallTeam <span aria-hidden="true">↗</span></a>
+            {% include "components/written-quote.njk" %}
             <button class="roi-inquiry" id="roi-inquiry" type="button" disabled>Send these numbers with a message <span aria-hidden="true">→</span></button>
           </div>
         </div>
