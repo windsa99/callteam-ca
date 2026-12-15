@@ -55,3 +55,16 @@ main .hero .wave-jump{margin-top:10px}
 main.sdr-page .section-jump-menu > p,main.training-page .training-modules-section h3{color:var(--black)}
 main .reactivation-hero .reactivation-quick-answer p.reactivation-hero-lead{text-wrap:pretty}
 main .hero .highlight{word-spacing:normal}
+
+/* Keep SDR Training references legible on both light and dark sections. */
+.training-page .training-scorecard-section > .container-wide > p > a,
+.training-page > .container-wide > p > a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--orange);
+  text-underline-offset: 3px;
+}
+.training-page .training-scorecard-section > .container-wide > p > a:is(:hover, :focus-visible),
+.training-page > .container-wide > p > a:is(:hover, :focus-visible) {
+  color: var(--orange);
+}
