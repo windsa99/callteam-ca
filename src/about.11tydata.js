@@ -8,7 +8,7 @@ const org = {'@id': site.organizationId};
 const canonicalUrl = site.url + '/about/';
 const title = 'About CallTeam';
 const seoTitle = 'About CallTeam | B2B Lead Generation & Appointment Setting';
-const description = 'Meet the Calgary team behind 650,000+ outbound calls. Read client reviews, compare 14 case studies and see our B2B calling research from Canada and the U.S.';
+const description = 'Explore CallTeam’s combined experience of 650,000+ outbound calls and 150+ clients served. Read client reviews, 14 case studies and original B2B calling research.';
 const modified = '2026-12-14';
 const booking = 'https://calendly.com/hello-callteam/new-meeting';
 const clutch = 'https://clutch.co/profile/callteam';
@@ -38,8 +38,7 @@ const graph = [
     mentions:[{'@id':author.id},...named.map(r=>({'@id':r.url+'#article'}))],
     video:{'@id':video.video['@id']},citation:refs,hasPart:{'@id':canonicalUrl+'#faq'}},
   // Extend the shared organisation node by its existing identifier.
-  {'@type':'Organization',...org,name:site.name,sameAs:[clutch],
-    location:{'@type':'Place',name:'Calgary, Alberta, Canada',address:{'@type':'PostalAddress',addressLocality:'Calgary',addressRegion:'AB',addressCountry:'CA'}},
+  {'@type':'Organization',...org,name:site.name,sameAs:site.profiles,location:site.location,
     knowsAbout:services.map(s=>s[0]).concat(['B2B lead generation','B2B sales training','Sales prospect research']),
     hasOfferCatalog:{'@type':'OfferCatalog',name:'Managed outbound services',itemListElement:services.map(([name,path,description])=>({
       '@type':'Offer',url:site.url+path,itemOffered:{'@type':'Service',name,description,url:site.url+path,provider:org}

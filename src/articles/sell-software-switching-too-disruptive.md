@@ -89,7 +89,7 @@ callTeamTakeA: "In software campaigns, disruption concerns often reveal more buy
 callTeamTakeB: "CallTeam builds software appointment-setting campaigns around the business event and the change path. Research and AI can surface technology signals, hiring, growth, renewal clues, and operating complexity. Human callers test the hypothesis, qualify the transition concern, and hand sales a reasoned next step rather than a calendar entry with no implementation context."
 aboutHeading: "Global B2B lead generation for complex software and technology sales."
 aboutCopyA: "CallTeam is a global B2B outbound sales execution company providing human cold calling, B2B lead generation, appointment setting, outsourced SDR services, lead reactivation, AI-assisted prospecting, AI GTM services, US market entry sales, and SDR training. We help software companies reach technical, operational, financial, and executive buyers."
-aboutCopyB: "Our international team combines real campaign experience with operating standards shaped inside Fortune 100 and Fortune 500 sales environments. AI supports research, signal prioritization, and preparation. People own the discovery, live objection handling, qualification, follow-up, and the handoff to the client's sales and solutions teams."
+aboutCopyB: "CallTeam draws on sales experience in Fortune 100 and Fortune 500 environments. AI supports research, signal prioritization, and preparation. People own the discovery, live objection handling, qualification, follow-up, and the handoff to the client's sales and solutions teams."
 aboutLinks:
   - title: "Explore B2B appointment setting services"
     url: "/services/b2b-appointment-setting/"

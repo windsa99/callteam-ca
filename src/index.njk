@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css", "/assets/css/home-client-highlight.css", "/assets/css/client-testimonial.css"]
+pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css", "/assets/css/home-client-highlight.css", "/assets/css/client-logos.css", "/assets/css/client-testimonial.css"]
 hasInlineContact: true
 title: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
 seoTitle: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
@@ -165,7 +165,7 @@ awardPlacements: true
       <div class="home-eyebrow">Done-for-you B2B outbound calling</div>
       <h1>We make the calls. You get more <span class="highlight">qualified sales conversations.</span></h1>
       <p class="home-hero-lead">CallTeam provides B2B lead generation, cold calling and appointment setting across Canada and the United States. We build your prospect list or use yours, call decision-makers, follow up and book qualified sales meetings.</p>
-      <p class="home-scale"><span><strong>650,000+</strong> outbound calls</span> <span aria-hidden="true">·</span> <span><strong>150+</strong> clients served</span></p>
+      <p class="home-scale"><span class="home-scale-label">CallTeam’s combined experience</span><span><strong>650,000+</strong> outbound calls</span> <span aria-hidden="true">·</span> <span><strong>150+</strong> clients served</span></p>
       <div class="home-cta-row">
         <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener" aria-describedby="home-strategy-call-note">Book a Free B2B Strategy Call</a>
         <a href="#homepage-preview-video" class="btn-secondary" data-inline-play data-process-video-placement="homepage-hero">Watch How We Work · 78 sec</a>
@@ -212,22 +212,8 @@ awardPlacements: true
           </figure>
         </div>
       </div>
-      <h2 id="home-client-proof-heading">Companies our team has done work for</h2>
-      <ul class="experience-brand-grid" aria-label="Selected companies">
-        <li><img src="/assets/images/experience/wells-fargo.png" alt="Wells Fargo" loading="lazy" decoding="async"></li>
-        <li><img src="/assets/images/experience/chase.svg" alt="Chase Bank" loading="lazy" decoding="async"></li>
-        <li><img src="/assets/images/experience/mainstreet.png" alt="Mainstreet Research" loading="lazy" decoding="async"></li>
-        <li><img src="/assets/images/experience/bellwether.jpg" alt="Bellwether Technologies" loading="lazy" decoding="async"></li>
-        <li><img src="/assets/images/experience/maxwell.png" alt="MaxWell Realty Canada" loading="lazy" decoding="async"></li>
-        <li><img src="/assets/images/experience/homelife.jpg" alt="HomeLife Realty" loading="lazy" decoding="async"></li>
-        <li><a href="{{ anytime.url }}" aria-label="Read the Anytime Fitness case study"><img src="{{ anytime.data.client.logo }}" alt="Anytime Fitness" loading="lazy" decoding="async"></a></li>
-        <li><a href="{{ maxSold.url }}" aria-label="Read the MaxSold case study"><img class="experience-maxsold" src="/assets/images/experience/maxsold-home.png" alt="MaxSold" loading="lazy" decoding="async"></a></li>
-        <li class="experience-brand-pair" aria-label="CIBC Visa experience">
-          <img src="/assets/images/experience/cibc.png" alt="CIBC" loading="lazy" decoding="async">
-          <span class="experience-brand-divider" aria-hidden="true"></span>
-          <img src="/assets/images/experience/visa.png" alt="Visa" loading="lazy" decoding="async">
-        </li>
-      </ul>
+      <h2 id="home-client-proof-heading">CallTeam client case studies</h2>
+      {% include "components/client-logos.njk" %}
       <h2 id="home-client-results" class="client-campaign-heading">What our outbound calls delivered</h2>
       <div class="client-campaign-grid">
         {{ campaignCard(mainstreet.data.client.name,
@@ -624,12 +610,10 @@ awardPlacements: true
 
   <section id="experience" class="home-experience-section">
     <div class="container">
-      <div class="section-label">Experience behind CallTeam</div>
-      <h2>Built from the work itself.</h2>
-      <p>Our team brings experience in enterprise sales, outbound calling and coaching from Fortune 100 and Fortune 500 sales environments.</p>
-      <p>That matters because outbound calling is not learned from a template alone. It is learned by hearing real objections, working different markets, watching good and bad lists perform, coaching people through difficult calls, and understanding why some conversations move while others die.</p>
-      <p>CallTeam brings calling execution, sales coaching, targeting, qualification, and pipeline thinking into one operating model. The goal is not to look busy. The goal is to create more sales conversations worth having and make the evidence behind them visible.</p>
-      <div class="home-experience-quote">More calls are not the product. Better qualified conversations are.</div>
+      <div class="section-label">Sales experience</div>
+      <h2>What we learn on the phone shapes the next call.</h2>
+      <p>CallTeam draws on enterprise sales and coaching experience in Fortune 100 and Fortune 500 environments. We review real objections, adjust the questions callers ask and record when a buyer is ready to talk.</p>
+      <div class="home-experience-quote">A qualified conversation gives your sales team a clear next step.</div>
     </div>
   </section>
 

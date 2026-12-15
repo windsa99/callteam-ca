@@ -87,7 +87,7 @@ callTeamTakeA: "CallTeam campaign conversations often show that the buyer's work
 callTeamTakeB: "We structure outreach around a specific workflow, buyer, trigger, and threshold. Research and AI help identify likely operating complexity, while callers confirm volume, impact, ownership, and appetite for a controlled next step. The handoff gives sales the current process and success question, not a vague claim that the prospect wants AI."
 aboutHeading: "Human-led global B2B outbound for AI, software, and services."
 aboutCopyA: "CallTeam provides B2B lead generation, human cold calling, appointment setting, outsourced SDR services, lead reactivation, AI-assisted prospecting, AI GTM services, US market entry sales, and SDR training. We help companies reach operational, technical, financial, and executive buyers in global markets."
-aboutCopyB: "Our international team combines live campaign experience with sales operating discipline shaped inside Fortune 100 and Fortune 500 environments. AI supports account research, signal detection, prioritization, and preparation. People remain responsible for discovery, qualification, objection handling, follow-up, and the client handoff."
+aboutCopyB: "CallTeam draws on sales experience in Fortune 100 and Fortune 500 environments. AI supports account research, signal detection, prioritization, and preparation. People remain responsible for discovery, qualification, objection handling, follow-up, and the client handoff."
 aboutLinks:
   - title: "Explore AI GTM services"
     url: "/services/ai-gtm/"

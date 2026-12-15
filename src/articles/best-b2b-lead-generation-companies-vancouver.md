@@ -130,7 +130,7 @@ callTeamTakeA: "Give each agency one target account and ask who they would call,
 callTeamTakeB: "The sample should give your rep enough context to prepare for the meeting and know who owns the next action."
 aboutHeading: "About CallTeam"
 aboutCopyA: "CallTeam is a Canadian B2B lead generation agency based in Calgary, Alberta. We help Canadian and U.S. companies reach buyers through live cold calling, B2B appointment setting and outsourced SDR services."
-aboutCopyB: "CallTeam has made 650,000+ outbound calls and served 150+ clients. Our team researches target accounts, reactivates older leads and works with sales teams to turn buyer conversations into qualified next steps."
+aboutCopyB: "CallTeam’s combined experience includes 650,000+ outbound calls and 150+ clients served. We research target accounts, reactivate older leads and work with sales teams to turn buyer conversations into qualified next steps."
 aboutLinks:
   - title: "Meet the CallTeam team"
     url: "/about/"

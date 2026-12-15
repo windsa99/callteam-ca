@@ -272,7 +272,7 @@ The [free B2B cold call script library](/resources/cold-call-scripts/) gives man
 
 For example, the [technical cloud migration discovery script](/resources/cold-call-scripts/technical-cloud-migration-discovery-call-script/) helps a manager review dependencies, risk, validation, capacity, and expert handoff. The [frontline workforce software script](/resources/cold-call-scripts/frontline-workforce-software-cold-call-script/) supports coaching around operational relevance, workflow detail, stakeholder routing, and qualification.
 
-CallTeam is building the library from outbound work dating to 2017, experience across more than 150 campaigns, the team's knowledge across multiple industries, and more than 20 years of sales experience from the founder. The mission is to turn that collective experience into the world's largest free cold call resource library so sellers and managers can use practical material drawn from real campaign work.
+CallTeam draws on outbound work dating to 2017, more than 150 campaigns across multiple industries and the founder’s 20 years of sales experience. The mission is to turn that collective experience into the world's largest free cold call resource library so sellers and managers can use practical material drawn from real campaign work.
 
 Each resource has been anonymized and rebuilt to protect the original companies and contacts. The value lies in the conversation patterns, questions, objections, and decisions, not in exposing a client's proprietary script.
 

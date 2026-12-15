@@ -67,7 +67,7 @@ callTeamTakeA: "CallTeam begins with account fit, buyer relevance, a credible bu
 callTeamTakeB: "AI and data improve research, preparation, prioritization, and organization. People own the promise made to the buyer and the judgment behind the next step. That combination is how appointment setting becomes part of sales execution rather than a disconnected booking function."
 aboutHeading: "Global B2B appointment setting built around the quality of the conversation."
 aboutCopyA: "CallTeam is a global B2B outbound sales execution company. It helps founders, revenue leaders, and sales teams reach relevant business buyers through B2B lead generation, human-led cold calling, appointment setting, outsourced SDR execution, lead reactivation, AI-assisted research, AI GTM services, US market entry sales, and SDR training."
-aboutCopyB: "Its international team combines practical calling experience with operating standards shaped inside Fortune 100 and Fortune 500 sales environments. For appointment-setting work, CallTeam connects target selection, live conversation, qualification, confirmation, CRM context, and sales handoff so the meeting has a reason to exist."
+aboutCopyB: "CallTeam draws on sales experience in Fortune 100 and Fortune 500 environments. For appointment-setting work, CallTeam connects target selection, live conversation, qualification, confirmation, CRM context, and sales handoff so the meeting has a reason to exist."
 ctaHeading: "Need qualified B2B meetings, not calendar activity?"
 ctaText: "Book a free call and let's examine the target market, qualification standard, attendance process, and handoff behind your appointments."
 ctaUrl: "https://calendly.com/hello-callteam/new-meeting"

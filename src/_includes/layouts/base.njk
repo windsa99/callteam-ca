@@ -40,6 +40,8 @@
       "@id": "{{ site.organizationId }}",
       "name": {{ site.name | json | safe }},
       "alternateName": {{ site.alternateName | json | safe }},
+      "sameAs": {{ site.profiles | json | safe }},
+      "location": {{ site.location | json | safe }},
       "url": "{{ site.url }}/",
       "logo": {
         "@type": "ImageObject",

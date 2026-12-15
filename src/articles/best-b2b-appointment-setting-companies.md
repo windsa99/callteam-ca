@@ -133,7 +133,7 @@ callTeamTakeA: "A useful appointment has an appropriate account and person, a re
 callTeamTakeB: "CallTeam connects the initial conversation, follow-up, booking and handoff to that standard. Sales feedback then helps the campaign improve its targeting and the questions callers need to ask."
 aboutHeading: "A global B2B outbound company that treats the meeting as a sales commitment."
 aboutCopyA: "CallTeam connects B2B prospect research, human calling, follow-up and qualification to appointment setting and CRM handoff. The offer suits companies with a credible product or service and sellers ready to progress relevant conversations."
-aboutCopyB: "The service draws on the team’s prior sales and leadership experience across complex B2B markets. Technology supports preparation and organization, while experienced people establish relevance, agree the next step and document the buyer’s context."
+aboutCopyB: "CallTeam draws on sales and leadership experience across complex B2B markets. Technology supports preparation and organization, while experienced people establish relevance, agree the next step and document the buyer’s context."
 ctaHeading: "Need an appointment-setting partner built around meeting quality?"
 ctaText: "Book a free call and compare your market, offer, current data, qualification standard, sales capacity, and the work CallTeam would own."
 ctaUrl: "https://calendly.com/hello-callteam/new-meeting"

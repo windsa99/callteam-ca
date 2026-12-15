@@ -54,26 +54,10 @@
 .home-featured-case .home-system-output { text-decoration: none; }
 .home-featured-case .home-system-output:hover strong { text-decoration: underline; }
 
-.home-client-proof .experience-brand-grid {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-}
-
-.home-client-proof .experience-brand-pair { grid-column: span 2; }
-
-.home-client-proof .experience-brand-grid .experience-brand-pair img {
-  max-height: 36px;
-}
-
-.home-client-proof .experience-brand-grid .experience-maxsold {
-  width: 152px;
-  height: auto;
-}
-
-.home-client-proof .experience-brand-grid a {
-  display: grid;
-  place-items: center;
-  width: 100%;
-  min-height: 48px;
+.home-hero .home-scale .home-scale-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 /* The Clutch widget has a fixed 320px canvas, even on narrow screens. */
@@ -131,18 +115,9 @@
   outline-offset: 4px;
 }
 
-@media (max-width: 900px) {
-  .home-client-proof .experience-brand-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .home-client-proof .experience-brand-pair { grid-column: auto; }
-}
-
-@media (max-width: 680px) {
-  .home-client-proof .experience-brand-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .home-client-proof .experience-brand-grid .experience-brand-pair { grid-column: 1 / -1; }
-  .home-client-proof .experience-brand-grid .experience-brand-pair img { max-height: 30px; }
-}
-
 @media (max-width: 640px) {
+  .home-hero .home-scale span[aria-hidden] { display: none; }
+  .home-hero .home-scale span:not([aria-hidden]) { display: block; }
   .home-outbound-page .home-hero {
     gap: 26px;
     padding-top: 36px;

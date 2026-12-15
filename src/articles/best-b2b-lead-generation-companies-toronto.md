@@ -137,7 +137,7 @@ callTeamTakeA: "Name one target account, your offer and the person you need to r
 callTeamTakeB: "Use its written answer to compare the work alongside the price. If your team would still have to qualify the prospect from scratch, ask how the provider would improve the handoff."
 aboutHeading: "A Canadian B2B outbound team serving the GTA"
 aboutCopyA: "CallTeam is a Canadian B2B lead generation agency based in Calgary, Alberta. We help companies in Canada and the U.S. with live cold calling, B2B appointment setting and outsourced SDR services."
-aboutCopyB: "Our team has made 650,000+ outbound calls and supported 150+ clients. We research prospects or work from your list, qualify interest and arrange the next conversation. In the Bellwether campaign, the date and purpose of each event shaped who we called and when we followed up."
+aboutCopyB: "CallTeam’s combined experience includes 650,000+ outbound calls and 150+ clients served. We research prospects or work from your list, qualify interest and arrange the next conversation. In the Bellwether campaign, the date and purpose of each event shaped who we called and when we followed up."
 aboutLinks:
   - title: "Meet the CallTeam team"
     url: "/about/"

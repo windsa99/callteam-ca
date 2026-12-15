@@ -89,7 +89,7 @@ callTeamTakeA: "In CallTeam campaigns, the phrase already have a vendor often co
 callTeamTakeB: "CallTeam trains callers to protect the buyer's current decision while testing the commercial edge of the arrangement. Campaign managers use the answers to improve account selection, trigger research, timing, qualification, and the next-step offer instead of treating every incumbent as a rebuttal exercise."
 aboutHeading: "Global B2B lead generation built for complex buyer conversations."
 aboutCopyA: "CallTeam is a global B2B outbound sales execution company. We help founders, revenue leaders, and sales teams reach business buyers through human cold calling, B2B lead generation, appointment setting, outsourced SDR services, lead reactivation, AI-assisted prospecting, AI GTM services, US market entry sales, and SDR training."
-aboutCopyB: "Our international team combines campaign delivery across industries with operating discipline shaped inside Fortune 100 and Fortune 500 sales environments. AI supports research, account selection, signal detection, and preparation. Experienced people own the live conversation, qualification, objection handling, follow-up, and sales handoff."
+aboutCopyB: "CallTeam draws on sales experience in Fortune 100 and Fortune 500 environments. AI supports research, account selection, signal detection, and preparation. Experienced people own the live conversation, qualification, objection handling, follow-up, and sales handoff."
 aboutLinks:
   - title: "Explore B2B appointment setting services"
     url: "/services/b2b-appointment-setting/"

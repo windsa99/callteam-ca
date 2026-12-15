@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 pageStyles:
   - "/assets/css/contextual-tools.css"
+  - "/assets/css/client-logos.css"
 permalink: "/services/"
 title: "B2B Sales and Lead Generation Services"
 seoTitle: "B2B Sales & Lead Generation Services | CallTeam"
@@ -117,9 +118,10 @@ awardPlacements: true
 
 
 {{ awardPanel("recognition-services", "strip", "Award-winning B2B sales expertise.", "Managed outbound calling, lead generation and appointment setting, recognised by International Elite 100 and Global 100.") }}
-<section class="services-proof-strip" aria-label="CallTeam track record">
+<section class="services-proof-strip" aria-label="CallTeam’s combined experience">
+    {% include "components/experience-label.njk" %}
     <div class="container-wide">
-      <div><strong>650,000+</strong><span>outbound calls made</span></div>
+      <div><strong>650,000+</strong><span>outbound calls</span></div>
       <div><strong>150+</strong><span>clients served</span></div>
       <div><strong>US + global</strong><span>market coverage</span></div>
     </div>
@@ -128,23 +130,11 @@ awardPlacements: true
   <section class="experience-brands-section experience-brands-section--services" aria-labelledby="services-experience-brands-heading">
     <div class="container-wide experience-brands-inner">
       <div class="experience-brands-copy">
-        <h2 id="services-experience-brands-heading">Experience across recognizable organizations.</h2>
+        <h2 id="services-experience-brands-heading">CallTeam client case studies</h2>
+        <p>Select a company to see who we called and what the campaign delivered.</p>
       </div>
       <div>
-        <ul class="experience-brand-grid" aria-label="Organizations represented in the experience behind CallTeam">
-          <li><img src="/assets/images/experience/maxsold.jpg" alt="MaxSold" decoding="async"></li>
-          <li><img src="/assets/images/experience/homelife.jpg" alt="HomeLife Realty" decoding="async"></li>
-          <li><img src="/assets/images/experience/maxwell.png" alt="MaxWell Realty Canada" decoding="async"></li>
-          <li><img src="/assets/images/experience/mainstreet.png" alt="Mainstreet Research" decoding="async"></li>
-          <li><img src="/assets/images/experience/bellwether.jpg" alt="Bellwether Technologies" decoding="async"></li>
-          <li><img src="/assets/images/experience/wells-fargo.png" alt="Wells Fargo" decoding="async"></li>
-          <li><img src="/assets/images/experience/anytime-fitness.png" alt="Anytime Fitness" decoding="async"></li>
-          <li class="experience-brand-pair" aria-label="CIBC Visa experience">
-            <img src="/assets/images/experience/cibc.png" alt="CIBC" decoding="async">
-            <span class="experience-brand-divider" aria-hidden="true"></span>
-            <img src="/assets/images/experience/visa.png" alt="Visa" decoding="async">
-          </li>
-        </ul>
+        {% include "components/client-logos.njk" %}
       </div>
     </div>
   </section>

@@ -7,5 +7,23 @@
   "logo": "https://www.callteam.ca/assets/images/callteam-logo.png",
   "description": "CallTeam is a global B2B outbound sales execution company providing human-led cold calling, B2B lead generation, appointment setting, outsourced SDR execution, lead reactivation, AI-assisted lead generation, AI GTM services, US market entry sales, SDR training, sales coaching, and revenue system consulting.",
   "email": "hello@callteam.ca",
-  "ctaText": "Book a Free Call"
+  "ctaText": "Book a Free Call",
+  "profiles": [
+    "https://clutch.co/profile/callteam",
+    "https://www.designrush.com/agency/profile/callteam",
+    "https://www.linkedin.com/company/callteam1/",
+    "https://www.youtube.com/@CallTeam-B2BLeadGen",
+    "https://huggingface.co/CallTeamResearch",
+    "https://www.kaggle.com/callteamresearch"
+  ],
+  "location": {
+    "@type": "Place",
+    "name": "Calgary, Alberta, Canada",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Calgary",
+      "addressRegion": "AB",
+      "addressCountry": "CA"
+    }
+  }
 }

@@ -92,7 +92,7 @@ callTeamTakeA: "Across 32 anonymized call opportunities, CallTeam found that use
 callTeamTakeB: "CallTeam prepares question paths before a campaign and trains callers to leave them when the buyer says something more important. The purpose is to decide whether the account, person, problem, timing, and next step justify more attention, then give sales an accurate place to begin, not to complete a form during the call."
 aboutHeading: "Global B2B appointment setting grounded in useful discovery."
 aboutCopyA: "CallTeam helps founders, revenue leaders, and sales teams reach and qualify business buyers through B2B lead generation, human cold calling, appointment setting, outsourced SDR services, lead reactivation, AI-assisted lead generation, AI GTM services, US market entry sales, and SDR training. The company operates globally with a strong focus on North American B2B markets."
-aboutCopyB: "Its international team combines live outbound experience with sales discipline shaped inside Fortune 100 and Fortune 500 environments. Research and AI help prepare account context. Human callers ask the questions, hear what changed, qualify the next step, manage follow-up, and transfer the buyer's meaning to sales."
+aboutCopyB: "CallTeam draws on sales experience in Fortune 100 and Fortune 500 environments. Research and AI help prepare account context. Human callers ask the questions, hear what changed, qualify the next step, manage follow-up, and transfer the buyer's meaning to sales."
 aboutLinks:
   - title: "Explore B2B appointment setting services"
     url: "/services/b2b-appointment-setting/"

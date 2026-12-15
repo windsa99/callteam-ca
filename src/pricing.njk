@@ -56,7 +56,8 @@ awardPlacements: true
         </fieldset>
         <p class="pp-term"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M8 15h3"/></svg>{{ plan.caption }}</p>
       </aside>
-      <dl class="pp-track" aria-label="CallTeam experience">
+      {% include "components/experience-label.njk" %}
+      <dl class="pp-track" style="margin-top:0" aria-label="CallTeam’s combined experience">
         <div><dt>Outbound Calls</dt><dd>650,000+</dd></div>
         <div><dt>Clients Served</dt><dd>150+</dd></div>
         <div><dt>Published Case Studies</dt><dd>{{ plan.count }}</dd></div>

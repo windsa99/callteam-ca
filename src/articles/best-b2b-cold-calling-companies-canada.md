@@ -49,7 +49,7 @@ callTeamTakeA: "Define who supplies the account list, handles callbacks, qualifi
 callTeamTakeB: "CallTeam connects the phone work to your offer and the information sales needs. Agreement on account fit, meeting purpose and outstanding questions gives both the callers and your sellers a practical quality standard."
 aboutHeading: "Canadian roots and B2B sales execution across markets."
 aboutCopyA: "CallTeam provides B2B prospect research, human calling, follow-up, appointment setting and managed sales development. Campaigns begin with the audience, offer and responsibilities needed to create a useful next conversation."
-aboutCopyB: "Its global team combines preparation tools with experience in complex B2B sales. People handle buyer questions and qualification, and the campaign records the context your salespeople need to continue the discussion."
+aboutCopyB: "CallTeam combines prospect research with experience in complex B2B sales. People handle buyer questions and qualification, and the campaign records the context your salespeople need to continue the discussion."
 aboutLinks:
   - title: "About CallTeam"
     url: "/about/"

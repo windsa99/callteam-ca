@@ -124,7 +124,7 @@ callTeamTakeA: "Pick one question for the first campaign. For example, find out 
 callTeamTakeB: "Use those conversations to decide which role to target next."
 aboutHeading: "About CallTeam"
 aboutCopyA: "CallTeam helps B2B companies enter and expand in US markets through managed outbound calling."
-aboutCopyB: "The team brings sales and management experience from Fortune 100 and Fortune 500 companies."
+aboutCopyB: "CallTeam draws on sales and management experience in Fortune 100 and Fortune 500 environments."
 aboutLinks:
   - title: "Learn about CallTeam"
     url: "/about/"

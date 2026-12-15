@@ -104,6 +104,14 @@ function evidence(dir, pages) {
   const scale=pages.get('/').text.match(/([\d,]+\+) outbound calls ([\d,]+\+) clients served/);
   assert(scale,'Check home page totals');
   for(const route of ['/pricing/','/about/'])requireClaims(route,['**Outbound Calls** '+scale[1],'**Clients Served** '+scale[2]]);
+  requireClaims('/', ['CallTeam’s combined experience']);
+  for (const [route, page] of pages) {
+    if (page.text.includes(scale[1]) || page.text.includes(scale[2]+' clients served')) {
+      requireClaims(route, ['CallTeam’s combined experience']);
+    }
+    assert(!/\b(?:CallTeam|our team) has (?:made (?:more than |over )?650,000|served 150\+ clients)/i.test(page.text),
+      route+' must distinguish combined experience from individual client results');
+  }
   return rows;
 }
 module.exports = evidence;
