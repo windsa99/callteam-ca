@@ -1,0 +1,33 @@
+{% set d = buyerNext[decisionKey] %}
+{% set isCase = decisionKey == 'finance' %}
+{% set isService = d.compare %}
+<nav class="bd-crumb bd-width" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span>{% if isService %}<a href="/services/">Services</a>{% elif isCase %}<a href="/case-studies/">Case studies</a>{% else %}<a href="/resources/outbound-sales-library/">Outbound Sales Library</a>{% endif %}<span>/</span>{{ d.name }}</nav>
+<section class="bd-start bd-width" aria-labelledby="page-title"{% if isService %} data-ct-section="hero"{% endif %}>
+  <div class="bd-copy">
+    <p class="bd-tag">{{ d.label }}</p>
+    <h1 id="page-title">{{ d.title }} <span>{{ d.accent }}</span></h1>
+    <p class="bd-answer"{% if isService %} data-ct-section="answer"{% endif %}>{{ d.lead }}</p>
+    <div class="bd-actions">
+      {% if isService %}<a class="bd-action" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="{{ decisionKey }}-hero">{{ d.primary[1] }} <span aria-hidden="true">↗</span></a>
+      {% else %}<a class="bd-action" href="{{ d.primary[0] }}">{{ d.primary[1] }} <span aria-hidden="true">↓</span></a>{% endif %}
+      <a class="bd-link" href="{{ d.secondary[0] }}">{{ d.secondary[1] }}</a>
+    </div>
+    <div class="bd-proof"{% if isService %} data-ct-section="proof"{% endif %}><a href="{{ d.proof[1] }}">{{ d.proof[0] }}</a>{{ d.proof[2] }}</div>
+  </div>
+  <div class="bd-tool" data-buyer-tool="{{ decisionKey }}" id="decision-tool" role="group" aria-labelledby="{{ d.toolId or 'bd-tool-title' }}"{% if isService %} data-ct-section="tool" data-tool-script="/assets/js/buyer-next.js"{% endif %}>
+    <div class="bd-top"><span>{{ d.eyebrow }}</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h8m5 0h5M3 12h3m5 0h10M3 18h11m5 0h2"/><circle cx="13.5" cy="6" r="2"/><circle cx="8.5" cy="12" r="2"/><circle cx="16.5" cy="18" r="2"/></svg></div>
+    <h2 id="{{ d.toolId or 'bd-tool-title' }}">{{ d.tool }}</h2>
+    {% for s in d.selects %}<label>{{ s[1] }}<select data-field="{{ s[0] }}">{% for item in s[2] %}<option value="{{ item[0] }}"{% if item[0]==s[3] %} selected{% endif %}>{{ item[1] }}</option>{% endfor %}</select></label>{% endfor %}
+    {% if d.fields %}<div class="bd-fields">{% for f in d.fields %}<label>{{ f[1] }}<input type="number" data-field="{{ f[0] }}" step="{{ '1' if f[3] else '0.01' }}" inputmode="{{ 'numeric' if f[3] else 'decimal' }}" min="{{ f[4] or 0 }}" max="{{ f[3] or 10000000 }}"{% if f[2] != null %} value="{{ f[2] }}"{% else %} placeholder="—"{% endif %} required></label>{% endfor %}</div>{% endif %}
+    {% if d.checks %}<div class="bd-options" data-finish="{{ d.finish }}">{% for check in d.checks %}<label><input type="checkbox" data-field="step{{ loop.index }}" data-next="{{ check[1] }}">{{ check[0] }}</label>{% endfor %}</div>{% endif %}
+    <output aria-live="polite" aria-atomic="true">{{ d.fallback }}</output>
+    {% if decisionKey == 'phantom' %}<a class="bd-task" href="#evaboot" data-task-link>See Evaboot’s limits</a>{% endif %}
+    {% if d.hint %}<p class="bd-hint">{{ d.hint }}</p>{% endif %}
+    <button type="button" data-bd-reset>Reset</button>
+  </div>
+</section>
+{% if isCase %}
+<nav class="bd-width bd-mini" aria-label="In this case"><a href="#company">The client</a><a href="#approach">Approach</a><a href="#campaign-result">Results</a><a href="#apply">Resources</a><a href="#questions">FAQs</a></nav>
+{% elif decisionKey == 'email' or decisionKey == 'clay' %}
+<nav class="lp-jump" aria-label="On this page"><div class="lp-wrap">{% for item in guide.jump %}<a href="#{{ item[0] }}">{{ item[1] }}</a>{% endfor %}</div></nav>
+{% endif %}

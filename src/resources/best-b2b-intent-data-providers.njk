@@ -1,16 +1,17 @@
 ---
 layout: layouts/base.njk
 permalink: "/resources/best-b2b-intent-data-providers/"
-title: "10 Best B2B Intent Data Providers in 2027"
-seoTitle: "10 Best B2B Intent Data Providers in 2027 | Pricing"
-description: "Compare 10 B2B intent data providers by price, signal source, freshness and who they identify. See how CallTeam uses buyer intent in cold calling."
+title: "10 B2B Intent Data Providers Compared by Signal and Cost"
+seoTitle: "10 B2B Intent Data Providers Compared by Signal and Cost"
+description: "Compare 10 B2B intent data providers by signal, price and freshness. Use a 25-account scorecard to see how many decision-makers your reps can call."
 canonicalUrl: "https://www.callteam.ca/resources/best-b2b-intent-data-providers/"
 date: "2026-11-25"
-modified: "2026-11-25"
+modified: "2026-12-14"
 contentLanguage: "en-CA"
 ogType: "article"
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/decision-guides.css", "/assets/css/process-video-preview.css", "/assets/css/b2b-intent-data-providers.css"]
-pageScripts: ["/assets/js/simple-buying-guide.js"]
+decisionKey: intent
+pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/decision-guides.css", "/assets/css/process-video-preview.css", "/assets/css/b2b-intent-data-providers.css", "/assets/css/buyer-decision.css", "/assets/css/buyer-next.css"]
+pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-next.js"]
 ---
 {% set guide = intentDataProviders %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
@@ -19,7 +20,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
+      "@type": "WebPage","citation":["https://www.callteam.ca/resources/b2b-cold-calling-report/", "https://doi.org/10.5281/zenodo.24895572"],"dateModified":"{{ modified }}",
       "@id": "{{ canonicalUrl }}#webpage",
       "url": "{{ canonicalUrl }}",
       "name": {{ title | json | safe }},
@@ -79,36 +80,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
 </script>
 
 <main class="lp-page dg-page bid-page" id="simple-guide">
-  <div class="lp-hero-shell">
-    <div class="lp-wrap">
-      <nav class="lp-breadcrumb" aria-label="Breadcrumb">
-        <a href="/">Home</a><span aria-hidden="true">/</span>
-        <a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span aria-hidden="true">/</span>
-        <span aria-current="page">B2B Intent Data Providers</span>
-      </nav>
-      <div class="lp-hero">
-        <div>
-          <h1>10 Best B2B <span>Intent Data Providers in 2027</span></h1>
-          <p class="lp-intro">B2B intent data helps you spot companies and people researching a topic or product. Compare ten providers by signal, price and fit for your sales team.</p>
-          <p class="bid-checked">Vendor sources checked <time datetime="{{ guide.checkedDate }}">{{ guide.checkedLabel }}</time></p>
-          <div class="lp-actions">
-            <a class="lp-button" href="#comparison">Compare the 10 providers</a>
-            <a class="lp-text-link" href="#signal-to-call">See how CallTeam uses a signal</a>
-          </div>
-        </div>
-        <aside class="lp-brief bid-quick" aria-labelledby="bid-quick-heading">
-          <h2 id="bid-quick-heading">Start with the signal you need</h2>
-          <ul>
-            <li><strong>Software comparisons</strong><span>Try <a href="#g2">G2 Buyer Intent</a> for product and competitor research.</span></li>
-            <li><strong>Visits to your website</strong><span>Use <a href="#leadfeeder">Leadfeeder</a> for companies or test <a href="#rb2b">RB2B</a> for US visitor matches.</span></li>
-            <li><strong>Topic research across B2B sites</strong><span>Start with <a href="#apollo">Apollo’s included topics</a> or quote <a href="#bombora">Bombora</a> for a separate feed.</span></li>
-            <li><strong>Shared account scoring</strong><span>Compare <a href="#6sense">6sense</a> and <a href="#demandbase">Demandbase</a> when sales and marketing will use the scores.</span></li>
-          </ul>
-        </aside>
-      </div>
-    </div>
-  </div>
-
+  {% include "components/buyer-next.njk" %}
   <nav class="lp-jump" aria-label="On this page">
     <div class="lp-wrap">
       <a href="#comparison">Comparison</a>
@@ -122,6 +94,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
 
   <section class="lp-section" id="comparison">
     <div class="lp-wrap">
+      <p class="bn-picks">For website visits, compare <a href="#leadfeeder">Leadfeeder</a> and <a href="#rb2b">RB2B</a>. For account research, start with <a href="#bombora">Bombora</a> or <a href="#g2">G2</a>. Compare <a href="#apollo">Apollo</a> for contact search and <a href="#6sense">6sense</a> or <a href="#demandbase">Demandbase</a> for account prioritisation.</p>
       <div class="lp-heading">
         <h2>B2B intent data providers compared</h2>
       </div>
@@ -239,7 +212,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
         <h3>Sample meeting note for sales</h3>
         <p>The lending operations lead still reviews some files manually. They want to see how income verification would work on those files. They agreed to a workflow review with underwriting.</p>
       </div>
-      <p class="bid-evidence-links">For another market, see how a <a href="/case-studies/saas-demo-appointment-setting/">SaaS campaign booked 11 qualified demos in 90 days</a>. The <a href="/resources/b2b-cold-calling-report/">B2B cold calling report</a> shows how CallTeam tracks attempts, bookings and attendance.</p>
+      <p class="bid-evidence-links">For another market, see how a <a href="/case-studies/saas-demo-appointment-setting/">SaaS campaign booked 11 qualified demos in 90 days</a>. The <a href="/resources/b2b-cold-calling-report/">B2B cold calling report</a> shows how CallTeam measures attempts, conversations and bookings.</p>
       <div class="sg-mid-cta">
         <p><strong>Ready to follow up on buyer signals?</strong> CallTeam finds the right contacts, makes the calls and qualifies the next step.</p>
         <a class="lp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="intent-data-case">Talk to CallTeam</a>
@@ -247,6 +220,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
     </div>
   </section>
 
+  {% include "components/buyer-next-evidence.njk" %}
   <section class="lp-section lp-paper" id="verdicts">
     <div class="lp-wrap">
       <div class="lp-heading">
@@ -308,6 +282,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
     </div>
   </section>
 
+  {% include "components/buyer-about.njk" %}
   <section class="lp-section lp-paper lp-close" id="hire-callteam">
     <div class="lp-wrap lp-close-grid">
       <div>

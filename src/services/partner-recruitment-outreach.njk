@@ -1,54 +1,21 @@
 ---
 layout: layouts/base.njk
 permalink: "/services/partner-recruitment-outreach/"
-title: "B2B Partner Recruitment & Outreach Services"
-seoTitle: "B2B Partner Recruitment & Outreach Services | CallTeam"
-description: "Hire CallTeam to find and call referral partners and businesses for your marketplace. See how we qualify interest, hand off introductions and track sign-ups."
+title: "B2B Partner Recruitment | Referrals, Resellers & Marketplaces"
+seoTitle: "B2B Partner Recruitment | Referrals, Resellers & Marketplaces"
+description: "Find referral partners, resellers and marketplace operators. See how CallTeam qualified potential partners and helped MaxSold build referral relationships."
 canonicalUrl: "https://www.callteam.ca/services/partner-recruitment-outreach/"
 contentLanguage: "en-CA"
-modified: "2026-11-18"
-pageStyles:
-  - "/assets/css/commercial-services.css"
-  - "/assets/css/process-video-preview.css"
+modified: "2026-12-14"
+decisionKey: partner
+pageStyles: ["/assets/css/commercial-services.css", "/assets/css/process-video-preview.css", "/assets/css/commercial-proof.css", "/assets/css/buyer-decision.css", "/assets/css/buyer-next.css"]
+pageScripts: ["/assets/js/buyer-next.js"]
 ---
 {% set service = specializedOutreach.partners %}
 {% include "commercial/market-schema.njk" %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
-<main class="mp-page">
-  <div class="mp-hero-shell">
-    <div class="mp-wrap">
-      <nav class="mp-breadcrumb" aria-label="Breadcrumb">
-        <a href="/">Home</a><span aria-hidden="true">/</span>
-        <a href="/services/">Services</a><span aria-hidden="true">/</span>
-        <span aria-current="page">Partner recruitment</span>
-      </nav>
-      <div class="mp-hero">
-        <div>
-          <p class="mp-kicker">Outbound calling for partnerships teams</p>
-          <h1>B2B partner recruitment <span>and outreach services</span></h1>
-          <p class="mp-lead">We find and call the businesses you want as partners.</p>
-          <ul class="mp-checks">
-            <li><strong>Book partner introductions.</strong> We check fit and arrange a conversation between a potential referral partner and your team.</li>
-            <li><strong>Recruit businesses to your platform.</strong> We explain how joining works and guide interested businesses to your signup process.</li>
-          </ul>
-          <div class="mp-actions">
-            <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="partner-recruitment-hero">Discuss Your Partner Outreach Campaign</a>
-            <a class="mp-text-link" href="#partner-fit">See who we call for each goal <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-        <aside class="mp-pipeline" aria-labelledby="partner-proof-heading">
-          <p class="mp-kicker">Two campaigns for MaxSold</p>
-          <h2 id="partner-proof-heading">Referrals and sign-ups</h2>
-          <ol>
-            <li><span aria-hidden="true">01</span><div><strong>5+ estate referral partnerships</strong><p>We called estate law firms and trust companies that could refer families to MaxSold.</p></div></li>
-            <li><span aria-hidden="true">02</span><div><strong>17+ auctioneer sign-ups in six months</strong><p>A separate campaign invited auction businesses to list on the platform.</p></div></li>
-          </ol>
-          <a class="mp-text-link" href="/case-studies/maxsold-partnership-outreach/">Read the MaxSold case study <span aria-hidden="true">→</span></a>
-        </aside>
-      </div>
-    </div>
-  </div>
-
+<main data-commercial-page class="mp-page">
+  {% include "components/buyer-next.njk" %}
   <nav class="mp-jump" aria-label="On this page"><div class="mp-wrap">
     <a href="#partner-fit">Who we call</a><a href="#campaign">How it works</a><a href="#handoff">What you receive</a><a href="#pricing">Pricing</a><a href="#questions">FAQs</a>
   </div></nav>
@@ -67,7 +34,7 @@ pageStyles:
     </div>
   </section>
 
-  <section class="mp-section mp-paper" id="campaign">
+  <section class="mp-section mp-paper" id="campaign" data-ct-section="video">
     <div class="mp-wrap mp-split">
       <div>
         <h2>How we run a partner recruitment campaign</h2>
@@ -104,11 +71,12 @@ pageStyles:
     </div>
   </section>
 
-  <section class="mp-section mp-paper" id="pricing">
+  {% include "components/buyer-next-evidence.njk" %}
+  <section class="mp-section mp-paper" data-ct-section="pricing" id="pricing">
     <div class="mp-wrap mp-split">
       <div>
         <h2>What goes into your quote</h2>
-        <p>Show us the businesses you want to reach and any list you already have. We’ll scope the research, calling and follow-up.</p>
+        <p>Managed calling starts at US$4,000 per month with a campaign-ready list. We quote partner research, additional territories and extra follow-up separately. A single referral introduction takes a different amount of work from guiding a business through registration.</p>
         <p>See the <a href="/pricing/">managed calling pricing and scope</a> as a starting point for discussion.</p>
       </div>
       <aside class="mp-fit-note"><h3>Bring one partner profile to start</h3><p>Pick one company you’d like to reach. Note who could approve a referral or signup.</p><a class="mp-text-link" href="/b2b-outbound-campaign-planner/">Preview your outreach plan <span aria-hidden="true">→</span></a></aside>
@@ -117,11 +85,13 @@ pageStyles:
 
   {% set faqHeading = "Questions before you hire us" %}
   {% set faqIntro = "Ask what we handle and how the campaign is priced." %}
-  {% include "commercial/faq.njk" %}
+  <div data-ct-section="faq">{% include "commercial/faq.njk" %}</div>
 
+  {% set companyService = {key:decisionKey,about:buyerNext[decisionKey].about,proofLabel:"Read the campaign case study",proofLink:buyerNext[decisionKey].proof[1]} %}
+  {% include "commercial/agency-profile.njk" %}
   <section class="mp-final"><div class="mp-wrap">
     <h2>Who would be a good partner for your business?</h2>
     <p>Tell us what you want a new partner to do. We’ll map the first call around that action.</p>
-    <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="partner-recruitment-final">Discuss Your Partner Outreach Campaign</a>
+    <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="partner-final">Discuss Your Partner Outreach Campaign</a>
   </div></section>
 </main>

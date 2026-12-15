@@ -9,7 +9,9 @@
     "/services/outsourced-sdr/",
     "/services/b2b-appointment-setting/",
     "/services/sdr-training/",
-    "/sales-execution-lab/"
+    "/sales-execution-lab/",
+    "/services/b2b-telemarketing/",
+    "/services/partner-recruitment-outreach/"
   ],
   "legacyMarkdownSHA256Prefix": {
     "/b2b-lead-generation-audit/": "1f247b862c3274d3",
@@ -27,7 +29,6 @@
     "/services/b2b-cold-calling/": "89bb7f9398f13e94",
     "/services/b2b-lead-generation/": "5c95725669bfa1a4",
     "/services/b2b-lead-qualification/": "a3f377a1e1d1ff6b",
-    "/services/b2b-telemarketing/": "49533a3f989bd926",
     "/services/canada-market-entry-sales/": "47a9a228864fc502",
     "/services/commercial-contractor-lead-generation/": "609d19c662f95ae8",
     "/services/commercial-services-lead-generation/": "11ac6076a57273c7",
@@ -44,7 +45,6 @@
     "/services/market-research-lead-generation/": "02629dc93bca6d12",
     "/services/merchant-services-lead-generation/": "819035fa1da55389",
     "/services/msp-lead-generation/": "e1a1f073ff275ce3",
-    "/services/partner-recruitment-outreach/": "68bf2ee95c65b170",
     "/services/professional-services-lead-generation/": "099813b752f64e0f",
     "/services/proptech-lead-generation/": "16741ec7cfec5be9",
     "/services/real-estate-lead-reactivation/": "f297a68a053f033f",

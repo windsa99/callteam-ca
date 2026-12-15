@@ -1,0 +1,626 @@
+{
+  "intent": {
+    "name": "B2B intent data",
+    "label": "Sales intelligence guide",
+    "title": "10 B2B intent data providers",
+    "accent": "compared by signal and cost",
+    "lead": "Start with the question your rep needs answered. Bombora can flag companies researching a topic. G2 shows product research on its marketplace. If you need a name and a number, check how many of those accounts you can actually call.",
+    "primary": [
+      "#comparison",
+      "Compare 10 providers"
+    ],
+    "secondary": [
+      "#pricing",
+      "See pricing"
+    ],
+    "proof": [
+      "8 qualified meetings in 90 days",
+      "/case-studies/credit-union-income-verification-appointment-setting/",
+      "CallTeam researched credit unions and called lending teams. Two credit unions became customers. The case describes the outreach, with no sales attributed to a particular data vendor."
+    ],
+    "eyebrow": "25-account scorecard",
+    "tool": "How many accounts can you call?",
+    "toolId": "bid-quick-heading",
+    "hint": "Count each company once. Start with 25 target accounts and apply the same freshness window to each provider.",
+    "fallback": "Enter the number of accounts at each step to see where you lose coverage.",
+    "fields": [
+      [
+        "matched",
+        "Matched accounts",
+        20,
+        25
+      ],
+      [
+        "fresh",
+        "Recent signals",
+        15,
+        25
+      ],
+      [
+        "people",
+        "Right buyer found",
+        12,
+        25
+      ],
+      [
+        "numbers",
+        "Usable numbers",
+        9,
+        25
+      ]
+    ],
+    "study": "Follow the signal to a conversation",
+    "finding": "Six callers logged 1,023 conversations across 24,901 U.S. dials. An account match tells you where to look. The call tells you whether a buyer has a problem to solve.",
+    "application": "Save the date, signal source and buyer’s role together. Count a conversation only once the rep speaks with someone.",
+    "example": "One account in a sample trial",
+    "quote": "“When a new branch opens, who decides how loan officers will verify income?”",
+    "action": "A credit union announced a branch opening four days ago. The rep found the lending lead but only a general switchboard number. Mark the role as found and leave the direct number unconfirmed.",
+    "about": "We check the signal against the business, identify the owner and record what the buyer confirms in your CRM.",
+    "cta": "Plan a signal follow-up campaign"
+  },
+  "tele": {
+    "name": "B2B telemarketing",
+    "label": "Managed calling for B2B sales teams",
+    "title": "B2B telemarketing services",
+    "accent": "for qualified meetings",
+    "lead": "CallTeam calls new prospects, follows up on enquiries and reconnects with past buyers. We qualify interest, book meetings and send your seller the notes. Managed calling starts at US$4,000 per month with a campaign-ready list. New research and extra coverage cost more.",
+    "primary": [
+      "book",
+      "Plan your campaign"
+    ],
+    "secondary": [
+      "#telemarketing-pricing",
+      "What the fee covers"
+    ],
+    "proof": [
+      "15 qualified demos in 90 days",
+      "/case-studies/fintech-payment-platform-appointment-setting/",
+      "A payments platform closed three deals from the campaign. See which accounts we called and how we qualified each demo."
+    ],
+    "eyebrow": "Meeting cost calculator",
+    "tool": "What does a held meeting cost?",
+    "toolId": "telemarketing-board-heading",
+    "hint": "Sample figures in US dollars. Use the same month’s bookings and count how many of those meetings took place.",
+    "fields": [
+      [
+        "fee",
+        "Monthly fee ($)",
+        4000
+      ],
+      [
+        "extra",
+        "Data and extras ($)",
+        0
+      ],
+      [
+        "booked",
+        "Meetings booked",
+        12,
+        100000
+      ],
+      [
+        "held",
+        "Meetings held",
+        8,
+        100000
+      ]
+    ],
+    "fallback": "Divide the campaign spend by the number of meetings that took place.",
+    "study": "How many buyers attended?",
+    "finding": "In a U.S. campaign, CallTeam Research counted 201 calls marked booked across 24,901 dials. The study measured bookings. Attendance needs a separate check.",
+    "application": "Have the seller mark each appointment held, rescheduled or missed. Keep a rescheduled meeting on the original record so you can calculate the true cost per meeting held.",
+    "example": "A buyer asks about service coverage",
+    "quote": "“You mentioned the contract comes up in June. Which locations do you need the new agreement to cover?”",
+    "action": "Log the locations and the next review date. If the operations lead wants a coverage review, invite the seller responsible for those sites and include the open question.",
+    "video": [
+      "sales-meeting-handoff",
+      "sales-meeting-handoff",
+      "Watch the meeting handoff",
+      432,
+      768
+    ],
+    "about": "For example, we can take a list of past enquiries, confirm which companies still need a quote and hand your seller the details before the appointment.",
+    "compare": [
+      [
+        "Managed calling",
+        "Use a dedicated calling programme when your sellers can take meetings but have little time to work the list. Budget for account research if your records need work."
+      ],
+      [
+        "In-house calling",
+        "Keep calling with your reps when the first conversation needs specialist knowledge. Reserve time each week for callbacks, list maintenance and reporting."
+      ]
+    ]
+  },
+  "contractor": {
+    "name": "Commercial contractors",
+    "label": "Agency comparison for estimators",
+    "title": "5 lead generation companies",
+    "accent": "for commercial contractors",
+    "lead": "Choose CallTeam for booked walkthroughs with facilities managers. Compare Lead Engine for roofing inspections and Sourci if your team can turn interested email replies into appointments. Before sending an estimator, confirm the trade, site, scope and bid deadline.",
+    "primary": [
+      "#compare",
+      "Compare 5 companies"
+    ],
+    "secondary": [
+      "#contractor-pricing",
+      "Check pricing"
+    ],
+    "proof": [
+      "36 appointments for MaxWell Realty Canada",
+      "/case-studies/maxwell-realty-canada-appointment-setting/",
+      "This six-month commercial property campaign involved brokerage teams. For contractors, ask each agency for an example of a bid invitation or confirmed site visit."
+    ],
+    "eyebrow": "Bid qualification",
+    "tool": "Is this job worth a site visit?",
+    "toolId": "shortlist-quick-answer",
+    "checks": [
+      [
+        "Trade and scope match your crew",
+        "Get the scope of work from the buyer."
+      ],
+      [
+        "Site is inside your service area",
+        "Check the site address and travel time."
+      ],
+      [
+        "Job meets your minimum contract size",
+        "Ask for quantities or a budget range."
+      ],
+      [
+        "Your estimator can meet the deadline",
+        "Confirm the closing time and required documents."
+      ],
+      [
+        "Site access and host confirmed",
+        "Request a visit time and the name of the site contact."
+      ]
+    ],
+    "finish": "Ready for estimator review. Send the site details and bid package.",
+    "fallback": "Confirm each item to prepare the estimator’s brief.",
+    "study": "When does a lead become a visit?",
+    "finding": "In one U.S. campaign, a caller logged 10 bookings and the client reported 8 attended meetings. Those figures cover a different market.",
+    "solo": true,
+    "application": "Track bid invitations, scheduled walks and completed visits separately. An estimator can quote a desk bid without ever visiting the site.",
+    "example": "Bid invitation or site visit?",
+    "quote": "“Can you send the roof drawings by Friday, or does your facilities manager need to walk the site with us first?”",
+    "action": "Sample bid invitation — the general contractor sends drawings and wants pricing by 3 p.m. Friday. Sample visit — the facilities manager agrees to meet on Tuesday at the loading entrance to inspect the roof.",
+    "about": "For a contractor, we confirm who manages the property, what work is coming up and when an estimator can see the site.",
+    "cta": "Discuss your service territory"
+  },
+  "nk": {
+    "name": "Nooks alternatives",
+    "label": "Dialers for small sales teams",
+    "title": "8 Nooks alternatives",
+    "accent": "for small sales teams",
+    "lead": "For one caller, start with Trellus if you need parallel dialing. Compare CloudTalk for a business phone system and a parallel add-on. If you already pay for a CRM dialer, test what happens when a prospect calls back before buying a second system.",
+    "primary": [
+      "#comparison",
+      "Compare 8 dialers"
+    ],
+    "secondary": [
+      "#team-cost",
+      "All team costs"
+    ],
+    "proof": [
+      "42 booking calls followed an unanswered attempt",
+      "/resources/b2b-cold-calling-report/",
+      "The U.S. study followed repeat attempts to the same number. In a dialer trial, check whether a rep can see the previous attempt."
+    ],
+    "eyebrow": "Monthly cost by team size",
+    "tool": "What would your team pay?",
+    "toolId": "nk-brief-title",
+    "selects": [
+      [
+        "seats",
+        "Active callers",
+        [
+          [
+            "1",
+            "1 caller"
+          ],
+          [
+            "5",
+            "5 callers"
+          ],
+          [
+            "10",
+            "10 callers"
+          ]
+        ],
+        "5"
+      ],
+      [
+        "setup",
+        "What do you need?",
+        [
+          [
+            "parallel",
+            "Parallel dialing"
+          ],
+          [
+            "crm",
+            "Calls inside a CRM"
+          ],
+          [
+            "outbound",
+            "Power dialing"
+          ]
+        ],
+        "parallel"
+      ]
+    ],
+    "hint": "US dollars per month before usage, numbers and tax. Includes the minimum seats in the cost table. Ask Nooks and Orum for quotes.",
+    "fallback": "Pick a team size and compare monthly plan totals below.",
+    "study": "Give each dialer the same hour",
+    "finding": "In the week of November 16, our U.S. callers recorded 273 conversations from 7,066 dials. In the following week they recorded 258 from 7,016.",
+    "application": "Give each caller similar accounts and the same amount of time. Compare conversations per hour, then call a displayed number back to test routing.",
+    "example": "A prospect returns a missed call",
+    "quote": "“I missed a call from this number. Was someone trying to reach our operations team?”",
+    "action": "Try this while the original caller is busy. Check who answers, whether the account opens and where the return call appears in the CRM.",
+    "video": [
+      "call-me-next-week",
+      "call-me-next-week",
+      "How to handle a callback",
+      432,
+      768
+    ],
+    "about": "When a prospect asks for a callback, we document their timing and reason, then assign a caller to follow up.",
+    "cta": "Discuss managed calling"
+  },
+  "finance": {
+    "name": "Financial services",
+    "label": "Client case study · Analyst support",
+    "title": "Financial services appointment setting",
+    "accent": "18 meetings booked in 90 days",
+    "lead": "CallTeam helped a financial research firm reach investment banking and advisory teams. We asked which models, research or deal materials their analysts needed help completing, then arranged conversations about that work.",
+    "primary": [
+      "#approach",
+      "See the opening question"
+    ],
+    "secondary": [
+      "/services/financial-services-appointment-setting/",
+      "Explore financial services outreach"
+    ],
+    "proof": [
+      "What the 18 bookings represent",
+      "#campaign-result",
+      "The client shared the number of meetings booked during the first 90 days. Attendance and sales outcomes remain unknown. The client’s name is confidential."
+    ],
+    "eyebrow": "Meeting handoff checklist",
+    "tool": "Is the brief ready for sales?",
+    "checks": [
+      [
+        "Buyer’s role and team confirmed",
+        "Identify who assigns outside analyst work."
+      ],
+      [
+        "Specific deliverable named",
+        "Ask which document or model needs support."
+      ],
+      [
+        "Current staffing gap understood",
+        "Find out what the internal team can cover."
+      ],
+      [
+        "Decision date recorded",
+        "Ask when the work needs to start."
+      ],
+      [
+        "Next owner and meeting agreed",
+        "Confirm who will join and what they will review."
+      ]
+    ],
+    "finish": "Send the brief to the person leading the meeting.",
+    "fallback": "Confirm the five details a seller needs before a first meeting.",
+    "study": "What can a booking count tell you?",
+    "finding": "A separate CallTeam study followed 2,841 U.S. dials through to 8 attended meetings and 4 qualified opportunities. That study tracked each stage after booking.",
+    "application": "This financial research client reported bookings only. To measure progress further, ask the account owner to record attendance and the decision reached on each call.",
+    "solo": true,
+    "example": "Illustrative analyst handoff",
+    "quote": "“Our team can finish the model. It’s the comparable-company research we need by Thursday.”",
+    "action": "Brief the seller on the specific research task and timing. Ask the advisory lead which screening criteria they want to review before anyone estimates the work.",
+    "video": [
+      "sales-meeting-handoff",
+      "sales-meeting-handoff",
+      "What to include in a handoff",
+      432,
+      768
+    ],
+    "about": "For specialist firms, our callers find the person who assigns the work and capture the timing and scope for a sales conversation.",
+    "cta": "Talk through your market"
+  },
+  "email": {
+    "name": "Instantly vs Smartlead",
+    "label": "Cold email software",
+    "title": "Instantly vs Smartlead",
+    "accent": "Cost per 1,000 prospects",
+    "lead": "For a solo sender with 1,000 contacts, Smartlead Base costs US$39 a month and Instantly Growth costs US$47. If a teammate needs their own access, compare Smartlead Pro with Instantly Hypergrowth. Add your mailboxes and data to see the full bill.",
+    "primary": [
+      "#costs",
+      "Compare plan limits"
+    ],
+    "secondary": [
+      "#real-cost",
+      "See setup costs"
+    ],
+    "proof": [
+      "10 bookings and 8 meetings held",
+      "/resources/cold-call-to-signed-client-study/",
+      "CallTeam tracked those results in a separate calling campaign. If email replies lead to calls, track the meetings those conversations produce alongside the cost of sending."
+    ],
+    "eyebrow": "Monthly cost calculator · USD",
+    "tool": "What will you spend?",
+    "selects": [
+      [
+        "access",
+        "Who needs access?",
+        [
+          [
+            "solo",
+            "One sender"
+          ],
+          [
+            "team",
+            "Separate team logins"
+          ]
+        ],
+        "solo"
+      ]
+    ],
+    "fields": [
+      [
+        "contacts",
+        "Prospects",
+        1000,
+        25000,
+        1
+      ],
+      [
+        "boxes",
+        "Mailboxes",
+        4,
+        1000,
+        1
+      ],
+      [
+        "boxcost",
+        "Cost per box ($)",
+        5
+      ],
+      [
+        "data",
+        "Data and extras ($)",
+        10
+      ]
+    ],
+    "hint": "Example with three emails per prospect and empty lists at the start. Include verification and monthly domain costs in extras. See plan limits below.",
+    "fallback": "Add up monthly costs and divide by prospects, then multiply by 1,000.",
+    "study": "What happens after a positive reply?",
+    "solo": true,
+    "finding": "A U.S. calling campaign produced 4 qualified opportunities from 8 attended meetings. The client reported one signed deal by December 12.",
+    "application": "A reply worth calling has a named owner and a reason to follow up. Record which email drew the response, then track the conversation and outcome separately from send volume.",
+    "example": "The buyer asked for information",
+    "quote": "“You asked for a breakdown by region. Should I include both offices or just the new location?”",
+    "action": "Send what they asked for. Put the reply, the requested breakdown and the agreed follow-up date in the same record.",
+    "video": [
+      "send-me-information",
+      "send-me-information",
+      "Responding to an information request",
+      540,
+      960
+    ],
+    "about": "We can pick up a promising email thread by phone, confirm who is involved and arrange a conversation with the seller.",
+    "cta": "Plan phone follow-up"
+  },
+  "phantom": {
+    "name": "PhantomBuster alternatives",
+    "label": "Lead generation software",
+    "title": "8 PhantomBuster alternatives",
+    "accent": "by task and cost",
+    "lead": "For Sales Navigator exports, start with Evaboot. For missing contact details, compare Clay. Look at Apify for collecting public web data and HeyReach for LinkedIn outreach. Price the records your team can use after cleaning the file.",
+    "primary": [
+      "#comparison",
+      "Compare the 8 tools"
+    ],
+    "secondary": [
+      "#switching-checklist",
+      "Copy the checklist"
+    ],
+    "proof": [
+      "One campaign, 2,841 dials",
+      "/resources/cold-call-to-signed-client-study/",
+      "CallTeam tracked a list through to a signed customer. Use a stable account ID so a conversation still connects to its source after you change tools."
+    ],
+    "eyebrow": "Task and cost check",
+    "tool": "What are you replacing?",
+    "selects": [
+      [
+        "task",
+        "Keep this part of the workflow",
+        [
+          [
+            "evaboot",
+            "Sales Navigator exports"
+          ],
+          [
+            "clay",
+            "Contact enrichment"
+          ],
+          [
+            "apify",
+            "Public web data collection"
+          ],
+          [
+            "heyreach",
+            "LinkedIn outreach"
+          ]
+        ],
+        "evaboot"
+      ]
+    ],
+    "fields": [
+      [
+        "cost",
+        "Total cost ($)",
+        80
+      ],
+      [
+        "exported",
+        "Records in file",
+        500,
+        1000000,
+        1
+      ],
+      [
+        "usable",
+        "Usable records",
+        400,
+        1000000
+      ]
+    ],
+    "hint": "Sample costs in USD. Include subscriptions and credits for this batch. Count unique records that match your target buyer and have the details you need.",
+    "fallback": "Select a task and enter your own export costs.",
+    "study": "Keep the history when you switch",
+    "finding": "In the U.S. call records, 42 of 201 booking calls followed a previous unanswered attempt to the same number. An export containing only names and phone numbers would lose that context.",
+    "application": "Keep the last attempt date, owner and contact preferences. Test a previously called record and a suppressed record before you move the rest of the file.",
+    "example": "A migration test for one account",
+    "quote": "“We agreed to reconnect after your October review. Has the new territory plan been approved?”",
+    "action": "Sample record — one buyer appears in two exports. Keep the callback date and account owner on one record. If either copy has a stop request, suppress the contact.",
+    "video": [
+      "which-prospect-first",
+      "which-prospect-to-call-first",
+      "Choosing the first prospect to call",
+      540,
+      960
+    ],
+    "about": "We can work from your export, check roles and exclusions, and return a call outcome against the original account ID.",
+    "cta": "Discuss a prospect list"
+  },
+  "clay": {
+    "name": "Apollo vs Clay",
+    "label": "Contact data comparison",
+    "title": "Apollo vs Clay",
+    "accent": "Cost per usable phone number",
+    "lead": "Start with Apollo if you need to find buyers and contact them in one place. Add Clay when you need to check several data sources or automate research. To price the difference, give both tools the same 25 names and check who the numbers reach.",
+    "primary": [
+      "#phone-data",
+      "Check phone credits"
+    ],
+    "secondary": [
+      "#costs",
+      "Compare plans"
+    ],
+    "proof": [
+      "1,023 conversations across 24,901 dials",
+      "/resources/b2b-cold-calling-report/",
+      "Those are CallTeam’s campaign totals. To measure either vendor’s accuracy, separate wrong numbers from unanswered calls in your own sample."
+    ],
+    "eyebrow": "25-contact test · Your data",
+    "tool": "What does a valid number cost?",
+    "fields": [
+      [
+        "ap",
+        "Apollo spend ($)",
+        null
+      ],
+      [
+        "cl",
+        "Clay spend ($)",
+        null
+      ],
+      [
+        "an",
+        "Apollo valid",
+        null,
+        25
+      ],
+      [
+        "cn",
+        "Clay valid",
+        null,
+        25
+      ]
+    ],
+    "hint": "Allocate seat and credit costs to these 25 contacts only. Count a number once you verify the right person and company. Keep missing, wrong and unverified numbers separate.",
+    "fallback": "Enter both costs and the verified counts to compare. No vendor scores are assumed.",
+    "study": "What does an unanswered call prove?",
+    "finding": "CallTeam Research found that 20.9% of the 201 U.S. booking calls came after an unanswered attempt. A missed call alone tells you little about number accuracy.",
+    "application": "Mark a disconnected line as invalid. Keep an unanswered line unverified until you have better evidence. Use the same follow-up window for each vendor.",
+    "example": "A worked example for one provider",
+    "quote": "“I reached the right business, but that extension now belongs to someone in procurement.”",
+    "action": "In a sample of 25, suppose 16 numbers are verified, 3 reach the wrong person, 4 are missing and 2 remain unanswered. Allocating US$32 to the test gives US$2 per verified number.",
+    "video": [
+      "which-prospect-first",
+      "which-prospect-to-call-first",
+      "Choosing who to call first",
+      540,
+      960
+    ],
+    "about": "Our callers confirm whether the contact still owns the decision, correct the CRM record and pass on relevant introductions.",
+    "cta": "Review your calling list"
+  },
+  "partner": {
+    "name": "Partner recruitment",
+    "label": "Business development for channel teams",
+    "title": "B2B partner recruitment",
+    "accent": "for referrals and resellers",
+    "lead": "CallTeam finds and calls businesses that could refer clients, resell your service or join your marketplace. We check who can approve the partnership and arrange an introduction or guide the business to your sign-up process.",
+    "primary": [
+      "book",
+      "Plan partner outreach"
+    ],
+    "secondary": [
+      "#partner-fit",
+      "Who we call"
+    ],
+    "proof": [
+      "5+ estate referral partnerships for MaxSold",
+      "/case-studies/maxsold-partnership-outreach/",
+      "We approached estate law firms and trust companies for referrals. A separate MaxSold campaign brought in 17+ auctioneer sign-ups over six months."
+    ],
+    "eyebrow": "Partner fit check",
+    "tool": "Is this firm ready for an introduction?",
+    "toolId": "partner-proof-heading",
+    "checks": [
+      [
+        "Serves the right customers",
+        "Identify the customers you have in common."
+      ],
+      [
+        "Reaches your target market",
+        "Confirm territory and client eligibility."
+      ],
+      [
+        "Has a reason to participate",
+        "Explain what the partner and its clients gain."
+      ],
+      [
+        "Decision-maker identified",
+        "Find the person who approves new partnerships."
+      ],
+      [
+        "Agreed to a specific next step",
+        "Agree on an introduction, review or sign-up."
+      ]
+    ],
+    "finish": "Send the introduction with the contact, customer fit and agreed action.",
+    "fallback": "Confirm each point before passing a partner to your team.",
+    "study": "Which firms deserve a follow-up?",
+    "finding": "According to CallTeam Research, 42 of 201 U.S. booking calls came after an earlier unanswered attempt. The study covered outbound calls across a separate campaign.",
+    "application": "If a firm fits the partner profile and the first call goes unanswered, keep the reason for contacting it in the record. Schedule a follow-up with the person responsible for referrals.",
+    "example": "A referral introduction",
+    "quote": "“When a client needs help clearing an estate, how does your firm decide which local providers to recommend?”",
+    "action": "If the partner wants to see the process, introduce the programme lead. Include the region, the questions about referrals and the date both sides agreed to speak.",
+    "compare": [
+      [
+        "Referral introductions",
+        "Choose this when a firm needs to understand the service before recommending it. Measure introductions and referrals separately."
+      ],
+      [
+        "Marketplace recruitment",
+        "Choose this when operators can review a standard offer and sign up directly. Report interest, completed registrations and activation as separate steps."
+      ]
+    ],
+    "about": "For MaxSold, the right next step depended on the contact. An estate firm could discuss referrals, while an auction business could review the marketplace sign-up process."
+  }
+}

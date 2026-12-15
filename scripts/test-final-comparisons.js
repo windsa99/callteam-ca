@@ -12,11 +12,11 @@ for(const [key,guide]of Object.entries(guides)){
  assert.equal(all(n=>n.name==='link'&&n.attribs.rel==='canonical')[0].attribs.href,canonical);
  const title=text(all(n=>n.name==='title')[0]),description=all(n=>n.name==='meta'&&n.attribs.name==='description')[0].attribs.content;
  assert.ok(title.length<=65,title);assert.ok(description.length<=165,description);
- const tool = key==='orum';
+ const tool = key==='orum' || key==='email';
     const fields = nodes(main,n=>['input','select','textarea','form'].includes(n.name));
     const fieldKeys = fields.map(n=>[n.name, n.attribs['data-field']]);
-    assert.deepEqual(fieldKeys,tool ? [["input","seats"],["select","country"],["input","extras"]] : []);
-    const box = nodes(main,n=>n.attribs?.['data-buyer-tool']==='orum');
+    assert.deepEqual(fieldKeys,key==="email" ? [["select","access"],["input","contacts"],["input","boxes"],["input","boxcost"],["input","data"]] : tool ? [["input","seats"],["select","country"],["input","extras"]] : []);
+    const box = nodes(main,n=>n.attribs?.['data-buyer-tool']===key);
     assert.equal(box.length,tool?1:0);
     const buttons = nodes(main,n=>n.name==='button');
     assert.equal(buttons.length,tool?3:1);
@@ -26,11 +26,11 @@ for(const [key,guide]of Object.entries(guides)){
       assert.equal(nodes(box[0],n=>n.name==='output' && n.attribs['aria-live']==='polite').length,1);
       assert.equal(nodes(box[0],n=>n.name==='button' && 'data-bd-reset' in n.attribs).length,1);
       assert.equal(buttons.filter(n=>'data-inline-start' in n.attribs).length,1);
-      assert.equal(all(n=>n.name==='script'&&n.attribs.src==='/assets/js/buyer-decision.js').length,1);
+      assert.equal(all(n=>n.name==='script'&&n.attribs.src===(key==='email'?'/assets/js/buyer-next.js':'/assets/js/buyer-decision.js')).length,1);
     }
  const ids=all(n=>n.attribs?.id).map(n=>n.attribs.id);assert.equal(ids.length,new Set(ids).size,'Duplicate ids');
  const graph=all(n=>n.name==='script'&&n.attribs.type==='application/ld+json').flatMap(n=>{const j=JSON.parse(text(n));return j['@graph']||[j]});
- assert.equal(graph.find(n=>n['@type']==='WebPage').url,canonical);assert.equal(graph.find(n=>n['@type']==='Article').dateModified,guide.reviewedIso);
+ assert.equal(graph.find(n=>n['@type']==='WebPage').url,canonical);assert.equal(graph.find(n=>n['@type']==='Article').dateModified,key==="email"?"2026-12-14":guide.reviewedIso);
  assert.deepEqual(graph.find(n=>n['@type']==='FAQPage').mainEntity.map(n=>[n.name,n.acceptedAnswer.text]),guide.faqs.map(n=>[n.q,n.a]));
  const details=nodes(main,n=>n.name==='details');assert.equal(details.length,8);
  assert.deepEqual(details.map(n=>[text(nodes(n,c=>c.name==='summary')[0]),text(nodes(n,c=>c.name==='p')[0])]),guide.faqs.map(n=>[n.q,n.a]));

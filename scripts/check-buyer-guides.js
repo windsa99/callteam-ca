@@ -11,7 +11,14 @@ const pages = {
   'resources/best-ai-cold-call-roleplay-tools': 'role',
   'resources/orum-alternatives': 'orum',
   'articles/cloud-migration-discovery-questions': 'cloud',
-  'resources/best-saas-appointment-setting-companies': 'saas'
+  'resources/best-saas-appointment-setting-companies': 'saas',
+  'resources/best-b2b-intent-data-providers': 'intent',
+  'resources/best-commercial-contractor-lead-generation-companies': 'contractor',
+  'resources/nooks-alternatives': 'nk',
+  'case-studies/financial-services-appointment-setting': 'finance',
+  'resources/instantly-vs-smartlead': 'email',
+  'resources/phantombuster-alternatives': 'phantom',
+  'resources/apollo-vs-clay': 'clay'
 };
 const clean = s => String(s || '').replace(/\s+/g,' ').trim();
 const text = el => el ? clean(dom.textContent(el)) : '';
@@ -57,12 +64,18 @@ function check({route,key,html,md,record}) {
   if(key==='cloud') {
     need(links(main).some(n=>attr(n,'href').endsWith('/CallTeam-Cloud-Migration-Discovery.csv')) &&
       tag(byClass(main,'bd-sample'),'dt').length>=3,'05–06 technical worksheet and completed example');
+  } else if(key==='finance') {
+    const panel=nodes(main,n=>attr(n,'id')==='campaign-result')[0];
+    need(text(panel).includes('18') && text(panel).includes('90') && /attendance/i.test(text(panel)),
+      '05 booked count, period and attendance disclosure');
+    need(links(main).some(n=>attr(n,'href')==='/services/financial-services-appointment-setting/'),
+      '06 service and enquiry route');
   } else {
     need(/\$\s*\d|quote|pricing/i.test(text(main)),'05 price or quote basis');
     need(tag(main,'table').some(t=>tag(t,'tr').length>=3),'06 comparison table');
   }
   need(tag(tool,'input').length+tag(tool,'select').length>=1 && tag(tool,'output').length &&
-    tag(tool,'button').some(n=>Object.hasOwn(n.attribs,'data-bd-reset')) && script('buyer-decision'),'07 working tool markup, controller and reset');
+    tag(tool,'button').some(n=>Object.hasOwn(n.attribs,'data-bd-reset')) && script(['crm','role','orum','cloud','saas'].includes(key) ? 'buyer-decision' : 'buyer-next'),'07 working tool markup, controller and reset');
   need(text(tag(byClass(main,'bd-example'),'blockquote')[0]).length>20,'08 practical example');
   need(tag(main,'video').some(v=>tag(v,'track').some(n=>attr(n,'kind')==='captions') && tag(v,'source').length) &&
     links(main).some(a=>/transcript/i.test(text(a)) && attr(a,'href').startsWith('/videos/')),'09 captioned video and transcript');

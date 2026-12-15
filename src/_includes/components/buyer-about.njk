@@ -1,5 +1,5 @@
-{% set d = buyerDecisions[decisionKey] %}
+{% set d = buyerDecisions[decisionKey] or buyerNext[decisionKey] %}
 <section class="bd-bio bd-width" id="about-callteam"><div><h2>About CallTeam</h2><p>CallTeam is a B2B lead generation agency helping businesses in Canada and the U.S. reach buyers through live calls, follow-up and appointment setting. {{ d.about }}</p></div>
 <aside><h3><a href="{{ authors.harjSingh.url }}">{{ authors.harjSingh.name }}</a></h3><p>Harj brings 20 years of experience across banking, SaaS, outbound sales and sales training. Explore <a href="/case-studies/">CallTeam’s client results</a>.</p>
-<p class="bd-period">Guide updated <time datetime="{{ modified }}">{{ modified | readableDate }}</time></p>
+<p class="bd-period">{{ "Case study updated" if decisionKey == "finance" else "Guide updated" }} <time datetime="{{ modified }}">{{ modified | readableDate }}</time></p>
 <a class="bd-link" data-booking-placement="{{ decisionKey }}-guide-bio" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">{{ d.cta }} ↗</a></aside></section>
