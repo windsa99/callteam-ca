@@ -1,6 +1,6 @@
 {# Only the clients with a published campaign appear in this list. #}
 {% set featuredCases = collections.namedCaseStudies | groupby("fileSlug") %}
-<ul class="experience-brand-grid client-case-links" aria-label="CallTeam client case studies">
+<ul class="experience-brand-grid client-case-links" aria-label="Companies we’ve worked with">
   {% for slug in ["mainstreet-research-lead-generation", "bellwether-technologies-outbound-client-acquisition", "maxwell-realty-canada-appointment-setting", "homelife-realty-lead-reactivation", "anytime-fitness-membership-reactivation", "maxsold-partnership-outreach"] %}
     {% set study = featuredCases[slug][0] %}
     <li><a href="{{ study.url }}" aria-label="Read the {{ study.data.client.name }} case study">
@@ -9,7 +9,6 @@
   {% endfor %}
 </ul>
 <div class="career-logos">
-  <strong>Career experience in banking and payments</strong>
   <div>
     {% if page.url == "/" %}<img src="/assets/images/experience/chase.svg" alt="Chase Bank" loading="lazy" decoding="async">{% endif %}
     <img src="/assets/images/experience/cibc.png" alt="CIBC" loading="lazy" decoding="async">
