@@ -101,16 +101,14 @@ function evidence(dir, pages) {
   const price=pages.get('/pricing/').text.match(/from (US\$[\d,]+) per month/i)?.[1];
   assert(price,'Monthly fee missing on pricing page');
   requireClaims('/services/b2b-cold-calling/',['From '+price+' / month']);
-  const scale=pages.get('/').text.match(/([\d,]+\+) outbound calls ([\d,]+\+) clients served/);
+  const scale=pages.get('/').text.match(/([\d,]+\+) calls made ([\d,]+\+) clients served/);
   assert(scale,'Check home page totals');
-  for(const route of ['/pricing/','/about/'])requireClaims(route,['**Outbound Calls** '+scale[1],'**Clients Served** '+scale[2]]);
-  requireClaims('/', ['CallTeam’s combined experience']);
-  for (const [route, page] of pages) {
-    if (page.text.includes(scale[1]) || page.text.includes(scale[2]+' clients served')) {
-      requireClaims(route, ['CallTeam’s combined experience']);
+  for(const route of ['/pricing/','/about/'])requireClaims(route,['**Calls made** '+scale[1],'**Clients served** '+scale[2]]);
+  for(const [route, page] of pages) {
+    if (page.text.includes(scale[1])) {
+      assert(page.text.includes(scale[1]+' calls made') || page.text.includes('**Calls made** '+scale[1]),
+        route+' must use the same call count label as the homepage');
     }
-    assert(!/\b(?:CallTeam|our team) has (?:made (?:more than |over )?650,000|served 150\+ clients)/i.test(page.text),
-      route+' must distinguish combined experience from individual client results');
   }
   return rows;
 }

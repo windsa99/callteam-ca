@@ -102,7 +102,7 @@ callTeamTakeB: "CallTeam keeps dials and bookings visible but does not treat the
 aboutHeading: "Cold calling managed against the complete quality chain."
 aboutCopyA: "CallTeam provides managed B2B outbound execution for companies selling into the United States, North America and global markets. The operating scope can include ICP alignment, Buyer Signal Radar, account research, contact validation, human cold calling, qualification, approved follow-up, scheduling, meeting confirmation, CRM handoff and reporting. Metrics are selected to explain the campaign, not to decorate a report."
 aboutCopyB: "Callers and managers need different but connected evidence. The caller needs feedback on openings, listening, relevance, discovery, objections, routing, qualification and records. The manager needs market coverage, data quality, outcomes, attendance and patterns by segment. The client needs to confirm whether held conversations satisfy the agreed standard and create credible commercial follow-through. One scorecard connects those views."
-aboutCopyC: "CallTeam’s combined experience includes 650,000+ outbound calls and 150+ clients served. AI-assisted research can organize evidence and help identify patterns. Experienced people remain responsible for the conversation, disqualification, interpretation and sales-ready handoff."
+aboutCopyC: "650,000+ calls made · 150+ clients served. AI-assisted research can organize evidence and help identify patterns. Experienced people remain responsible for the conversation, disqualification, interpretation and sales-ready handoff."
 aboutLinks:
   - title: "Explore outsourced SDR services"
     url: "/services/outsourced-sdr/"

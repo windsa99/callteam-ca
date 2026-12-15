@@ -122,7 +122,7 @@ An appointment handoff can include the buyer’s needs, objections, timing and a
 
 ## Experience and practical sales education
 
-CallTeam’s combined experience includes 650,000+ outbound calls and 150+ clients served. We draw on sales experience from Fortune 100 and Fortune 500 environments when setting campaign targets and qualification criteria.
+650,000+ calls made · 150+ clients served. We draw on sales experience from Fortune 100 and Fortune 500 environments when setting campaign targets and qualification criteria.
 
 Our [free outbound sales library](/resources/outbound-sales-library/) extends that knowledge beyond managed campaigns. It includes 100 cold-call scripts and 138 outbound sales guides that founders and sellers can use when preparing their own outreach.
 

@@ -54,12 +54,6 @@
 .home-featured-case .home-system-output { text-decoration: none; }
 .home-featured-case .home-system-output:hover strong { text-decoration: underline; }
 
-.home-hero .home-scale .home-scale-label {
-  display: block;
-  font-size: 14px;
-  font-weight: 600;
-}
-
 /* The Clutch widget has a fixed 320px canvas, even on narrow screens. */
 .home-client-testimonials .ct-clutch-proof { max-width: 576px; padding-top: 10px; }
 .home-client-testimonials .ct-clutch-badge { width: 324px; height: 50px; }

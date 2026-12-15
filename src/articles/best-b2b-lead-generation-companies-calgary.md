@@ -122,7 +122,7 @@ callTeamTakeA: "Give each finalist one Calgary account you want to reach. Ask ho
 callTeamTakeB: "Put the sample notes in front of the salesperson who would take the call. They should know who is coming, why they agreed to meet and what to do next."
 aboutHeading: "About CallTeam"
 aboutCopyA: "CallTeam is a B2B lead generation agency based in Calgary, Alberta. We help Canadian and U.S. companies reach new buyers with live cold calling, appointment setting and outsourced SDR services."
-aboutCopyB: "CallTeam’s combined experience includes 650,000+ outbound calls and 150+ clients served. We research new prospects, manage callbacks and reactivate older leads."
+aboutCopyB: "650,000+ calls made · 150+ clients served. We research new prospects, manage callbacks and reactivate older leads."
 aboutLinks:
   - title: "Meet the CallTeam team"
     url: "/about/"

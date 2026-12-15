@@ -137,7 +137,7 @@ callTeamTakeB: "Did someone call back on time, solve the problem or book a meeti
 aboutHeading: "A Canadian outbound call centre for B2B sales"
 aboutParagraphSpacing: true
 aboutCopyA: "CallTeam is a Canadian B2B lead generation agency based in Calgary, Alberta. We help companies in Canada and the U.S. reach decision-makers through live cold calling, B2B appointment setting and outsourced SDR services."
-aboutCopyB: "CallTeam’s combined experience includes 650,000+ outbound calls and 150+ clients served. We research prospects, qualify inbound leads and reactivate older opportunities. Your sales team gets CRM notes with the buyer’s need, timing and agreed next step."
+aboutCopyB: "650,000+ calls made · 150+ clients served. We research prospects, qualify inbound leads and reactivate older opportunities. Your sales team gets CRM notes with the buyer’s need, timing and agreed next step."
 aboutCopyC: "In six months, our lead reactivation campaign for HomeLife Realty generated 36 webinar registrations and 18 follow-up appointments."
 aboutLinks:
   - title: "Meet the team"
