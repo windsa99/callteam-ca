@@ -19,16 +19,16 @@ cluster: "Industry and Buyer Playbooks"
 articleType: "Industry sales playbook"
 topics: ["sell frontline workforce software", "frontline software existing ERP", "workforce software integration", "manufacturing frontline technology", "operations software sales", "frontline workforce cold call"]
 quickAnswer: "Ask a supervisor to walk you through an unfinished job at shift change. The ERP may show the open work order. Find out how the next crew learns what changed, who takes over and where they confirm the work is done."
-cardsHeading: "How to position a frontline layer without attacking the ERP."
+cardsHeading: "Four things to check on the shop floor"
 cards:
-  - title: "Name the workflow gap"
-    text: "Find the frontline action that still depends on paper, messaging apps, spreadsheets, verbal handoffs, or delayed system entry."
-  - title: "Respect the system of record"
-    text: "Clarify what the ERP owns and position the new software around execution, communication, capture, and visibility where appropriate."
-  - title: "Design for real adoption"
-    text: "Qualify roles, languages, devices, connectivity, shift patterns, supervisors, training, permissions, and worker feedback."
-  - title: "Prove one operating outcome"
-    text: "Use a contained workflow, site, team, baseline, integration boundary, and review date to define a useful evaluation."
+  - title: "Where the ERP stops"
+    text: "Find the first detail a worker has to look up somewhere else."
+  - title: "Who can update the order"
+    text: "Check whether the person doing the job can record a change during the shift."
+  - title: "What the crew can use"
+    text: "Try the task on the actual device, with the people who share it."
+  - title: "How to judge a pilot"
+    text: "Agree on one measure, such as the number of checks repeated at handover."
 relatedService:
   title: "Outsourced SDR Services"
   url: "/services/outsourced-sdr/"
@@ -62,15 +62,15 @@ relatedResources:
     linkText: "Reach Operations leaders"
 faqs:
   - question: "Why would a company need frontline workforce software if it already has an ERP?"
-    answer: "An ERP may remain the system of record while frontline software supports the moment of work through communication, guided tasks, evidence capture, reporting, escalation, or mobile access. The seller must verify a real workflow gap and an appropriate integration boundary rather than assume the ERP is inadequate."
+    answer: "An ERP can store the work order while the crew still relies on a whiteboard for updates. A separate tool is worth exploring if it closes a gap the team can demonstrate."
   - question: "How should sellers handle the objection that the ERP already does this?"
-    answer: "Ask the buyer to walk through the actual frontline workflow. Identify who uses the ERP function, on which device, at what point in the shift, and what still happens outside it. If the ERP already supports the work effectively, do not manufacture a replacement need."
+    answer: "Ask which module the buyer means and whether the crew has access to it. If the function is available but hard to find, a change to the current setup may be enough."
   - question: "Who buys frontline workforce software?"
-    answer: "Potential stakeholders include Operations, plant management, continuous improvement, EHS, quality, HR operations, training, IT, security, enterprise applications, and Finance. The buying group depends on the workflow and whether the software affects safety, labor, production, compliance, or core systems."
+    answer: "Start with the supervisor who runs the shift. Bring in the ERP administrator for access and integration questions, then find out who approves spending for the site."
   - question: "What makes a frontline software pilot credible?"
-    answer: "A credible pilot defines one workflow, location or team, user group, baseline, devices, integration boundary, support owner, adoption measure, operating outcome, and decision date. It also includes worker and supervisor feedback rather than measuring logins alone."
+    answer: "Compare similar shifts before and during the trial. Ask workers what took less time, what still required a phone call and whether they would keep using the tool."
   - question: "What account signals indicate frontline software sales potential?"
-    answer: "Useful signals include multi-site growth, a new plant, digitization programs, safety or quality initiatives, compliance findings, high frontline hiring, turnover, paper-reduction projects, operational leadership changes, and ERP modernization. Each signal needs validation through research and conversation."
+    answer: "A new plant, a second shift or an ERP rollout can change how crews share instructions. Check what changed at the specific site before calling."
   - question: "How can sellers discuss safety workflows responsibly?"
     answer: "Describe the software's documented functions and ask how reporting, follow-up, communication, and corrective action work today. Do not claim that software alone prevents incidents or guarantees compliance. Safety leaders and qualified specialists should approve any performance or regulatory claim."
   - question: "What should an ERP demo for frontline workers show?"
@@ -87,20 +87,20 @@ sources:
   - name: "OSHA Recommended Practices for Safety and Health Programs"
     url: "https://www.osha.gov/safety-management"
 readNext:
-  - title: "How to Cold Call Operations Leaders"
-    url: "/articles/cold-call-operations-leaders/"
-  - title: "How to Sell Automation When the Manual Process Still Works"
-    url: "/articles/sell-automation-manual-process-still-works/"
+  - title: "How to sell field inspection software to operations and quality leaders"
+    url: "/articles/sell-field-inspection-software-operations-quality/"
+  - title: "How to map the buying committee for a complex B2B sale"
+    url: "/articles/map-b2b-buying-committee/"
   - title: "How to Sell Software When Switching Feels Too Disruptive"
     url: "/articles/sell-software-switching-too-disruptive/"
-  - title: "How to Sell Industrial Alarm Software to Plant and Operations Leaders"
+  - title: "Selling plant alarm software to operations leaders"
     url: "/articles/sell-industrial-alarm-software-operations-leaders/"
 callTeamTakeHeading: "Show the next crew an unfinished order"
 callTeamTakeA: "Our callers ask a supervisor to trace one job from the ERP to the shop floor. If the supervisor has to track down the outgoing lead, we ask what information was missing and how often that happens."
 callTeamTakeB: "A useful next meeting includes the supervisor and the person responsible for the ERP. The seller brings an example order and asks the team to show how it would get picked up on a different shift."
 aboutHeading: "How CallTeam supports frontline software teams"
 aboutCopyA: "CallTeam is a B2B lead generation agency helping companies in Canada and the U.S. reach buyers through research, live calls, follow-up and appointment setting."
-aboutCopyB: "We identify the supervisor who owns the shift and the person responsible for the ERP. A meeting brief records the work order, the missing information and the decision the buyer wants to make."
+aboutCopyB: "For workforce software companies, we can start with a list of target plants or research sites by industry and region. We call the shift leads and ERP teams, then review which sites want a pilot with your sales team each week."
 aboutCopyC: "Harj Singh brings 20 years of sales experience across banking, financial services and technology, including work with Fortune 100 and Fortune 500 companies."
 aboutLinks:
   - title: "Explore CallTeam AI GTM"
@@ -116,33 +116,33 @@ ctaText: "Tell us the plants, roles and shift problem you want to explore. We’
 ctaUrl: "https://calendly.com/hello-callteam/new-meeting"
 ---
 
-A supervisor can show you the difference between an open work order and a job someone can pick up. Ask to follow one item from the end of a shift to the first few minutes of the next one.
+A supervisor says the crew can see every open order. That sounds promising. Ask what happens when someone completes half a job, leaves for the day and hands it to a colleague.
 
-Suppose the incoming lead spends ten minutes finding a note that a colleague has already entered. There are two useful questions. Can the team make the note easier to find in the existing ERP? What, if anything, would a separate tool have to do better?
+Suppose the incoming lead spends ten minutes finding a note that a colleague has already entered. Could the team make that note easier to find in the ERP? If so, the buyer has a simple fix to try before spending money on another tool.
 
-## Separate the system of record from the moment of work
+## What belongs in the ERP?
 
-An ERP may control master data, work orders, inventory, labor, finance, or compliance records. A frontline application may help a worker receive an instruction, complete a checklist, report a near miss, confirm training, share shift context, or escalate an exception.
+An enterprise resource planning (ERP) system may hold work orders, inventory records and labour costs. A frontline application may help a worker receive an instruction, complete a checklist, report a near miss, confirm training, share shift context, or escalate an exception.
 
-Those roles can coexist. Ask what the ERP owns, who uses it directly, when information enters it, and where the frontline activity occurs. Then determine whether the proposed application adds a usable execution layer or merely duplicates a feature the buyer already owns.
+Follow a work order in both directions. When a planner changes the schedule, how does the crew find out? When a technician flags a delay, how soon can the planner see it?
 
-This distinction turns “we already have an ERP” into a factual workflow review.
+A gap in either direction gives you a specific question for the person who manages the ERP.
 
-## Pick one frontline workflow before pitching a platform
+## Choose a task you can observe
 
-Broad language about connecting every worker is difficult to evaluate. Choose a specific job such as shift handoffs, inspection completion, safety observations, standard work, task escalation, training confirmation, maintenance communication, or production issue reporting.
+An inspection is a useful second example. A crew member spots a problem, takes a photo and sends it to the supervisor. Someone has to attach that photo to the right job before the maintenance planner can use it.
 
-Walk through the current sequence. Who starts the action? What device or form is used? Where does the information go? Who follows up? What evidence is retained? Where does delay, rework, inconsistency, or poor visibility appear?
+Have the supervisor walk you through the last time a photo arrived without a job number. Who had to identify the asset? How long did the planner wait, and could the inspector see that someone had taken responsibility?
 
-The workflow should be important enough to measure and contained enough to understand. That gives Operations and IT a shared object to examine.
+If that happens often enough to matter, ask how the buyer would measure a better result. The answer might be fewer calls to verify a job number or less time spent matching photos to orders.
 
-## Qualify adoption as part of the product fit
+## Check whether crews can use the software during a shift
 
 Frontline adoption cannot be inferred from a mobile interface. Workers may share devices, wear gloves, work in noisy areas, move across connectivity gaps, speak different languages, or have little time for training. Supervisors may also need a new review and escalation habit.
 
-Ask about user roles, shift patterns, locations, device ownership, authentication, accessibility, languages, training, support, permissions, and worker input. OSHA's worker-participation guidance emphasizes that effective safety and health programs involve workers in establishing, operating, evaluating, and improving the program. The sales lesson is straightforward: include the people who perform the work when evaluating the workflow.
+Invite a worker to try the task on a shared device. Ask where they would pause, what they would have to enter twice and which instructions need translation. A supervisor can then explain how they would check that the update reached the next person.
 
-Adoption is an operating design question, not a line item to handle after purchase.
+OSHA’s worker participation guidance is a useful reference when planning who to involve. Make time for feedback from the people on the late shift as well as the daytime pilot group.
 
 ## Find account signals tied to operations change
 
@@ -152,13 +152,13 @@ CallTeam's Buyer Signal Radar also looks for combinations. A company opening loc
 
 Do not write “I saw you are growing” and jump to a demo. Explain which operational question the change raises.
 
-## Reach the people who own the workflow and the architecture
+## Who needs to join the first review?
 
 Operations or plant leadership may own the outcome while EHS, quality, HR, or training owns the process. IT, security, enterprise applications, and the ERP team may control integration, access, data, and support. Finance or procurement may evaluate the commercial case.
 
 Map who experiences the problem, who supervises the work, who owns the system of record, who approves another application, and who defines success. The [operations leader cold calling guide](/articles/cold-call-operations-leaders/) helps translate general efficiency claims into a specific pressure, workflow, measure, and decision.
 
-A qualified meeting usually needs both operating relevance and a credible route to technical review.
+If the first contact runs the shift but cannot answer the access question, ask them to invite the system owner. Put the question in the invitation so the administrator can prepare.
 
 ## Copy this frontline workforce software call script
 
@@ -168,13 +168,13 @@ A qualified meeting usually needs both operating relevance and a credible route 
 >
 > When an exception occurs, who sees it and how is follow-up confirmed?
 >
-> If the workflow is worth reviewing, would a short session with Operations and the system owner help map the gap, integration boundary, and measure?
+> Would you and the ERP administrator have fifteen minutes to show us one order that crossed shifts?
 
 <div data-team-excerpt="copy-this-frontline-workforce-software-call-script" data-team-label="script"></div>
 
 Use the structure with verified account context. The full [frontline workforce software cold call script](/resources/cold-call-scripts/frontline-workforce-software-cold-call-script/) includes role-specific openings, discovery questions, objections, and campaign guidance.
 
-**Planning an ERP outreach campaign?** <a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="erp-article">Book a B2B strategy call</a> to define the operational ICP, Buyer Signal Radar inputs, workflow language, ERP response, meeting standard, and handoff.
+Selling to manufacturers with an ERP already in place? <a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="erp-article">Plan your first calls with CallTeam</a> around the job your software helps crews finish.
 
 ## Handle the existing ERP objection calmly
 
@@ -186,11 +186,11 @@ The [manual process guide](/articles/sell-automation-manual-process-still-works/
 
 ## Design a pilot around an operating decision
 
-A pilot should answer whether a defined group can perform the workflow more effectively under real conditions. Specify the location, roles, current baseline, devices, configuration, integration boundary, support owner, training, feedback method, measure, and review date.
+Agree on the decision the buyer will make at the end of a trial. For example, one site could test whether a shared update reduces repeat inspections enough to justify adding a second crew.
 
-Useful measures may include completion time, response time, overdue actions, data completeness, supervisor visibility, repeat work, or verified participation. Choose measures that the buyer already understands and can interpret responsibly.
+Count repeated checks over a normal week and record the number of jobs that crossed shifts. Compare the same figures during the pilot. If the second week was quieter, raw totals alone can make the result look better than it was.
 
-Avoid a pilot that counts logins without connecting usage to the work. Adoption is evidence only when it supports the intended process.
+Review a job that went smoothly and one that still needed a call. A supervisor may spot an exception the numbers miss.
 
 ## Prepare the integration conversation
 
@@ -200,16 +200,16 @@ Use the [software integration concerns guide](/articles/integration-concerns-sof
 
 The point of early discovery is to identify the integration job, not solve it on a cold call.
 
-## Give the specialist a useful handoff
+## A sample handoff for the application specialist
 
-Record the workflow, sites, user groups, current method, ERP role, devices, connectivity, owner, stakeholders, operating pressure, measure, adoption concern, technical question, and purpose of the next meeting. Distinguish facts from assumptions.
+**What the supervisor confirmed.** The night crew checks the ERP for open orders but looks for inspection photos in a group message. The morning planner sometimes has to call the inspector to match a photo to a job.
 
-Tell the specialist whether the buyer wants a workflow review, a demo of one use case, an integration discussion, or a pilot design. This keeps the next conversation relevant and prevents a generic platform tour.
+**What to verify next.** Can the inspector attach a labelled photo from the shared device? The planner and ERP administrator will review a sample order on Tuesday. No one has yet confirmed whether the current licence covers that feature.
 
-## Measure which frontline problems create movement
+## Which conversations lead to a pilot?
 
-Segment campaign results by industry, site profile, buyer role, trigger, workflow, current tool, ERP environment, objection, meeting purpose, attendance, pilot discussion, and opportunity outcome.
+Group campaign notes by the task that prompted the meeting. Separate inspection follow-up from shift changes and maintenance requests so you can see which problem led a supervisor to invite a colleague.
 
-The insight is not simply that manufacturing companies answer calls. It is which operating changes and frontline workflows create a reason to involve both the business and system owners.
+At the weekly review, compare how many meetings took place, how many included an ERP owner and how many produced a pilot decision. If a group keeps stalling, look at the questions buyers left unanswered.
 
-Frontline software earns attention when it makes one important job easier to perform, see, and improve. The existing ERP is part of that decision, not an enemy to defeat.
+

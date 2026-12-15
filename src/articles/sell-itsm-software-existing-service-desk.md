@@ -19,16 +19,16 @@ cluster: "Industry and Buyer Playbooks"
 articleType: "Industry sales playbook"
 topics: ["sell ITSM software", "existing service desk software", "ITSM sales strategy", "service desk replacement", "IT service management discovery", "ITSM cold call"]
 quickAnswer: "Ask the service desk manager about the last ticket that changed hands twice. Find out who reassigned it, what information was missing and whether the team can fix the problem in its current system. Use that ticket to decide what a demo should show."
-cardsHeading: "How to earn an ITSM platform review."
+cardsHeading: "What to check before an ITSM demo"
 cards:
-  - title: "Start with one service"
-    text: "Choose an incident, request, change, asset, knowledge, or employee-service workflow that the buyer can describe precisely."
-  - title: "Separate tool from process"
-    text: "Test whether the friction comes from platform limits, configuration debt, ownership, data quality, or inconsistent operating practice."
-  - title: "Protect continuity"
-    text: "Map integrations, history, service catalogues, approvals, automations, reporting, security, migration, training, and fallback needs."
-  - title: "Define the decision"
-    text: "Book a workflow review or role-specific demonstration with an agreed use case, audience, evidence, and next decision."
+  - title: "Pick a request"
+    text: "Choose a ticket the manager remembers well enough to walk through."
+  - title: "Trace the delay"
+    text: "Separate waiting for an approval from waiting for someone to assign the ticket."
+  - title: "Protect what works"
+    text: "Identify the records and routing rules the team would need to keep."
+  - title: "Set a pass condition"
+    text: "Ask what the administrator should be able to do by the end of the demo."
 relatedService:
   title: "B2B Appointment Setting"
   url: "/services/b2b-appointment-setting/"
@@ -62,17 +62,17 @@ relatedResources:
     linkText: "Qualify integration concerns"
 faqs:
   - question: "How do you sell ITSM software to a company that already has a service desk?"
-    answer: "Acknowledge the current system, identify one service workflow, and determine whether the friction comes from process, configuration, adoption, administration, data, or platform capability. Ask for a focused workflow review rather than assuming the buyer needs replacement."
+    answer: "Find out which requests the current desk handles well. Then ask for a recent exception and what the administrator has already tried."
   - question: "What questions should an ITSM seller ask?"
-    answer: "Ask how incidents, requests, changes, assets, approvals, knowledge, reporting, and escalations move today. Explore user adoption, administrative effort, integration dependencies, data quality, service measures, contract timing, and the decision the buyer may need to make."
+    answer: "Try three questions. Who noticed the delay? Which team could resolve it? What information did that team have to request a second time?"
   - question: "When should an ITSM platform be replaced?"
-    answer: "Replacement may deserve evaluation when material service requirements cannot be met through reasonable configuration or process improvement, the operating burden is unacceptable, or a strategic change creates a new requirement. The buyer should validate costs, risks, alternatives, and transition work."
+    answer: "Consider a replacement if an important requirement remains out of reach after the team has tried a reasonable fix. Compare the ongoing cost of the workaround with the cost and disruption of switching."
   - question: "What makes an ITSM software demo qualified?"
-    answer: "A qualified demo has a real workflow, relevant attendees, current-system context, agreed evaluation criteria, known constraints, and a decision purpose. It should show how the proposed approach handles the buyer's scenario rather than presenting every feature."
+    answer: "The buyer has a specific request to test, a person who can judge the result and a decision to make afterwards. Ask what would rule the product out."
   - question: "How should sellers answer the objection that the current service desk works?"
-    answer: "Accept that it works and ask whether the buyer wants to examine any measurable gap, future requirement, or review event. If there is no meaningful issue or decision, do not manufacture one. Record timing and follow up only with permission or new evidence."
+    answer: "Ask what they would keep if they renewed today. If they are happy with the service, find out whether a future review is planned and whether a call then would be welcome."
   - question: "What should an ITSM sales handoff include?"
-    answer: "Include the service workflow, user groups, current platform, pain or change trigger, integrations, data considerations, governance, security, reporting, contract timing, buying roles, objections, evaluation criteria, and the exact purpose of the next meeting."
+    answer: "Give the specialist the ticket type, who handled it, which fixes failed and what the manager wants to verify. Note any renewal deadline or integration the buyer raised."
   - question: "Can we buy ITSM software through a reseller?"
     answer: "Ask procurement which suppliers are approved and ask the software provider to confirm its channel options. Agree who will quote, implement and support the service before comparing prices."
   - question: "How can a buyer arrange an ITSM demo?"
@@ -89,12 +89,12 @@ sources:
   - name: "NIST Cybersecurity Framework 2.0"
     url: "https://www.nist.gov/cyberframework"
 readNext:
-  - title: "How to Sell Software When Switching Feels Too Disruptive"
-    url: "/articles/sell-software-switching-too-disruptive/"
-  - title: "How to Get Meetings With CIOs and IT Leaders"
-    url: "/articles/get-meetings-with-cios-it-leaders/"
-  - title: "How to Handle Integration Concerns in a Software Sales Call"
-    url: "/articles/integration-concerns-software-sales-call/"
+  - title: "How to reach enterprise software buyers before a renewal decision"
+    url: "/articles/reach-enterprise-software-buyers-before-renewal/"
+  - title: "How to qualify a software demo before booking it"
+    url: "/articles/qualify-software-demo-before-booking/"
+  - title: "Technical discovery questions for complex software sales"
+    url: "/articles/technical-discovery-questions-for-complex-b2b-software-sales/"
   - title: "How to Prepare a B2B Software Opportunity for Security Review"
     url: "/articles/prepare-b2b-software-security-review/"
 callTeamTakeHeading: "Let the service owner choose the test"
@@ -102,7 +102,7 @@ callTeamTakeA: "We ask which request the service team has already tried to fix. 
 callTeamTakeB: "The meeting note tells the vendor which request to reproduce, what the team has already changed and who will review the result. That gives the buyer a clear way to judge the demonstration."
 aboutHeading: "How CallTeam supports ITSM sales teams"
 aboutCopyA: "CallTeam is a B2B lead generation agency helping companies in Canada and the U.S. reach buyers through research, live calls, follow-up and appointment setting."
-aboutCopyB: "For an IT service management campaign, we find the service owner, ask where requests stall and send the seller a brief with the proposed demo scenario and attendees."
+aboutCopyB: "Our ITSM campaigns can focus on accounts approaching renewal. We check the timing with the service owner, arrange a review with the right administrator and record when to revisit accounts that have already renewed."
 aboutCopyC: "Harj Singh brings 20 years of sales experience across banking, financial services and technology, including work with Fortune 100 and Fortune 500 companies."
 aboutLinks:
   - title: "Explore CallTeam AI GTM"
@@ -118,9 +118,9 @@ ctaText: "Bring one recurring ticket problem. We’ll help you identify the buye
 ctaUrl: "https://calendly.com/hello-callteam/new-meeting"
 ---
 
-The buyer may have spent years getting a service desk to work well. Ask what they want to keep before you ask about the parts they might change. Good routing for routine requests is worth protecting.
+The service manager may have spent years getting routine requests to the right people. Find out which routes the team trusts before you ask about a change.
 
-Take one access ticket that waited a day for an approver. If the owner was missing from the form, a small change to that form might solve it. If the owner was listed and the request still went to three queues, the service manager has a concrete reason to investigate.
+In the access example, the administrator has two possible explanations. The request form may never have asked for an approver, or the system may have ignored a name that was already there. Those lead to different sales conversations.
 
 ## Set a test for the next meeting
 
@@ -130,25 +130,25 @@ Agree on the result they would accept. The person submitting the request should 
 
 If a reseller handles the account, ask whether the same person can arrange a technical demonstration. A quote and a walkthrough can have different owners, and an introduction to one does not establish a commitment from the other.
 
-## Define the service decision before the feature list
+## Find out what the buyer can decide
 
-ITSM can cover incidents, requests, problems, changes, assets, knowledge, service catalogues, employee services, and reporting. Starting with the whole platform produces vague discovery.
+A team can have a strong reason to improve service and no authority to buy a new platform. Establish who can change a form, who can fund a pilot and when the current agreement comes up for review.
 
-Select one service or decision. A service desk manager may need to reduce reassignment in incident triage. A CIO may be evaluating tool consolidation. An enterprise applications leader may need to understand administration and integration demands before a renewal.
+A manager with a renewal in six weeks might want a cost comparison. A team halfway through a contract might prefer help improving its current setup. A CIO consolidating several desks may first need an inventory of services that must remain available.
 
-State the proposed meeting output in plain language: map one workflow, compare a requirement, or decide whether a tailored demonstration is justified.
+Try closing with “If we can show that route working, what would you do with the result?” The answer tells you whether to bring a technical specialist or someone who can discuss cost.
 
-## Use account signals without pretending they prove pain
+## Turn an account change into a specific question
 
 A renewal window, acquisition, new CIO, shared-services program, employee-experience initiative, service backlog, automation project, or software-cost review can justify research. It cannot prove the current platform is failing.
 
-CallTeam's Buyer Signal Radar combines observable company changes with buyer activity, prior sales history, and market context. The caller then turns that input into a question. “I saw the service transformation announcement. Has it changed how you are reviewing request fulfilment across business units?” is responsible. “Your service desk cannot scale” is an unsupported conclusion.
+CallTeam’s Buyer Signal Radar helps callers check announcements against past conversations. Suppose two business units are joining a shared desk. You could ask, “Will both offices use the same approval rules, or does each still need its own route?”
 
-## Diagnose one current workflow
+## Follow a ticket from the requester’s side
 
-Ask the buyer to describe a real incident, request, change, or asset process from intake to closure. Who uses it? Which approvals and escalations occur? Where is information re-entered? Which systems exchange data? How is performance reviewed?
+Ask what appeared on screen after the employee submitted the request. Did they receive an expected completion date? Could they tell whether the ticket was waiting for a manager, the application team or information from them?
 
-Start with what the requester did next. A workflow can expose queues, unclear ownership, weak adoption, excessive customization, incomplete data, or reporting delays. It also reveals where the current setup performs well and should be protected.
+Then compare the employee’s view with the agent’s. The agent may know exactly where the work sits while the employee sees only “in progress.” In that case a clearer status update could reduce repeat enquiries without changing the routing.
 
 ISO/IEC 20000-1 frames service management across planning, design, transition, delivery, and improvement. That lifecycle is a useful reminder that a product comparison is only one part of the buyer's operating decision.
 
@@ -162,7 +162,7 @@ Buyers often say a tool is difficult, slow, or expensive. Test the cause before 
 - A data problem may undermine routing, asset records, automation, and reporting.
 - A platform limitation may prevent a material requirement from being met reasonably.
 
-The distinction increases credibility because it allows the seller to say when software alone will not solve the issue.
+Check the explanation against a second ticket. If both were delayed by the same missing approval, the manager has a narrower and less expensive test to try first.
 
 ## Copy this ITSM software call script
 
@@ -172,13 +172,13 @@ The distinction increases credibility because it allows the seller to say when s
 >
 > Could you walk me through the last request that landed with the wrong team?
 >
-> If it is worth examining, would a focused workflow review be more useful than a general product demonstration?
+> Could your administrator join us for fifteen minutes to show us where that request got stuck?
 
 <div data-team-excerpt="copy-this-itsm-software-call-script" data-team-label="script"></div>
 
 Use the signal only if it is verified. The complete [ITSM software cold call script](/resources/cold-call-scripts/itsm-software-cold-call-script/) includes openings, discovery questions, incumbent responses, qualification, and meeting language.
 
-**Calling teams that already have a service desk?** <a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="itsm-article">Book a B2B strategy call</a> to define the ITSM buyer group, research signals, approved message, qualification standard, and meeting handoff.
+Working toward a renewal deadline? <a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="itsm-article">Talk to CallTeam</a> about reaching service owners before they commit to another term.
 
 ## Respect service continuity and switching risk
 
@@ -194,22 +194,22 @@ The CIO may care about service value, risk, portfolio simplification, and invest
 
 The [CIO appointment-setting guide](/articles/get-meetings-with-cios-it-leaders/) helps align the message with executive concerns. Multi-thread only when each participant has a real decision role. Do not copy the same feature pitch to every title.
 
-## Qualify the demonstration around a buyer scenario
+## Give the buyer a test they can repeat
 
-A productive ITSM demo needs a workflow, user group, current-system context, desired outcome, evaluation criteria, and relevant attendees. Ask what the buyer needs to see to advance or close the evaluation.
+For the access ticket, try a second request from a different department. The manager can see whether the new route works when the approver changes. Ask the administrator how much effort it takes to maintain both routes.
 
-For an incident use case, the demonstration might cover intake, prioritization, assignment, collaboration, escalation, communication, resolution, and measurement. For a service request, it may emphasize catalogue experience, approvals, fulfilment, status, and reporting.
+For an incident, change the exercise. Have an agent hand the issue to another team, then ask the receiving agent to explain the last action and what the employee has been told. A missing note is easier to discuss when both agents can see it.
 
-Leave unrelated modules out. A smaller demonstration can reveal more because the buyer can compare the proposed approach with actual work.
+Leave a few minutes for the buyer to try the same steps. If the presenter has to finish the task for them, record the point where they needed help.
 
-## Build a complete ITSM handoff
+## What the specialist needs before the next call
 
-Record the company signal, buyer role, current platform, selected workflow, users, service volume if shared, friction, integrations, data, governance, security, contract timing, buying committee, objection, and meeting purpose.
+A useful CRM note might read, “The service manager wants to compare how long two teams spend maintaining approval rules. The current contract runs until September. The administrator will bring two sample requests. No replacement budget has been approved.”
 
-Separate confirmed facts from seller hypotheses. If the buyer said the current platform is acceptable but wants to benchmark administration effort, preserve that nuance. The solution team should not enter the meeting acting as though a replacement has already been approved.
+Flag what remains open. In this example, the seller still needs to learn who reviews the comparison and whether a reseller would prepare the quote.
 
 ## Measure the decisions that follow a demo
 
-Track results by service workflow, account signal, buyer role, current platform, problem category, objection, meeting type, attendance, evaluation outcome, and opportunity stage. Compare replacement conversations with optimization and consolidation conversations.
+For each meeting, record the decision the buyer actually made. They might approve a trial, adjust a setting, request pricing for a renewal or keep the current desk. Assign a date and an owner to any follow-up.
 
-When one signal or workflow repeatedly produces useful reviews, strengthen that campaign. When calls book curiosity demos that do not progress, tighten the meeting standard. ITSM prospecting improves when the team learns which service questions create real decisions.
+At the end of the month, compare the outcomes for teams facing a renewal with those simply trying to clear a backlog. If the second group usually solves the problem internally, give those callers a shorter route to a helpful answer.
