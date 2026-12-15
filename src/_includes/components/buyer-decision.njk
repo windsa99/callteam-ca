@@ -48,7 +48,7 @@
 <label>Apply this budget to<select data-field="basis"><option value="team">The whole team</option><option value="person">Each user</option></select></label>
 <output aria-live="polite">Bigin Express fits at US$21 per month, billed annually.</output>
 <div class="bd-plan-list">{% for p in smallBusinessCrm.providers %}<a href="#{{ p.id }}" data-rate="{{ p.rate }}" data-min="{{ p.minimum }}" data-annual="{{ '1' if 'Annual billing' in p.billing else '0' }}" hidden><span>{{ p.name }} {{ p.plan }}</span><b></b></a>{% endfor %}</div>
-<p class="bd-hint">Paid plans only. Annual rates show a monthly equivalent. Taxes, calling and optional extras are separate. <a href="#free-crm">See free plans</a>.</p>
+<p class="bd-hint">Paid plans only. Yearly subscriptions show the monthly equivalent before tax and extras. <a href="#free-crm">See free plans</a>.</p>
 {% elif decisionKey == 'role' %}
 <p class="bd-scenario">Buyer reply &nbsp; “We already have someone doing that.”</p>
 <div class="bd-options">{% for part in ["Gave a specific reason for calling","Asked one clear question","Paused for the buyer’s answer","Used the reply in the next question","Agreed on a next step or respected a no"] %}<label><input type="checkbox" data-field="step{{ loop.index }}">{{ part }}</label>{% endfor %}</div>

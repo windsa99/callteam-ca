@@ -332,7 +332,7 @@
     },
     {
       "q": "How much does Orum cost?",
-      "a": "Orum does not publish a dollar price. Its pricing page lists a nine-seat minimum, and its homepage describes annual per-user billing. Request the full cost including coaching, numbers, usage and any other required products."
+      "a": "Orum prices by quote. Ask for the full yearly cost, including additional phone numbers and coaching. Divide that amount by the number of reps who will actually use the dialer."
     },
     {
       "q": "Is Orum suitable for a five-person sales team?",
@@ -344,7 +344,7 @@
     },
     {
       "q": "Which Orum alternatives publish parallel dialer prices?",
-      "a": "Trellus lists Parallel at $149.99 per seat/month. CloudTalk lists Essential plus Parallel at $78 per user/month, or $68 with annual billing. Apollo’s Advanced Dialer is $149 per team/month, or $119 per team/month with annual billing, on top of paid seats and usage."
+      "a": "Trellus and CloudTalk publish prices per caller. Apollo charges for the team add-on as well as the underlying paid seats. Compare the whole bill at your expected headcount."
     },
     {
       "q": "Can a power dialer replace Orum?",
@@ -352,7 +352,7 @@
     },
     {
       "q": "Should I choose Orum or Trellus for international calling?",
-      "a": "Orum publishes broad country coverage and a nine-seat minimum. Trellus can start at one seat. Ask both to demonstrate calls to your target country, local caller ID and callback routing, then compare the total quote at your expected usage."
+      "a": "Start with the vendor that can demonstrate your destination and calling workflow. Test a mobile and a landline, return a missed call and check the rate for each route before signing."
     },
     {
       "q": "Can CallTeam make the calls instead?",

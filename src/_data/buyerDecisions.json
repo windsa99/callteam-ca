@@ -4,7 +4,7 @@
     "label": "CRM buying guide",
     "title": "9 small business CRMs",
     "accent": "Which fit $25 a month?",
-    "lead": "For three people sharing a US$25 monthly budget, Bigin Express comes to US$21 a month when billed annually. Freshsales Growth comes to US$27. Switch to a per-person budget to see which other plans fit.",
+    "lead": "For three people sharing a US$25 monthly budget, Bigin Express comes to US$21 a month when billed annually. Freshsales Growth would cost US$27 on the same terms. Switch to a per-person budget to see which other plans fit.",
     "primary": [
       "#comparison",
       "Compare all 9 CRMs"
@@ -50,13 +50,13 @@
     "proof": [
       "3 minutes 16 seconds",
       "/resources/b2b-cold-calling-report/",
-      "That was the median booking call in our U.S. study. Practise the second question, too."
+      "That was the median length of a booking call in our U.S. study. Practise the second question, too."
     ],
     "tool": "Score a practice call",
     "eyebrow": "Coach’s scorecard",
     "example": "Run this same exercise in every trial",
     "quote": "“When a demo gets moved, who makes sure the new date sticks?”",
-    "action": "Have the buyer say, “Our account executive does.” A useful follow-up would be, “What happens if the prospect misses the second invite?” Listen for a pause and a question that uses the buyer’s answer.",
+    "action": "When the buyer says, “We already have someone doing that,” pause. Try asking, “How does that person know when the buyer has accepted the new time?” Listen for a specific answer before moving on.",
     "about": "In SDR training we listen to a real call, practise the next question and agree on one change the manager can check on the next recording.",
     "cta": "Plan an SDR coaching session"
   },
@@ -83,7 +83,7 @@
     "eyebrow": "Parallel dialing · USD",
     "example": "What happens when a buyer calls back?",
     "quote": "“Our team calls London from Toronto. Can you show me the number a buyer sees and let me return the call during the demo?”",
-    "action": "Call a colleague in the target market. Ask them to call the displayed number back. Check which rep receives the call and where the outcome appears in your CRM. Ask for a written rate for that route.",
+    "action": "Call a colleague in the target market. Ask them to call the displayed number back. Check which rep receives the call and where the outcome appears in your CRM. Keep the test result with the vendor’s quote.",
     "video": [
       "which-prospect-first",
       "which-prospect-to-call-first",

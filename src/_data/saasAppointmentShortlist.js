@@ -101,7 +101,7 @@ module.exports = {
   faqs: [
     {
       question: 'Do I need a B2B appointment setting platform or a SaaS agency?',
-      answer: 'A scheduling platform helps an interested buyer pick a time. An agency can identify the account, reach the right people, confirm why they want a demo and brief your sales team. Add staff time to the platform cost before comparing the two.'
+      answer: 'Look at the last ten accounts you wanted to win. If buyers asked for a demo but struggled to schedule it, fix booking first. If your team never reached them, compare agencies on prospecting and qualification.'
     },
     {
       question: 'Can an agency bring a technical reviewer and a business buyer to the same demo?',
@@ -113,7 +113,7 @@ module.exports = {
     },
     {
       question: 'How much does SaaS appointment setting cost?',
-      answer: 'CallTeam starts at US$4,000 per month for managed calling. Ask each agency for one total that covers setup, prospect data and outreach over the same period.'
+      answer: 'Ask each agency for a 90-day estimate including setup, data and outreach. A four-week invoice covers 28 days, so compare the actual billing dates before you choose.'
     },
     {
       question: 'What qualifies as a SaaS demo?',

@@ -95,11 +95,11 @@
   "checkText": ["Buyer and scenario:", "Did the rep state a relevant reason for the call?", "Did the rep pause and listen after the first question?", "Did the response address what the buyer actually said?", "Did the rep agree a next step or end the call cleanly?", "One line or pause to change:", "Second attempt: what improved?"],
   "checkButton": "Copy the scorecard",
   "faqs": [
-    {"q":"Which AI roleplay tool should SDRs use for cold call openers?","a":"Start with a short opener in Hyperbound or Yoodli. Repeat the same exercise in your other shortlisted tools. Check whether the feedback identifies the line that got the buyer talking and suggests a specific change for the next call."},
+    {"q":"Which AI roleplay tool should SDRs use for cold call openers?","a":"AI roleplay lets a rep practise a conversation with a simulated buyer. A useful review points to a specific moment in the call and gives the rep something to try again."},
     {"q":"Which roleplay tools integrate with Gong?","a":"PitchMonster lists a Gong integration on its plan with call analysis. Gong also offers its own AI Trainer through Enable. Ask for a demonstration of how recordings and feedback move between the tools before buying."},
     {"q":"What is AI cold call roleplay?","a":"A rep speaks to a simulated buyer and practices how to open, handle objections and end the call. Some products grade the attempt against a team rubric."},
     {"q":"What is the best free AI tool to practice cold calls?","a":"Start with Hyperbound’s free prebuilt outbound scenarios or Yoodli Starter’s five lifetime sessions. Try the same exercise and compare the feedback before choosing a paid plan."},
-    {"q":"Does Gong have AI sales roleplay?","a":"Yes. Gong documents AI Trainer on Enable. Check access and pricing with your administrator or Gong."},
+    {"q":"Does Gong have AI sales roleplay?","a":"Yes. If your team has Gong Enable, ask your administrator to set up a scenario based on an objection from a recent customer conversation."},
     {"q":"How does PitchMonster compare with Yoodli?","a":"Compare PitchMonster for assigned sales practice and certification. Start with Yoodli for one rep’s delivery practice, then price Business if you need custom exercises and team management."},
     {"q":"Can AI roleplay replace a sales coach?","a":"Use it to give reps more practice between coaching sessions. A manager can then listen to the rep’s live calls, test whether the change carried over and coach the next improvement."}
   ],

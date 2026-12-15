@@ -111,8 +111,8 @@ aboutLinks:
     url: "/resources/cold-call-scripts/"
   - title: "Learn about CallTeam"
     url: "/about/"
-ctaHeading: "Want CallTeam to run the campaign?"
-ctaText: "Book a free B2B strategy call to build the cloud account list, technical-buyer map, discovery script, qualification standard, meeting path, and structured handoff."
+ctaHeading: "Which cloud accounts should we call first?"
+ctaText: "Bring a target company and a reason to call. We’ll work through who owns the workload, how to open the conversation and what your engineer needs before meeting the buyer."
 ctaUrl: "https://calendly.com/hello-callteam/new-meeting"
 ---
 
@@ -244,7 +244,7 @@ Ask which applications must move together, which shared services need to exist f
 
 Copy the structure and use only the technical context you can support. The full [technical cloud migration discovery call script](/resources/cold-call-scripts/technical-cloud-migration-discovery-call-script/) includes objections, shorter versions, personalization guidance, campaign planning, and handoff requirements.
 
-**Want CallTeam to run the campaign?** [Book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) to define the technical accounts, buyer roles, discovery boundaries, qualification standard, meeting purpose, and CRM handoff.
+If you would like help adapting the opener, [book a B2B strategy call](https://calendly.com/hello-callteam/new-meeting) and bring one example of a stalled migration conversation.
 
 ## Convert discovery into a decision record
 
