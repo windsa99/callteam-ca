@@ -7,7 +7,7 @@ seoTitle: "B2B Appointment Setting Services in Canada | CallTeam"
 description: "CallTeam books qualified B2B sales meetings for Canadian businesses. Use your prospect list or one we build. See client results, pricing and what sales receives."
 canonicalUrl: "https://www.callteam.ca/services/b2b-appointment-setting/"
 contentLanguage: "en-CA"
-modified: "2026-12-14"
+modified: "2026-12-15"
 pageStyles:
   - "/assets/css/clutch-review-proof.css"
   - "/assets/css/commercial-services.css"
@@ -37,6 +37,7 @@ appointmentFaqs:
 {% from "components/award-recognition.njk" import awardPanel, bookingRecognition with context %}
 {% set bookingUrl = "https://calendly.com/hello-callteam/new-meeting" %}
 
+{% set appointmentFaqs = [campaignRates.canadianFAQ].concat(appointmentFaqs) %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,6 +65,16 @@ appointmentFaqs:
       "serviceType": "B2B appointment setting",
       "description": {{ description | json | safe }},
       "provider": { "@id": "{{ site.organizationId }}" },
+      "offers": {
+        "@type": "Offer", "url": "{{ canonicalUrl }}#appointment-setting-pricing",
+        "name": "Starting monthly fee in Canada", "eligibleRegion": "CA",
+        "priceCurrency": "CAD", "price": {{ campaignRates.monthlyCad }},
+        "description": {{ campaignRates.canadianFAQ.answer | json | safe }},
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification", "priceCurrency": "CAD", "price": {{ campaignRates.monthlyCad }},
+          "unitText": "MONTH", "referenceQuantity": {"@type":"QuantitativeValue","value":1,"unitCode":"MON"}
+        }
+      },
       "areaServed": [
         { "@type": "Country", "name": "Canada" },
         { "@type": "Country", "name": "United States" },
@@ -116,7 +127,7 @@ appointmentFaqs:
           </div>
           <div class="mp-actions">
             <a class="mp-button" href="{{ bookingUrl }}" target="_blank" rel="noopener" data-booking-placement="hero">Book a Free 30-Minute Strategy Call</a>
-            <a class="mp-text-link" href="#appointment-setting-pricing">From US$4,000 per month with a campaign-ready list</a>
+            <a class="mp-text-link" href="#appointment-setting-pricing">From {{ campaignRates.ca }} per month in Canada with a list ready to call</a>
           </div>
       <a class="wave-jump" href="#service-tool">Calculate cost per qualified meeting ↓</a>
       {% include "components/opening-research.njk" %}
@@ -232,11 +243,12 @@ appointmentFaqs:
 
       <section class="mp-section" id="appointment-setting-pricing">
         <div class="mp-heading">
-          <h2>B2B appointment setting pricing</h2>
+          <h2>B2B appointment setting pricing in Canada</h2>
         </div>
         <div class="appointment-choice appointment-pricing">
-          <p class="mp-price">US$4,000 <span>per month to start</span></p>
-          <p>The starting rate is for teams with a clear offer, a list ready to call and someone available to take meetings. We price any new list research, added outreach or extra CRM work into the proposal and confirm the billing currency before you decide.</p>
+          <p class="mp-price">{{ campaignRates.ca }} <span>per month to start</span></p>
+          <p>Bring a clear offer, a prospect list ready to call and someone to take meetings. Most campaigns start with three months. At the Canadian starting rate, that’s <strong>{{ campaignRates.caTerm }} before tax and extras</strong>.</p>
+          <p>We quote new list research, additional outreach and custom CRM work separately. For a campaign covering both Canada and the U.S., <a href="/b2b-appointment-setting-quote/">request a written quote</a> to confirm scope and currency.</p>
           <p><a href="/pricing/">See what the starting rate covers</a> or <a href="/articles/b2b-appointment-setting-cost/#appointment-setting-cost-example">compare monthly and pay-per-meeting costs</a>.</p>
         </div>
         <!-- Contextual tools CTA: cta-appointment-service-tools -->

@@ -3,13 +3,13 @@ layout: layouts/base.njk
 pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/pricing-plan.css"]
 permalink: "/pricing/"
 title: "B2B Outbound Calling and Appointment Setting Pricing"
-seoTitle: "B2B Appointment Setting Pricing | From $4,000"
-description: "CallTeam B2B outbound calling and appointment-setting programs start at US$4,000 monthly. See what is included, what affects scope, and who it fits."
+seoTitle: "B2B Appointment Setting Pricing in Canada & the US | CallTeam"
+description: "Compare monthly B2B cold calling and appointment setting rates in Canada and the U.S. See what’s included, what costs extra and how to budget for three months."
 canonicalUrl: "https://www.callteam.ca/pricing/"
 socialTitle: "CallTeam B2B Outbound Calling Pricing"
-socialDescription: "See what CallTeam includes in a managed B2B outbound calling and appointment-setting program starting at US$4,000 per month."
+socialDescription: "Compare monthly B2B cold calling and appointment setting rates in Canada and the U.S. See what’s included, what costs extra and how to budget for three months."
 date: 2026-08-15
-modified: "2026-12-14"
+modified: "2026-12-15"
 contentLanguage: "en-CA"
 awardPlacements: true
 ---
@@ -25,9 +25,9 @@ awardPlacements: true
     <div class="pp-wrap pp-intro">
       <div class="pp-copy">
         <h1>B2B Appointment Setting <span>Pricing</span></h1>
-        <h2>Managed cold calling and appointment setting from {{ plan.fee }} per month</h2>
+        <h2>Managed cold calling and appointment setting in Canada and the U.S.</h2>
         <p>Get experienced callers, campaign strategy, scripts, follow-up, lead qualification, appointment booking and weekly reporting in one managed service.</p>
-        <p>Bring your existing prospect list or have CallTeam build one for you.</p>
+        <p>With a list ready to call, plans start from {{ campaignRates.ca }} per month in Canada and from {{ plan.fee }} per month in the U.S. We quote new lists separately.</p>
         <div class="pp-actions">{{ quote(plan.quote) }}{{ call(plan.book,"pricing-intro") }}</div>
         <aside id="cta-pricing-tools" data-context-tool-cta="cta-pricing-tools" class="pp-shortcuts" aria-label="Pricing tools">
           <a class="pp-link" href="{{ plan.roi }}">Calculate Your ROI {{ arrow() }}</a>
@@ -35,8 +35,11 @@ awardPlacements: true
         </aside>
       </div>
       <aside class="pp-price" aria-labelledby="pp-price-title">
-        <h2 class="pp-tag" id="pp-price-title">Managed outbound</h2>
-        <div class="pp-rate"><span>From</span><strong>{{ plan.fee }}</strong><span>per month</span></div>
+        <h2 class="pp-tag" id="pp-price-title">Monthly starting rates</h2>
+        <dl class="pp-markets">
+          <div><dt>Canada</dt><dd>{{ campaignRates.ca }}</dd></div>
+          <div><dt>United States</dt><dd>{{ plan.fee }}</dd></div>
+        </dl>
         <fieldset class="pp-options">
           <legend>Do you have a prospect list?</legend>
           <input type="radio" name="prospects" id="pp-have" value="ready" aria-controls="pp-ready" checked>
@@ -121,7 +124,7 @@ awardPlacements: true
       <div>
         <div class="pp-tag">Illustrative example</div>
         <h2 id="meeting-cost-heading">What does each meeting cost?</h2>
-        <p>In this hypothetical month, {{ plan.fee }} pays for the campaign. You book 20 meetings, 16 take place and 10 meet your qualification criteria.</p>
+        <p>In this U.S. example, {{ plan.fee }} pays for the campaign. You book 20 meetings, 16 take place and 10 meet your qualification criteria.</p>
         <p>To estimate break-even, divide your total campaign cost by the gross profit from one new customer. At US$2,000 in gross profit per customer, two wins cover this example’s monthly fee.</p>
         <aside id="cta-pricing-meeting-cost" class="pp-actions" aria-label="Estimate your return">
           <a class="btn-primary" href="{{ plan.roi }}">Calculate Your ROI {{ arrow() }}</a>
@@ -130,7 +133,7 @@ awardPlacements: true
       </div>
       <div class="pp-cost">
         <table>
-          <caption>Example monthly spend <strong>{{ plan.fee }}</strong></caption>
+          <caption>U.S. example monthly spend <strong>{{ plan.fee }}</strong></caption>
           <thead><tr><th scope="col">Stage</th><th scope="col">Count</th><th scope="col">Cost per meeting</th></tr></thead>
           <tbody>{% for stage in plan.stages %}<tr><th scope="row">{{ stage.label }}</th><td>{{ stage.count }}</td><td>{{ stage.cost }}</td></tr>{% endfor %}</tbody>
         </table>

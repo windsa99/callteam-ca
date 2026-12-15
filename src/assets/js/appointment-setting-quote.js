@@ -23,7 +23,7 @@
     const singleCoreMarket = market.value === 'United States' || market.value === 'Canada';
     scopeBuyer.textContent = `${buyer.value.trim()} · ${market.value}`;
     scopeList.textContent = listWork[list.value];
-    const startingFee = market.value === 'Canada' ? 'C$4,500' : form.dataset.startingFee;
+    const startingFee = market.value === 'Canada' ? form.dataset.canadaFee : form.dataset.startingFee;
     scopePrice.textContent = list.value === 'Ready to use' && singleCoreMarket
       ? `Starts at ${startingFee} per month for a campaign-ready team. Your written quote confirms the final scope and billing currency.`
       : 'We’ll price your list work and market coverage in the written quote and confirm the billing currency.';

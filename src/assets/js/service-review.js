@@ -2,7 +2,7 @@
  const root=document.querySelector('[data-review]');
  if(!root)return;
  const kind=root.dataset.review, q=s=>root.querySelector(s), fields=[...root.querySelectorAll('fieldset input,fieldset select')];
- const num=n=>n.toLocaleString('en-US',{maximumFractionDigits:2}), money=n=>'US$'+num(n);
+ const num=n=>n.toLocaleString('en-US',{maximumFractionDigits:2}), money=n=>(root.dataset.currency==='CAD'?'C$':'US$')+num(n);
  function result(title,text){
   const label=document.createElement('b');label.textContent=title;
   q('output').replaceChildren(label,document.createTextNode(text));

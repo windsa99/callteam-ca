@@ -188,8 +188,8 @@
     ],
     "inputs": [
       [
-        "Campaign spend (US$)",
-        4000,
+        "Campaign spend (C$)",
+        "monthlyCad",
         "money"
       ],
       [

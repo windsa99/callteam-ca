@@ -3,7 +3,8 @@ const site = require('./_data/site.json');
 const { caseBook } = require('./case-studies/index.11tydata.js');
 const study = require('./_data/dialToClientStudy.json');
 const video = require('./_data/videoLibrary.js').all.find(v => v.asset === 'callteam-process-demo');
-const price = 4000;
+const rates = require('./_data/campaignRates');
+const price = rates.monthlyUsd;
 const usd = value => 'US$' + value.toLocaleString('en-US');
 const fee = usd(price);
 const url = site.url + '/pricing/';
@@ -11,13 +12,13 @@ const org = {'@id':site.organizationId};
 const id = key => ({'@id':url+'#'+key});
 const faqs = [
   ['How much does B2B appointment setting cost with CallTeam?',
-   'Managed cold calling and appointment setting start at '+fee+' per month with a defined market and a list ready to call.'],
+   rates.brief],
   ['Does the starting price include a new prospect list?',
    'New lists cost extra. We quote research, data licensing and verification based on your market, buyer roles and list size.'],
   ['What is included in the monthly fee?',
    'We plan the campaign, write scripts, call and qualify buyers, follow up, book meetings, update your CRM and report weekly.'],
   ['How long is the initial engagement?',
-   'Most campaigns start with three months. At the starting rate, that totals '+usd(price*3)+' before extras or applicable taxes. Your quote confirms the term.'],
+   'Most campaigns start with three months. At the starting rates, that totals '+rates.caTerm+' in Canada or '+rates.usTerm+' in the U.S. before tax and extras. Your quote confirms the term.'],
   ['Do you charge per appointment or guarantee a meeting count?',
    'We charge a monthly fee. We agree on qualification criteria before launch. Meeting volume depends on your offer, list and buyer availability. There is no fixed guarantee.'],
   ['What can change my monthly price?',
@@ -61,12 +62,15 @@ const schema = (data) => ({
       inLanguage:'en-CA',dateModified:data.modified},
     {'@type':'Service',...id('service'),name:'B2B outbound calling and appointment setting',
       provider:org,serviceType:['B2B cold calling','B2B appointment setting','Outsourced SDR services'],
-      areaServed:['Canada','United States','North America','Worldwide'],offers:id('offer')},
-    {'@type':'Offer',...id('offer'),url,name:'Managed B2B outbound calling program',
-      description:faqs[0][1],price,priceCurrency:'USD',itemOffered:id('service'),seller:org,
-      priceSpecification:{'@type':'UnitPriceSpecification',price,priceCurrency:'USD',unitText:'MONTH',
-        referenceQuantity:{'@type':'QuantitativeValue',value:1,unitCode:'MON'},
-        description:'Starting monthly fee with a ready prospect list. New list sourcing and expanded scope cost extra.'}},
+      areaServed:['Canada','United States','North America','Worldwide'],offers:[id('offer'),id('offer-ca')]},
+    ...[['offer','US','USD',price,'United States'],['offer-ca','CA','CAD',rates.monthlyCad,'Canada']].map(
+      ([key,eligibleRegion,priceCurrency,amount,country])=>({
+        '@type':'Offer',...id(key),url,eligibleRegion,name:'Starting monthly outbound fee in '+country,
+        description:'Starting monthly fee with a ready prospect list. New list sourcing and expanded scope cost extra.',
+        price:amount,priceCurrency,itemOffered:id('service'),seller:org,
+        priceSpecification:{'@type':'UnitPriceSpecification',price:amount,priceCurrency,unitText:'MONTH',
+          referenceQuantity:{'@type':'QuantitativeValue',value:1,unitCode:'MON'}}
+      })),
     {'@type':'BreadcrumbList',...id('breadcrumb'),itemListElement:[
       {'@type':'ListItem',position:1,name:'Home',item:site.url+'/'},
       {'@type':'ListItem',position:2,name:'Pricing',item:url}]},

@@ -6,7 +6,7 @@ seoTitle: "B2B Lead Generation & Appointment Setting Quote | CallTeam"
 description: "Comparing B2B lead generation companies? See CallTeam’s starting price and client results. Preview your campaign and request a written quote."
 canonicalUrl: "https://www.callteam.ca/b2b-appointment-setting-quote/"
 date: "2026-12-05"
-modified: "2026-12-05"
+modified: "2026-12-15"
 hasInlineContact: true
 disableSessionReplay: true
 pageStyles:
@@ -17,7 +17,7 @@ pageScripts:
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set quoteUrl = canonicalUrl %}
-{% set startingFee = leadGenerationPricingReport.costs.callTeamMonthly | replace("/month", "") %}
+{% set startingFee = campaignRates.us %}
 {% set caseStudies = collections.namedCaseStudies | groupby("fileSlug") %}
 {% set maxwell = caseStudies["maxwell-realty-canada-appointment-setting"][0] %}
 <script type="application/ld+json">
@@ -73,8 +73,8 @@ pageScripts:
           <h1 id="quote-title">{{ title }}</h1>
           <p>CallTeam manages B2B lead generation in the U.S. and Canada, from live calls to qualified meetings.</p>
           <div class="quote-hero-price">
-            <strong>From {{ startingFee }} per month</strong>
-            <strong>From C$4,500 per month in Canada</strong>
+            <strong>From {{ startingFee }} per month in the U.S.</strong>
+            <strong>From {{ campaignRates.ca }} per month in Canada</strong>
             <span>For teams with a clear offer and a prospect list ready to call.</span>
           </div>
           <div class="quote-actions">
@@ -101,7 +101,7 @@ pageScripts:
       <h2 id="quote-builder-title">What would your campaign cover?</h2>
       <p>Choose a market, describe your buyer and tell us whether you have a prospect list.</p>
     </div>
-    <form class="contact-form quote-intake" id="quote-intake" action="https://formspree.io/f/xbdvejea" method="POST" data-starting-fee="{{ startingFee }}">
+    <form class="contact-form quote-intake" id="quote-intake" action="https://formspree.io/f/xbdvejea" method="POST" data-starting-fee="{{ startingFee }}" data-canada-fee="{{ campaignRates.ca }}">
       <div class="contact-form-trap" hidden aria-hidden="true">
         <label for="quote-gotcha">Leave this field empty</label>
         <input id="quote-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">

@@ -41,8 +41,6 @@
 #pp .pp-copy .pp-actions{margin-top:25px}
 #pp .pp-price{display:flex;flex-direction:column;align-items:stretch;color:white;background:var(--ink);border-radius:15px;padding:clamp(24px,2.5vw,36px);box-shadow:0 10px 22px #1817170c}
 #pp .pp-price .pp-tag{margin-bottom:16px;color:#fff}
-#pp .pp-rate{display:flex;align-items:baseline;gap:10px;font-size:15px;line-height:1.4;color:#e4e6ea;padding-bottom:23px;border-bottom:1px solid #ffffff38}
-#pp .pp-rate strong{font:900 clamp(38px,3.7vw,54px)/1 Archivo,sans-serif;letter-spacing:-.038em;color:var(--orange)}
 #pp .pp-options{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;border:0;min-width:0;margin-top:21px}
 #pp .pp-options legend{padding:0;margin:0 0 13px;font:700 18px/1.35 Archivo,sans-serif;letter-spacing:-.01em}
 #pp .pp-options input{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
@@ -188,8 +186,6 @@
  #pp .pp-block{padding:48px 0}
  #pp .pp-price{padding:22px}
  #pp .pp-copy h2{font-size:22px}
- #pp .pp-rate{gap:7px;font-size:13px}
- #pp .pp-rate strong{font-size:clamp(32px,3.94vw,38px)}
  #pp .pp-hero .pp-actions{gap:9px}
  #pp .pp-actions :is(.btn-primary,.pp-book){font-size:14px;padding-inline:12px;gap:8px}
  #pp .pp-actions .pp-quote svg{display:none}
@@ -221,8 +217,6 @@
  #pp .pp-options{margin-top:17px}
  #pp .pp-answer{margin-top:16px}
  #pp .pp-term{margin-top:16px;padding-top:14px}
- #pp .pp-rate{padding-bottom:16px}
- #pp .pp-rate strong{font-size:42px}
  #pp .pp-reviews,#pp .pp-phases{grid-template-columns:1fr}
  #pp .pp-review{padding:23px}
  #pp .pp-clutch{flex-direction:column;align-items:start;gap:15px}
@@ -263,8 +257,6 @@
  #pp .pp-tag{margin-bottom:9px;font-size:11px}
  #pp .pp-price{padding:21px;border-radius:12px}
  #pp .pp-price .pp-tag{margin-bottom:11px}
- #pp .pp-rate{font-size:13px;gap:8px;padding-bottom:15px}
- #pp .pp-rate strong{font-size:clamp(31px,9.55vw,43px)}
  #pp .pp-options{margin-top:15px}
  #pp .pp-options legend{margin-bottom:10px;font-size:17px}
  #pp .pp-options label{padding:8px 5px;font-size:13px;gap:4px}
@@ -318,10 +310,26 @@
  #pp .pp-shortcuts{gap:10px}
  #pp .pp-shortcuts .pp-link{font-size:12px}
  #pp .pp-price{padding:17px}
- #pp .pp-rate{font-size:12px;gap:6px}
- #pp .pp-rate strong{font-size:30px}
  #pp .pp-cost table :is(td,th){padding:12px 8px;font-size:13px}
  #pp .pp-cost caption{padding:14px 10px;font-size:13px}
  #pp .pp-cost caption strong{font-size:16px}
  #pp .pp-track dt{font-size:11.5px}
+}
+
+/* Keep the two market rates together at every width. */
+#pp .pp-markets{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:2px 0 20px;border-bottom:1px solid #ffffff38}
+#pp .pp-markets div+div{border-left:1px solid #ffffff38;padding-left:16px}
+#pp .pp-markets dt{font:600 14px/1.4 Inter,sans-serif;color:#fff}
+#pp .pp-markets dd{margin:5px 0 0;font:900 clamp(25px,2.55vw,38px)/1.15 Archivo,sans-serif;letter-spacing:-.035em;color:var(--orange)}
+@media(max-width:980px){
+ #pp .pp-markets{gap:10px}
+ #pp .pp-markets div+div{padding-left:10px}
+ #pp .pp-markets dd{font-size:clamp(22px,5.9vw,29px)}
+}
+@media(min-width:821px) and (max-width:980px){#pp .pp-markets dd{font-size:23px}}
+@media(max-width:360px){
+ #pp .pp-markets{grid-template-columns:1fr}
+ #pp .pp-markets div{display:flex;align-items:center;justify-content:space-between}
+ #pp .pp-markets div+div{padding-left:0;border:0}
+ #pp .pp-markets dd{margin:0}
 }
