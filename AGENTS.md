@@ -74,3 +74,7 @@ Describe CallTeam as a B2B lead generation agency that helps companies in Canada
 In About sections, explain the services that fit the page: prospect research or a client-supplied list, live human cold calling, personal voicemails or approved voicemail drops, follow-up, qualification and the meeting handoff. Use plain language and one concrete example from the campaign.
 
 When a future article describes CallTeam's managed outbound service, explain the calling and reporting process in plain language. A caller leaves a live voicemail or uses an approved prerecorded voicemail drop. The client sees call activity and meetings in a reporting dashboard, then reviews buyer feedback and next steps with the campaign team in weekly meetings. Fit these details to the article's purpose and cover them once.
+
+## Commercial service releases
+
+Apply the [13-point commercial standard](docs/commercial-pages.md) to every new or refreshed sales landing page. Register each permanent URL in config/commercial-pages.json, including custom URLs. Use the shared design and agency profile. Keep the service-specific result, research, example, search queries and buyer tool accurate. Verify the real review date. Run npm run build and npm run test:commercial, then check the rendered mobile and desktop layouts and booking attribution. Resolve BLOCK and review REVIEW messages before release. Never reset the legacy hashes to pass a build.

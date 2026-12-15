@@ -1,0 +1,37 @@
+# CallTeam commercial page standard
+
+Use this for each new or refreshed service landing page. Start from the shared templates in `src/_includes/commercial/` (proof-service, service-review and agency-profile). Preserve useful existing answers, working anchors and evidence during upgrades.
+
+## Before writing
+
+Choose the buyer and the decision they must make. Record the query source in the change description, such as a Search Console query or a real buyer question. Identify one decision a competing page leaves unanswered. Give the buyer evidence or a working tool to answer it. Keep client results separate from research samples and illustrative scenarios.
+
+## Release checklist
+
+| # | Build check | Editor review |
+|---|---|---|
+| 1 | One hero H1, title and description | Name the service, audience and commercial outcome. |
+| 2 | Visible opening answer | Answer the buyer directly in one short paragraph that stands alone. |
+| 3 | Numeric proof and a specific evidence link in the hero | Check the named client, date range and result. Distinguish booked, attended and signed. |
+| 4 | Dated CallTeam Research finding, practical explanation, matching report, DOI, dataset and structured citations | Verify the numbers, denominator and time period. Explain how to apply the finding to this service. Check Copy citation. |
+| 5 | Fee and scope or a basis for a custom quote | Confirm currency, term, inclusions and possible extras. |
+| 6 | At least two purchasing options with explanations | State when each option fits and what the buyer manages. |
+| 7 | Inputs, output, controller and shared tool wiring | Test realistic, empty, zero and extreme inputs and reset. Identify assumptions. |
+| 8 | Example, quoted language and supporting steps | Walk through the call or brief, next step and CRM handoff. |
+| 9 | Video controls, local media assets, captions and transcript link | Play the relevant clip and check the transcript against it. |
+| 10 | Multiple FAQ entries with structured answers matching visible copy | Use actual queries and answer the objection directly. |
+| 11 | Agency scope, markets, linked evidence and Harj Singh profile, experience and aligned dates | Explain the services and use a genuine review date. |
+| 12 | Service, provider, canonical, indexing directives, Markdown, research, author and directory checksum | Check the search preview and standalone Markdown answer. Retain the existing site-wide link and AI checks. |
+| 13 | Tracked Calendly placements or attributed quote, plus the booking script | Follow the link in preview and verify campaign, page and placement without booking. |
+
+Check at phone and desktop widths. Look at the hero gap, Archivo headings, black Inter text, links on dark backgrounds, keyboard focus, tool results and horizontal scrolling. The build checks shared style rules and common inline overrides. A browser review catches layout and cascade issues that source checks can miss.
+
+## Scope and operation
+
+Register each new permanent path in `config/commercial-pages.json` so accidental removal fails the build. All ten upgraded URLs stay covered. New pages under `/services/`, common service URLs and Service schema on eligible landing pages are detected automatically. Articles, utilities and other editorial sections have separate rules. Mark an unusual commercial layout with `data-commercial-page` on main. An older service page qualifies for a temporary exception only while its published Markdown matches the recorded fingerprint. Remove that entry and register the URL when upgrading. Never regenerate fingerprints to bypass a failure.
+
+A custom layout can identify sections with `data-ct-section` on hero, answer, proof, research, pricing, comparison, tool, example, video, faq and about. Put proof inside the hero. Use the shared CSS. For custom tools specify `data-tool-script="/assets/js/…"` on the tool and load that script. Extend the shared mode and field-count checks when adding a shared controller mode.
+
+Run `npm run build`. After the existing site and AI tests, `npm run check:commercial` reads the built output without modifying it. A BLOCK message gives the route and correction and stops publication. Duplicate titles and research findings also block. REVIEW flags potential issues such as repeated answers, rate discrepancies and selected research figures needing context. Investigate them before release. No automated check establishes factual accuracy, editorial quality or search placement.
+
+Run `npm run test:commercial` against the completed build to test deliberately broken copies in memory. If a check fails, fix the source and rebuild. Keep the previous successful release serving until the replacement passes.
