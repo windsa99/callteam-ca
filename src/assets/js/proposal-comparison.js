@@ -216,6 +216,28 @@
     track('proposal_comparison_print'); window.print();
   });
   root.querySelectorAll('[data-pc-booking]').forEach(link => link.addEventListener('click', () => track('proposal_booking_clicked')));
+  // Count a single impression and click per visit to this page. Skip the worked example.
+  const quote = root.querySelector('[data-pc-quote]');
+  if (quote && 'IntersectionObserver' in window) {
+    let seen = false;
+    let clicked = false;
+    const recordView = () => {
+      if (seen || !current || example) return;
+      seen = true;
+      observer.disconnect();
+      track('proposal_quote_viewed');
+    };
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.intersectionRatio >= 0.5)) recordView();
+    }, { threshold: 0.5 });
+    observer.observe(quote);
+    quote.addEventListener('click', () => {
+      if (clicked || !current || example) return;
+      recordView();
+      clicked = true;
+      track('proposal_quote_clicked');
+    });
+  }
   [get('compare'),get('add'),get('clear'),...root.querySelectorAll('[data-pc-example]')].forEach(button => { button.disabled = false; });
   periodLabels();
 })();
