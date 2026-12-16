@@ -207,5 +207,20 @@
         "placement": "Calgary finalist article"
       }
     ]
+  },
+  "/awards/": {
+    "name": "CallTeam awards and recognition",
+    "links": [
+      {
+        "id": "awards-hero",
+        "placement": "Awards introduction",
+        "within": ".ar-hero"
+      },
+      {
+        "id": "awards-close",
+        "placement": "Awards closing invitation",
+        "within": ".ar-close"
+      }
+    ]
   }
 }

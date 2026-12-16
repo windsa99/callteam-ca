@@ -1,12 +1,12 @@
 <section class="mp-section" id="canada-pricing" aria-labelledby="budget-title">
-  <div class="mp-wrap" id="canadian-budget-planner">
+  <div class="mp-wrap" id="canadian-budget-planner" data-ct-section="tool" data-tool-script="/assets/js/canadian-campaign-budget.js">
     <h2 id="budget-title">What does B2B lead generation cost in Canada?</h2>
-    <p class="budget-intro">CallTeam’s managed calling, follow-up and appointment setting start at <strong>{{ canadianBudget.monthlyLabel }} per month</strong>. The starting rate applies when you provide a prospect list that’s ready to call. Budget <strong>{{ canadianBudget.threeMonthLabel }} for three months</strong> before tax and extras.</p>
+    <p class="budget-intro" data-ct-section="pricing">CallTeam’s managed calling, follow-up and appointment setting start at <strong>{{ canadianBudget.monthlyLabel }} per month</strong>. The starting rate applies when you provide a prospect list that’s ready to call. Budget <strong>{{ canadianBudget.threeMonthLabel }} for three months</strong> before tax and extras.</p>
     <div class="budget-sheet">
       <div class="budget-inputs">
         <h3>90-day campaign budget planner</h3>
         <p>Enter your monthly fee once. Count only meetings you expect buyers to attend.</p>
-        <fieldset class="budget-controls" hidden aria-label="Canadian campaign budget assumptions">
+        <fieldset class="budget-controls" disabled aria-label="Canadian campaign budget assumptions">
           <div class="budget-fields">
             <div><label for="budget-monthly">Monthly calling fee (CAD)</label>
               <input id="budget-monthly" name="monthly" type="number" inputmode="decimal" min="0" max="999999999" step="0.01" value="{{ canadianBudget.monthlyCad }}" required aria-describedby="budget-monthly-error">

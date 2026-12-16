@@ -63,6 +63,6 @@
     currency.selectedIndex = 0;
     update();
   });
+  fields.disabled = false;
   update();
-  fields.hidden = false;
 })();

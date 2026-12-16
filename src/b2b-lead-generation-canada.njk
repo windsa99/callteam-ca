@@ -6,14 +6,14 @@ seoTitle: "B2B Lead Generation Services in Canada | Pricing & Budget Planner"
 description: "Explore B2B lead generation and appointment setting in Canada. Estimate your 90-day budget in CAD and see what CallTeam booked for Canadian clients."
 canonicalUrl: "https://www.callteam.ca/b2b-lead-generation-canada/"
 contentLanguage: "en-CA"
-modified: "2026-12-14"
-pageStyles: ["/assets/css/commercial-services.css", "/assets/css/market-services.css", "/assets/css/process-video-preview.css", "/assets/css/canada-lead-generation.css", "/assets/css/written-quote.css"]
+modified: "2026-12-16"
+pageStyles: ["/assets/css/commercial-proof.css", "/assets/css/commercial-services.css", "/assets/css/market-services.css", "/assets/css/process-video-preview.css", "/assets/css/canada-lead-generation.css", "/assets/css/written-quote.css"]
 pageScripts: ["/assets/js/canadian-campaign-budget.js", "/assets/js/written-quote.js"]
 awardPlacements: true
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set service = marketServices.canada %}
-{% set nomination = choiceNominationArchive %}
+{% set nomination = canadianChoiceAward2027 %}
 {% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
 {% set mainstreet = cases["mainstreet-research-lead-generation"][0] %}
 {% include "commercial/market-schema.njk" %}
@@ -28,21 +28,22 @@ awardPlacements: true
       <div class="mp-hero">
         <div>
           <h1>B2B lead generation <span>services in Canada</span></h1>
-          <div class="canada-quick-answer">
+          <div class="canada-quick-answer" data-ct-section="answer">
             <strong>Quick answer</strong>
             <p>CallTeam is a Canadian B2B lead generation agency based in Calgary, Alberta. Our team makes live cold calls, follows up, qualifies buyers and books sales meetings. We can call your prospects or build a list for your market.</p>
           </div>
+          {% include "components/opening-research.njk" %}
           <div class="mp-actions">
             <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="hero">Plan Your Canadian Campaign</a>
             <a class="mp-text-link" href="#canadian-budget-planner">Estimate my 90-day budget</a>
           </div>
         </div>
-        <aside class="canada-track" id="canada-track-title" aria-label="CallTeam in numbers">
+        <aside class="canada-track" data-ct-section="proof" id="canada-track-title" aria-label="CallTeam in numbers">
           <dl>
             <div><dt>Calls made</dt><dd>650,000+</dd></div>
             <div><dt>Clients served</dt><dd>150+</dd></div>
           </dl>
-          <a href="#canada-proof">See Canadian campaign results</a>
+          <a href="/case-studies/anytime-fitness-membership-reactivation/">27 membership sign-ups in six months at a Calgary gym →</a>
         </aside>
       </div>
     </div>
@@ -68,11 +69,13 @@ awardPlacements: true
             <h2>Canadian campaign results</h2>
           </div>
           <div class="mp-proof-grid canada-proof-grid">
-            <article class="mp-case canada-result-feature">
+            <article class="mp-case canada-result-feature" data-ct-section="research">
               <p class="mp-label">Canadian fleet repair</p>
               <h3>30 meetings booked, 14 confirmed held</h3>
-              <p>In November 2026, {{ callEvidence.tries }} attempts led to {{ callEvidence.outbound }} outbound bookings, or {{ callEvidence.abPer }} attempts each. The {{ callEvidence.abTotal }} total includes inbound responses. The campaign lead later reported two new customers.</p>
-              <a href="/resources/canadian-b2b-cold-calling-report/">Read the Canadian cold calling report</a>
+              <p id="cp-fact">CallTeam Research recorded {{ callEvidence.outbound }} outbound bookings from {{ callEvidence.tries }} attempts for one Alberta fleet repair campaign in November 2026.</p>
+              <p>Inbound responses brought the total to {{ callEvidence.abTotal }}. Check the attendance date before comparing bookings with meetings held.</p>
+              <p>The campaign lead later reported two new customers.</p>
+              <a href="/resources/canadian-b2b-cold-calling-report/">Canadian cold calling report</a> · <a href="https://doi.org/10.5281/zenodo.24771557">Research DOI</a> · <a href="{{ callEvidence.abFile }}">Data (CSV)</a>
             </article>
             <article class="mp-case" id="bellwether-campaign-result">
               <p class="mp-label">Bellwether Technologies</p>
@@ -114,7 +117,7 @@ awardPlacements: true
           <div class="canada-award">
             <img src="{{ nomination.image }}" width="{{ nomination.imageWidth }}" height="{{ nomination.imageHeight }}" alt="" loading="lazy" decoding="async">
             <div>
-              <a href="{{ nomination.url }}">{{ nomination.year }} {{ nomination.programme }} {{ nomination.status }}</a>
+              <a href="{{ nomination.url }}" data-award-key="canadianchoice2027" data-award-placement="canada-results">{{ nomination.year }} {{ nomination.programme }} {{ nomination.status }}</a>
               <p>{{ nomination.category }} · {{ nomination.location }}</p>
             </div>
           </div>
@@ -123,7 +126,7 @@ awardPlacements: true
 
       {% include "commercial/canadian-budget-planner.njk" %}
 
-      <section class="mp-section" id="canadian-targeting">
+      <section class="mp-section" id="canadian-targeting" data-ct-section="example">
         <div class="mp-wrap">
           <div class="mp-heading"><h2>What CallTeam runs for you</h2></div>
           <div class="mp-scope-grid">
@@ -140,11 +143,12 @@ awardPlacements: true
               <p>Give one team responsibility for prospect research, outreach, follow-up and CRM updates. We review the campaign with you and adjust targeting when needed.</p>
             </article>
           </div>
-          <div class="canada-process">
+          <div class="canada-process" data-ct-section="video">
             {{ processVideoPreview("Watch how CallTeam works", "See how an account moves from the first call to the meeting notes your salesperson receives.", "canada-lead-generation-process") }}
             <aside class="mp-note" aria-labelledby="canada-handoff-title">
               <p class="mp-label">Example CRM handoff</p>
               <h3 id="canada-handoff-title">An Alberta fleet repair meeting</h3>
+              <blockquote class="ca-handoff">“When your regular shop is full, who arranges a backup repair?”</blockquote>
               <dl>
                 <div><dt>Buyer</dt><dd>Operations manager responsible for a fleet of 22 vehicles.</dd></div>
                 <div><dt>Need</dt><dd>Backup repair coverage when the primary shop is full.</dd></div>
@@ -157,7 +161,7 @@ awardPlacements: true
         </div>
       </section>
 
-      <section class="mp-section mp-paper" id="your-prospect-list">
+      <section class="mp-section mp-paper" id="your-prospect-list" data-ct-section="comparison">
         <div class="mp-wrap">
           <div class="mp-heading"><h2>Already have a prospect list?</h2></div>
           <div class="mp-territory-grid">
@@ -219,6 +223,8 @@ awardPlacements: true
     </div>
   </div>
 
+  {% set companyService = {key: "canada", about:"For a Canadian fleet campaign, our callers asked who arranges repairs and what would trigger a second supplier. We gave the sales team that context before each introduction.", proofLink:"/resources/canadian-b2b-cold-calling-report/",proofLabel:"Read the Canadian study"} %}
+  {% include "commercial/agency-profile.njk" %}
   <section class="mp-final">
     <div class="mp-wrap">
       <h2>Talk through your Canadian campaign</h2>

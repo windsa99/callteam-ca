@@ -15,7 +15,7 @@ title: "6 B2B Lead Generation Companies in Canada Compared"
 seoTitle: "6 B2B Lead Generation Companies in Canada Compared"
 description: "Compare six Canadian B2B lead generation companies by service, English and French coverage, and pricing. See when to hire CallTeam."
 date: "2026-08-27"
-modified: "2026-12-10"
+modified: "2026-12-16"
 reviewedBy: "CallTeam Editorial Review"
 category: "Agency comparison"
 permalink: "/articles/best-b2b-lead-generation-companies-canada/"
@@ -161,6 +161,8 @@ If French is required, ask the provider to walk you through one buyer conversati
 Hire CallTeam when your sales team can take meetings and needs someone to do the calling. Our [Canadian lead generation service](/b2b-lead-generation-canada/) lists the starting price and what it covers. One team handles prospecting and callbacks, then gives sales the buyer’s reason for meeting and the agreed next step in the CRM. We review rejected bookings with you and use that feedback on the next calls.
 
 In November 2026, CallTeam booked **30 meetings** for an Alberta commercial services company. The tracker confirmed **14 meetings took place** by month-end. Read the [Canadian cold calling report](/resources/canadian-b2b-cold-calling-report/#meetings) for the results or [compare booking rates across six reps](/resources/b2b-cold-calling-report/#benchmarks).
+
+Global 100 recognized CallTeam for B2B lead generation and appointment setting in Canada. [See the award record and judging feedback](/awards/#global100).
 
 See what earned a meeting and what the salesperson received in the [B2B lead generation campaign examples](/resources/b2b-lead-generation-campaign-examples/).
 

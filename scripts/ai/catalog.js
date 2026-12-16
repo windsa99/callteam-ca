@@ -3,7 +3,8 @@
 module.exports = [
   ['Company', [
     ['/', 'CallTeam overview'],
-    ['/about/', 'Team experience and operating model']
+    ['/about/', 'Team experience and operating model'],
+    ['/awards/', 'Award records, Calgary finalist status and client results']
   ]],
   ['Original research and data', [
     ['/research/', 'Study directory, datasets and citation instructions'],

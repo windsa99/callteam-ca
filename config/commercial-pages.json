@@ -11,12 +11,12 @@
     "/services/sdr-training/",
     "/sales-execution-lab/",
     "/services/b2b-telemarketing/",
-    "/services/partner-recruitment-outreach/"
+    "/services/partner-recruitment-outreach/",
+    "/b2b-lead-generation-canada/"
   ],
   "legacyMarkdownSHA256Prefix": {
     "/b2b-lead-generation-audit/": "1f247b862c3274d3",
     "/b2b-lead-generation-calgary/": "e53d60f33f47f169",
-    "/b2b-lead-generation-canada/": "eebbe9193e7dff04",
     "/b2b-lead-generation-chicago/": "cb6475f4eb53c892",
     "/b2b-lead-generation-dallas/": "b23841aa72affabb",
     "/b2b-lead-generation-eastern-ontario/": "e508462b8da6d377",

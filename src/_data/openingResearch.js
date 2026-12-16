@@ -11,6 +11,8 @@ function add(path, report, finding, takeaway) {
   if (facts[path] || !finding.match(/\d/) || !report) throw Error('Check opening research for '+path);
   facts[path] = {report,finding,takeaway};
 }
+add('/b2b-lead-generation-canada/',canada,
+  'one Alberta fleet repair campaign averaged '+e.abPer+' outbound attempts per booking call in November 2026.');
 add('/ai-lead-generation-services/',us,
   'six reps logged '+e.conversations+' conversations in '+e.calls+' U.S. dials. Plan caller time alongside list building.');
 add('/services/fintech-lead-generation/',us,
