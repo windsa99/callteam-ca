@@ -8,12 +8,13 @@
   var storageKey = 'ct_award_journey_v1';
   var timeout = 30 * 60 * 1000;
   var routes = {
+    '/articles/callteam-canadian-choice-award-finalist-2027/': 'canadianchoice2027',
     '/articles/international-elite-100-award-2026/': 'ie100',
     '/articles/global-100-award-2027/': 'global100',
     '/awards/global-excellence-2027/': 'globalexcellence',
     '/awards/corporate-livewire-global-awards-2026-27/': 'corporatelivewire'
   };
-  var keys = ['ie100', 'global100', 'globalexcellence', 'corporatelivewire'];
+  var keys = ['canadianchoice2027', 'ie100', 'global100', 'globalexcellence', 'corporatelivewire'];
   var home = 'https://www.callteam.ca';
   function pathOf(value) {
     try { return new URL(value, home).pathname.slice(0, 250); } catch (_) { return '/'; }
@@ -39,8 +40,9 @@
     if (!internal) return null;
     if (routes[u.pathname] && u.pathname !== here.pathname) return { event: 'ct_award_badge_click', award: routes[u.pathname] };
     if (!state || u.pathname === here.pathname) return null;
+    if (u.pathname === '/b2b-appointment-setting-quote/') return { event: 'ct_award_quote_click', award: state.award };
     if (u.pathname.indexOf('/case-studies/') === 0) return { event: 'ct_award_proof_click', award: state.award };
-    if (u.pathname.indexOf('/services/') === 0 || ['/human-led-appointment-setting/', '/ai-lead-generation-services/', '/b2b-lead-generation-canada/', '/pricing/'].indexOf(u.pathname) >= 0) return { event: 'ct_award_service_click', award: state.award };
+    if (u.pathname.indexOf('/services/') === 0 || ['/b2b-lead-generation-calgary/', '/human-led-appointment-setting/', '/ai-lead-generation-services/', '/b2b-lead-generation-canada/', '/pricing/'].indexOf(u.pathname) >= 0) return { event: 'ct_award_service_click', award: state.award };
     if (['/b2b-outbound-campaign-planner/', '/b2b-lead-generation-roi-calculator/', '/b2b-meeting-quality-check/', '/lead-generation-proposal-comparison/'].indexOf(u.pathname) >= 0) return { event: 'ct_award_tool_click', award: state.award };
     return null;
   }

@@ -198,5 +198,14 @@
         "placement": "Video resources"
       }
     ]
+  },
+  "/articles/callteam-canadian-choice-award-finalist-2027/": {
+    "name": "Canadian Choice Award 2027 finalist",
+    "links": [
+      {
+        "id": "calgary-finalist-2027",
+        "placement": "Calgary finalist article"
+      }
+    ]
   }
 }

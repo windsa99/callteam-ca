@@ -33,7 +33,7 @@ ogType: article
       {% endif %}
       "publisher": { "@id": "{{ site.organizationId }}" },
       "isPartOf": { "@id": "{{ site.websiteId }}" },
-      {% if fieldNote or primaryResearch or practice %}"abstract": {{ quickAnswer | json | safe }},
+      {% if fieldNote or primaryResearch or practice or choiceFinalist %}"abstract": {{ quickAnswer | json | safe }},
       "citation": [{% for source in sources %}{{ source.url | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}],
       {% endif %}"articleSection": {{ (cluster or category or "B2B Sales") | json | safe }},
       "inLanguage": {{ (contentLanguage or "en") | json | safe }}{% if socialImage %},
@@ -109,7 +109,7 @@ ogType: article
 }
 </script>
 
-{% if awardAnnouncement %}<nav class="breadcrumb-trail" aria-label="Breadcrumb"><div class="container"><a href="/">Home</a> / <a href="/awards/">Awards & Recognition</a> / <span>{{ awards[awardKey].programme }}</span></div></nav>{% else %}<nav class="breadcrumb-trail" aria-label="Breadcrumb">
+{% if awardAnnouncement %}<nav class="breadcrumb-trail" aria-label="Breadcrumb"><div class="container"><a href="/">Home</a> / <a href="/awards/">Awards & Recognition</a> / <span>{{ canadianChoiceAward2027.programme if choiceFinalist else awards[awardKey].programme }}</span></div></nav>{% else %}<nav class="breadcrumb-trail" aria-label="Breadcrumb">
   <div class="container">
     <a href="/">Home</a> / <a href="/resources/outbound-sales-library/">Outbound Sales Library</a> /
     {% if meetingBenchmark %}<span>Calls per meeting</span>{% elif isObjectionDatabase %}<span>Objection Database</span>
@@ -118,7 +118,7 @@ ogType: article
 </nav>{% endif %}
 
 <article class="article-page{% if practice %} sp-page{% endif %}{% if fieldNote %} fn-page{% endif %}">
-{% if meetingBenchmark %}{% include "components/meeting-benchmark.njk" %}{% elif awardAnnouncement %}{% include "awards/announcement-hero.njk" %}{% else %}  <header class="hero article-hero{% if articleIntroInclude or articleHeroEvidence %} article-hero-compact{% endif %}{% if practice %} bd-start bd-width sp-hero{% endif %}">
+{% if meetingBenchmark %}{% include "components/meeting-benchmark.njk" %}{% elif choiceFinalist %}{% include "awards/finalist-hero.njk" %}{% elif awardAnnouncement %}{% include "awards/announcement-hero.njk" %}{% else %}  <header class="hero article-hero{% if articleIntroInclude or articleHeroEvidence %} article-hero-compact{% endif %}{% if practice %} bd-start bd-width sp-hero{% endif %}">
     <div{% if practice %} class="sp-intro bd-copy"{% endif %}>
       {% if fieldNote %}<div class="fn-intro">{% endif %}{% if category and not articleJumpLinks %}<div class="eyebrow">{{ practice.badge or category }}</div>{% endif %}
       <h1>{% if practice %}{{ practice.headline[0] }} <span>{{ practice.headline[1] }}</span>{% else %}{{ title }}{% endif %}</h1>
@@ -167,7 +167,7 @@ ogType: article
   </section>
   {% endif %}
 
-{% if awardAnnouncement %}<aside class="award-context"><div class="container-wide"><span>Company recognition</span><p>Internationally recognised for B2B outbound calling, lead generation and appointment setting.</p><a href="/awards/">Explore our awards <span aria-hidden="true">→</span></a></div></aside>{% else %}  <aside class="article-library-context" aria-label="Outbound Sales Library location">
+{% if choiceFinalist %}{% elif awardAnnouncement %}<aside class="award-context"><div class="container-wide"><span>Company recognition</span><p>Internationally recognised for B2B outbound calling, lead generation and appointment setting.</p><a href="/awards/">Explore our awards <span aria-hidden="true">→</span></a></div></aside>{% else %}  <aside class="article-library-context" aria-label="Outbound Sales Library location">
     <div class="container article-library-context-inner">
       <div>
         <span>Part of the Outbound Sales Library</span>

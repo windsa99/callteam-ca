@@ -13,7 +13,7 @@ awardPlacements: true
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set service = marketServices.canada %}
-{% set nomination = canadianChoiceAward2027 %}
+{% set nomination = choiceNominationArchive %}
 {% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
 {% set mainstreet = cases["mainstreet-research-lead-generation"][0] %}
 {% include "commercial/market-schema.njk" %}

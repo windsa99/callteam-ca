@@ -1,16 +1,16 @@
 {
   "programme": "Canadian Choice Award",
   "year": "2027",
-  "status": "Official Nominee",
+  "status": "Top 3 Finalist",
   "category": "Marketing Agencies",
   "location": "Calgary, Alberta",
-  "confirmedDate": "2026-11-26",
-  "confirmedDateLabel": "26 November 2026",
-  "url": "/awards/canadian-choice-award-2027/",
-  "sourceUrl": "https://canadianchoiceaward.ca/stage-official-nominee/",
+  "confirmedDate": "2026-12-16",
+  "confirmedDateLabel": "16 December 2026",
+  "url": "/articles/callteam-canadian-choice-award-finalist-2027/",
+  "sourceUrl": "https://canadianchoiceaward.ca/stage-top-3-finalist/",
   "processUrl": "https://canadianchoiceaward.ca/our-process/",
-  "image": "/assets/images/awards/canadian-choice-2027-official-nominee.webp",
-  "imageWidth": 704,
-  "imageHeight": 880,
-  "imageAlt": "2027 Canadian Choice Award Official Nominee badge"
+  "image": "/assets/images/awards/canadian-choice-2027-finalist.png",
+  "imageWidth": 1080,
+  "imageHeight": 1350,
+  "imageAlt": "2027 Canadian Choice Award finalist badge"
 }

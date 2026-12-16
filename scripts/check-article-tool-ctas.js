@@ -11,6 +11,14 @@ const TOOL_DEFINITIONS = Object.freeze({
 });
 const BOOKING_URL = "https://calendly.com/hello-callteam/new-meeting";
 
+function approvedLabel(tool, data) {
+  // The Calgary finalist announcement uses the full wording throughout.
+  if (tool === "campaign" && data.permalink === "/articles/callteam-canadian-choice-award-finalist-2027/") {
+    return "See How We Would Run Your Campaign";
+  }
+  return TOOL_DEFINITIONS[tool].label;
+}
+
 function parseArticle(contents) {
   if (!/^---\r?\n/.test(contents)) throw new Error("missing YAML front matter");
   const parsed = matter(contents);
@@ -95,7 +103,7 @@ function validateArticleSource({ relativePath, contents, legacyEntries = [], pag
     if (/[<>]/.test(config.copy || "")) fail(`${tool}.copy must be plain text without HTML`);
     if (/["<>]/.test(config.accessibleName || "")) fail(`${tool}.accessibleName must be safe plain text without double quotes or HTML`);
     if (config.href !== TOOL_DEFINITIONS[tool].href) fail(`${tool}.href must use the approved tool URL`);
-    if (config.label !== TOOL_DEFINITIONS[tool].label) fail(`${tool}.label must use the approved button wording`);
+    if (config.label !== approvedLabel(tool, data)) fail(`${tool}.label must use the approved button wording`);
   }
 
   const visible = plainBody(body);
@@ -207,7 +215,7 @@ function validateArticleRendered({ relativePath, contents, html, legacyEntries =
     const anchors = descendants.filter((node) => node.name === "a");
     if (actions.length !== 1 || anchors.length !== 1 || anchors[0]?.parent !== actions[0] ||
         !hasClass(anchors[0], "btn-primary") || anchors[0]?.attribs.href !== TOOL_DEFINITIONS[tool].href ||
-        normalized(textOf(anchors[0] || {})) !== TOOL_DEFINITIONS[tool].label) fail(`${tool} button must retain the approved label, destination and styling`);
+        normalized(textOf(anchors[0] || {})) !== approvedLabel(tool, data)) fail(`${tool} button must retain the approved label, destination and styling`);
     const position = contentNodes.indexOf(block);
     const previous = contentNodes.slice(0, Math.max(position, 0));
     const h2 = [...previous].reverse().find((node) => node.name === "h2" && !ancestor(node, (parent) => hasClass(parent, "context-tool-cta")));

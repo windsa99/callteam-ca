@@ -140,7 +140,8 @@ pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/about-team.css"
     <div class="ab-wrap">
       <div class="ab-head"><div><div class="ab-tag">Awards and recognition</div><h2 id="ab-awards">B2B sales awards</h2></div>
       <a class="ab-link" href="/awards/">Explore our awards {{ arrow() }}</a></div>
-      <div class="ab-marks">
+      {% from "components/choice-feature.njk" import choiceFeature with context %}{{ choiceFeature("about") }}
+<div class="ab-marks">
         {% for award in t.honours %}
           <a href="{{ award.url }}" data-award-key="{{ award.key }}" data-award-placement="recognition-about">
             <img src="{{ award.image }}" alt="{{ award.label }}" width="{{ award.imageWidth or award.size }}" height="{{ award.imageHeight or award.size }}" loading="lazy" decoding="async">

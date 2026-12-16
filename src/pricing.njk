@@ -198,7 +198,8 @@ awardPlacements: true
   <aside id="recognition-pricing" class="pp-recognition" data-ct-recognition aria-label="Awards and industry coverage">
     <div class="pp-wrap">
       <div class="pp-head"><div><div class="pp-tag">Industry recognition</div><h2>CallTeam awards</h2></div><a class="pp-link" href="/awards/">View all awards {{ arrow() }}</a></div>
-      <div class="pp-badges">{% for key,award in awards %}
+      {% from "components/choice-feature.njk" import choiceFeature with context %}{{ choiceFeature("pricing") }}
+<div class="pp-badges">{% for key,award in awards %}
         <a href="{{ award.url }}" data-award-key="{{ key }}" data-award-placement="recognition-pricing" title="{{ award.title }}">
           <img src="{{ award.image }}" width="{{ award.imageWidth or award.size }}" height="{{ award.imageHeight or award.size }}" alt="{{ award.label }}" loading="lazy" decoding="async">
           <span>{{ award.programme }} · {{ award.edition }}</span>

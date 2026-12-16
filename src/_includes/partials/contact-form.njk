@@ -3,7 +3,7 @@
     <div>
       <div class="section-label">Get in touch</div>
       <h2>Need more leads, calls or booked appointments?</h2>
-      <p>Tell us about your business and we’ll discuss how we can help.</p>
+      <p>{% if choiceFinalist %}Tell us about your business so we can discuss how to help.{% else %}Tell us about your business and we’ll discuss how we can help.{% endif %}</p>
     </div>
     <form class="contact-form" action="https://formspree.io/f/xbdvejea" method="POST">
       {# Formspree discards submissions containing a non-empty _gotcha value.
@@ -29,7 +29,7 @@
         <textarea id="message" name="message" required></textarea>
       </div>
       <button type="submit" class="form-submit">Send Message</button>
-      <div class="form-note">We'll reply within one business day.</div>
+      <div class="form-note">{% if choiceFinalist %}We will reply within one business day.{% else %}We'll reply within one business day.{% endif %}</div>
     </form>
   </div>
 </section>

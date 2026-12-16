@@ -1,7 +1,7 @@
 {% from "components/inline-video.njk" import videoPlayer, inlineWatch %}
 {% macro processVideoPreview(heading, description, placement) %}
 <figure class="ct-process-preview ct-process-inline" id="{{ placement }}-video">
-  {{ videoPlayer("callteam-process-demo", 1920, 1080, "CallTeam’s 78-second calling process", {poster: true, captions: true, placement: placement}) }}
+  {{ videoPlayer("callteam-process-demo", 1920, 1080, ("The CallTeam calling process in 78 seconds" if placement == "canadian-choice-award" else "CallTeam’s 78-second calling process"), {poster: true, captions: true, placement: placement}) }}
   <figcaption class="ct-process-preview__body">
     <strong>{{ heading }}</strong>
     <span>{{ description }}</span>

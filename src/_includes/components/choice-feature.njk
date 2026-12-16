@@ -1,0 +1,12 @@
+{% macro choiceFeature(spot) %}
+{% set c = canadianChoiceAward2027 %}
+<a class="ct-choice ct-choice--{{ spot }}" href="{{ c.url }}" data-award-key="canadianchoice2027" data-award-placement="choice-{{ spot }}">
+  <span class="ct-choice-badge"><img src="{{ c.image }}" width="{{ c.imageWidth }}" height="{{ c.imageHeight }}" alt="{{ c.imageAlt }}" decoding="async" loading="lazy"></span>
+  <span class="ct-choice-copy">
+    <span class="ct-choice-kicker">Calgary, Alberta &nbsp; / &nbsp; Marketing Agencies</span>
+    <strong>2027 Canadian Choice Award <span>Finalist</span></strong>
+    <span class="ct-choice-desc">CallTeam has advanced to the Top 3. See how we helped a Calgary fitness club reach local employers.</span>
+  </span>
+  <span class="ct-choice-go">Read the announcement <span aria-hidden="true">→</span></span>
+</a>
+{% endmacro %}
