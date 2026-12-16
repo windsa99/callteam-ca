@@ -93,7 +93,7 @@
 
 {% include "partials/header.njk" %}
 
-{{ content | safe }}
+{{ content | tagQuoteLinks(page.url, quoteLinkSources[page.url]) | safe }}
 
 {% if not hasInlineContact %}
 {% include "partials/contact-form.njk" %}
@@ -102,7 +102,8 @@
 {% include "partials/footer.njk" %}
 
 {% for script in pageScripts %}<script src="{{ script }}" defer></script>{% endfor %}
-<script src="/assets/js/booking-attribution.js" defer></script>
+{% if quoteLinkSources[page.url] %}<script src="/assets/js/written-quote.js" defer></script>
+{% endif %}<script src="/assets/js/booking-attribution.js" defer></script>
 <script src="/assets/js/award-engagement.js" defer></script>
 <script src="/assets/js/inline-video.js" defer></script>
 </body>

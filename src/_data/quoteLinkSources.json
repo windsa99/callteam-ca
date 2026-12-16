@@ -1,0 +1,202 @@
+{
+  "/": {
+    "name": "CallTeam homepage",
+    "links": [
+      {
+        "id": "home-campaign",
+        "placement": "How CallTeam works"
+      }
+    ]
+  },
+  "/pricing/": {
+    "name": "CallTeam pricing",
+    "links": [
+      {
+        "id": "pricing-intro",
+        "placement": "Opening price summary",
+        "within": ".pp-hero"
+      },
+      {
+        "id": "pricing-scope",
+        "placement": "Included work and extras",
+        "within": "#included"
+      },
+      {
+        "id": "pricing-close",
+        "placement": "Closing call to action",
+        "within": "#recognition-pricing-booking"
+      }
+    ]
+  },
+  "/b2b-lead-generation-usa/": {
+    "name": "U.S. B2B lead generation",
+    "links": [
+      {
+        "id": "usa-intro",
+        "placement": "Opening campaign offer",
+        "within": ".usg-hero"
+      },
+      {
+        "id": "usa-pricing",
+        "placement": "Campaign pricing",
+        "within": "#pricing"
+      }
+    ]
+  },
+  "/b2b-lead-generation-calgary/": {
+    "name": "Calgary B2B lead generation",
+    "links": [
+      {
+        "id": "calgary-intro",
+        "placement": "Opening campaign offer",
+        "within": ".tlg-hero"
+      },
+      {
+        "id": "calgary-pricing",
+        "placement": "Campaign pricing",
+        "within": "#pricing"
+      }
+    ]
+  },
+  "/b2b-lead-generation-toronto/": {
+    "name": "Toronto B2B lead generation",
+    "links": [
+      {
+        "id": "toronto-intro",
+        "placement": "Opening campaign offer",
+        "within": ".tlg-hero"
+      },
+      {
+        "id": "toronto-review",
+        "placement": "Bellwether client review",
+        "within": "#bellwether"
+      }
+    ]
+  },
+  "/b2b-lead-generation-vancouver/": {
+    "name": "Vancouver B2B lead generation",
+    "links": [
+      {
+        "id": "vancouver-intro",
+        "placement": "Opening campaign offer",
+        "within": ".tlg-hero"
+      },
+      {
+        "id": "vancouver-pricing",
+        "placement": "Campaign pricing",
+        "within": "#pricing"
+      }
+    ]
+  },
+  "/b2b-lead-generation-montreal/": {
+    "name": "Montréal B2B lead generation",
+    "links": [
+      {
+        "id": "montreal-intro",
+        "placement": "Opening campaign offer",
+        "within": ".tlg-hero"
+      },
+      {
+        "id": "montreal-pricing",
+        "placement": "Campaign pricing",
+        "within": "#pricing"
+      }
+    ]
+  },
+  "/services/b2b-appointment-setting/": {
+    "name": "B2B appointment setting service",
+    "links": [
+      {
+        "id": "appointment-service",
+        "placement": "Pricing and currency"
+      }
+    ]
+  },
+  "/services/b2b-lead-generation/": {
+    "name": "B2B lead generation service",
+    "links": [
+      {
+        "id": "lead-gen-service",
+        "placement": "Campaign investment"
+      }
+    ]
+  },
+  "/lead-generation-proposal-comparison/": {
+    "name": "Agency proposal comparison",
+    "links": [
+      {
+        "id": "proposal-result",
+        "placement": "Comparison results"
+      }
+    ]
+  },
+  "/articles/b2b-appointment-setting-cost/": {
+    "name": "B2B appointment setting cost",
+    "links": [
+      {
+        "id": "appointment-cost",
+        "placement": "Campaign cost article"
+      }
+    ]
+  },
+  "/articles/best-call-centres-canada/": {
+    "name": "Best call centres in Canada",
+    "links": [
+      {
+        "id": "canada-call-centres",
+        "placement": "Related guides"
+      }
+    ]
+  },
+  "/articles/best-b2b-lead-generation-companies-toronto/": {
+    "name": "Toronto lead generation companies",
+    "links": [
+      {
+        "id": "toronto-agencies",
+        "placement": "Related guides"
+      }
+    ]
+  },
+  "/resources/us-cold-calling-benchmarks/": {
+    "name": "U.S. cold calling benchmarks",
+    "links": [
+      {
+        "id": "us-benchmarks-plan",
+        "placement": "Campaign planning",
+        "within": "#plan"
+      },
+      {
+        "id": "us-benchmarks-close",
+        "placement": "Closing call to action",
+        "within": ".report-close"
+      }
+    ]
+  },
+  "/resources/how-to-test-a-b2b-appointment-setting-company/": {
+    "name": "Testing an appointment setting company",
+    "links": [
+      {
+        "id": "agency-test",
+        "placement": "Closing campaign plan"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/b2b-appointment-setting-cold-call-script/": {
+    "name": "Appointment setting cold call script",
+    "links": [
+      {
+        "id": "appointment-script",
+        "placement": "Campaign evidence"
+      }
+    ]
+  },
+  "/videos/b2b-appointment-setting-quote-walkthrough/": {
+    "name": "Appointment setting quote walkthrough",
+    "links": [
+      {
+        "id": "quote-video",
+        "placement": "Video resources"
+      }
+    ]
+  }
+}

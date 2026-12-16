@@ -57,6 +57,10 @@ function readPage(html, url, modified) {
       if(u.hash && u.pathname===new URL(url).pathname && u.origin===new URL(url).origin) return ' '+flat+' ';
       const txt=linkText(flat.replace(/#{2,6} /g,''));
       if(!txt)return '';
+      // The via code describes a physical link on the website. Reusing it in
+      // a Markdown citation would incorrectly credit a click to that button.
+      if (u.origin === new URL(url).origin && u.pathname === '/b2b-appointment-setting-quote/')
+        u.searchParams.delete('via');
       const href=bracket(u.href);
       links.add(href);
       const result='['+txt+']('+href+')';
