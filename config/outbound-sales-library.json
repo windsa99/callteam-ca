@@ -58,6 +58,9 @@
     }
   ],
   "shortcuts": [
+    {"url": "/resources/best-b2b-telemarketing-companies/", "type": "Guide", "title": "7 Best B2B Telemarketing Companies in 2027 | Cost & Call Quality", "description": "Compare 7 B2B telemarketing companies in the US and Canada by cost, caller coverage, voicemail and handoff. Calculate your cost per qualified meeting held.", "terms": "B2B telemarketing comparison costs 2027"},
+    {"url": "/resources/best-b2b-appointment-setting-software/", "type": "Guide", "title": "Best B2B Appointment Setting Software for 2027 | 5 Platforms", "description": "Compare five B2B appointment setting platforms by routing, round robin and annual cost. Price your team and see when a booking link needs a human follow-up.", "terms": "Appointment setting software comparison costs 2027"},
+    {"url": "/resources/best-call-center-crm-software/", "type": "Guide", "title": "Best Affordable Call Center CRM Software for 2027 | CallTeam", "description": "Compare call center CRM costs for 3, 5 or 10 agents. Add phone charges, check minimum seats and see which plans include power dialing and voicemail drops.", "terms": "Call center CRM comparison costs 2027"},
     {
       "url": "/resources/cold-call-audio-examples/",
       "type": "Audio",

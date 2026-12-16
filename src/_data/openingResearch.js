@@ -74,4 +74,10 @@ add('/articles/sell-industrial-alarm-software-operations-leaders/',us,
   e.follow+' of U.S. booking calls followed an unanswered attempt. If a plant lead requests a callback, agree on a time that suits their shift.');
 add('/articles/how-to-sell-private-credit-software-to-investment-and-operations-teams/',solo,
   'one U.S. campaign moved '+e.quotes+' of '+e.held+' held meetings to a quote or proposal. Agree on the decision a demo should support.');
+add('/resources/best-b2b-telemarketing-companies/',us,
+  'six reps logged '+e.calls+' US dials and '+e.books+' calls marked booked, about '+e.per+' dials per booking. Ask how many meetings took place.');
+add('/resources/best-b2b-appointment-setting-software/',us,
+  'among '+e.books+' booking calls in a study of '+e.calls+' US dials, the median call lasted '+e.mins+' minutes and '+e.secs+' seconds. Give the seller the buyer’s reason for booking.');
+add('/resources/best-call-center-crm-software/',us,
+  'in a study of '+e.calls+' US dials, '+e.after+' of '+e.books+' booking calls followed an unanswered dial. Test whether your CRM keeps the next attempt visible.');
 module.exports = facts;

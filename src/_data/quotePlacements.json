@@ -1,4 +1,25 @@
 {
+  "/resources/best-b2b-telemarketing-companies/": {
+    "id": "telemarketing-guide",
+    "name": "Telemarketing agency comparison",
+    "placement": "Buying guide estimate",
+    "heading": "Want CallTeam’s price in writing?",
+    "copy": "Get the monthly fee, call volume, list costs and meeting criteria for the accounts you want to win."
+  },
+  "/resources/best-b2b-appointment-setting-software/": {
+    "id": "scheduling-guide",
+    "name": "Appointment setting software comparison",
+    "placement": "Buying guide estimate",
+    "heading": "Need buyers for those calendar slots?",
+    "copy": "Get a quote for live prospecting, qualification and appointment setting. Your team runs the demos."
+  },
+  "/resources/best-call-center-crm-software/": {
+    "id": "call-center-crm",
+    "name": "Call center CRM comparison",
+    "placement": "Buying guide estimate",
+    "heading": "Who will work the call list?",
+    "copy": "Price a managed calling team that handles callbacks, records buyer feedback and puts qualified meetings on your calendar."
+  },
   "/resources/b2b-lead-generation-pricing-report/": {
     "id": "pricing-report", "name": "Lead Generation Pricing Report", "placement": "Agency price comparison",
     "heading": "What would CallTeam charge?", "copy": "Compare our monthly calling fee, list research and meeting criteria with the other proposals on your desk.",

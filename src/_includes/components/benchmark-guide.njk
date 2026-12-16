@@ -1,0 +1,94 @@
+{% set g = benchmarkGuides[decisionKey] %}
+{% from "components/inline-video.njk" import videoPlayer %}
+<script type="application/ld+json">{{ g.schema | json | safe }}</script>
+<main class="bm" data-guide="{{ g.key }}">
+  <nav class="bd-width bd-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span>/</span>{{ g.short }}</nav>
+  <section class="bd-width bd-start" aria-labelledby="bm-title">
+    <div class="bd-copy">
+      <p class="bd-tag">{{ g.label }}</p>
+      <h1 id="bm-title">{{ g.heading }} <span>{{ g.accent }}</span></h1>
+      <p class="bd-answer">{{ g.answer }}</p>
+      {% include "components/opening-research.njk" %}
+      <div class="bd-actions"><a class="bd-action" href="#comparison">{{ g.action }} <span aria-hidden="true">↓</span></a><a class="bd-link" href="#calculator">Calculate your cost</a></div>
+      <p class="bm-credit">By <a href="/authors/harj-singh/">Harj Singh</a> · Prices checked <time datetime="{{ modified }}">December 15, 2026</time></p>
+    </div>
+    <div class="bm-aside">
+      <figure class="bm-figure" aria-label="{{ g.figure }}">
+        <figcaption>{{ g.figure }}</figcaption>
+        <div class="bm-pick"><span>{{ g.metric }}</span><div role="group" aria-label="{{ g.metric }}">{% for p in g.picks %}<button type="button" data-pick="{{ p }}" aria-pressed="{{ 'true' if p == g.initial else 'false' }}">{{ p }}</button>{% endfor %}</div></div>
+        <div class="bm-bars" aria-live="polite"><span data-chart-summary class="sr-only">{{ g.initial }} {{ g.metric }}</span>{% for row in g.chart %}<div class="bm-line" data-base="{{ row[1] }}"><div><span>{{ row[0] }}</span><b>{{ row[2] }}</b></div><progress value="{{ row[1] }}" max="{{ g.chart[g.chart.length-1][1] }}" aria-label="{{ row[0] }} relative cost"></progress></div>{% endfor %}</div>
+        <p>{{ g.unit }}</p>
+      </figure>
+      <p class="bm-note">{{ g.note }}</p>
+      <div class="bd-proof"><a href="{{ g.proof[1] }}">{{ g.proof[0] }} ↗</a>{{ g.proof[2] }}</div>
+    </div>
+  </section>
+  <nav class="bm-jump" aria-label="In this guide"><div class="bd-width"><a href="#comparison">Prices</a><a href="#calculator">Calculator</a><a href="#checks">Buyer checklist</a><a href="#callteam-research">Research</a><a href="#demo">Video</a><a href="#managed">CallTeam package</a><a href="#questions">FAQs</a><a href="#written">Written quote ↓</a></div></nav>
+  <section class="bd-width bm-section" id="comparison">
+    <div class="bm-title"><div><p class="bd-tag">01 / Comparison</p><h2>{{ g.table }}</h2></div><a class="bm-export" href="/assets/downloads/{{ g.slug }}.csv" download>Download comparison (CSV) ↓</a></div>
+    <p class="bm-intro">{{ g.method }}</p>
+    <table class="bm-table" role="table">
+      <caption class="sr-only">{{ g.short }} comparison · December 15, 2026</caption>
+      <thead role="rowgroup"><tr role="row">{% for h in g.headers %}<th scope="col" role="columnheader">{{ h }}</th>{% endfor %}</tr></thead>
+      <tbody role="rowgroup">{% for r in g.rows %}
+        <tr role="row">
+          <th scope="row" role="rowheader">{{ r[0] }} <span class="bm-source">{% for link in r[5] %}<a href="{{ link[1] }}" target="_blank" rel="noopener">{{ link[0] }} ↗</a> {% endfor %}</span></th>
+          {% for j in [1,2,3,4] %}<td role="cell" data-label="{{ g.headers[j] }}">{{ r[j] }}</td>{% endfor %}
+        </tr>{% endfor %}
+      </tbody>
+    </table>
+    <p class="bm-fine">{{ g.fine }}</p>
+  </section>
+  <section class="bm-tint" id="calculator"><div class="bd-width bm-section bm-split">
+    <div><p class="bd-tag">02 / Cost calculator</p><h2>{{ g.calc }}</h2><p>{{ g.intro }}</p>
+      <p class="bm-formula">{{ g.formula }}</p>
+      <div class="bm-insight"><h3>{{ g.benchmark[0] }}</h3><p>{{ g.benchmark[1] }}</p></div><a href="#written">Price a managed campaign ↓</a>
+    </div>
+    <div class="bm-calc" data-buyer-tool="{{ g.key }}" data-clarity-mask="true">
+      <div class="bm-fields">
+        {% if g.plans %}<label class="bm-full">Plan · annual billing in USD<select name="plan">{% for p in g.plans %}<option value="{{ loop.index0 }}" data-price="{{ p[2] }}" data-fixed="{{ p[6] or 0 }}" data-included="{{ p[7] or 0 }}" data-line="{{ p[8] or 0 }}" data-minimum="{{ p[9] or 0 }}"{% if loop.index0 == 2 and g.key == 'sched' %} selected{% endif %}>{{ p[0] }} {{ p[1] }}</option>{% endfor %}</select></label>
+        {% else %}<label>Billing currency<select name="currency"><option value="USD">US dollars</option><option value="CAD">Canadian dollars</option></select></label>{% endif %}
+        {% for f in g.fields %}<label>{{ f[1] }}<input type="number" inputmode="{{ 'numeric' if f[5]==1 else 'decimal' }}" required name="{{ f[0] }}" value="{{ f[2] }}" min="{{ f[3] }}" max="{{ f[4] }}" step="{{ f[5] or 0.01 }}"></label>{% endfor %}
+      </div>
+      <output aria-live="polite" aria-atomic="true"><strong>{{ g.defaults[0] }}</strong><b>{{ g.defaults[1] }}</b><span>{{ g.defaults[2] }}</span></output>
+      <button data-bd-reset type="button">Reset example</button>
+      <noscript>Enable JavaScript to update these example numbers.</noscript>
+    </div>
+  </div></section>
+  <section id="checks" class="bd-width bm-section"><p class="bd-tag">03 / Buyer checklist</p><h2>{{ g.decision }}</h2>
+    <div class="bm-three">{% for step in g.steps %}<div><h3>{{ step[0] }}</h3><p>{{ step[1] }}</p></div>{% endfor %}</div>
+  </section>
+  <section class="bd-research" id="callteam-research"><div class="bd-width bm-split">
+    <div><p class="bd-tag">04 / CallTeam Research</p><h2>{{ g.study }}</h2>
+      <p>{{ g.finding }}</p><p>{{ g.lesson }}</p>
+      <p class="bm-fine">US outbound calls · October 23–December 1, 2026. A booking is a call marked booked by a rep. The study did not track attendance or test vendors.</p>
+      <div class="bd-sources"><a href="/resources/b2b-cold-calling-report/">Read the report</a><a href="https://doi.org/10.5281/zenodo.24895572">Dataset DOI</a><a href="{{ callEvidence.usFile }}">CSV data</a></div>
+      <button type="button" data-copy-ref="{{ g.citation }}">Copy citation</button><span role="status" data-copy-status></span>
+    </div>
+    <div class="bd-example bm-example" id="demo">
+      <div><p class="bm-kicker">Call example · {{ g.video[5] }}</p><h3>{{ g.example }}</h3><blockquote>{{ g.quote }}</blockquote><p>{{ g.actionText }}</p></div>
+      <div class="bm-demo{% if g.video[3] > g.video[4] %} bm-wide{% endif %}">{{ videoPlayer('callteam-'+g.video[0],g.video[3],g.video[4],g.video[2],{poster:true,captions:true,placement:g.key+'-buyer-demo'}) }}<a href="/videos/{{ g.video[1] }}/">Video transcript ↗</a></div>
+    </div>
+  </div></section>
+  <section class="bd-width bm-section bm-package" id="managed" aria-labelledby="managed-title">
+    <div><p class="bd-tag">05 / Managed outbound</p><h2 id="managed-title">{{ g.offer.title }}</h2>
+      <p>{{ g.offer.compare }}</p><p>{{ g.offer.scope }}</p>
+      <p><a href="{{ g.offer.service[1] }}">{{ g.offer.service[0] }} ↗</a></p>
+    </div>
+    <aside><h3>From {{ campaignRates.us }} or {{ campaignRates.ca }} a month</h3>
+      <p>Most campaigns start with three months. With a ready list, that’s <strong>{{ campaignRates.usTerm }} in the US or {{ campaignRates.caTerm }} in Canada</strong> before tax. You provide CRM and calendar access. We quote new data, extra markets, additional calling capacity and custom CRM work separately.</p>
+      <a href="/pricing/">See the full package and fees ↗</a>
+      <h3>From a client campaign</h3><p>{{ g.offer.proof }}</p><a href="{{ g.proof[1] }}">{{ g.offer.study }} ↗</a>
+    </aside>
+  </section>
+  <section class="bd-width bm-section bm-end" id="questions">
+    <div><p class="bd-tag">06 / Buyer questions</p><h2>{{ g.short }} FAQs</h2></div>
+    <div>{% for faq in g.faqs %}<details><summary>{{ faq[0] }}</summary><p>{{ faq[1] }}</p></details>{% endfor %}</div>
+  </section>
+  <div class="bd-width" id="written">{% include "components/written-quote.njk" %}</div>
+  {% include "components/buyer-about.njk" %}
+  <section class="bd-width bm-more"><h2>Related guides and services</h2>
+    <ul>{% for link in g.links %}<li><a href="{{ link[1] }}">{{ link[0] }}</a></li>{% endfor %}
+    {% for code,other in benchmarkGuides %}{% if code!=decisionKey %}<li><a href="{{ other.path }}">{{ other.short }} guide</a></li>{% endif %}{% endfor %}</ul>
+  </section>
+</main>

@@ -8,6 +8,9 @@ const {parseDocument, DomUtils: dom} = require('htmlparser2');
 const {url: origin} = require('../src/_data/site.json');
 const {isBookingUrl,bookingUrl,pageLabel} = require('../src/assets/js/booking-attribution');
 const pages = {
+  'resources/best-b2b-telemarketing-companies': 'tele',
+  'resources/best-b2b-appointment-setting-software': 'sched',
+  'resources/best-call-center-crm-software': 'center',
   'resources/best-crm-for-small-businesses': 'crm',
   'resources/best-ai-cold-call-roleplay-tools': 'role',
   'resources/orum-alternatives': 'orum',
@@ -93,7 +96,7 @@ function check({route,key,html,md,record}) {
     need(tag(main,'table').some(t=>tag(t,'tr').length>=3),'06 comparison table');
   }
   need(tag(tool,'input').length+tag(tool,'select').length>=1 && tag(tool,'output').length &&
-    tag(tool,'button').some(n=>Object.hasOwn(n.attribs,'data-bd-reset')) && script(playbooks.has(key)?'sales-practice':['crm','role','orum','cloud','saas'].includes(key) ? 'buyer-decision' : 'buyer-next'),'07 working tool markup, controller and reset');
+    tag(tool,'button').some(n=>Object.hasOwn(n.attribs,'data-bd-reset')) && script(['tele','sched','center'].includes(key)?'benchmark-guide':playbooks.has(key)?'sales-practice':['crm','role','orum','cloud','saas'].includes(key) ? 'buyer-decision' : 'buyer-next'),'07 working tool markup, controller and reset');
   need(text(tag(byClass(main,'bd-example'),'blockquote')[0]).length>20,'08 practical example');
   need(tag(main,'video').some(v=>tag(v,'track').some(n=>attr(n,'kind')==='captions') && tag(v,'source').length) &&
     links(main).some(a=>/transcript/i.test(text(a)) && attr(a,'href').startsWith('/videos/')),'09 captioned video and transcript');
