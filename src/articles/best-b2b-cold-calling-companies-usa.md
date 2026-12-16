@@ -1,7 +1,8 @@
 ---
+pageScripts: ["/assets/js/written-quote.js"]
 authorKey: "harjSingh"
 layout: "layouts/article.njk"
-pageStyles: ["/assets/css/contextual-tools.css", "/assets/css/section-jump-menu.css"]
+pageStyles: ["/assets/css/contextual-tools.css", "/assets/css/section-jump-menu.css", "/assets/css/quote-action.css"]
 tags: ["articles"]
 title: "6 Best B2B Cold Calling Companies for US Campaigns in 2027"
 seoTitle: "6 Best B2B Cold Calling Companies in the USA (2027)"
@@ -252,6 +253,8 @@ Track conversations, booked meetings, attendance and accepted opportunities sepa
 A four-week billing cycle contains 13 periods across 52 weeks. Calendar-month pricing commonly involves 12 monthly charges, so compare an equivalent period and confirm the actual contract term before calculating an annual cost.
 
 Include setup, data, software, integrations, management and work your team will still perform. The [Proposal Comparison tool](/lead-generation-proposal-comparison/) provides a place to organize those quoted costs and identify missing information.
+
+{% include "components/quote-action.njk" %}
 
 Also ask who manages approved claims, opt-out requests, data sourcing and the rules relevant to the calling method and target audience. The FTC has [extended protections against deceptive B2B telemarketing](https://www.ftc.gov/news-events/news/press-releases/2024/03/ftc-implements-new-protections-businesses-against-telemarketing-fraud-affirms-protections-against-ai), and other requirements may depend on the campaign. Obtain appropriate advice for the proposed work.
 

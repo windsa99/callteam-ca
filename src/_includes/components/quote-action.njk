@@ -1,0 +1,4 @@
+{% set offer = quotePlacements[page.url] %}<div class="ctq{% if not offer.heading %} ctq-inline{% endif %}" data-quote-panel="{{ offer.id }}" data-nosnippet>
+{% if offer.heading %}<div class="ctq-details"><strong class="ctq-title">{{ offer.heading }}</strong><p class="ctq-text">{{ offer.copy }}</p></div>{% endif %}
+<a class="ctw-primary" href="/b2b-appointment-setting-quote/?via={{ offer.id }}#quote-builder" target="_blank" rel="noopener" aria-label="Get a Written Quote (opens in a new tab)">Get a Written Quote <span aria-hidden="true">→</span></a>
+</div>

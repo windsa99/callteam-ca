@@ -1,7 +1,8 @@
 ---
+pageScripts: ["/assets/js/written-quote.js"]
 authorKey: "harjSingh"
 layout: "layouts/article.njk"
-pageStyles: ["/assets/css/contextual-tools.css", "/assets/css/section-jump-menu.css"]
+pageStyles: ["/assets/css/contextual-tools.css", "/assets/css/section-jump-menu.css", "/assets/css/quote-action.css"]
 articleIntroInclude: "components/buying-guide-overview.njk"
 articleJumpLinks:
   - { label: "Compare six providers", href: "#compare-providers" }
@@ -198,6 +199,8 @@ The [appointment-setting service](/services/b2b-appointment-setting/) covers pre
 Our [published starting rate](/pricing/) assumes a list ready to call, a CRM and calendar workflow, and a sales team ready for meetings. We scope new list research separately. Most programs begin with three months.
 
 If you require a dedicated staffing arrangement, a specific caller location, bilingual coverage or a particular data-ownership term, confirm it for the proposal. Those details help establish whether CallTeam's model matches your buying requirement.
+
+{% include "components/quote-action.njk" %}
 
 <span id="campaign-results"></span>
 

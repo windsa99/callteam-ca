@@ -6,7 +6,7 @@ const callTeamMonthly = 4000;
 const belkinsSetup = 1500;
 const belkinsPerAppointment = 750;
 const belkinsStarterAppointments = 10;
-const callboxMonthly = 7334;
+const callboxMonthly = require('./callboxRate').monthly;
 const cienceTeam = 2000;
 const ciencePlatform = 499;
 const cienceOffshoreRep = 1750;
@@ -69,6 +69,7 @@ const providers = [
   },
   {
     id: 'callbox-pricing',
+    verifiedOn: require('./callboxRate').checked,
     name: 'Callbox',
     rate: 'From US' + monthly(callboxMonthly),
     terms: 'Same figure in the one-pod estimator. Exact rate and term depend on scope.',

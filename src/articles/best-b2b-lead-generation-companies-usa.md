@@ -1,9 +1,10 @@
 ---
+pageScripts: ["/assets/js/written-quote.js"]
 authorKey: "harjSingh"
 showAuthorByline: false
 layout: "layouts/article.njk"
 articleIntroInclude: "components/us-agency-quick-comparison.njk"
-pageStyles: ["/assets/css/canada-lead-generation.css", "/assets/css/outbound-buying-comparisons.css", "/assets/css/contextual-tools.css", "/assets/css/process-video-preview.css"]
+pageStyles: ["/assets/css/canada-lead-generation.css", "/assets/css/outbound-buying-comparisons.css", "/assets/css/contextual-tools.css", "/assets/css/process-video-preview.css", "/assets/css/quote-action.css"]
 contextualTools:
   campaign:
     id: "cta-us-agencies-campaign"
@@ -175,13 +176,13 @@ memoryBlue serves B2B and government technology sellers. It also offers recruiti
 
 Televerde follows up with marketing leads as well as outbound accounts. If you need both, ask how the team routes replies and decides when a lead is ready for sales.
 
+{% include "components/quote-action.njk" %}
+
 ## Define the US campaign before requesting quotes
 
 Specify the states, time zones and buyer roles you want to reach. If callers must be based in the US, put that requirement in the brief and ask the provider to name the assigned team.
 
 Give the provider your approved offer, existing accounts, exclusions and current opportunities. Ask how it will avoid duplicate outreach, route replies and manage follow-up around your sales calendar. Clear exclusions protect relationships as well as reporting quality.
-
-If CallTeam is on your shortlist, [preview your scope and request a quote for your U.S. campaign](/b2b-appointment-setting-quote/).
 
 <!-- US campaign example link: cta-us-agencies-example -->
 {% set usExamplePreviousCta = contextToolCta %}

@@ -6,7 +6,7 @@ seoTitle: "2027 B2B Lead Generation Pricing: 10 Agencies Compared"
 description: "See what 10 B2B lead generation agencies charge. Compare starting prices, setup fees, billing terms and what your sales team gets before a meeting."
 canonicalUrl: "https://www.callteam.ca/resources/b2b-lead-generation-pricing-report/"
 date: "2026-11-17"
-modified: "2026-11-17"
+modified: "2026-12-15"
 contentLanguage: "en-CA"
 ogType: "article"
 pageScripts: ["/assets/js/written-quote.js"]
@@ -23,11 +23,12 @@ pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.
     "@type": "Dataset",
     "@id": "{{ canonicalUrl }}#pricing-dataset",
     "url": "{{ canonicalUrl }}#comparison",
-    "name": "CallTeam B2B lead generation agency pricing and terms, November 2026",
+    "name": "CallTeam B2B lead generation agency pricing and terms, November–December 2026",
     "description": "Published prices, fees, billing terms and service scope for ten B2B lead generation agencies. Each row records an offer, its published rate or quote status, the date it was checked and the official source.",
     "creator": {"@type":"Organization","@id":"{{ site.organizationId }}","name":"{{ site.name }}"},
     "datePublished": "{{ date | sitemapDate }}",
-    "temporalCoverage": "{{ report.checkedDate }}",
+    "temporalCoverage": "{{ report.checkedDate }}/{{ callboxRate.checked }}",
+    "dateModified": "{{ modified }}",
     "measurementTechnique": "CallTeam checked official provider pages and recorded prices in the listed currency.",
     "variableMeasured": ["Agency", "Offer", "Rate as published", "Price status", "Billing and term", "Scope and charges", "Checked date", "Official source"],
     "distribution": {"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"{{ site.url }}{{ report.downloadPath }}"}
@@ -65,7 +66,7 @@ pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.
   <section class="lp-section" id="comparison"><div class="lp-wrap">
     <div class="lp-heading">
       <h2>What ten B2B lead generation agencies charge</h2>
-      <p>CallTeam publishes this report. We checked public prices on <time datetime="{{ report.checkedDate }}">{{ report.checkedLabel }}</time>. Rates use the currency each provider lists.</p>
+      <p>CallTeam publishes this report. We checked public prices on <time datetime="{{ report.checkedDate }}">{{ report.checkedLabel }}</time> and updated the Callbox rate on <time datetime="{{ callboxRate.checked }}">{{ callboxRate.checkedLabel }}</time>. Rates use the currency each provider lists.</p>
     </div>
     <div class="sg-table-wrap">
       <table class="lp-table sg-table dg-table lpr-table" role="table">

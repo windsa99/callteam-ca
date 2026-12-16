@@ -10,8 +10,8 @@ date: "2026-11-23"
 modified: "2026-12-14"
 contentLanguage: "en-CA"
 ogType: "article"
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/saas-appointment-shortlist.css", "/assets/css/buyer-decision.css"]
-pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-decision.js"]
+pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/saas-appointment-shortlist.css", "/assets/css/buyer-decision.css", "/assets/css/quote-action.css"]
+pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-decision.js", "/assets/js/written-quote.js"]
 ---
 {% set shortlist = saasAppointmentShortlist %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
@@ -56,6 +56,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-decision.js
         </tbody>
       </table>
     </div>
+    {% include "components/quote-action.njk" %}
   </div></section>
 
   <section class="lp-section lp-paper" id="callteam-proof"><div class="lp-wrap">

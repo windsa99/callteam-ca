@@ -1,4 +1,6 @@
+const callboxPrice = require('./callboxRate').label;
 module.exports = {
+  originalCheck: '2026-11-30',
   breadcrumb: 'Staffing agency lead generation companies',
   intro: 'Compare seven companies that help staffing and recruiting firms win employer accounts. See who makes the calls, what you pay and what your recruiter gets.',
   quickHeading: 'Which provider should you shortlist?',
@@ -80,7 +82,7 @@ module.exports = {
       cells: [
         'IT staffing firms with enough accounts for a full campaign team',
         'Outreach across several channels and meetings with IT hiring teams',
-        '$7,334/month calculator estimate for one pod. Exact quote required.',
+        callboxPrice + '/month calculator estimate for one pod. Exact quote required.',
         'Confirm the territory, channels and coverage per team'
       ],
       verdict: 'Use Callbox when you need separate teams for different IT staffing markets or buyer groups.',

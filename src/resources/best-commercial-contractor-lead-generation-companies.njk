@@ -11,8 +11,8 @@ modified: "2026-12-14"
 contentLanguage: "en-CA"
 ogType: "article"
 decisionKey: contractor
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/agency-shortlist.css", "/assets/css/buyer-decision.css", "/assets/css/buyer-next.css"]
-pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-next.js"]
+pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/agency-shortlist.css", "/assets/css/buyer-decision.css", "/assets/css/buyer-next.css", "/assets/css/quote-action.css"]
+pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-next.js", "/assets/js/written-quote.js"]
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 
@@ -81,6 +81,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/buyer-next.js"]
     <p>Suppose a US$4,000 month produces eight booked walkthroughs. Six happen and four lead to estimates. That is US$500 per booking, about US$667 per held visit and US$1,000 per estimate.</p>
     <p>These counts illustrate the math. Use your expected job margin, estimating time and close rate in the <a href="/b2b-lead-generation-roi-calculator/">lead generation ROI calculator</a>.</p>
   </aside>
+  {% include "components/quote-action.njk" %}
 </div></section>
 
 <section class="lp-section lp-paper" id="qualified-contractor-lead"><div class="lp-wrap">

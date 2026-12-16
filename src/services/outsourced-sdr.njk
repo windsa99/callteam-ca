@@ -1,7 +1,8 @@
 ---
 layout: layouts/base.njk
-pageScripts: ["/assets/js/service-review.js"]
+pageScripts: ["/assets/js/service-review.js", "/assets/js/written-quote.js"]
 pageStyles:
+  - /assets/css/quote-action.css
   - /assets/css/contextual-tools.css
   - /assets/css/outsourced-sdr-page.css
   - /assets/css/section-jump-menu.css
@@ -442,7 +443,7 @@ awardPlacements: true
       <div class="section-label">Outsourced SDR and BDR pricing</div>
       <h2>A clear starting price. A scope built around the work.</h2>
       <div class="sdr-price-layout">
-        <div class="sdr-price-card"><span>CAMPAIGN-READY MANAGED PROGRAM</span><strong>US$4,000<span>per month, starting rate</span></strong><p>For a clear B2B offer, defined market, target accounts or contacts ready to activate, CRM and calendar access, and a sales team ready for meetings.</p><p>Most programs begin with an initial three-month engagement.</p><a href="/pricing/">See the full pricing and scope →</a></div>
+        <div class="sdr-price-card"><span>CAMPAIGN-READY MANAGED PROGRAM</span><strong>US$4,000<span>per month, starting rate</span></strong><p>For a clear B2B offer, defined market, target accounts or contacts ready to activate, CRM and calendar access, and a sales team ready for meetings.</p><p>Most programs begin with an initial three-month engagement.</p><a href="/pricing/">See the full pricing and scope →</a>{% include "components/quote-action.njk" %}</div>
         <div class="sdr-price-explainer">
           <h3>What is included</h3><p>Campaign assessment, market alignment, call strategy, scripts, human calling, follow-up, qualification, scheduling, meeting confirmation, no-show recovery, CRM handoff, weekly reporting, and ongoing improvement.</p>
           <h3>What can expand the scope</h3><p>Fresh prospect research, data licensing, validation, list volume, additional markets, greater calling capacity, deeper qualification, and more complex CRM or reporting needs.</p>

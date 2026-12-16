@@ -63,5 +63,75 @@
   "/case-studies/": {
     "id": "case-studies", "name": "Case Studies", "placement": "Campaign results table",
     "heading": "What would a campaign for your business cost?", "copy": "Tell us which buyers you want to reach. We’ll outline the work, the monthly fee and what your sales team receives."
+  },
+  "/articles/best-b2b-lead-generation-companies-canada/": {
+    "id": "canada-agencies",
+    "name": "Canadian lead generation companies",
+    "placement": "Canadian campaign costs",
+    "heading": "What would your first 90 days cost in Canada?",
+    "copy": "Get a quote in Canadian dollars for your target provinces, with calling fees and new list research priced separately."
+  },
+  "/articles/best-b2b-cold-calling-companies-usa/": {
+    "id": "us-calling-companies",
+    "name": "US cold calling companies",
+    "placement": "Calling fees and campaign controls",
+    "heading": "What would it cost to call your US accounts?",
+    "copy": "Tell us who you want to reach. We’ll put the call volume, follow-up plan and monthly fee in writing."
+  },
+  "/articles/best-b2b-lead-generation-companies-usa/": {
+    "id": "us-agencies",
+    "name": "US lead generation companies",
+    "placement": "US campaign brief",
+    "heading": "Get a price for your US campaign",
+    "copy": "See what it costs to reach your buyer roles, qualify interest and book meetings across your target states."
+  },
+  "/compare/televerde-vs-memoryblue/": {
+    "id": "televerde-memoryblue",
+    "name": "Televerde vs memoryBlue",
+    "placement": "Three-month cost example",
+    "heading": "How does CallTeam compare over three months?",
+    "copy": "Get a written price for the same accounts, buyer roles and meeting criteria you gave the other agencies."
+  },
+  "/services/small-business-b2b-lead-generation/": {
+    "id": "small-business",
+    "name": "Small business lead generation",
+    "placement": "Managed calling price",
+    "heading": "",
+    "copy": ""
+  },
+  "/articles/best-b2b-lead-generation-agencies/": {
+    "id": "agency-shortlist",
+    "name": "B2B lead generation agencies",
+    "placement": "Agency cost comparison",
+    "heading": "Compare CallTeam with your shortlist",
+    "copy": "Get the monthly fee, one-time costs and list requirements in writing so you can compare the same work across proposals."
+  },
+  "/articles/best-b2b-appointment-setting-companies/": {
+    "id": "appointment-companies",
+    "name": "B2B appointment setting companies",
+    "placement": "Meeting qualification criteria",
+    "heading": "What would it cost to book qualified meetings?",
+    "copy": "Tell us what your sales team accepts. We’ll outline the calling plan, qualification questions and monthly fee."
+  },
+  "/resources/best-commercial-contractor-lead-generation-companies/": {
+    "id": "contractor-agencies",
+    "name": "Commercial contractor lead generation companies",
+    "placement": "Walkthrough cost example",
+    "heading": "Price a campaign for your service area",
+    "copy": "Get a quote for reaching property managers and booking walkthroughs that fit your trade, territory and minimum job size."
+  },
+  "/resources/best-saas-appointment-setting-companies/": {
+    "id": "saas-agencies",
+    "name": "SaaS appointment setting companies",
+    "placement": "SaaS provider pricing table",
+    "heading": "What would it cost to book demos for your software?",
+    "copy": "Get a quote based on your target accounts, the people who evaluate your product and what qualifies a buyer for a demo."
+  },
+  "/services/outsourced-sdr/": {
+    "id": "sdr-service",
+    "name": "Outsourced SDR and BDR services",
+    "placement": "Monthly SDR pricing card",
+    "heading": "",
+    "copy": ""
   }
 }

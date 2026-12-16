@@ -39,7 +39,7 @@ layout: layouts/base.njk
   <section class="lp-section" id="compare"><div class="lp-wrap">
     <div class="lp-heading">
       <h2>{{ guide.tableHeading }}</h2>
-      <p>{{ guide.method }} CallTeam publishes this guide and sells managed calling. Provider sources checked <time datetime="{{ modified }}">{{ modified | readableDate }}</time>.</p>
+      <p>{{ guide.method }} CallTeam publishes this guide and sells managed calling. {% if shortlistKey == "staffing" or shortlistKey == "cybersecurity" %}Provider sources checked <time datetime="{{ guide.originalCheck }}">{{ guide.originalCheck | readableDate }}</time>. Callbox estimate updated <time datetime="{{ callboxRate.checked }}">{{ callboxRate.checkedLabel }}</time>.{% else %}Provider sources checked <time datetime="{{ modified }}">{{ modified | readableDate }}</time>.{% endif %}</p>
     </div>
     <div class="sg-table-wrap">
       <table class="lp-table sg-table shortlist-table" role="table">

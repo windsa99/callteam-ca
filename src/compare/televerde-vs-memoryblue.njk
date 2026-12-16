@@ -9,13 +9,14 @@ contentLanguage: "en-CA"
 ogType: "article"
 modified: "2026-12-03"
 pageStyles:
+  - /assets/css/quote-action.css
   - "/assets/css/lead-providers.css"
   - "/assets/css/simple-buying-guide.css"
   - "/assets/css/guide-resources.css"
   - "/assets/css/process-video-preview.css"
   - "/assets/css/outbound-buyer-pages.css"
   - "/assets/css/televerde-memoryblue.css"
-pageScripts: ["/assets/js/simple-buying-guide.js"]
+pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/written-quote.js"]
 ---
 {% set guide = televerdeComparison %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
@@ -176,6 +177,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
         </dl>
         <a class="lp-text-link" href="/lead-generation-proposal-comparison/">Compare my agency quotes</a>
       </div>
+      {% include "components/quote-action.njk" %}
     </div>
   </section>
 

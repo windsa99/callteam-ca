@@ -1,5 +1,5 @@
 const callTeamMonthly = 4000;
-const callboxPerPod = 7334;
+const callboxPerPod = require('./callboxRate').monthly;
 const dollars = new Intl.NumberFormat('en-US', {
   style: 'currency',
   currency: 'USD',

@@ -15,7 +15,7 @@ module.exports = class {
     for (const provider of report.providers) {
       for (const offer of provider.offers) {
         const [name, rate, status, terms, scope, sourceIndex] = offer;
-        rows.push([provider.name, name, rate, status, terms, scope, report.checkedDate, provider.sources[sourceIndex][1]]);
+        rows.push([provider.name, name, rate, status, terms, scope, provider.verifiedOn || report.checkedDate, provider.sources[sourceIndex][1]]);
       }
     }
     return '\uFEFF' + rows.map(row => row.map(escapeCsv).join(',')).join('\r\n') + '\r\n';

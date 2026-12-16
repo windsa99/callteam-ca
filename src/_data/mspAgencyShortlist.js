@@ -1,3 +1,4 @@
+const callboxPrice = require('./callboxRate').label;
 const callTeamMonthly = 4000;
 const sampleMeetingRate = 800;
 const formatUsd = amount => 'US$' + amount.toLocaleString('en-US');
@@ -67,7 +68,7 @@ module.exports = {
       name: 'Callbox',
       headline: 'Best for a larger, multichannel IT campaign',
       channels: 'Phone, email and LinkedIn, with multilingual coverage available.',
-      price: '$7,334/month estimate for one pod',
+      price: callboxPrice + '/month estimate for one pod',
       term: 'Its FAQ says most programs have a six-month minimum.',
       meeting: 'Confirm who rebooks missed meetings and how Callbox handles a buyer who misses the agreed criteria.',
       verdict: 'Shortlist Callbox if you need coordinated outreach across several channels or a wider market. Its estimator prices a campaign team for a specific buyer group. Extra teams can raise the budget.',

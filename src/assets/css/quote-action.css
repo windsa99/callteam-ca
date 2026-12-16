@@ -1,0 +1,23 @@
+/* Quote option for pricing sections and shortlists. Keep original booking actions. */
+.ctq[data-quote-panel],.ctq[data-quote-panel] *{box-sizing:border-box}
+.ctq[data-quote-panel]{display:flex;align-items:center;justify-content:space-between;gap:20px 28px;flex-wrap:wrap;margin:28px 0;padding:clamp(20px,2.3vw,32px);background:#141414;color:white;border-radius:9px;text-align:left}
+.ctq[data-quote-panel]:last-child{margin-bottom:0}
+.ctq .ctq-details{flex:1 1 315px;min-width:0}
+.ctq[data-quote-panel] .ctq-details .ctq-title{display:block;margin:0;color:#fff;font:900 clamp(22px,1.8vw,28px)/1.14 Archivo,Arial,sans-serif;letter-spacing:-.03em;text-wrap:pretty;text-align:left}
+.ctq[data-quote-panel] .ctq-details p.ctq-text{margin:9px 0 0;padding:0;max-width:61ch;text-align:left;color:#eee;font:400 16px/1.5 Inter,Arial,sans-serif;letter-spacing:normal;text-wrap:pretty}
+.ctq[data-quote-panel] a.ctw-primary,.ctq[data-quote-panel] a.ctw-primary:visited{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;max-width:100%;margin:0;padding:13px 18px;border:0;border-radius:6px;background:var(--orange,#FF5A1F);color:#111;text-align:center;font:700 15px/1.35 Inter,Arial,sans-serif;letter-spacing:normal;text-transform:none;text-decoration:none;white-space:normal}
+.ctq[data-quote-panel] a.ctw-primary span{display:inline;margin:0;padding:0;letter-spacing:0;color:inherit;font:500 20px/1 Inter,Arial,sans-serif}
+.ctq[data-quote-panel] a.ctw-primary:hover{background:#fff;color:#111;text-decoration:none}
+.ctq[data-quote-panel] a.ctw-primary:focus-visible{outline:3px solid currentColor;outline-offset:-5px}
+.ctq.ctq-inline[data-quote-panel]{margin:20px 0 0;background:transparent;padding:0;border:0}
+.ctq-choice{display:grid;gap:10px;justify-items:stretch;min-width:0}
+.ctq-choice .ctq.ctq-inline{margin:0}
+.ctq-choice .ctq a.ctw-primary,.ctq-choice a.btn-primary{width:100%;justify-content:center}
+.ctq-choice a.btn-primary{background:transparent;border:1px solid currentColor;color:inherit}
+.ctq.ctq-inline a.ctw-primary:hover{background:#fff;color:#111;box-shadow:inset 0 0 0 2px #111}
+@media(max-width:700px){
+ .ctq[data-quote-panel] a.ctw-primary{width:100%;padding-inline:10px}
+ .ctq[data-quote-panel]{gap:17px}
+}
+@media(max-width:380px){.ctq[data-quote-panel] a.ctw-primary{font-size:14px;padding-inline:6px;gap:5px}}
+@media print{.ctq[data-quote-panel]{display:none}}

@@ -1,7 +1,8 @@
 ---
+pageScripts: ["/assets/js/written-quote.js"]
 authorKey: "harjSingh"
 layout: "layouts/article.njk"
-pageStyles: ["/assets/css/contextual-tools.css", "/assets/css/process-video-preview.css", "/assets/css/canada-lead-generation.css"]
+pageStyles: ["/assets/css/contextual-tools.css", "/assets/css/process-video-preview.css", "/assets/css/canada-lead-generation.css", "/assets/css/quote-action.css"]
 articleIntroInclude: "components/canadian-provider-comparison.njk"
 contextToolCta:
   id: "cta-canada-proposals"
@@ -147,6 +148,8 @@ Use the [Canadian campaign budget planner](/b2b-lead-generation-canada/#canadian
 
 An illustrative C$13,500 campaign with 20 bookings costs C$675 per booking. If 12 meetings take place, each held meeting costs C$1,125. If eight of those qualify, the cost is C$1,687.50 per held, qualified meeting.
 
+{% include "components/quote-action.njk" %}
+
 ## How should an agency cover Canada and Quebec?
 
 Give the agency the provinces you can serve and the industries you want to reach. For a Canada-to-US campaign, request separate account lists and reporting. The seller reviewing the results should be able to see which market produced a meeting and what the caller learned there.
@@ -186,8 +189,6 @@ The [CRTC’s business calling guidance](https://crtc.gc.ca/eng/phone/telemarket
 ## How to request a quote from your shortlist
 
 Send the same brief to the two providers you would actually hire. Include the companies and job roles you want, the provinces and languages, what counts as a meeting, and which seller will take it. Specify who should report results and how often.
-
-If CallTeam is on your shortlist, [request a written quote for your Canadian campaign](/b2b-appointment-setting-quote/) with your target market and list needs.
 
 Ask what happens to an interested buyer who needs to wait until next quarter. A useful plan names the person who owns the callback, where the date is recorded and whether follow-up continues if your contract ends. Also ask who updates the CRM if the buyer moves companies during the campaign. These details affect how much work your sellers inherit.
 

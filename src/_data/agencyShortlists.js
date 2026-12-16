@@ -1,3 +1,4 @@
+const callboxPrice = require('./callboxRate').label;
 const sdr = {
   breadcrumb: 'Outsourced SDR companies',
   intro: 'Compare six outsourced SDR companies on staffing, coaching, backup coverage and price. Decide whether to buy a dedicated rep or hire a team to run your B2B calling campaign.',
@@ -84,6 +85,7 @@ const sdr = {
 };
 
 const cybersecurity = {
+  originalCheck: '2026-11-23',
   breadcrumb: 'Cybersecurity appointment setting companies',
   intro: 'Compare five appointment setting companies for cybersecurity vendors. See who reaches security and IT leaders, what the work costs and what your sales team gets with a booked meeting.',
   quickHeading: 'Pick for your security market',
@@ -124,7 +126,7 @@ const cybersecurity = {
     },
     {
       id: 'callbox', name: 'Callbox', headline: 'Account-based campaigns across roles and channels',
-      cells: ['Outreach to security, IT and compliance at named accounts', 'Multichannel programs. A US cybersecurity case reports 58 bookings in three months', '$7,334/month shown for one campaign pod in its estimator', 'Get a firm quote, coverage and held-meeting figures'],
+      cells: ['Outreach to security, IT and compliance at named accounts', 'Multichannel programs. A US cybersecurity case reports 58 bookings in three months', callboxPrice + '/month shown for one campaign pod in its estimator', 'Get a firm quote, coverage and held-meeting figures'],
       verdict: 'Choose Callbox if you need to reach several buyer roles at each company across multiple channels. Get a firm quote for the roles and accounts you want covered. Its public price comes from an estimator.',
       checkTitle: 'Look beyond the booking count', check: 'Callbox’s case counts booked appointments. Ask for attendance and sales-accepted meeting totals before you use that result to plan your pipeline.',
       sources: [['Callbox pricing estimator', 'https://www.callboxinc.com/lead-generation-pricing/'], ['US cybersecurity campaign', 'https://www.callboxinc.com/case-studies/abm-accelerates-cybersecurity-sales/']]
@@ -150,7 +152,7 @@ const cybersecurity = {
   faqHeading: 'Cybersecurity appointment setting questions',
   faqs: [
     { question: 'Which appointment setting company should a cybersecurity vendor hire?', answer: 'Hire CallTeam for live calls from North America, callbacks and a qualified sales handoff. For a dedicated rep or an email-led program, compare the staffing and channels in the table.' },
-    { question: 'How much does cybersecurity appointment setting cost?', answer: 'CallTeam starts at US$4,000 per month for a campaign-ready program. Callbox shows a $7,334 monthly estimate for one campaign pod. Ask about list research, onboarding, billing terms and how the provider handles no-shows.' },
+    { question: 'How much does cybersecurity appointment setting cost?', answer: 'CallTeam starts at US$4,000 per month for a campaign-ready program. Callbox shows a monthly estimate of ' + callboxPrice + ' for one campaign pod. Ask about list research, onboarding, billing terms and how the provider handles no-shows.' },
     { question: 'Can a cold caller reach a CISO or security director?', answer: 'Yes. The right first contact depends on the product and company size. A security operations director, infrastructure lead or plant manager may know the issue and introduce the right person for discovery.' },
     { question: 'What makes a cybersecurity meeting qualified?', answer: 'The company fits your target market and the buyer can influence a decision. They have a security or recovery need and have agreed to discuss it with sales.' },
     { question: 'What do we do if a prospect already has a security provider?', answer: 'Ask who owns the current service and when they next review it. Log the date, the reason to call again and any limit the buyer gives you on follow-up.' },

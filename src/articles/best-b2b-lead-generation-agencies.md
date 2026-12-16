@@ -1,9 +1,10 @@
 ---
+pageScripts: ["/assets/js/written-quote.js"]
 authorKey: "harjSingh"
 showAuthorByline: false
 layout: "layouts/article.njk"
 articleIntroInclude: "components/general-agency-quick-comparison.njk"
-pageStyles: ["/assets/css/canada-lead-generation.css", "/assets/css/outbound-buying-comparisons.css", "/assets/css/contextual-tools.css", "/assets/css/saas-quote-comparison.css", "/assets/css/process-video-preview.css"]
+pageStyles: ["/assets/css/canada-lead-generation.css", "/assets/css/outbound-buying-comparisons.css", "/assets/css/contextual-tools.css", "/assets/css/saas-quote-comparison.css", "/assets/css/process-video-preview.css", "/assets/css/quote-action.css"]
 contextualTools:
   saasProposal:
     id: "cta-agencies-saas-proposal"
@@ -198,6 +199,8 @@ See the [2027 B2B lead generation pricing report](/resources/b2b-lead-generation
 Use the same currency, evaluation period, data requirements and staffing assumptions for each proposal. Separate one-time setup charges, recurring service fees, software, variable payments and work your own team must perform.
 
 For example, 13 four-week billing periods cover 52 weeks, while a calendar-month agreement normally has 12 monthly charges in a year. That arithmetic matters for a long-running engagement, although the actual contract determines what you pay and for how long.
+
+{% include "components/quote-action.njk" %}
 
 Ask each agency how it bills for a replacement meeting. For example, a buyer may attend but fall outside your agreed company size. If the agency replaces that meeting, confirm whether the replacement carries an extra fee and whether it must happen before the contract ends.
 
