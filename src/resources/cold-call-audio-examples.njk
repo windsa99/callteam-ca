@@ -1,266 +1,124 @@
 ---
 layout: layouts/base.njk
 permalink: "/resources/cold-call-audio-examples/"
-title: "B2B Cold Call Examples You Can Listen To"
-seoTitle: "B2B Cold Call Examples You Can Listen To | CallTeam"
-description: "Listen to B2B cold call examples with transcripts. Hear openers, voicemail, objection replies, callbacks and how to ask for a qualified meeting."
+title: "9 B2B Cold Call Examples With Audio and Transcripts"
+seoTitle: "9 B2B Cold Call Examples With Audio and Transcripts"
+description: "Listen to nine B2B cold call examples with transcripts. Practise opening lines, objections, voicemail, callbacks and appointment setting."
 canonicalUrl: "https://www.callteam.ca/resources/cold-call-audio-examples/"
 date: "2026-11-25"
-modified: "2026-11-25"
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/calling-lessons.css", "/assets/css/process-video-preview.css", "/assets/css/cold-call-audio-examples.css"]
-pageScripts: ["/assets/js/share-script-excerpt.js", "/assets/js/calling-lessons.js", "/assets/js/cold-call-audio-examples.js"]
+modified: "2026-12-16"
+pageStyles: ["/assets/css/quote-action.css", "/assets/css/practice.css"]
+pageScripts: ["/assets/js/share-script-excerpt.js", "/assets/js/calling-lessons.js", "/assets/js/practice.js", "/assets/js/written-quote.js"]
 ---
 {% from "components/inline-video.njk" import videoPlayer %}
-{% from "components/calling-lesson.njk" import copy, transcript %}
-{% set opener = callingLessons.opener %}
-{% set information = callingLessons.information %}
-{% set fleet = coldCallExamples[0] %}
-{% set callback = {
-  asset: "callteam-call-me-next-week",
-  title: "What to say when they ask for a callback",
-  transcript: "When a buyer says, ‘Call me next week,’ agree on when and what you'll pick up. Say, ‘Sure. Would Tuesday at ten Eastern work? We can pick up on how invoice approvals work across your branches.’ If they agree, log the date, time zone and reason. Mark it as a callback. When you ring them, say, ‘You asked me to call back about invoice approvals. Is now still a good time?’ Then let them answer."
-} %}
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "CollectionPage",
-      "@id": "{{ canonicalUrl }}#webpage",
-      "url": "{{ canonicalUrl }}",
-      "name": {{ title | json | safe }},
-      "description": {{ description | json | safe }},
-      "inLanguage": "en",
-      "isPartOf": {"@id": "{{ site.websiteId }}"},
-      "publisher": {"@id": "{{ site.organizationId }}"},
-      "breadcrumb": {"@id": "{{ canonicalUrl }}#breadcrumb"},
-      "mainEntity": {"@id": "{{ canonicalUrl }}#calling-examples"}
-    },
-    {
-      "@type": "ItemList",
-      "@id": "{{ canonicalUrl }}#calling-examples",
-      "name": "Cold call audio examples from CallTeam",
-      "numberOfItems": {{ 4 + (coldCallPracticeDemos | length) }},
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Hear the opener and pause", "url": "{{ canonicalUrl }}#opener"},
-        {"@type": "ListItem", "position": 2, "name": "When they say Send me information", "url": "{{ canonicalUrl }}#send-me-information"},
-        {"@type": "ListItem", "position": 3, "name": "When they say Call me next week", "url": "{{ canonicalUrl }}#callback"},
-        {"@type": "ListItem", "position": 4, "name": "Fleet repair cold call demo", "url": "{{ canonicalUrl }}#fleet-repair"}{% for demo in coldCallPracticeDemos %},
-        {"@type": "ListItem", "position": {{ 4 + loop.index }}, "name": {{ demo.title | json | safe }}, "url": "{{ canonicalUrl }}#{{ demo.id }}"}{% endfor %}
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "{{ canonicalUrl }}#breadcrumb",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/"},
-        {"@type": "ListItem", "position": 2, "name": "Cold Call Scripts", "item": "{{ site.url }}/resources/cold-call-scripts/"},
-        {"@type": "ListItem", "position": 3, "name": "Cold Call Audio Examples", "item": "{{ canonicalUrl }}"}
-      ]
-    }
-  ]
-}
-</script>
-
-<main class="lp-page cae-page" id="main-content">
-  <div class="lp-hero-shell">
-    <div class="lp-wrap">
-      <nav class="lp-breadcrumb" aria-label="Breadcrumb">
-        <a href="/">Home</a><span aria-hidden="true">/</span>
-        <a href="/resources/cold-call-scripts/">Cold Call Scripts</a><span aria-hidden="true">/</span>
-        <span aria-current="page">Audio Examples</span>
-      </nav>
-      <div class="lp-hero cae-hero">
-        <div>
-          <h1>B2B Cold Call Examples <span>You Can Listen To</span></h1>
-          <p class="lp-intro">Hear how to open a cold call, leave a voicemail and handle common objections. Every clip has captions and a transcript.</p>
-          <p class="cae-provenance">CallTeam built these practice demos from its cold call scripts and materials used in real client campaigns.</p>
-          <div class="lp-actions">
-            <a class="lp-button" href="#opener" data-inline-play>Play the opener</a>
-            <a class="lp-text-link" href="#fleet-repair">Hear the fleet repair call</a>
-          </div>
-        </div>
-        <article class="cae-spotlight" id="opener" aria-labelledby="cae-opener-title">
-          <div class="cae-media">
-            {{ videoPlayer(opener.asset, 720, 1280, opener.title, {poster: true, captions: true, placement: "audio-examples-opener"}) }}
-          </div>
-          <div class="cae-spotlight-text">
-            <p class="lp-kicker">CallTeam coaching clip · {{ opener.label }}</p>
-            <h2 id="cae-opener-title">Hear the opener and pause</h2>
-            <p>Ask the question once. Give the buyer time to finish their answer.</p>
-            {{ transcript(opener, "cae-opener-transcript") }}
-            <a href="{{ opener.url }}#copy-opener">Read the opener script and notes</a>
-          </div>
-        </article>
+{% from "components/calling-lesson.njk" import copy %}
+<script type="application/ld+json">{{ practice.schema | json | safe }}</script>
+<main class="pr pr-audio" id="main-content">
+  <div class="pr-wrap">
+    <nav class="pr-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/resources/cold-call-scripts/">Cold call scripts</a> / Audio examples</nav>
+    <section class="pr-hero">
+      <div>
+        <div class="pr-label">CallTeam / Practice library</div>
+        <h1>9 B2B Cold Call Examples <span>With Audio and Transcripts</span></h1>
+        <p>Hear how to open a call, respond to a buyer and ask for a meeting. Pick a clip, read both sides and try the next line in your own words.</p>
+        <div class="pr-actions" data-nosnippet><a class="pr-btn" href="#examples">Browse all 9 clips ↓</a><a href="#scorecard">Score a practice call</a></div>
       </div>
-    </div>
+      <div id="player" data-nosnippet tabindex="-1">
+        {% for c in practice.clips %}
+        <div class="pr-deck" data-deck="{{ c.id }}"{% if not loop.first %} hidden{% endif %}>
+          <div class="pr-deck-top"><span>Practice demo</span><span>{{ c.number }} / 09 · {{ c.v.shortTime }}</span></div>
+          <h2>{{ c.title }}</h2>
+          <div class="pr-sound">
+            <button type="button" class="pr-play" aria-label="Play {{ c.title }}">▶</button>
+            <div class="pr-seek">
+              <svg viewBox="0 0 275 56" preserveAspectRatio="none" aria-hidden="true"><path d="{{ c.v.bars }}"/></svg>
+              <input type="range" aria-label="Seek in {{ c.title }}" min="0" max="{{ c.v.seconds }}" step="0.1" value="0">
+            </div>
+            <span class="pr-clock">{{ c.v.shortTime }}</span>
+          </div>
+          <div class="pr-deck-footer"><button type="button" aria-expanded="false" class="pr-watch">Show video</button><a href="#{{ c.id }}" data-read>Read transcript ↓</a></div>
+          <div class="pr-screen" hidden>{{ videoPlayer(c.v.asset,c.v.width,c.v.height,c.title,{captions:true,placement:"audio-examples-"+c.id}) }}</div>
+          <small>Scripted example · AI narration · English captions</small>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
   </div>
-
-  <nav class="lp-jump" aria-label="Audio examples on this page">
-    <div class="lp-wrap">
-      <a href="#opener">The opener</a>
-      <a href="#send-me-information">Send me information</a>
-      <a href="#callback">The callback</a>
-      <a href="#fleet-repair">Fleet repair demo</a>
-      {% for demo in coldCallPracticeDemos %}<a href="#{{ demo.id }}">{{ demo.jumpLabel }}</a>{% endfor %}
+  <div class="pr-proof"><p class="pr-wrap">According to <a href="/resources/b2b-cold-calling-report/">CallTeam Research</a>, six reps logged 1,023 conversations and 201 bookings in 24,901 dials. Practise the moment a conversation turns into an agreed next step.</p></div>
+  <section id="examples" class="pr-block pr-wrap">
+    <div class="pr-label">01 / Listen and practise</div>
+    <h2>Choose a calling situation</h2>
+    <div class="pr-filters" role="group" aria-label="Filter the recordings">
+      <button type="button" aria-pressed="true" data-filter="">All clips</button>
+      {% for group in practice.groups %}<button type="button" data-filter="{{ group }}" aria-pressed="false">{{ group }}</button>{% endfor %}
+      <span role="status">9 clips</span>
     </div>
-  </nav>
-
-  <section class="lp-section lp-paper" id="opening-line">
-    <div class="lp-wrap cae-opening">
+    <div class="pr-grid">
+    {% for c in practice.clips %}
+      <section class="pr-card" id="{{ c.id }}" data-group="{{ c.group }}">
+        <div class="pr-card-tag"><span>{{ c.number }} / Practice demo</span><span>{{ c.v.shortTime }}</span></div>
+        <h3 id="{{ c.headingId }}">{{ c.title }}</h3>
+        <blockquote{% if loop.first %} id="opening-line"{% endif %}>“<span id="{{ c.words }}">{{ c.line }}</span>”</blockquote>
+        <div class="pr-actions"><button class="pr-listen" aria-label="Play {{ c.title }}" type="button"><span>▶</span> Play clip</button>{{ copy(c.words,"Copy line") }}</div>
+        <details class="pr-coach">
+          <summary>Transcript and coaching</summary>
+          <div id="{{ c.transcript }}" class="pr-words">{% for cue in c.v.cues %}<p>{% if cue.speaker %}<b>{{ cue.speaker }}</b> {% endif %}{{ cue.words }}</p>{% endfor %}</div>
+          <div id="share-{{ 'fleet' if c.id=='fleet-repair' else c.id }}-practice" data-team-target="#{{ c.transcript }}" data-team-label="practice script" data-team-buyer="{{ c.title }}"></div>
+          <h4 id="{{ c.id }}-note">Why it works</h4><p>{{ c.why }}</p>
+          <h4>Try another line</h4><p>“{{ c.alt }}”</p>
+          <h4>Common mistake</h4><p>{{ c.mistake }}</p>
+          <div class="pr-links">
+            <a href="{{ c.v.watch }}">Watch with captions ↗</a>
+            {% if c.id == 'callback' %}{{ copy(c.transcript,"Copy the callback script") }}{% else %}<a href="{{ c.script }}">{{ c.d.sourceLabel or 'Read the full script and notes' }}</a>{% endif %}
+            {% if c.d %}{% if c.d.relatedText %}<p>{{ c.d.relatedText }}</p>{% endif %}<a href="{{ c.d.relatedUrl }}">{{ c.d.relatedLabel }}</a>{% endif %}
+            {% if c.id=='it-staffing' %}<a href="/resources/best-staffing-agency-lead-generation-companies/">Compare staffing agencies</a>{% elif c.id=='callback' %}<a href="/b2b-cold-calling-campaign-process/">How CallTeam tracks callbacks</a>{% elif c.id=='fleet-repair' %}<a href="/resources/how-collision-shops-win-fleet-accounts/">Fleet account checklist</a>{% endif %}
+          </div>
+        </details>
+      </section>
+    {% endfor %}
+    </div>
+  </section>
+  <div class="pr-tint">
+    <section class="pr-wrap pr-block pr-pair" id="scorecard">
       <div>
-        <h2>A cold call opener you can copy</h2>
-        <p>Ask who handles a task the buyer recognises. Their answer tells you who to speak with.</p>
+        <div class="pr-label">02 / Manager scorecard</div>
+        <h2>Score one practice call</h2>
+        <p>Run a complete role-play. Tick each behaviour you heard, then agree on one change for the next attempt. This exercise stays in your browser.</p>
+        <div class="pr-links"><a href="/cold-call-script-checker/">Check your opening line ↗</a><a href="/resources/how-to-build-a-sales-call-library/">Build a coaching library ↗</a></div>
       </div>
-      <div class="cae-say">
-        <blockquote id="cae-opener-words">When there is a company you would like to win, who makes the first call?</blockquote>
-        {{ copy("cae-opener-words", "Copy the opening question") }}
+      <div class="pr-score">
+        {% for point in practice.checks %}<div class="pr-check"><input id="point-{{ loop.index }}" type="checkbox" aria-labelledby="point-label-{{ loop.index }}"><span id="point-label-{{ loop.index }}">{{ point }}</span></div>{% endfor %}
+        <p data-nosnippet id="pr-score-text" role="status">0 / 5 · Choose a practice call to begin.</p>
+        <div class="pr-actions">{{ copy("pr-score-text","Copy feedback") }}<button type="button" class="pr-reset">Reset</button></div>
       </div>
+    </section>
+  </div>
+  <section class="pr-wrap pr-block pr-pair" id="fleet-results">
+    <div><div class="pr-label">03 / Campaign evidence</div><h2 id="cae-proof-title">What happened on real fleet calls?</h2>
+      <p>CallTeam callers asked which vehicles needed repairs and where the fleet operated. For the handoff, record when a backup shop can help and who approves the supplier.</p>
+      <a href="/resources/b2b-cold-calling-report/#fleet-source">Check the fleet records and counting rules ↗</a>
+    </div>
+    <div><div class="pr-results"><p><strong>880</strong>Logged attempts</p><p><strong>27</strong>Meetings booked</p></div>
+      <p>2–24 November 2026 · These results cover the campaign. The practice recording illustrates the conversation.</p>
+      <a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="audio-examples-fleet-proof">Book a free 30-minute call ↗</a>
     </div>
   </section>
-
-  <section class="lp-section" id="send-me-information" aria-labelledby="cae-information-title">
-    <div class="lp-wrap cae-lesson">
-      <div class="cae-media">
-        {{ videoPlayer(information.asset, 720, 1280, information.title, {poster: true, captions: true, placement: "audio-examples-information"}) }}
-      </div>
-      <div class="cae-lesson-body">
-        <p class="lp-kicker">CallTeam coaching clip · {{ information.label }}</p>
-        <h2 id="cae-information-title">When they say “Send me information”</h2>
-        <p>Find out what they want to see. Agree on a follow-up only when the buyer gives you a reason to continue.</p>
-        <div class="cae-say">
-          <blockquote id="cae-information-words">Sure. What would be most useful: how the approval process works, or an example from a similar company?</blockquote>
-          {{ copy("cae-information-words", "Copy the reply") }}
-        </div>
-        {{ transcript(information, "cae-information-transcript") }}
-        <a href="{{ information.url }}">Read the full objection guide</a>
-      </div>
-    </div>
+  <section class="pr-wrap pr-block pr-pair" id="faq">
+    <div><div class="pr-label">04 / Common questions</div><h2>How to use the examples</h2></div>
+    <div class="pr-questions">{% for x in practice.faq %}<details><summary>{{ x[0] }}</summary><p>{{ x[1] }}</p></details>{% endfor %}</div>
   </section>
-
-  <section class="lp-section lp-paper" id="callback" aria-labelledby="cae-callback-title">
-    <div class="lp-wrap cae-lesson">
-      <div class="cae-media">
-        {{ videoPlayer(callback.asset, 1080, 1920, callback.title, {poster: true, captions: true, placement: "audio-examples-callback"}) }}
+  <section class="pr-wrap pr-block">
+    <div class="pr-pair">
+      <div><div class="pr-label">05 / About CallTeam</div><h2>From practice to a live campaign</h2>
+        <p>CallTeam is a B2B lead generation agency helping companies in Canada and the U.S. We use your account list or research one, call buyers, qualify interest and book meetings in your calendar.</p>
+        <p>Our callers can leave personal voicemails or approved voicemail drops. We track activity in a dashboard and review buyer feedback and next steps with you each week.</p>
       </div>
-      <div class="cae-lesson-body">
-        <p class="lp-kicker">CallTeam coaching clip · 30-second lesson</p>
-        <h2 id="cae-callback-title">When they say “Call me next week”</h2>
-        <p>Agree on a day, time zone and topic while you have them on the phone. On the return call, remind them what they wanted to discuss.</p>
-        <div class="cae-say">
-          <blockquote id="cae-callback-words">You asked me to call back about invoice approvals. Is now still a good time?</blockquote>
-          {{ copy("cae-callback-words", "Copy the callback opener") }}
-        </div>
-        {{ transcript(callback, "cae-callback-transcript") }}
-        <a href="/b2b-cold-calling-campaign-process/">See how CallTeam tracks callbacks</a>
-      </div>
+      <div><h3 id="cae-next-title">Keep practising</h3><div class="pr-links">
+        <a href="/videos/">Browse the video library</a><a href="/resources/human-vs-ai-cold-calling/">Compare human and AI replies</a>
+        <a href="/resources/cold-call-scripts/">Browse all cold call scripts</a><a href="/articles/b2b-cold-calling-strategy/">Read the B2B cold calling guide</a>
+        <a href="/services/b2b-cold-calling/">Hire CallTeam for live calling</a>
+      </div><p>Prepared by <a href="/about/">CallTeam</a> · Updated 16 December 2026</p></div>
     </div>
-  </section>
-
-  <section class="lp-section" id="fleet-repair" aria-labelledby="cae-fleet-title">
-    <div class="lp-wrap">
-      <div class="lp-heading">
-        <h2 id="cae-fleet-title">Practise the fleet repair cold call</h2>
-        <p>A body shop asks when the fleet can turn to a backup supplier.</p>
-      </div>
-      <div class="cae-dialogue-grid">
-        <article class="cae-dialogue">
-          <div class="cae-dialogue-player">
-            <p class="lp-kicker">Scripted practice demo</p>
-            {{ videoPlayer("callteam-fleet-repair-cold-call-demo", 1920, 1080, "Fleet repair cold call demo", {poster: true, captions: true, placement: "audio-examples-fleet-repair"}) }}
-          </div>
-          <h3>Two-person practice script</h3>
-          <dl id="cae-fleet-words">
-            <div><dt>Caller</dt><dd>{{ fleet.opener }}</dd></div>
-            <div><dt>Fleet manager</dt><dd>We decide here, but we already have a shop.</dd></div>
-            <div><dt>Caller</dt><dd>{{ fleet.response }}</dd></div>
-            <div><dt>Fleet manager</dt><dd>Yes, if ours can’t give us an estimate date.</dd></div>
-            <div><dt>Caller</dt><dd>Which vehicles would you send out in that situation?</dd></div>
-            <div><dt>Fleet manager</dt><dd>Mainly service vans. A few are high-roof.</dd></div>
-            <div><dt>Caller</dt><dd>Does purchasing have to add us before you can request an estimate?</dd></div>
-            <div><dt>Fleet manager</dt><dd>I can ask for a quote. Purchasing approves the shop before we send a van.</dd></div>
-          </dl>
-          <div class="cae-script-actions">
-            {{ copy("cae-fleet-words", "Copy the practice script") }}
-            <div id="share-fleet-practice" data-team-target="#cae-fleet-words" data-team-label="practice script" data-team-buyer="Fleet manager"></div>
-            <a href="/resources/cold-call-scripts/{{ fleet.slug }}/">{{ fleet.sourceLabel }}</a>
-            <a href="/resources/how-collision-shops-win-fleet-accounts/">Get the fleet account checklist</a>
-          </div>
-        </article>
-        <aside class="cae-proof" aria-labelledby="cae-proof-title">
-          <p class="lp-kicker">CallTeam campaign records</p>
-          <h3 id="cae-proof-title">Fleet repair campaign results</h3>
-          <p>November 2–24, 2026</p>
-          <dl class="cae-results">
-            <div><dt>Logged call attempts</dt><dd>880</dd></div>
-            <div><dt>Meetings booked</dt><dd>27</dd></div>
-          </dl>
-          <p>Callers asked which vehicles needed repairs and where the fleet operated.</p>
-          <a href="/resources/b2b-cold-calling-report/#fleet-source">Fleet campaign records and counting rules</a>
-          <h3>What to pass along</h3>
-          <p>Record the vehicle types, when the fleet uses a backup and who approves the shop.</p>
-          <p>Want CallTeam to run your calling campaign? <a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="audio-examples-fleet-proof"><strong>Book a free 30-minute call</strong></a>.</p>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  {% for demo in coldCallPracticeDemos %}
-  <section class="lp-section cae-practice" id="{{ demo.id }}" aria-labelledby="{{ demo.id }}-title">
-    <div class="lp-wrap">
-      <div class="lp-heading">
-        <h2 id="{{ demo.id }}-title">{{ demo.title }}</h2>
-        <p>{{ demo.intro }}</p>
-      </div>
-      <div class="cae-dialogue-grid">
-        <article class="cae-dialogue">
-          <div class="cae-dialogue-player">
-            <p class="lp-kicker">Scripted practice demo</p>
-            {{ videoPlayer(demo.asset, 1920, 1080, demo.title, {poster: true, captions: true, placement: "audio-examples-" + demo.id}) }}
-          </div>
-          <details class="ctl-transcript">
-            <summary>Read the transcript</summary>
-            <dl id="{{ demo.id }}-transcript">
-              {% for turn in demo.turns %}<div><dt>{{ turn.speaker }}</dt><dd>{{ turn.line }}</dd></div>{% endfor %}
-            </dl>
-            {{ copy(demo.id + "-transcript", "Copy the practice script") }}
-            <div id="share-{{ demo.id }}-practice" data-team-target="#{{ demo.id }}-transcript" data-team-label="practice script" data-team-buyer="{{ demo.title | escape }}"></div>
-          </details>
-        </article>
-        <aside class="cae-proof" aria-labelledby="{{ demo.id }}-note">
-          <h3 id="{{ demo.id }}-note">{{ demo.takeawayHeading }}</h3>
-          <p>{{ demo.takeaway }}</p>
-          <a href="{{ demo.sourceUrl }}">{{ demo.sourceLabel }}</a>
-          <div class="cae-demo-resource">
-            {% if demo.relatedText %}<p>{{ demo.relatedText }}</p>{% endif %}
-            <a href="{{ demo.relatedUrl }}">{{ demo.relatedLabel }}</a>{% if demo.id == "it-staffing" %}
-            <a href="/resources/best-staffing-agency-lead-generation-companies/">Compare staffing lead generation companies</a>{% endif %}
-          </div>
-        </aside>
-      </div>
-    </div>
-  </section>
-  {% endfor %}
-
-  <section class="lp-section lp-paper lp-close" aria-labelledby="cae-next-title">
-    <div class="lp-wrap lp-close-grid">
-      <div>
-        <h2 id="cae-next-title">Try your own opening line</h2>
-        <p>Pick a buyer and write one question about how they handle the work today. Run it through the free Script Checker before you practise it aloud.</p>
-        <div class="lp-actions">
-          <a class="lp-button" href="/cold-call-script-checker/">Check your cold call script</a>
-        </div>
-      </div>
-      <aside>
-        <h3>Keep practising</h3>
-        <a href="/videos/">Browse the CallTeam video library</a>
-        <a href="/resources/human-vs-ai-cold-calling/">Compare human and AI replies to these buyers</a>
-        <a href="/resources/how-to-build-a-sales-call-library/">Build a sales call library for SDR coaching</a>
-        <a href="/resources/cold-call-scripts/">Browse the free B2B scripts</a>
-        <a href="/articles/b2b-cold-calling-strategy/">Read the B2B cold calling guide</a>
-        <a href="/services/b2b-cold-calling/">Have CallTeam make the calls</a>
-      </aside>
-    </div>
+    {% include "components/quote-action.njk" %}
   </section>
 </main>

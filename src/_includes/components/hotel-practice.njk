@@ -1,0 +1,35 @@
+{% from "components/inline-video.njk" import videoPlayer %}
+{% set film = practice.hotel %}
+<div class="pr-wrap">
+  <nav class="pr-crumb" aria-label="Breadcrumb"><a href="/resources/outbound-sales-library/">Sales library</a> / <a href="/resources/cold-call-scripts/">Cold call scripts</a> / Hotel sales</nav>
+  <section class="pr-hero">
+    <div>
+      <div class="pr-label">Hotel sales  /  Script 107</div>
+      <h1>Hotel Sales Cold Call Script for <span>Corporate Accounts</span></h1>
+      <p id="who-it-is-for">Start with the office manager or travel coordinator who books work trips. Ask when they can use a second hotel, then check dates, room count and parking before offering a rate.</p>
+      <blockquote>“<span id="hotel-opener">{{ resource.opening }}</span>”</blockquote>
+      <div class="pr-actions"><button class="pr-btn" data-copy-target="hotel-opener" type="button">Copy the opener</button><a href="#complete-script">Read the full script ↓</a></div>
+    </div>
+    <div class="pr-film">
+      {{ videoPlayer(film.asset,film.width,film.height,film.title,{poster:true,captions:true,placement:"hotel-script-practice"}) }}
+      <div><strong>Practice call · {{ film.shortTime }}</strong><a href="{{ film.watch }}">Watch with transcript ↗</a></div>
+      <details><summary>Read the practice call</summary><p>{{ film.full }}</p></details>
+      <small>Illustrative example · AI narration · English captions</small>
+    </div>
+  </section>
+</div>
+<div class="pr-proof"><p class="pr-wrap">According to <a href="/resources/b2b-cold-calling-report/">CallTeam Research</a>, six reps logged 1,023 conversations and 201 bookings across 24,901 B2B dials. For hotel outreach, track the sales meeting and any room bookings separately.</p></div>
+<section class="pr-wrap pr-block" id="replies">
+  <div class="pr-label">01 / Practise the call</div>
+  <h2>What does the buyer say?</h2>
+  <p id="why-it-works">A question about overflow gives the buyer a reason to consider a second hotel. Choose a reply to practise.</p>
+  <div class="pr-replies">
+  {% for reply in practice.replies %}
+    <details name="hotel-response"{% if loop.first %} open{% endif %}>
+      <summary>“{{ reply[0] }}”</summary>
+      <div><strong>Try this question</strong><blockquote>“{{ reply[1] }}”</blockquote><p>{{ reply[2] }}</p></div>
+    </details>
+  {% endfor %}
+  </div>
+  <div class="pr-actions"><a href="#room-nights">Calculate room nights ↓</a><a href="/resources/how-hotels-find-local-corporate-accounts/">Find companies to call ↗</a></div>
+</section>

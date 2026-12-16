@@ -30,7 +30,8 @@ eleventyComputed:
       "author": {% if resource.authorKey %}{ "@type": "Person", "@id": {{ authors[resource.authorKey].id | json | safe }}, "name": {{ authors[resource.authorKey].name | json | safe }}, "url": {{ ("https://www.callteam.ca" + authors[resource.authorKey].url) | json | safe }} }{% else %}{ "@id": "https://www.callteam.ca/#organization" }{% endif %},
       "publisher": { "@id": "https://www.callteam.ca/#organization" },
       "isPartOf": { "@id": "https://www.callteam.ca/#website" },
-      "keywords": {{ resource.primaryKeyword | json | safe }}{% if resource.fieldGuide or resource.edition %},
+      {% if resource.id == "CT-R107" %}"video": {{ practice.hotel.video | json | safe }},
+      {% endif %}"keywords": {{ resource.primaryKeyword | json | safe }}{% if resource.fieldGuide or resource.edition %},
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/{{ resource.slug }}/#article",
       "mainEntityOfPage": "https://www.callteam.ca/resources/cold-call-scripts/{{ resource.slug }}/",
       "isAccessibleForFree": true,
@@ -96,7 +97,7 @@ eleventyComputed:
 .script-resource-hero h1 { overflow-wrap: anywhere; }
 </style>
 {% endif %}
-{% if resource.edition %}{% include "components/script-edition-style.njk" %}{% endif %}<main class="script-resource-page{% if resource.edition %} script-edition{% endif %}{% if resource.fieldGuide %} script-field-guide{% endif %}">
+{% if resource.edition %}{% include "components/script-edition-style.njk" %}{% endif %}{% if resource.id == "CT-R107" %}<link rel="stylesheet" href="/assets/css/quote-action.css"><link rel="stylesheet" href="/assets/css/practice.css"><script src="/assets/js/practice.js" defer></script><script src="/assets/js/written-quote.js" defer></script>{% endif %}<main class="script-resource-page{% if resource.id == "CT-R107" %} pr pr-hotel{% endif %}{% if resource.edition %} script-edition{% endif %}{% if resource.fieldGuide %} script-field-guide{% endif %}">
   {% if resource.fieldGuide %}{% include "components/script-field-guide.njk" %}{% else %}{% if resource.edition %}{% include "components/script-opening.njk" %}{% else %}<nav class="container-wide script-breadcrumb" aria-label="Breadcrumb">
     <a href="/resources/outbound-sales-library/">Outbound Sales Library</a>
     <span aria-hidden="true">/</span>

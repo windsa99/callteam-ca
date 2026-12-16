@@ -42,6 +42,8 @@ module.exports = [
   ]],
   ['Scripts and educational resources', [
     ['/resources/cold-call-scripts/', 'Cold call script library'],
+    ['/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/', 'Corporate hotel sales script, buyer replies and room-night calculation'],
+    ['/resources/cold-call-audio-examples/', 'Nine B2B cold call practice recordings with transcripts and coaching notes'],
     ['/resources/outbound-sales-library/', 'Outbound sales library'],
     ['/articles/cold-call-objection-handling/', 'Objection handling'],
     ['/videos/', 'Video examples and transcripts']

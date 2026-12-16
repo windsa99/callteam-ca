@@ -3,6 +3,20 @@ const library = require('./callScripts');
 const editions = { ...require('../../config/script-editions'), ...require('../../config/script-editions-50.json'), ...require('../../config/script-editions-44.json') };
 
 module.exports = library.map(original => {
+  if (original.id === 'CT-R107') {
+    const hotel = JSON.parse(JSON.stringify(original));
+    hotel.seoTitle = 'Hotel Sales Cold Call Script for Corporate Accounts + Examples';
+    hotel.metaDescription = 'Use a free hotel sales cold call script to win corporate accounts. Hear a practice call, handle objections and calculate potential room nights.';
+    hotel.modifiedDate = '2026-12-16';
+    hotel.fieldGuide.serviceURL = '/services/hotel-lead-generation/';
+    hotel.fieldGuide.serviceLabel = 'Explore hotel lead generation services';
+    hotel.fieldGuide.serviceText = 'Give us your target accounts or ask us to research companies near your property. Our callers ask who arranges travel, check whether a second hotel is allowed and arrange a call with your sales manager when the buyer agrees.';
+    hotel.faqs.push(
+      {question:'How do you calculate corporate room nights?', answer:'Multiply the rooms needed each night by the number of nights. For three rooms over two nights, record six room nights. If the room count changes, add the rooms for each night separately.'},
+      {question:'Should I offer a corporate rate on the first call?', answer:'Ask for dates, room count and travel policy first. Check inventory and pricing with the property before you send a rate. If dates are unknown, agree on when to check back.'}
+    );
+    return hotel;
+  }
   const e = editions[original.id];
   if (!e) return original;
   const page = JSON.parse(JSON.stringify(original));

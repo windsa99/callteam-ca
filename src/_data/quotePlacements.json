@@ -133,5 +133,19 @@
     "placement": "Monthly SDR pricing card",
     "heading": "",
     "copy": ""
+  },
+  "/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/": {
+    "id": "hotel-script",
+    "name": "Hotel sales cold call script",
+    "placement": "Hotel campaign help",
+    "heading": "Planning a hotel campaign?",
+    "copy": "Get a written scope for your market, target accounts and monthly call volume."
+  },
+  "/resources/cold-call-audio-examples/": {
+    "id": "call-audio",
+    "name": "Cold call audio examples",
+    "placement": "Practice library campaign enquiry",
+    "heading": "Want our team to make the calls?",
+    "copy": "Get the list options, monthly fee and meeting criteria in writing."
   }
 }

@@ -1,5 +1,5 @@
 {% set guide = resource.fieldGuide %}
-{% if resource.edition %}{% include "components/script-opening.njk" %}{% else %}<nav class="container-wide script-breadcrumb" aria-label="Breadcrumb">
+{% if resource.id == "CT-R107" %}{% include "components/hotel-practice.njk" %}{% elif resource.edition %}{% include "components/script-opening.njk" %}{% else %}<nav class="container-wide script-breadcrumb" aria-label="Breadcrumb">
   <a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span aria-hidden="true">/</span>
   <a href="/resources/cold-call-scripts/">Cold-Call Scripts</a><span aria-hidden="true">/</span><span>{{ resource.category }}</span>
 </nav>
@@ -30,7 +30,7 @@
   <div class="container-wide script-resource-layout">
     <nav class="script-resource-toc" aria-label="On this page">
       <strong>On this page</strong>
-      <a href="#complete-script">Full call and second ask</a><a href="#qualification">Qualification questions</a>
+      {% if resource.id == "CT-R107" %}<a href="#replies">Practise buyer replies</a><a href="#room-nights">Room-night calculator</a>{% endif %}<a href="#complete-script">Full call and second ask</a><a href="#qualification">Qualification questions</a>
       <a href="#handoff">{{ guide.worksheetName }}</a><a href="#objections">Objection responses</a>
       <a href="#alternatives">Blank script and short versions</a><a href="#faq">Common questions</a>
       <a href="#about-callteam">Experience and sources</a><a href="#campaign-help">Help running the calls</a>
@@ -55,7 +55,7 @@
         <p class="fg-next"><a href="/resources/cold-calling-script-examples/#{{ example.id }}">{{ example.backlink }}</a></p>{% endif %}{% endfor %}
       </section>
 
-      <section id="handoff" class="script-content-section">
+      {% if resource.id == "CT-R107" %}{% include "components/room-nights.njk" %}{% endif %}<section id="handoff" class="script-content-section">
         <span class="script-kicker">{{ guide.worksheetKicker or 'From the call to the CRM' }}</span><h2{% if resource.modifiedDate %} id="campaign-plan"{% endif %}>{{ guide.worksheetHeading }}</h2><p>{{ guide.worksheetLead }}</p>{% if guide.exampleEmail %}
         <h3>{{ guide.exampleEmailHeading }}</h3>
         <div class="script-copy-block"><pre id="sample-email">{{ guide.exampleEmail }}</pre></div>
@@ -87,14 +87,14 @@
         <span class="script-kicker">Editorial and source notes</span><h2>How CallTeam put this script together</h2>
         <p>{{ guide.provenance }}</p>{% if guide.aboutText %}<h3>About CallTeam</h3><p>{{ guide.aboutText }}</p>{% endif %}<p class="fg-edition">Prepared by <a href="/about/">CallTeam</a> · {% if resource.modifiedDate %}Updated {% endif %}<time datetime="{{ resource.modifiedDate or resource.publishedDate }}">{{ (resource.modifiedDate or resource.publishedDate) | readableDate }}</time></p>
         {% if not resource.edition or guide.evidenceURL != resource.edition.evidence[0] %}<p><a href="{{ guide.evidenceURL }}">{{ guide.evidenceLabel }}</a>. {{ guide.evidenceNote }}</p>{% endif %}
-        <h3>References</h3><ul class="fg-links">{% for source in resource.sources %}<li><a href="{{ source.url }}">{{ source.title }}</a>. {{ source.note }}</li>{% endfor %}</ul>
+        {% if resource.id == "CT-R107" %}<p><a href="/authors/harj-singh/">Harj Singh</a>, CallTeam writer and editor, brings 20 years of sales experience to our guides.</p><p>Building a list? <a href="/resources/how-hotels-find-local-corporate-accounts/">Find local corporate accounts for your hotel</a>.</p>{% endif %}<h3>References</h3><ul class="fg-links">{% for source in resource.sources %}<li><a href="{{ source.url }}">{{ source.title }}</a>. {{ source.note }}</li>{% endfor %}</ul>
         <h3{% if resource.modifiedDate %} id="supporting-guides"{% endif %}>Related calling guides</h3><ul class="fg-links">{% for item in resource.guides %}<li><a href="{{ item.url }}">{{ item.title }}</a>. {{ item.description }}</li>{% endfor %}</ul>
       </section>
 
       <section id="campaign-help" class="script-content-section">
         <span class="script-kicker">B2B lead generation with CallTeam</span><h2>{{ guide.serviceHeading }}</h2>
         <p>{{ guide.serviceText }}</p><a class="card-link" href="{{ guide.serviceURL }}">{{ guide.serviceLabel }} →</a>
-        <div class="script-service-grid fg-services">{% for service in resource.relevantServices %}{% if service.href != guide.serviceURL %}<a href="{{ service.href }}"><h3>{{ service.title }}</h3><p>{{ service.description }}</p></a>{% endif %}{% endfor %}</div>
+        {% if resource.id == "CT-R107" %}<h3>About CallTeam</h3><p>CallTeam is a B2B lead generation agency helping companies in Canada and the U.S. Our live callers can leave a personal voicemail or use an approved voicemail drop. Your team sees calls and meetings in a dashboard. We review buyer feedback and follow-up plans with you each week.</p>{% include "components/quote-action.njk" %}{% endif %}<div class="script-service-grid fg-services">{% for service in resource.relevantServices %}{% if service.href != guide.serviceURL %}<a href="{{ service.href }}"><h3>{{ service.title }}</h3><p>{{ service.description }}</p></a>{% endif %}{% endfor %}</div>
       </section>
     </div>
   </div>

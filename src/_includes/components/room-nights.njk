@@ -1,0 +1,18 @@
+<section id="room-nights" class="script-content-section">
+  <span class="script-kicker">Room-night calculator</span>
+  <h2>How many room nights could this stay bring?</h2>
+  <p>Multiply rooms by nights for one visit. Include repeat visits only when the buyer confirms the schedule. If room counts vary, calculate each night separately and add the results.</p>
+  <div class="pr-calc">
+    <div class="pr-fields">
+      <label>Rooms per night<input type="number" step="1" min="1" max="9999" value="3" inputmode="numeric"></label>
+      <label>Nights per visit<input type="number" step="1" min="1" max="366" value="2" inputmode="numeric"></label>
+      <label>Total visits<input type="number" step="1" min="1" max="366" value="1" inputmode="numeric"></label>
+    </div>
+    <p id="pr-result" role="status">3 rooms × 2 nights × 1 visit = 6 potential room nights</p>
+    <div class="pr-actions"><button data-copy-target="pr-result" class="pr-btn" type="button">Copy estimate</button><button class="pr-reset" type="button">Reset</button></div>
+  </div>
+  <p>These examples show potential demand. Confirm availability and rates with the hotel before quoting.</p>
+  <h3>Try three corporate travel examples</h3>
+  {% for x in practice.stays %}<div class="pr-stay"><h4>{{ x[0] }}</h4><p>“{{ x[1] }}”</p><button type="button" data-rooms="{{ x[2] }}" data-nights="{{ x[3] }}">Use {{ x[2] }} rooms × {{ x[3] }} nights ↑</button></div>{% endfor %}
+  <p><a href="/services/hotel-lead-generation/#calculator">Estimate room revenue with rates and cancellations</a></p>
+</section>
