@@ -34,7 +34,19 @@ const legacy=pages.find(p=>require('../config/script-upgrades.json').legacy[p.id
 if(legacy){
   assert.throws(()=>verify({...legacy,seoTitle:legacy.seoTitle+' revised'},d),/registration/);count++;
 }
-console.log(count+' negative cases blocked.');
+
 reject('CT-R003',h=>h.replace('data-evidence="case"','data-evidence="example"'),/evidence and copy/);
 reject('CT-R116',h=>h.replaceAll('href="/assets/downloads/CallTeam-Freight-Broker-Call-Sheet.pdf"','href="#"'),/printable/);
-console.log('Campaign evidence and freight download regression checks passed.');
+reject('CT-R106',h=>h.replace('id="complete-script"','id="complete-script" data-reset'),/tool-free/);
+reject('CT-R095',h=>h.replace('#complete-script','#workshop'),/tool-free/);
+reject('CT-R098',h=>h.replace('id="pickup-question"','id="lost"'),/worked decision/);
+reject('CT-R039',h=>h.replace('data-reset','data-no-reset'),/tool controls/);
+reject('CT-R111',h=>h.replace('id="sw-result"','id="lost"'),/tool controls/);
+reject('CT-R111',h=>h.replace('href="https://www.bankofcanada.ca/','href="https://invalid.example/'),/guide source/);
+reject('CT-R111',h=>h.replace(/<h3>Related guides<\/h3>[\s\S]*?<h3>More scripts/,'<h3>Related guides</h3><h3>More scripts'),/empty related guides/);
+reject('CT-R110',h=>h.replace('href="#complete-script"','href="#call-brief"'),/jump target/);
+reject('CT-R039',h=>h.replace('<pre id="full-script">','<p>Extra intro</p><pre id="full-script">'),/reading order/);
+reject('CT-R023',h=>h.replace('class="sw-start">','class="sw-start"><button>Extra</button>'),/opening actions/);
+reject('CT-R098',h=>h.replace('<div class="sw-reading">','<div class="sw-reading"><a href="/">More</a>'),/distraction/);
+reject('CT-R101',h=>h.replace('<section id="workshop"','<section id="workshop"></section><section id="workshop"'),/tool controls|tool position/);
+console.log(count+' negative cases blocked.');

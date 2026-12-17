@@ -40,7 +40,7 @@ function verify(p,dir,get=read){
    .flatMap(n=>{const v=JSON.parse(dom.textContent(n));return v['@graph']||[v]});
  const schema=type=>graph.find(x=>x['@type']===type);
  const article=schema('Article');
- const hero=byClass(main,'sw-top'),proof=id(hero,'callteam-evidence');
+ const hero=byClass(main,'sw-top'),proof=id(main,'callteam-evidence');
  must(tags(doc,'h1').length===1 && txt(tags(hero,'h1')[0])===w.head+' '+w.accent &&
    txt(tags(doc,'title')[0])===p.seoTitle+' | CallTeam' &&
    tags(doc,'meta').some(n=>att(n,'name')==='description'&&att(n,'content')===p.metaDescription),'title, H1 or description');
@@ -76,9 +76,21 @@ function verify(p,dir,get=read){
  }
  if(w.pdf) must(hasLink(main,w.pdf) && get(w.pdf).startsWith('%PDF-'),'missing printable script');
  const tool=id(main,'workshop'),js='/assets/js/script-workshop.js';
- must(tool && find(tool,n=>Object.hasOwn(n.attribs,'data-field')).length>=2 && copy('sw-result') &&
+ const mode=w.toolUse;
+ must(['none','save-time','calculate','decide'].includes(mode),'choose an explicit tool format');
+ if(mode==='none'){
+   must(!tool && !hasLink(main,'#workshop') && !id(main,'sw-result') && !w.fields && !w.toolTitle && !w.toolNav &&
+     !find(main,n=>['data-field','data-reset','data-number','data-step'].some(k=>Object.hasOwn(n.attribs,k))||att(n,'data-copy-target')==='sw-result').length,
+     'tool-free guide cannot leave form controls or links');
+   must(w.media || (w.decision?.length===6 && w.decision.every(s=>s.trim()) && md.includes(w.decision[4]) &&
+     txt(id(main,'pickup-question'))===w.decision[4] && copy('pickup-question')), 'worked decision or demo');
+ }else{
+ must(w.benefit?.trim().length>20 && w.method && w.toolTitle && w.fields?.length>=2, 'explain what the tool does for a caller');
+ must(tool && hasLink(main,'#workshop') && find(tool,n=>Object.hasOwn(n.attribs,'data-field')).length>=2 && copy('sw-result') &&
    find(tool,n=>Object.hasOwn(n.attribs,'data-reset')).length && tags(doc,'script').some(n=>att(n,'src')===js) &&
    get(js).includes('data-reset') && md.includes(w.method) && md.includes(w.toolTitle),'working tool controls and public explanation');
+ }
+ if(w.source)must(hasLink(proof,w.source)&&article.citation.includes(w.source)&&md.includes(w.source)&&cite.includes(w.source),'guide source missing');
  must(w.options.length>=3 && w.options.every((a,i)=>copy('sw-reply-'+(i+1)) && md.includes(a[1]) && md.includes(a[2])) &&
    tags(id(main,'objections'),'details').length>=3 && copy('blank-handoff') && copy('sample-email') &&
    /voicemail/i.test(txt(id(main,'alternatives'))) && id(main,'qualification'),'call practice, follow-up and handoff');
@@ -95,13 +107,35 @@ function verify(p,dir,get=read){
  const copyBlocks=tags(main,'p').map(n=>txt(n).toLowerCase()).filter(s=>s.length>65);
  must(new Set(copyBlocks).size===copyBlocks.length,'repeated paragraph');
  const about=id(main,'about-callteam');
+ if(w.source){
+   const section=id(main,'supporting-guides'), heading=tags(section,'h3').find(n=>txt(n)==='Related guides');
+   must(heading && dom.nextElementSibling(heading)?.name==='a' && txt(dom.nextElementSibling(heading)), 'empty related guides');
+ }
  must(txt(about).includes('B2B lead generation agency') && hasLink(about,'/authors/harj-singh/') &&
    hasLink(main,'/b2b-outbound-campaign-planner/') && hasLink(main,'/cold-call-script-checker/') &&
    tags(byClass(main,'script-related-grid'),'a').length>=3 && tags(byClass(main,'script-service-grid'),'a').length>=1,'expertise and related help');
  const via=sources[route]?.links?.[0]?.id;
- must(via && hasLink(hero,'/b2b-appointment-setting-quote/?via='+via+'#quote-builder') &&
+ must(via && sources[route].links[0].placement==='After script and replies' && hasLink(byClass(main,'sw-after-call'),'/b2b-appointment-setting-quote/?via='+via+'#quote-builder') &&
    tags(main,'a').some(n=>att(n,'data-booking-placement')&&isBookingUrl(att(n,'href'),url)) &&
    tags(doc,'script').some(n=>att(n,'src')==='/assets/js/booking-attribution.js'),'quote and Calendly attribution');
+ // Protect call-time reading order in the actual HTML, independent of viewport.
+ const elements=find(main,()=>true);
+ const sequence=(...nodes)=>nodes.every((node,i)=>node && elements.includes(node) && (!i||elements.indexOf(node)>elements.indexOf(nodes[i-1])));
+ const jump=id(main,'complete-script'),dialogue=id(main,'full-script'),objections=id(main,'objections'),
+   replies=id(main,'alternatives'),actions=byClass(main,'sw-after-call'),coach=id(main,'call-brief');
+ const introActions=find(byClass(hero,'sw-hero'),n=>['a','button','select','input','summary'].includes(n.name));
+ must(introActions.length===3 && att(introActions[0],'data-copy-target')==='sw-opener' &&
+  att(introActions[1],'data-copy-target')==='full-script' && att(introActions[2],'href')==='#complete-script' &&
+  txt(introActions[2])==='Read full script','opening actions or jump target');
+ must(jump && dialogue && dom.getChildren(jump).filter(n=>n.name)[0]===dialogue && att(jump,'tabindex')==='-1' &&
+   txt(dialogue)===clean(p.fullScript) && dialogue.name==='pre' &&
+   sequence(hero,id(main,'sw-opener'),jump,dialogue,objections,replies,actions,coach,proof,id(main,'faq')),
+   'script reading order or dialogue');
+ const intervening=elements.slice(elements.indexOf(introActions[2])+1,elements.indexOf(dialogue));
+ must(intervening.every(n=>['div','section','h2'].includes(n.name)) &&
+   intervening.filter(n=>n.name==='h2').every(n=>txt(n)==='Full script'),'distraction before dialogue');
+ must(tags(main,'section').filter(n=>att(n,'id')==='workshop').length===(w.toolUse==='none'?0:1) &&
+   (!tool||sequence(actions,tool,coach)),'optional tool position');
  return true;
 }
 function run(){

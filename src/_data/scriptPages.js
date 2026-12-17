@@ -78,6 +78,16 @@ module.exports = library.map(original => {
       if (w.alternatives) page.alternatives=w.alternatives.map(([label,script])=>({label,script}));
       if (w.faqs) page.faqs=w.faqs.map(([question,answer])=>({question,answer}));
       if (w.notes) page.fieldGuide={worksheetHeading:w.worksheet,worksheetLabels:w.notes.map(x=>x[0]),worksheetExample:w.notes.map(x=>x[1]),faqHeading:w.faqTitle};
+      if(w.full){
+        page.fullScript=w.full;
+        page.questions=w.questions;
+        page.bridge=w.decision[2];
+        page.cta=w.decision[4];
+        page.sources=[{title:w.ref,url:w.source}];
+        page.fieldGuide.forBuyer=w.who;
+        if(w.key==='paid')page.related=['b2b-appointment-setting-cold-call-script','lead-generation-agency-cold-call-script','event-marketing-software-cold-call-script'];
+        if(w.key==='fx')page.relevantServices=page.relevantServices.filter(s=>s.href!=='/b2b-outbound-campaign-planner/');
+      }
       if (w.labels) page.fieldGuide.worksheetSources=page.sources;
       if (w.key==='voice') page.questions[1]='Which answers can you give without looking up an account?';
       if (w.key==='staff') page.questions[0]='How will you judge whether the contractor had a successful first week?';

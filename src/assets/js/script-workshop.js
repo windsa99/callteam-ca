@@ -43,7 +43,11 @@
       }
     }
   }
+  function cash(cents) {
+    return (cents / 100).toLocaleString('en-CA',{minimumFractionDigits:2,maximumFractionDigits:2});
+  }
   function render() {
+    if (!result) return;
     const [a,b,c] = fields.map(f => f.value.trim().replace(/[.!?]+$/,''));
     // When a buyer rules out the work, skip details the caller no longer needs.
     const branch=route?.selectedIndex;
@@ -58,7 +62,33 @@
     let error = fields.some(f => !f.disabled && !f.value.trim().replace(/[.!?]+$/,'')) ? (route||steps?'Fill in the empty field to continue.':'Complete each field to get a copyable result.') : '';
     number.textContent = '';
     let output;
-    if (steps.length || route) {
+    if (['paid','fx'].includes(root.dataset.workshop)) {
+      const values=fields.map(f=>f.valueAsNumber);
+      const invalid=fields.find(f=>!Number.isFinite(f.valueAsNumber)||!f.validity.valid);
+      if (invalid) {
+        error=invalid.labels[0].textContent+' must be between '+invalid.min+' and '+invalid.max+
+          (invalid.step==='1' ? ' in whole numbers.' : invalid.step==='0.01' ? ' with up to two decimal places.' : ' with up to six decimal places.');
+      } else if(root.dataset.workshop==='paid') {
+        const [spend,forms,accepted]=values;
+        const cents=Math.round(100*spend);
+        if (accepted>forms) error='Accepted leads cannot exceed forms received.';
+        else {
+          const share=100*accepted/forms;
+          const pct=share<0.01?'<0.01':share>99.99&&accepted<forms?'>99.99':share.toLocaleString('en-CA',{maximumFractionDigits:2});
+          number.textContent=accepted ? pct+'% accepted' : 'No accepted leads';
+          output='$'+cash(cents)+' in spend across '+fmt(forms)+' forms. Cost per form $'+cash(Math.round(cents/forms))+'. '+(accepted ? fmt(accepted)+' accepted. Cost per accepted lead $'+cash(Math.round(cents/accepted))+'.' : 'No leads qualified. Check the rejection reasons before comparing costs.');
+        }
+      } else {
+        // Use integer micro-rates and round each cost to the nearest CAD cent.
+        const [amount,rateA,feeA,rateB,feeB]=values;
+        const total=(rate,fee)=>Number((BigInt(Math.round(amount*100))*BigInt(Math.round(rate*1e6))+500000n)/1000000n)+Math.round(fee*100);
+        const costA=total(rateA,feeA),costB=total(rateB,feeB);
+        const diff=Math.abs(costA-costB);
+        const conclusion=diff?'Quote '+(costA<costB?'A':'B')+' costs C$'+cash(diff)+' less':'Same CAD cost';
+        number.textContent=diff ? 'Lower total · Quote '+(costA<costB?'A':'B') : 'Both quotes match';
+        output='Buying US$'+cash(Math.round(amount*100))+'. Quote A totals C$'+cash(costA)+'. Quote B totals C$'+cash(costB)+'. '+conclusion+' including separate fees. Confirm both prices cover the same delivery date.';
+      }
+    } else if (steps.length || route) {
       if(!error) [number.textContent,output]=compose(fields.map(f=>f.value.trim().replace(/[.!?]+$/,'')));
     } else if (root.dataset.workshop === 'meeting') {
       output = 'You mentioned '+a+'. Could we take ten minutes with '+b+' to '+c+'?';
@@ -99,7 +129,7 @@
   if(route) route.addEventListener('change',render);
   steps.forEach(f=>f.addEventListener('change',render));
   fields.forEach(f=>f.addEventListener('input', render));
-  one('[data-reset]').addEventListener('click',()=>{
+  one('[data-reset]')?.addEventListener('click',()=>{
     fields.forEach(f=>f.value=f.defaultValue);
     if(route) route.selectedIndex=0;
     if(direction) direction.selectedIndex=0;

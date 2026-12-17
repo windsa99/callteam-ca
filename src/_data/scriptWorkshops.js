@@ -79,6 +79,21 @@ const guides = {
  }
 };
 Object.assign(guides,require('./scriptBatchTwo'));
+// Record the purpose of the original eight tools without changing rendered copy.
+const uses = {
+ meeting:['save-time','Draft a meeting request with the specific problem, attendee and outcome.'],
+ owner:['decide','Choose whether to follow up based on representation and owner interest.'],
+ overflow:['calculate','Estimate packing time from the missed orders and backup packing rate.'],
+ trade:['decide','Identify missing application checks before a contractor submits a bid.'],
+ voice:['save-time','Prepare the dialogue for a transfer, callback or closed team.'],
+ freight:['decide','Keep registration, callback permission and a closed broker list separate.'],
+ staff:['decide','Decide whether an agency may send candidates or should close the role.'],
+ cyber:['decide','Separate an open question from work the existing provider already handles.']
+};
+for(const g of Object.values(guides)){
+ if(uses[g.key]) [g.toolUse,g.benefit]=uses[g.key];
+}
+Object.assign(guides,require('./scriptBatchThree'));
 for (const g of Object.values(guides)) {
  if(!g.videoKey) continue;
  g.media=media.find(v=>v.asset==='callteam-'+g.videoKey);

@@ -186,7 +186,7 @@
     "links": [
       {
         "id": "appointment-script",
-        "placement": "Script introduction"
+        "placement": "After script and replies"
       }
     ]
   },
@@ -228,7 +228,7 @@
     "links": [
       {
         "id": "cre-owner-script",
-        "placement": "Script introduction"
+        "placement": "After script and replies"
       }
     ]
   },
@@ -237,7 +237,7 @@
     "links": [
       {
         "id": "3pl-overflow-script",
-        "placement": "Script introduction"
+        "placement": "After script and replies"
       }
     ]
   },
@@ -276,7 +276,7 @@
     "links": [
       {
         "id": "trade-call-script",
-        "placement": "Script introduction"
+        "placement": "After script and replies"
       }
     ]
   },
@@ -285,7 +285,7 @@
     "links": [
       {
         "id": "voice-call-script",
-        "placement": "Script introduction"
+        "placement": "After script and replies"
       }
     ]
   },
@@ -294,7 +294,7 @@
     "links": [
       {
         "id": "freight-call-script",
-        "placement": "Script introduction"
+        "placement": "After script and replies"
       }
     ]
   },
@@ -303,7 +303,7 @@
     "links": [
       {
         "id": "staff-call-script",
-        "placement": "Script introduction"
+        "placement": "After script and replies"
       }
     ]
   },
@@ -312,7 +312,7 @@
     "links": [
       {
         "id": "cyber-call-script",
-        "placement": "Script introduction"
+        "placement": "After script and replies"
       }
     ]
   },
@@ -323,6 +323,51 @@
         "id": "reactivation-calculator",
         "placement": "Lead reactivation calculator",
         "within": "#service-tool"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/cold-call-script-after-unanswered-sales-email/": {
+    "name": "Cold Call Script After Sending an Email With No Reply",
+    "links": [
+      {
+        "id": "email-call-script",
+        "placement": "After script and replies"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/digital-marketing-agency-cold-call-script-paid-media/": {
+    "name": "Digital Marketing Agency Cold Call Script for Paid Media",
+    "links": [
+      {
+        "id": "paid-call-script",
+        "placement": "After script and replies"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/foreign-exchange-cold-calling-script/": {
+    "name": "Foreign Exchange Cold Calling Script for Importers and Exporters",
+    "links": [
+      {
+        "id": "fx-call-script",
+        "placement": "After script and replies"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/hotel-guest-messaging-software-cold-call-script/": {
+    "name": "Hotel Guest Messaging Cold Call Script for Front Desks",
+    "links": [
+      {
+        "id": "guest-call-script",
+        "placement": "After script and replies"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/commercial-hvac-maintenance-cold-call-script/": {
+    "name": "Commercial HVAC Cold Call Script for Maintenance Contracts",
+    "links": [
+      {
+        "id": "hvac-call-script",
+        "placement": "After script and replies"
       }
     ]
   }
