@@ -1,78 +1,84 @@
 {
   "CT-R110": {
     "title": "Subcontractor Cold Call Script | How to Get on a General Contractor’s Bid List",
-    "headline": "How to get on the bid list",
-    "caption": "When the regular crews are busy, which jobs go to a new subcontractor?",
-    "note": "Check back after Thursday’s review.",
+    "headline": "Get on the bid list",
+    "caption": "Kim has an office renovation coming up. Which two projects should Alex show her?",
+    "note": "Complete the registration before Thursday.",
     "cues": [
       {
         "start": 0,
-        "end": 4.2,
+        "end": 3.15,
+        "who": "Host",
+        "text": "Want to get on a contractor’s bid list? Here’s the call!"
+      },
+      {
+        "start": 3.15,
+        "end": 7.2,
         "who": "Electrician",
         "text": "Hey Kim, it’s Alex over at Northline Electric. Do you handle the bids there?"
       },
       {
-        "start": 4.2,
-        "end": 7.95,
+        "start": 7.2,
+        "end": 10.1,
         "who": "Estimator",
-        "text": "I do, yeah. We’ve already got two crews we use, though."
+        "text": "Yeah, that’s me. What kind of work do you guys do?"
       },
       {
-        "start": 7.95,
-        "end": 10.2,
+        "start": 10.1,
+        "end": 13.7,
         "who": "Electrician",
-        "text": "Sure. What if they’re both booked?"
+        "text": "Mostly commercial. What sort of job would you try a new crew on?"
       },
       {
-        "start": 10.2,
-        "end": 15.2,
+        "start": 13.7,
+        "end": 17.65,
         "who": "Estimator",
-        "text": "Depends on the job. For a small office renovation, I’d try somebody new."
+        "text": "Small office renos, for sure. I’ve actually got one coming up."
       },
       {
-        "start": 15.2,
-        "end": 19.55,
+        "start": 17.65,
+        "end": 21.95,
         "who": "Electrician",
         "text": "Oh, we just finished two of those in Calgary. Want me to send over a couple of photos?"
       },
       {
-        "start": 19.55,
-        "end": 23.05,
+        "start": 21.95,
+        "end": 25.4,
         "who": "Estimator",
         "text": "Yeah, could you include the size of each job and the areas you cover?"
       },
       {
-        "start": 23.05,
-        "end": 25.4,
+        "start": 25.4,
+        "end": 27.6,
         "who": "Electrician",
         "text": "Absolutely. Where should I send that?"
       },
       {
-        "start": 25.4,
-        "end": 29.65,
+        "start": 27.6,
+        "end": 31.8,
         "who": "Estimator",
         "text": "Use the trade registration page on our site. I check it every Thursday."
       },
       {
-        "start": 29.65,
-        "end": 32.45,
+        "start": 31.8,
+        "end": 34.3,
         "who": "Electrician",
         "text": "Okay, I’ll get it in tomorrow. Thanks, Kim."
       }
     ],
-    "src": "/assets/video/roleplays/01-CallTeam-Calls-subcontractor",
-    "time": "0:35",
+    "src": "/assets/video/roleplays/01-CallTeam-On-Call-subcontractor",
+    "time": "0:36",
     "schema": {
       "@context": "https://schema.org",
       "@type": "VideoObject",
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/subcontractor-cold-call-script-general-contractors/#sales-role-play",
       "name": "Subcontractor Cold Call Script | How to Get on a General Contractor’s Bid List",
       "description": "Calling a general contractor to get on the bid list? A useful first call can end with two project examples and a review date. In this subcontractor cold call, an electrical contractor asks a Calgary estimator when an additional crew would be considered.",
-      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/01-CallTeam-Calls-subcontractor.jpg",
+      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/01-CallTeam-On-Call-subcontractor.jpg",
       "uploadDate": "2026-12-17",
-      "duration": "PT35.45S",
-      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/01-CallTeam-Calls-subcontractor.mp4",
-      "transcript": "Electrician — Hey Kim, it’s Alex over at Northline Electric. Do you handle the bids there?\nEstimator — I do, yeah. We’ve already got two crews we use, though.\nElectrician — Sure. What if they’re both booked?\nEstimator — Depends on the job. For a small office renovation, I’d try somebody new.\nElectrician — Oh, we just finished two of those in Calgary. Want me to send over a couple of photos?\nEstimator — Yeah, could you include the size of each job and the areas you cover?\nElectrician — Absolutely. Where should I send that?\nEstimator — Use the trade registration page on our site. I check it every Thursday.\nElectrician — Okay, I’ll get it in tomorrow. Thanks, Kim.",
+      "duration": "PT36.3S",
+      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/01-CallTeam-On-Call-subcontractor.mp4",
+      "transcript": "Host — Want to get on a contractor’s bid list? Here’s the call!\nElectrician — Hey Kim, it’s Alex over at Northline Electric. Do you handle the bids there?\nEstimator — Yeah, that’s me. What kind of work do you guys do?\nElectrician — Mostly commercial. What sort of job would you try a new crew on?\nEstimator — Small office renos, for sure. I’ve actually got one coming up.\nElectrician — Oh, we just finished two of those in Calgary. Want me to send over a couple of photos?\nEstimator — Yeah, could you include the size of each job and the areas you cover?\nElectrician — Absolutely. Where should I send that?\nEstimator — Use the trade registration page on our site. I check it every Thursday.\nElectrician — Okay, I’ll get it in tomorrow. Thanks, Kim.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://www.callteam.ca/#organization"
@@ -90,72 +96,78 @@
     "cues": [
       {
         "start": 0,
-        "end": 5.95,
+        "end": 4.0,
+        "who": "Host",
+        "text": "Want a busy parts manager to say yes to a meeting? Try this!"
+      },
+      {
+        "start": 4.0,
+        "end": 9.8,
         "who": "Supplier",
         "text": "Hey, Sam here from West Parts. If a mechanic needs a part you don’t have, are you the one who tracks it down?"
       },
       {
-        "start": 5.95,
-        "end": 9.4,
+        "start": 9.8,
+        "end": 13.25,
         "who": "Parts manager",
         "text": "I am, yeah. But we’ve already got two suppliers."
       },
       {
-        "start": 9.4,
-        "end": 12.15,
+        "start": 13.25,
+        "end": 15.95,
         "who": "Supplier",
         "text": "Right. If they’re both out, can you go to somebody else?"
       },
       {
-        "start": 12.15,
-        "end": 16.75,
+        "start": 15.95,
+        "end": 20.5,
         "who": "Parts manager",
         "text": "We can. Actually, we lost a whole day last week trying to get a pump seal."
       },
       {
-        "start": 16.75,
-        "end": 18.15,
+        "start": 20.5,
+        "end": 21.85,
         "who": "Supplier",
         "text": "Oh, what happened there?"
       },
       {
-        "start": 18.15,
-        "end": 22.3,
+        "start": 21.85,
+        "end": 25.9,
         "who": "Parts manager",
         "text": "We had a mechanic sitting around, and neither place could tell us when it’d get here."
       },
       {
-        "start": 22.3,
-        "end": 26.95,
+        "start": 25.9,
+        "end": 30.55,
         "who": "Supplier",
         "text": "Got ten minutes Thursday? We could pull up that seal and see how fast we could get one to you."
       },
       {
-        "start": 26.95,
-        "end": 30.45,
+        "start": 30.55,
+        "end": 34.0,
         "who": "Parts manager",
         "text": "Yeah, Thursday morning’s good. I’ll bring the part number."
       },
       {
-        "start": 30.45,
-        "end": 34.2,
+        "start": 34.0,
+        "end": 37.5,
         "who": "Supplier",
         "text": "Great. I’ll send you an invite for ten, and we’ll start there."
       }
     ],
-    "src": "/assets/video/roleplays/02-CallTeam-Calls-appointment-setting",
-    "time": "0:37",
+    "src": "/assets/video/roleplays/02-CallTeam-On-Call-appointment-setting",
+    "time": "0:39",
     "schema": {
       "@context": "https://schema.org",
       "@type": "VideoObject",
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/b2b-appointment-setting-cold-call-script/#sales-role-play",
       "name": "B2B Appointment Setting Cold Call | Turn “We Have Suppliers” Into a Meeting",
       "description": "A B2B appointment setting call gets easier when the invitation has a clear purpose. In this example an industrial parts supplier calls a branch that already has two vendors. The manager agrees to ten minutes because the rep offers to work through a specific repair delay.",
-      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/02-CallTeam-Calls-appointment-setting.jpg",
+      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/02-CallTeam-On-Call-appointment-setting.jpg",
       "uploadDate": "2026-12-17",
-      "duration": "PT37.2S",
-      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/02-CallTeam-Calls-appointment-setting.mp4",
-      "transcript": "Supplier — Hey, Sam here from West Parts. If a mechanic needs a part you don’t have, are you the one who tracks it down?\nParts manager — I am, yeah. But we’ve already got two suppliers.\nSupplier — Right. If they’re both out, can you go to somebody else?\nParts manager — We can. Actually, we lost a whole day last week trying to get a pump seal.\nSupplier — Oh, what happened there?\nParts manager — We had a mechanic sitting around, and neither place could tell us when it’d get here.\nSupplier — Got ten minutes Thursday? We could pull up that seal and see how fast we could get one to you.\nParts manager — Yeah, Thursday morning’s good. I’ll bring the part number.\nSupplier — Great. I’ll send you an invite for ten, and we’ll start there.",
+      "duration": "PT39.5S",
+      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/02-CallTeam-On-Call-appointment-setting.mp4",
+      "transcript": "Host — Want a busy parts manager to say yes to a meeting? Try this!\nSupplier — Hey, Sam here from West Parts. If a mechanic needs a part you don’t have, are you the one who tracks it down?\nParts manager — I am, yeah. But we’ve already got two suppliers.\nSupplier — Right. If they’re both out, can you go to somebody else?\nParts manager — We can. Actually, we lost a whole day last week trying to get a pump seal.\nSupplier — Oh, what happened there?\nParts manager — We had a mechanic sitting around, and neither place could tell us when it’d get here.\nSupplier — Got ten minutes Thursday? We could pull up that seal and see how fast we could get one to you.\nParts manager — Yeah, Thursday morning’s good. I’ll bring the part number.\nSupplier — Great. I’ll send you an invite for ten, and we’ll start there.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://www.callteam.ca/#organization"
@@ -173,72 +185,78 @@
     "cues": [
       {
         "start": 0,
-        "end": 4.55,
+        "end": 3.45,
+        "who": "Host",
+        "text": "How do you book a crew when they’ve got a favourite hotel? Try this."
+      },
+      {
+        "start": 3.45,
+        "end": 7.85,
         "who": "Hotel rep",
         "text": "Hey, this is Alex at the Park Hotel. Do you book rooms for the crews coming out to the plant?"
       },
       {
-        "start": 4.55,
-        "end": 7.15,
+        "start": 7.85,
+        "end": 10.4,
         "who": "Travel coordinator",
         "text": "Yeah, but we already have a hotel we use."
       },
       {
-        "start": 7.15,
-        "end": 8.55,
+        "start": 10.4,
+        "end": 11.75,
         "who": "Hotel rep",
         "text": "What do you do when they’re full?"
       },
       {
-        "start": 8.55,
-        "end": 13.9,
+        "start": 11.75,
+        "end": 16.9,
         "who": "Travel coordinator",
         "text": "Oh, last time we had guys all over town. Picking everybody up in the morning was a mess."
       },
       {
-        "start": 13.9,
-        "end": 15.55,
+        "start": 16.9,
+        "end": 18.5,
         "who": "Hotel rep",
         "text": "When’s the next crew coming in?"
       },
       {
-        "start": 15.55,
-        "end": 19.4,
+        "start": 18.5,
+        "end": 22.3,
         "who": "Travel coordinator",
         "text": "First Monday in May. We’ll need six rooms for four nights."
       },
       {
-        "start": 19.4,
-        "end": 21.95,
+        "start": 22.3,
+        "end": 24.5,
         "who": "Hotel rep",
         "text": "Okay. Are they bringing work trucks?"
       },
       {
-        "start": 21.95,
-        "end": 25.5,
+        "start": 24.5,
+        "end": 28.05,
         "who": "Travel coordinator",
         "text": "Two of them, with trailers. Have you got room for those?"
       },
       {
-        "start": 25.5,
-        "end": 30.0,
+        "start": 28.05,
+        "end": 32.3,
         "who": "Hotel rep",
         "text": "Let me check the parking lot first. Then I’ll check those dates and get you a rate."
       }
     ],
-    "src": "/assets/video/roleplays/03-CallTeam-Calls-hotel-sales",
-    "time": "0:33",
+    "src": "/assets/video/roleplays/03-CallTeam-On-Call-hotel-sales",
+    "time": "0:34",
     "schema": {
       "@context": "https://schema.org",
       "@type": "VideoObject",
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/#sales-role-play",
       "name": "Hotel Sales Cold Call Script for Corporate Accounts | Win Overflow Room Nights",
       "description": "How do you win corporate hotel accounts when a company already has a preferred property? This hotel sales role-play starts with overflow demand. A travel coordinator wants six rooms for four nights and space to park two work trucks with trailers.",
-      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/03-CallTeam-Calls-hotel-sales.jpg",
+      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/03-CallTeam-On-Call-hotel-sales.jpg",
       "uploadDate": "2026-12-17",
-      "duration": "PT33.0S",
-      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/03-CallTeam-Calls-hotel-sales.mp4",
-      "transcript": "Hotel rep — Hey, this is Alex at the Park Hotel. Do you book rooms for the crews coming out to the plant?\nTravel coordinator — Yeah, but we already have a hotel we use.\nHotel rep — What do you do when they’re full?\nTravel coordinator — Oh, last time we had guys all over town. Picking everybody up in the morning was a mess.\nHotel rep — When’s the next crew coming in?\nTravel coordinator — First Monday in May. We’ll need six rooms for four nights.\nHotel rep — Okay. Are they bringing work trucks?\nTravel coordinator — Two of them, with trailers. Have you got room for those?\nHotel rep — Let me check the parking lot first. Then I’ll check those dates and get you a rate.",
+      "duration": "PT34.3S",
+      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/03-CallTeam-On-Call-hotel-sales.mp4",
+      "transcript": "Host — How do you book a crew when they’ve got a favourite hotel? Try this.\nHotel rep — Hey, this is Alex at the Park Hotel. Do you book rooms for the crews coming out to the plant?\nTravel coordinator — Yeah, but we already have a hotel we use.\nHotel rep — What do you do when they’re full?\nTravel coordinator — Oh, last time we had guys all over town. Picking everybody up in the morning was a mess.\nHotel rep — When’s the next crew coming in?\nTravel coordinator — First Monday in May. We’ll need six rooms for four nights.\nHotel rep — Okay. Are they bringing work trucks?\nTravel coordinator — Two of them, with trailers. Have you got room for those?\nHotel rep — Let me check the parking lot first. Then I’ll check those dates and get you a rate.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://www.callteam.ca/#organization"
@@ -256,72 +274,78 @@
     "cues": [
       {
         "start": 0,
-        "end": 5.1,
+        "end": 3.6,
+        "who": "Host",
+        "text": "Selling an AI receptionist? Start with the call it can’t handle."
+      },
+      {
+        "start": 3.6,
+        "end": 8.55,
         "who": "Sales rep",
         "text": "Hi, it’s Jordan from West Voice. If I called after you close tonight, would I get somebody?"
       },
       {
-        "start": 5.1,
-        "end": 8.8,
+        "start": 8.55,
+        "end": 12.25,
         "who": "Service manager",
         "text": "Voicemail. Look, our customers want to talk to a person."
       },
       {
-        "start": 8.8,
-        "end": 12.0,
+        "start": 12.25,
+        "end": 15.4,
         "who": "Sales rep",
         "text": "Yeah, I get that. Who could actually take a call at nine tonight?"
       },
       {
-        "start": 12.0,
-        "end": 15.0,
+        "start": 15.4,
+        "end": 18.35,
         "who": "Service manager",
         "text": "We’ve got somebody on call, but that’s just for emergencies."
       },
       {
-        "start": 15.0,
-        "end": 17.1,
+        "start": 18.35,
+        "end": 20.4,
         "who": "Sales rep",
         "text": "What sort of calls can wait till morning?"
       },
       {
-        "start": 17.1,
-        "end": 20.0,
+        "start": 20.4,
+        "end": 23.25,
         "who": "Service manager",
         "text": "Mostly people asking where their delivery is."
       },
       {
-        "start": 20.0,
-        "end": 25.15,
+        "start": 23.25,
+        "end": 28.4,
         "who": "Sales rep",
         "text": "Okay. How about we try a delivery question in the demo, and then you ask to speak to someone?"
       },
       {
-        "start": 25.15,
-        "end": 27.4,
+        "start": 28.4,
+        "end": 30.6,
         "who": "Service manager",
         "text": "And what happens if nobody picks up?"
       },
       {
-        "start": 27.4,
-        "end": 32.05,
+        "start": 30.6,
+        "end": 34.8,
         "who": "Sales rep",
         "text": "Good question. Let’s try that too. You can tell me what you’d want the customer to hear."
       }
     ],
-    "src": "/assets/video/roleplays/04-CallTeam-Calls-ai-voice-agent",
-    "time": "0:35",
+    "src": "/assets/video/roleplays/04-CallTeam-On-Call-ai-voice-agent",
+    "time": "0:36",
     "schema": {
       "@context": "https://schema.org",
       "@type": "VideoObject",
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/ai-voice-agent-cold-call-script/#sales-role-play",
       "name": "How to Sell AI Voice Agents | Cold Call Script for “We Want a Human”",
       "description": "When you sell AI voice agents, “our customers want a human” is a useful design question. This cold call shows how to uncover the actual after-hours process and propose a demo that includes a request for a person.",
-      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/04-CallTeam-Calls-ai-voice-agent.jpg",
+      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/04-CallTeam-On-Call-ai-voice-agent.jpg",
       "uploadDate": "2026-12-17",
-      "duration": "PT35.05S",
-      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/04-CallTeam-Calls-ai-voice-agent.mp4",
-      "transcript": "Sales rep — Hi, it’s Jordan from West Voice. If I called after you close tonight, would I get somebody?\nService manager — Voicemail. Look, our customers want to talk to a person.\nSales rep — Yeah, I get that. Who could actually take a call at nine tonight?\nService manager — We’ve got somebody on call, but that’s just for emergencies.\nSales rep — What sort of calls can wait till morning?\nService manager — Mostly people asking where their delivery is.\nSales rep — Okay. How about we try a delivery question in the demo, and then you ask to speak to someone?\nService manager — And what happens if nobody picks up?\nSales rep — Good question. Let’s try that too. You can tell me what you’d want the customer to hear.",
+      "duration": "PT36.8S",
+      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/04-CallTeam-On-Call-ai-voice-agent.mp4",
+      "transcript": "Host — Selling an AI receptionist? Start with the call it can’t handle.\nSales rep — Hi, it’s Jordan from West Voice. If I called after you close tonight, would I get somebody?\nService manager — Voicemail. Look, our customers want to talk to a person.\nSales rep — Yeah, I get that. Who could actually take a call at nine tonight?\nService manager — We’ve got somebody on call, but that’s just for emergencies.\nSales rep — What sort of calls can wait till morning?\nService manager — Mostly people asking where their delivery is.\nSales rep — Okay. How about we try a delivery question in the demo, and then you ask to speak to someone?\nService manager — And what happens if nobody picks up?\nSales rep — Good question. Let’s try that too. You can tell me what you’d want the customer to hear.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://www.callteam.ca/#organization"
@@ -339,66 +363,72 @@
     "cues": [
       {
         "start": 0,
-        "end": 4.5,
+        "end": 3.4,
+        "who": "Host",
+        "text": "Calling a property owner who won’t sell? Here’s what to offer."
+      },
+      {
+        "start": 3.4,
+        "end": 7.75,
         "who": "Broker",
         "text": "Hi Dana, Chris here with West Realty. Is the warehouse on Lake Street yours?"
       },
       {
-        "start": 4.5,
-        "end": 7.85,
+        "start": 7.75,
+        "end": 11.05,
         "who": "Property owner",
         "text": "Yeah. If you’re asking if we’d sell, we’re holding on to it."
       },
       {
-        "start": 7.85,
-        "end": 11.75,
+        "start": 11.05,
+        "end": 14.65,
         "who": "Broker",
         "text": "Got it. Would it help to see what the building down the street just sold for?"
       },
       {
-        "start": 11.75,
-        "end": 15.7,
+        "start": 14.65,
+        "end": 18.55,
         "who": "Property owner",
         "text": "Maybe. My partner was wondering how big that one was compared to ours."
       },
       {
-        "start": 15.7,
-        "end": 19.2,
+        "start": 18.55,
+        "end": 22.0,
         "who": "Broker",
         "text": "So, the sale price and the square footage? Would that do it?"
       },
       {
-        "start": 19.2,
-        "end": 22.75,
+        "start": 22.0,
+        "end": 25.5,
         "who": "Property owner",
         "text": "Yeah, just email it over. We don’t need to sit down or anything."
       },
       {
-        "start": 22.75,
-        "end": 26.85,
+        "start": 25.5,
+        "end": 29.6,
         "who": "Broker",
         "text": "Sure, I’ll double-check the numbers and send you the record so you can see where they came from."
       },
       {
-        "start": 26.85,
-        "end": 28.85,
+        "start": 29.6,
+        "end": 31.35,
         "who": "Property owner",
         "text": "That’d be great. Thanks."
       }
     ],
-    "src": "/assets/video/roleplays/05-CallTeam-Calls-commercial-property",
-    "time": "0:31",
+    "src": "/assets/video/roleplays/05-CallTeam-On-Call-commercial-property",
+    "time": "0:33",
     "schema": {
       "@context": "https://schema.org",
       "@type": "VideoObject",
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/commercial-real-estate-cold-calling-script-property-owners/#sales-role-play",
       "name": "Commercial Real Estate Cold Calling Script | What to Say to a Property Owner",
       "description": "Calling a commercial property owner who has no plans to sell? This commercial real estate cold call shows how to confirm you have the right contact, hear the decision to hold and offer one useful piece of market information.",
-      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/05-CallTeam-Calls-commercial-property.jpg",
+      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/05-CallTeam-On-Call-commercial-property.jpg",
       "uploadDate": "2026-12-17",
-      "duration": "PT31.85S",
-      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/05-CallTeam-Calls-commercial-property.mp4",
-      "transcript": "Broker — Hi Dana, Chris here with West Realty. Is the warehouse on Lake Street yours?\nProperty owner — Yeah. If you’re asking if we’d sell, we’re holding on to it.\nBroker — Got it. Would it help to see what the building down the street just sold for?\nProperty owner — Maybe. My partner was wondering how big that one was compared to ours.\nBroker — So, the sale price and the square footage? Would that do it?\nProperty owner — Yeah, just email it over. We don’t need to sit down or anything.\nBroker — Sure, I’ll double-check the numbers and send you the record so you can see where they came from.\nProperty owner — That’d be great. Thanks.",
+      "duration": "PT33.35S",
+      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/05-CallTeam-On-Call-commercial-property.mp4",
+      "transcript": "Host — Calling a property owner who won’t sell? Here’s what to offer.\nBroker — Hi Dana, Chris here with West Realty. Is the warehouse on Lake Street yours?\nProperty owner — Yeah. If you’re asking if we’d sell, we’re holding on to it.\nBroker — Got it. Would it help to see what the building down the street just sold for?\nProperty owner — Maybe. My partner was wondering how big that one was compared to ours.\nBroker — So, the sale price and the square footage? Would that do it?\nProperty owner — Yeah, just email it over. We don’t need to sit down or anything.\nBroker — Sure, I’ll double-check the numbers and send you the record so you can see where they came from.\nProperty owner — That’d be great. Thanks.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://www.callteam.ca/#organization"
@@ -416,72 +446,78 @@
     "cues": [
       {
         "start": 0,
-        "end": 5.8,
+        "end": 3.85,
+        "who": "Host",
+        "text": "Freight brokers, when’s the best time to call a shipper? Listen for two dates."
+      },
+      {
+        "start": 3.85,
+        "end": 9.5,
         "who": "Freight broker",
         "text": "Hey Pat, Lee here at River Freight. We run dry vans out of Columbus. How do you pick new brokers?"
       },
       {
-        "start": 5.8,
-        "end": 8.85,
+        "start": 9.5,
+        "end": 12.55,
         "who": "Shipper",
         "text": "We’ve got brokers already. We bid in March."
       },
       {
-        "start": 8.85,
-        "end": 11.65,
+        "start": 12.55,
+        "end": 15.3,
         "who": "Freight broker",
         "text": "Okay, and when do you decide who gets invited?"
       },
       {
-        "start": 11.65,
-        "end": 15.45,
+        "start": 15.3,
+        "end": 19.05,
         "who": "Shipper",
         "text": "Early February, usually. Purchasing sends everything out."
       },
       {
-        "start": 15.45,
-        "end": 17.65,
+        "start": 19.05,
+        "end": 21.2,
         "who": "Freight broker",
         "text": "Is there a lane where you could use another truck?"
       },
       {
-        "start": 17.65,
-        "end": 21.25,
+        "start": 21.2,
+        "end": 24.5,
         "who": "Shipper",
         "text": "Columbus to Indianapolis. Fridays are tough."
       },
       {
-        "start": 21.25,
-        "end": 24.0,
+        "start": 24.5,
+        "end": 27.2,
         "who": "Freight broker",
         "text": "What would you want to see from me before you put that list together?"
       },
       {
-        "start": 24.0,
-        "end": 29.7,
+        "start": 27.2,
+        "end": 32.85,
         "who": "Shipper",
         "text": "Let me know what you can cover on Fridays, and send two references. Rates are due March fifteenth."
       },
       {
-        "start": 29.7,
-        "end": 34.5,
+        "start": 32.85,
+        "end": 37.4,
         "who": "Freight broker",
         "text": "I’ll check with dispatch and get you both references in January. Thanks, Pat."
       }
     ],
-    "src": "/assets/video/roleplays/06-CallTeam-Calls-freight-broker",
-    "time": "0:37",
+    "src": "/assets/video/roleplays/06-CallTeam-On-Call-freight-broker",
+    "time": "0:39",
     "schema": {
       "@context": "https://schema.org",
       "@type": "VideoObject",
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/freight-broker-cold-call-script-shipper-bid-list/#sales-role-play",
       "name": "Freight Broker Cold Call Script | How to Get on a Shipper’s Bid List",
       "description": "A freight broker can call a shipper in the right month and still miss the bid list. In this dry van sales call, the shipper says March. One follow-up question reveals that purchasing chooses the bidders in early February.",
-      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/06-CallTeam-Calls-freight-broker.jpg",
+      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/06-CallTeam-On-Call-freight-broker.jpg",
       "uploadDate": "2026-12-17",
-      "duration": "PT37.5S",
-      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/06-CallTeam-Calls-freight-broker.mp4",
-      "transcript": "Freight broker — Hey Pat, Lee here at River Freight. We run dry vans out of Columbus. How do you pick new brokers?\nShipper — We’ve got brokers already. We bid in March.\nFreight broker — Okay, and when do you decide who gets invited?\nShipper — Early February, usually. Purchasing sends everything out.\nFreight broker — Is there a lane where you could use another truck?\nShipper — Columbus to Indianapolis. Fridays are tough.\nFreight broker — What would you want to see from me before you put that list together?\nShipper — Let me know what you can cover on Fridays, and send two references. Rates are due March fifteenth.\nFreight broker — I’ll check with dispatch and get you both references in January. Thanks, Pat.",
+      "duration": "PT39.4S",
+      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/06-CallTeam-On-Call-freight-broker.mp4",
+      "transcript": "Host — Freight brokers, when’s the best time to call a shipper? Listen for two dates.\nFreight broker — Hey Pat, Lee here at River Freight. We run dry vans out of Columbus. How do you pick new brokers?\nShipper — We’ve got brokers already. We bid in March.\nFreight broker — Okay, and when do you decide who gets invited?\nShipper — Early February, usually. Purchasing sends everything out.\nFreight broker — Is there a lane where you could use another truck?\nShipper — Columbus to Indianapolis. Fridays are tough.\nFreight broker — What would you want to see from me before you put that list together?\nShipper — Let me know what you can cover on Fridays, and send two references. Rates are due March fifteenth.\nFreight broker — I’ll check with dispatch and get you both references in January. Thanks, Pat.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://www.callteam.ca/#organization"
@@ -499,72 +535,78 @@
     "cues": [
       {
         "start": 0,
-        "end": 4.6,
+        "end": 3.2,
+        "who": "Host",
+        "text": "Recruiters, the job’s open. Can you actually send a candidate?"
+      },
+      {
+        "start": 3.2,
+        "end": 7.45,
         "who": "Recruiter",
         "text": "Hi, it’s Ryan at Summit Staffing. Are you still looking for a network contractor?"
       },
       {
-        "start": 4.6,
-        "end": 8.05,
+        "start": 7.45,
+        "end": 10.9,
         "who": "Hiring manager",
         "text": "We are. We’ve got a changeover coming up on the weekend."
       },
       {
-        "start": 8.05,
-        "end": 10.8,
+        "start": 10.9,
+        "end": 13.6,
         "who": "Recruiter",
         "text": "What would they need to handle on their own that first week?"
       },
       {
-        "start": 10.8,
-        "end": 14.6,
+        "start": 13.6,
+        "end": 17.35,
         "who": "Hiring manager",
         "text": "They’d run the changeover, then walk the help desk through it Monday morning."
       },
       {
-        "start": 14.6,
-        "end": 17.75,
+        "start": 17.35,
+        "end": 20.25,
         "who": "Recruiter",
         "text": "Okay. Can you take candidates from an outside recruiter?"
       },
       {
-        "start": 17.75,
-        "end": 20.15,
+        "start": 20.25,
+        "end": 22.6,
         "who": "Hiring manager",
         "text": "Only if they’re on our approved list."
       },
       {
-        "start": 20.15,
-        "end": 22.7,
+        "start": 22.6,
+        "end": 25.15,
         "who": "Recruiter",
         "text": "When do you open that list up to new agencies?"
       },
       {
-        "start": 22.7,
-        "end": 27.6,
+        "start": 25.15,
+        "end": 30.0,
         "who": "Hiring manager",
         "text": "September. You’d go through purchasing. Please don’t send candidates straight to me."
       },
       {
-        "start": 27.6,
-        "end": 31.85,
+        "start": 30.0,
+        "end": 34.0,
         "who": "Recruiter",
         "text": "Got it. I’ll check with purchasing in September. Thanks for explaining that."
       }
     ],
-    "src": "/assets/video/roleplays/07-CallTeam-Calls-it-staffing",
-    "time": "0:34",
+    "src": "/assets/video/roleplays/07-CallTeam-On-Call-it-staffing",
+    "time": "0:36",
     "schema": {
       "@context": "https://schema.org",
       "@type": "VideoObject",
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/it-staffing-cold-call-script-hiring-managers/#sales-role-play",
       "name": "IT Staffing Cold Call Script | How to Qualify a Hiring Manager Before Sending CVs",
       "description": "A job posting can tell a recruiter which role is open. It rarely tells you whether the hiring manager can accept a submission from your agency. This IT staffing business development call separates those two questions before the recruiter sends a résumé.",
-      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/07-CallTeam-Calls-it-staffing.jpg",
+      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/07-CallTeam-On-Call-it-staffing.jpg",
       "uploadDate": "2026-12-17",
-      "duration": "PT34.85S",
-      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/07-CallTeam-Calls-it-staffing.mp4",
-      "transcript": "Recruiter — Hi, it’s Ryan at Summit Staffing. Are you still looking for a network contractor?\nHiring manager — We are. We’ve got a changeover coming up on the weekend.\nRecruiter — What would they need to handle on their own that first week?\nHiring manager — They’d run the changeover, then walk the help desk through it Monday morning.\nRecruiter — Okay. Can you take candidates from an outside recruiter?\nHiring manager — Only if they’re on our approved list.\nRecruiter — When do you open that list up to new agencies?\nHiring manager — September. You’d go through purchasing. Please don’t send candidates straight to me.\nRecruiter — Got it. I’ll check with purchasing in September. Thanks for explaining that.",
+      "duration": "PT36.0S",
+      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/07-CallTeam-On-Call-it-staffing.mp4",
+      "transcript": "Host — Recruiters, the job’s open. Can you actually send a candidate?\nRecruiter — Hi, it’s Ryan at Summit Staffing. Are you still looking for a network contractor?\nHiring manager — We are. We’ve got a changeover coming up on the weekend.\nRecruiter — What would they need to handle on their own that first week?\nHiring manager — They’d run the changeover, then walk the help desk through it Monday morning.\nRecruiter — Okay. Can you take candidates from an outside recruiter?\nHiring manager — Only if they’re on our approved list.\nRecruiter — When do you open that list up to new agencies?\nHiring manager — September. You’d go through purchasing. Please don’t send candidates straight to me.\nRecruiter — Got it. I’ll check with purchasing in September. Thanks for explaining that.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://www.callteam.ca/#organization"
@@ -582,78 +624,84 @@
     "cues": [
       {
         "start": 0,
-        "end": 4.55,
+        "end": 3.0,
+        "who": "Host",
+        "text": "How do you sell a security review when they just had one?"
+      },
+      {
+        "start": 3.0,
+        "end": 7.4,
         "who": "Sales rep",
         "text": "Hi, it’s Chris with North Ridge. Are you the one who sets up the annual security review?"
       },
       {
-        "start": 4.55,
-        "end": 7.7,
+        "start": 7.4,
+        "end": 10.55,
         "who": "IT director",
         "text": "I am, but our provider looks after security."
       },
       {
-        "start": 7.7,
-        "end": 10.8,
+        "start": 10.55,
+        "end": 13.6,
         "who": "Sales rep",
         "text": "Do they do the review too, or does somebody else come in for that?"
       },
       {
-        "start": 10.8,
-        "end": 14.1,
+        "start": 13.6,
+        "end": 16.85,
         "who": "IT director",
         "text": "We use a separate firm. They just finished last month."
       },
       {
-        "start": 14.1,
-        "end": 17.25,
+        "start": 16.85,
+        "end": 19.95,
         "who": "Sales rep",
         "text": "Has anything come up since then that you wish you’d asked them about?"
       },
       {
-        "start": 17.25,
-        "end": 21.55,
+        "start": 19.95,
+        "end": 24.2,
         "who": "IT director",
         "text": "Actually, finance just got a whole new set of questions from our insurance company."
       },
       {
-        "start": 21.55,
-        "end": 23.0,
+        "start": 24.2,
+        "end": 25.65,
         "who": "Sales rep",
         "text": "When do they need those back?"
       },
       {
-        "start": 23.0,
-        "end": 24.9,
+        "start": 25.65,
+        "end": 27.5,
         "who": "IT director",
         "text": "Before we renew in June."
       },
       {
-        "start": 24.9,
-        "end": 29.95,
+        "start": 27.5,
+        "end": 32.5,
         "who": "Sales rep",
         "text": "Could we get our assessment lead on for fifteen minutes? We could figure out what to ask the reviewer."
       },
       {
-        "start": 29.95,
-        "end": 32.65,
+        "start": 32.5,
+        "end": 34.9,
         "who": "IT director",
         "text": "Yeah, could you include our finance lead too?"
       }
     ],
-    "src": "/assets/video/roleplays/08-CallTeam-Calls-cybersecurity",
-    "time": "0:35",
+    "src": "/assets/video/roleplays/08-CallTeam-On-Call-cybersecurity",
+    "time": "0:36",
     "schema": {
       "@context": "https://schema.org",
       "@type": "VideoObject",
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/cybersecurity-risk-assessment-cold-call-script/#sales-role-play",
       "name": "Cybersecurity Cold Call Script | Handle “Our IT Provider Covers That”",
       "description": "How do you respond when an IT director says their existing provider handles cybersecurity? This B2B sales training example shows how to ask about the purpose of a review, the people involved and the next business deadline without criticizing the incumbent.",
-      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/08-CallTeam-Calls-cybersecurity.jpg",
+      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/08-CallTeam-On-Call-cybersecurity.jpg",
       "uploadDate": "2026-12-17",
-      "duration": "PT35.65S",
-      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/08-CallTeam-Calls-cybersecurity.mp4",
-      "transcript": "Sales rep — Hi, it’s Chris with North Ridge. Are you the one who sets up the annual security review?\nIT director — I am, but our provider looks after security.\nSales rep — Do they do the review too, or does somebody else come in for that?\nIT director — We use a separate firm. They just finished last month.\nSales rep — Has anything come up since then that you wish you’d asked them about?\nIT director — Actually, finance just got a whole new set of questions from our insurance company.\nSales rep — When do they need those back?\nIT director — Before we renew in June.\nSales rep — Could we get our assessment lead on for fifteen minutes? We could figure out what to ask the reviewer.\nIT director — Yeah, could you include our finance lead too?",
+      "duration": "PT36.9S",
+      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/08-CallTeam-On-Call-cybersecurity.mp4",
+      "transcript": "Host — How do you sell a security review when they just had one?\nSales rep — Hi, it’s Chris with North Ridge. Are you the one who sets up the annual security review?\nIT director — I am, but our provider looks after security.\nSales rep — Do they do the review too, or does somebody else come in for that?\nIT director — We use a separate firm. They just finished last month.\nSales rep — Has anything come up since then that you wish you’d asked them about?\nIT director — Actually, finance just got a whole new set of questions from our insurance company.\nSales rep — When do they need those back?\nIT director — Before we renew in June.\nSales rep — Could we get our assessment lead on for fifteen minutes? We could figure out what to ask the reviewer.\nIT director — Yeah, could you include our finance lead too?",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://www.callteam.ca/#organization"
@@ -671,60 +719,66 @@
     "cues": [
       {
         "start": 0,
-        "end": 5.4,
+        "end": 2.95,
+        "who": "Host",
+        "text": "Here’s how to sell warehouse space without overpromising."
+      },
+      {
+        "start": 2.95,
+        "end": 8.05,
         "who": "Logistics rep",
         "text": "Hi, it’s Sam at Summit Logistics. Did all the orders from your last sale make the Monday pickup?"
       },
       {
-        "start": 5.4,
-        "end": 8.3,
+        "start": 8.05,
+        "end": 10.7,
         "who": "Operations lead",
         "text": "Most of it. We’ve already got a warehouse, though."
       },
       {
-        "start": 8.3,
-        "end": 11.55,
+        "start": 10.7,
+        "end": 13.35,
         "who": "Logistics rep",
         "text": "Sure. What was left when you came in Tuesday?"
       },
       {
-        "start": 11.55,
-        "end": 15.45,
+        "start": 13.35,
+        "end": 17.2,
         "who": "Operations lead",
         "text": "About four hundred gift bundles. We pack those separately."
       },
       {
-        "start": 15.45,
-        "end": 18.25,
+        "start": 17.2,
+        "end": 19.95,
         "who": "Logistics rep",
         "text": "If we helped with those, what time could you get us the stock?"
       },
       {
-        "start": 18.25,
-        "end": 21.75,
+        "start": 19.95,
+        "end": 23.4,
         "who": "Operations lead",
         "text": "Noon at the earliest. And the truck leaves at four."
       },
       {
-        "start": 21.75,
-        "end": 26.75,
+        "start": 23.4,
+        "end": 28.35,
         "who": "Logistics rep",
         "text": "Okay, we pack eighty an hour. So we’d get through three hundred and twenty. We’d still be eighty short."
       },
       {
-        "start": 26.75,
-        "end": 29.25,
+        "start": 28.35,
+        "end": 30.8,
         "who": "Operations lead",
         "text": "What if we got it to you an hour earlier?"
       },
       {
-        "start": 29.25,
-        "end": 34.6,
+        "start": 30.8,
+        "end": 35.9,
         "who": "Logistics rep",
         "text": "That covers the packing. Let me check how long it takes to set up and load the truck before I say yes."
       }
     ],
-    "src": "/assets/video/roleplays/09-CallTeam-Calls-3pl-fulfillment",
+    "src": "/assets/video/roleplays/09-CallTeam-On-Call-3pl-fulfillment",
     "time": "0:37",
     "schema": {
       "@context": "https://schema.org",
@@ -732,11 +786,11 @@
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/3pl-fulfillment-cold-call-script/#sales-role-play",
       "name": "3PL Cold Calling Script | Sell Overflow Fulfillment to an Ecommerce Brand",
       "description": "When an ecommerce brand already has a 3PL, ask which orders missed the last carrier pickup. This fulfillment sales role-play follows one product type through a promotion and shows how to check whether an overflow warehouse could actually help.",
-      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/09-CallTeam-Calls-3pl-fulfillment.jpg",
+      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/09-CallTeam-On-Call-3pl-fulfillment.jpg",
       "uploadDate": "2026-12-17",
-      "duration": "PT37.6S",
-      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/09-CallTeam-Calls-3pl-fulfillment.mp4",
-      "transcript": "Logistics rep — Hi, it’s Sam at Summit Logistics. Did all the orders from your last sale make the Monday pickup?\nOperations lead — Most of it. We’ve already got a warehouse, though.\nLogistics rep — Sure. What was left when you came in Tuesday?\nOperations lead — About four hundred gift bundles. We pack those separately.\nLogistics rep — If we helped with those, what time could you get us the stock?\nOperations lead — Noon at the earliest. And the truck leaves at four.\nLogistics rep — Okay, we pack eighty an hour. So we’d get through three hundred and twenty. We’d still be eighty short.\nOperations lead — What if we got it to you an hour earlier?\nLogistics rep — That covers the packing. Let me check how long it takes to set up and load the truck before I say yes.",
+      "duration": "PT37.9S",
+      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/09-CallTeam-On-Call-3pl-fulfillment.mp4",
+      "transcript": "Host — Here’s how to sell warehouse space without overpromising.\nLogistics rep — Hi, it’s Sam at Summit Logistics. Did all the orders from your last sale make the Monday pickup?\nOperations lead — Most of it. We’ve already got a warehouse, though.\nLogistics rep — Sure. What was left when you came in Tuesday?\nOperations lead — About four hundred gift bundles. We pack those separately.\nLogistics rep — If we helped with those, what time could you get us the stock?\nOperations lead — Noon at the earliest. And the truck leaves at four.\nLogistics rep — Okay, we pack eighty an hour. So we’d get through three hundred and twenty. We’d still be eighty short.\nOperations lead — What if we got it to you an hour earlier?\nLogistics rep — That covers the packing. Let me check how long it takes to set up and load the truck before I say yes.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://www.callteam.ca/#organization"
@@ -754,78 +808,84 @@
     "cues": [
       {
         "start": 0,
-        "end": 4.5,
+        "end": 3.65,
+        "who": "Host",
+        "text": "How do you follow up by phone without sounding pushy? Try this!"
+      },
+      {
+        "start": 3.65,
+        "end": 8.0,
         "who": "Courier rep",
         "text": "Hey, it’s Alex at City Courier. I sent you a note about evening pickups."
       },
       {
-        "start": 4.5,
-        "end": 6.4,
+        "start": 8.0,
+        "end": 9.9,
         "who": "Warehouse lead",
         "text": "Oh, sorry, I didn’t see your email."
       },
       {
-        "start": 6.4,
-        "end": 10.75,
+        "start": 9.9,
+        "end": 14.2,
         "who": "Courier rep",
         "text": "No worries. If an order misses the last truck, how do you get it across town?"
       },
       {
-        "start": 10.75,
-        "end": 13.75,
+        "start": 14.2,
+        "end": 17.15,
         "who": "Warehouse lead",
         "text": "Usually one of the guys in the warehouse drives it over."
       },
       {
-        "start": 13.75,
-        "end": 15.35,
+        "start": 17.15,
+        "end": 18.7,
         "who": "Courier rep",
         "text": "Where’d you have to go last time?"
       },
       {
-        "start": 15.35,
-        "end": 19.1,
+        "start": 18.7,
+        "end": 22.25,
         "who": "Warehouse lead",
         "text": "Out to the airport. We had to get a part there by seven."
       },
       {
-        "start": 19.1,
-        "end": 20.8,
+        "start": 22.25,
+        "end": 23.9,
         "who": "Courier rep",
         "text": "What time was it ready to go?"
       },
       {
-        "start": 20.8,
-        "end": 22.65,
+        "start": 23.9,
+        "end": 25.7,
         "who": "Warehouse lead",
         "text": "Around five thirty, I think."
       },
       {
-        "start": 22.65,
-        "end": 26.85,
+        "start": 25.7,
+        "end": 29.65,
         "who": "Courier rep",
         "text": "Want me to check our evening route? I can send you a price and the latest pickup time."
       },
       {
-        "start": 26.85,
-        "end": 29.35,
+        "start": 29.65,
+        "end": 31.9,
         "who": "Warehouse lead",
         "text": "Yeah, please. That’d save us a drive."
       }
     ],
-    "src": "/assets/video/roleplays/10-CallTeam-Calls-unanswered-email",
-    "time": "0:32",
+    "src": "/assets/video/roleplays/10-CallTeam-On-Call-unanswered-email",
+    "time": "0:33",
     "schema": {
       "@context": "https://schema.org",
       "@type": "VideoObject",
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/cold-call-script-after-unanswered-sales-email/#sales-role-play",
       "name": "Cold Call After an Unanswered Sales Email | What to Say Instead of “Just Following Up”",
       "description": "What should you say when you call after a sales email gets no reply? Mention the topic once, then ask a question the buyer can answer without opening the message. This courier sales example turns an unread email into a specific request for pricing.",
-      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/10-CallTeam-Calls-unanswered-email.jpg",
+      "thumbnailUrl": "https://www.callteam.ca/assets/video/roleplays/10-CallTeam-On-Call-unanswered-email.jpg",
       "uploadDate": "2026-12-17",
-      "duration": "PT32.35S",
-      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/10-CallTeam-Calls-unanswered-email.mp4",
-      "transcript": "Courier rep — Hey, it’s Alex at City Courier. I sent you a note about evening pickups.\nWarehouse lead — Oh, sorry, I didn’t see your email.\nCourier rep — No worries. If an order misses the last truck, how do you get it across town?\nWarehouse lead — Usually one of the guys in the warehouse drives it over.\nCourier rep — Where’d you have to go last time?\nWarehouse lead — Out to the airport. We had to get a part there by seven.\nCourier rep — What time was it ready to go?\nWarehouse lead — Around five thirty, I think.\nCourier rep — Want me to check our evening route? I can send you a price and the latest pickup time.\nWarehouse lead — Yeah, please. That’d save us a drive.",
+      "duration": "PT33.9S",
+      "contentUrl": "https://www.callteam.ca/assets/video/roleplays/10-CallTeam-On-Call-unanswered-email.mp4",
+      "transcript": "Host — How do you follow up by phone without sounding pushy? Try this!\nCourier rep — Hey, it’s Alex at City Courier. I sent you a note about evening pickups.\nWarehouse lead — Oh, sorry, I didn’t see your email.\nCourier rep — No worries. If an order misses the last truck, how do you get it across town?\nWarehouse lead — Usually one of the guys in the warehouse drives it over.\nCourier rep — Where’d you have to go last time?\nWarehouse lead — Out to the airport. We had to get a part there by seven.\nCourier rep — What time was it ready to go?\nWarehouse lead — Around five thirty, I think.\nCourier rep — Want me to check our evening route? I can send you a price and the latest pickup time.\nWarehouse lead — Yeah, please. That’d save us a drive.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://www.callteam.ca/#organization"
