@@ -1,0 +1,19 @@
+{% set lesson = salesRolePlays[resource.id] %}
+<script type="application/ld+json">{{ lesson.schema | json | safe }}</script>
+<link rel="stylesheet" href="/assets/css/sales-role-play.css">
+<section class="ct-roleplay" id="sales-role-play" aria-labelledby="roleplay-heading">
+  <div class="ct-rp-copy">
+    <span>Practice call · {{ lesson.time }} · Simulated voices</span>
+    <h2 id="roleplay-heading">{{ lesson.headline | escape }}</h2>
+    <p>{{ lesson.caption | escape }}</p>
+    <details>
+      <summary>Read the call transcript</summary>
+      {% for cue in lesson.cues %}<p><strong>{{ cue.who | escape }}</strong> {{ cue.text | escape }}</p>{% endfor %}
+    </details>
+    <a href="{{ lesson.src }}.mp4" download>Download the practice video (MP4)</a>
+  </div>
+  <video controls playsinline preload="none" poster="{{ lesson.src }}.jpg" width="1280" height="720" aria-label="{{ lesson.title | escape }}">
+    <source src="{{ lesson.src }}.mp4" type="video/mp4">
+    <track kind="captions" srclang="en" label="English" src="{{ lesson.src }}.vtt">
+  </video>
+</section>

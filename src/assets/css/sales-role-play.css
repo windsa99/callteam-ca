@@ -1,0 +1,11 @@
+.ct-roleplay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(22px,4vw,58px);align-items:start;margin:0 auto;padding:40px 0;border-top:1px solid #dededb;color:var(--black);font:400 16px/1.55 Inter,Arial,sans-serif;scroll-margin-top:100px}
+body>.ct-roleplay{width:min(1120px,89%)}
+.ct-roleplay .ct-rp-copy>span{font:600 13px/1.5 Inter,Arial,sans-serif}
+.ct-roleplay .ct-rp-copy h2{font:900 clamp(26px,2.5vw,38px)/1.09 Archivo,Arial,sans-serif;letter-spacing:-.03em;margin:12px 0 15px;color:var(--black)}
+.ct-roleplay .ct-rp-copy p{color:inherit;margin:8px 0 14px;font-size:16px}
+.ct-roleplay video{width:100%;height:auto;display:block;border-radius:10px;aspect-ratio:16/9;background:#111}
+.ct-roleplay .ct-rp-copy a{display:inline-block;margin-top:14px;color:inherit;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:4px;font:600 14px/1.6 Inter,Arial,sans-serif}
+.ct-roleplay .ct-rp-copy details{border-block:1px solid #ddd;padding:0}
+.ct-roleplay .ct-rp-copy summary{cursor:pointer;padding:12px 0;font-weight:600}
+.ct-roleplay .ct-rp-copy details p strong{display:block;font-size:14px}
+@media(max-width:760px){.ct-roleplay{grid-template-columns:1fr;gap:20px;padding:28px 0}}

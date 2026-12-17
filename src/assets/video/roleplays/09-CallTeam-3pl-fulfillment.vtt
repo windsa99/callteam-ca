@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.600
+<v Operations lead>We already have a warehouse.</v>
+
+00:00:03.600 --> 00:00:10.600
+<v Logistics rep>Hi, Sam at Summit Logistics. Did every order from your last sale make the Monday pickup?</v>
+
+00:00:10.600 --> 00:00:13.900
+<v Operations lead>Most did. We already have a warehouse.</v>
+
+00:00:13.900 --> 00:00:17.200
+<v Logistics rep>What was still waiting on Tuesday morning?</v>
+
+00:00:17.200 --> 00:00:21.500
+<v Operations lead>About four hundred gift bundles. We pack those separately.</v>
+
+00:00:21.500 --> 00:00:24.500
+<v Logistics rep>When would the stock reach a second site?</v>
+
+00:00:24.500 --> 00:00:27.100
+<v Operations lead>Noon. The truck leaves at four.</v>
+
+00:00:27.100 --> 00:00:33.400
+<v Logistics rep>At eighty bundles an hour, we could pack three hundred and twenty. That leaves eighty.</v>
+
+00:00:33.400 --> 00:00:36.100
+<v Operations lead>Could an earlier delivery make it work?</v>
+
+00:00:36.100 --> 00:00:42.700
+<v Logistics rep>An extra hour covers the packing time. Let’s check setup and loading before we commit.</v>
+
+00:00:42.700 --> 00:00:49.500
+<v Coach>Four hours at eighty per hour leaves eighty bundles behind. An earlier start still needs a loading buffer.</v>
+
+00:00:49.500 --> 00:00:55.100
+<v Coach>Check the whole window before promising pickup.</v>

@@ -144,6 +144,7 @@
   </div>
  </section>
  {% endif %}
+  {% if salesRolePlays[resource.id] %}{% include "components/sales-role-play.njk" %}{% endif %}
   <div class="sw-proof" id="callteam-evidence" data-evidence="{{ w.evidenceType }}">
     {% if w.key == 'freight' or w.source %}<div class="sw-timing"><h2>{{ w.stat }}</h2></div>{% else %}<div><strong>{{ w.stat }}</strong> <span>{{ w.unit }}</span></div>{% endif %}
     <div class="sw-finding">
