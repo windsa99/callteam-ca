@@ -80,3 +80,7 @@ When a future article describes CallTeam's managed outbound service, explain the
 Apply the [13-point commercial standard](docs/commercial-pages.md) to every new or refreshed sales landing page. Register each permanent URL in config/commercial-pages.json, including custom URLs. Use the shared design and agency profile. Keep the service-specific result, research, example, search queries and buyer tool accurate. Verify the real review date. Run npm run build and npm run test:commercial, then check the rendered mobile and desktop layouts and booking attribution. Resolve BLOCK and review REVIEW messages before release. Never reset the legacy hashes to pass a build.
 
 For every commercial refresh, buying guide and sales playbook covered by the release checks, include one relevant linked “According to CallTeam Research” finding in the hero. Follow the opening research instructions in docs/commercial-pages.md. Retain client proof, avoid repeating the opening in the study section, and test the rendered links and Markdown.
+
+## Script library releases
+
+For every new or upgraded cold calling script, follow [the script upgrade standard](docs/script-upgrades.md). Register the page, preserve the original URL and date, and select evidence, practice material and a tool that fit the buyer. Check visible copy and Markdown, the featured AI directory, mobile and desktop behaviour, copy controls and booking attribution twice. Run npm run build and npm run test:script-upgrades. Never replace an old fingerprint to avoid review.

@@ -2,6 +2,7 @@
 const library = require('./callScripts');
 const editions = { ...require('../../config/script-editions'), ...require('../../config/script-editions-50.json'), ...require('../../config/script-editions-44.json') };
 
+const workshops = require('./scriptWorkshops');
 module.exports = library.map(original => {
   if (original.id === 'CT-R107') {
     const hotel = JSON.parse(JSON.stringify(original));
@@ -60,6 +61,46 @@ module.exports = library.map(original => {
     if (e.analysisNotes) page.whyBreakdown.splice(1, page.whyBreakdown.length - 2, ...e.analysisNotes);
     page.whyBreakdown[0]={label:'What to listen for',text:e.coaching?.[0] || e.questions[0]};
     page.whyBreakdown[page.whyBreakdown.length-1]={label:'Give the meeting a purpose',text:e.coaching?.[1] || e.ask};
+  }
+  const w=workshops[page.id];
+  if(w) {
+    page.seoTitle=w.title;
+    page.title=w.head+' '+w.accent;
+    page.metaDescription=w.desc;
+    page.modifiedDate=w.updated;
+    page.enhancedSchema=true;
+    page.opening=w.line;
+    if(w.doi) page.sources=[...(page.sources||[]),{title:'CallTeam Research dataset',url:w.doi}];
+    if(w.key==='meeting') {
+      page.objections=page.objections.filter(x=>!x.objection.includes('suppliers') && !x.objection.includes('email'));
+      page.faqs.push({question:'What should I include in a B2B appointment setting quote request?',answer:'Name the buyer, the territory and how many accounts you want called. Say whether you have a contact list and what qualifies as a meeting. Ask how the team reports bookings, attendance and follow-up.'});
+      page.objections.push({objection:'I can’t approve a new vendor.',response:'Who handles emergency purchases when the usual suppliers are out?'});
+    }
+    if(w.key==='owner') {
+      page.objections=page.objections.filter(x=>!/holding|broker/.test(x.objection));
+      page.faqs[3].answer='Thank the owner and end the call. Note the existing representation so a colleague does not restart the same conversation.';
+    }
+    if(w.key==='overflow') {
+      page.related=['logistics-overflow-drayage-cold-call-script','freight-broker-cold-call-script-shipper-bid-list','warehouse-staffing-cold-call-script-logistics'];
+      page.objections=[
+        {objection:'We can’t split inventory.',response:'Understood. Is that a permanent rule or does it change for pre-packed kits?'},
+        {objection:'Switching would take months.',response:'When do you next review capacity with your current provider?'},
+        {objection:'Our volume is too small.',response:'What does a normal week look like, and what changes when a sale starts?'},
+        {objection:'Send me information.',response:'Would a sample packing plan for the bundles help? If so, what needs to go in each box?'}
+      ];
+      page.alternatives=[
+        {label:'Short version',script:'Hi [Name], [Rep] with [3PL]. Who handles orders that miss the last pickup at [Brand]?'},
+        {label:'Voicemail',script:'Hi [Name], it’s [Rep] with [3PL]. I’m calling about extra packing capacity for your next launch. If last-minute bundles held up shipping last time, you can reach me at [number].'},
+        {label:'Overflow-capacity opener',script:'When a promotion doubles the orders for one product, can you send just that work to a second site?'}
+      ];
+      page.faqs=[
+        {question:'What should a 3PL rep ask on a cold call?',answer:'Ask about the last busy day. Find out what was due, what shipped and which orders missed pickup. A real day gives you a workload to check.'},
+        {question:'Should I try to replace the current provider?',answer:'Start with a gap the buyer identifies. If the current provider meets every cutoff, close the call. If one order type causes delays, ask whether the buyer can split that work.'},
+        {question:'How do I estimate extra packing time?',answer:'Subtract orders shipped on time from orders due. Divide the remaining orders by the backup team’s hourly output. Check stock, setup and carrier deadlines separately.'},
+        {question:'What should I ask for before quoting?',answer:'Request the order count by product, packaging instructions, inventory location and carrier pickup window. Confirm who approves a second site.'},
+        {question:'How does this differ from a freight broker script?',answer:'A fulfillment call covers stock, packing and dispatch. A freight broker asks about lanes, carrier requirements and bid invitations.'}
+      ];
+    }
   }
   return page;
 });

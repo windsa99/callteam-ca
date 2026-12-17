@@ -43,6 +43,9 @@ module.exports = [
   ['Scripts and educational resources', [
     ['/resources/cold-call-scripts/', 'Cold call script library'],
     ['/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/', 'Corporate hotel sales script, buyer replies and room-night calculation'],
+    ['/resources/cold-call-scripts/b2b-appointment-setting-cold-call-script/', 'B2B appointment setting script, sample call and meeting request builder'],
+    ['/resources/cold-call-scripts/commercial-real-estate-cold-calling-script-property-owners/', 'Commercial real estate owner scripts, Calgary sale record and call notes'],
+    ['/resources/cold-call-scripts/3pl-fulfillment-cold-call-script/', '3PL fulfillment script, shipping cutoffs and overflow calculator'],
     ['/resources/cold-call-audio-examples/', 'Nine B2B cold call practice recordings with transcripts and coaching notes'],
     ['/resources/outbound-sales-library/', 'Outbound sales library'],
     ['/resources/best-crm-for-outbound-sales/', '2027 outbound CRM reviews, calling costs and trial checklist'],

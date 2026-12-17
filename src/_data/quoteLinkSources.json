@@ -186,7 +186,7 @@
     "links": [
       {
         "id": "appointment-script",
-        "placement": "Campaign evidence"
+        "placement": "Script introduction"
       }
     ]
   },
@@ -220,6 +220,24 @@
         "id": "awards-close",
         "placement": "Awards closing invitation",
         "within": ".ar-close"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/commercial-real-estate-cold-calling-script-property-owners/": {
+    "name": "Commercial property owner script",
+    "links": [
+      {
+        "id": "cre-owner-script",
+        "placement": "Script introduction"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/3pl-fulfillment-cold-call-script/": {
+    "name": "3PL fulfillment script",
+    "links": [
+      {
+        "id": "3pl-overflow-script",
+        "placement": "Script introduction"
       }
     ]
   }

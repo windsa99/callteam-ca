@@ -15,6 +15,7 @@ eleventyComputed:
   description: "{{ resource.metaDescription | safe }}"
   canonicalUrl: "https://www.callteam.ca/resources/cold-call-scripts/{{ resource.slug }}/"
 ---
+{%- set w = scriptWorkshops[resource.id] -%}
 {% from "components/chrome-extension.njk" import storeBadge, scriptInstall, productCard with context %}
 
 
@@ -32,12 +33,13 @@ eleventyComputed:
       "author": {% if resource.authorKey %}{ "@type": "Person", "@id": {{ authors[resource.authorKey].id | json | safe }}, "name": {{ authors[resource.authorKey].name | json | safe }}, "url": {{ ("https://www.callteam.ca" + authors[resource.authorKey].url) | json | safe }} }{% else %}{ "@id": "https://www.callteam.ca/#organization" }{% endif %},
       "publisher": { "@id": "https://www.callteam.ca/#organization" },
       "isPartOf": { "@id": "https://www.callteam.ca/#website" },
-      {% if resource.id == "CT-R107" %}"video": {{ practice.hotel.video | json | safe }},
+      {% if w and w.media %}"video": {{ w.media.video | json | safe }},
+      {% elif resource.id == "CT-R107" %}"video": {{ practice.hotel.video | json | safe }},
       {% endif %}"keywords": {{ resource.primaryKeyword | json | safe }}{% if resource.fieldGuide or resource.edition %},
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/{{ resource.slug }}/#article",
       "mainEntityOfPage": "https://www.callteam.ca/resources/cold-call-scripts/{{ resource.slug }}/",
       "isAccessibleForFree": true,
-      "citation": [{% if resource.edition %}{{ ("https://www.callteam.ca" + resource.edition.evidence[0]) | json | safe }}{% if resource.sources and resource.sources.length %}, {% endif %}{% endif %}{% for source in resource.sources %}{{ source.url | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}]{% endif %}
+      "citation": [{% if resource.edition %}{{ ("https://www.callteam.ca" + (w.proof or resource.edition.evidence[0])) | json | safe }}{% if resource.sources and resource.sources.length %}, {% endif %}{% endif %}{% for source in resource.sources %}{{ source.url | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}]{% endif %}
     },
     {
       "@type": "BreadcrumbList",
@@ -76,7 +78,7 @@ eleventyComputed:
 }
 </script>
 
-{% if resource.editorialNote %}
+{% if w %}{% include "components/script-workshop.njk" %}{% else %}{% if resource.editorialNote %}
 <style>
 .script-campaign-guides { margin-top: 2rem; }
 .script-campaign-guides > h3 { margin: 0; font-size: 1.375rem; line-height: 1.35; }
@@ -412,7 +414,7 @@ eleventyComputed:
   </section>
 {% if resource.slug in ["msp-cold-call-script-managed-it-services", "microsoft-365-managed-services-cold-call-script", "ucaas-cold-call-script-it-leaders", "sd-wan-cold-call-script-network-it-leaders", "disaster-recovery-services-cold-call-script"] %}<section class="section"><div class="container"><p>Need a team to put an IT prospecting campaign into practice? Explore <a href="/services/msp-lead-generation/">MSP lead generation services</a>, with territory, service fit, provider timing and technical handoff agreed before outreach.</p></div></section>{% endif %}</main>
 
-{% include "components/script-manager.njk" %}
+{% endif %}{% include "components/script-manager.njk" %}
 <script>
 (function () {
   function copyText(text, button) {
@@ -471,7 +473,7 @@ eleventyComputed:
     }
   }
   document.addEventListener('click', function (event) {
-    {% if resource.edition %}var service = event.target.closest('#callteam-evidence .script-proof-help a');
+    {% if resource.edition %}var service = event.target.closest('{% if w %}.sw .script-hero-actions a[href*="appointment-setting-quote"], .sw .script-service-grid a{% else %}#callteam-evidence .script-proof-help a{% endif %}');
     if (service && typeof window.clarity === 'function') window.clarity('event', service.pathname === '/b2b-appointment-setting-quote/' ? 'script_quote_click' : 'script_service_click');
     {% endif %}var button = event.target.closest('[data-copy-target]');
     if (!button) return;
