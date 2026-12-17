@@ -50,9 +50,11 @@
   if(!e)return result('No qualified meetings yet',rate+' Cost per qualified meeting is unavailable.');
   return result(money(a/e)+' per qualified meeting',rate+' '+num(100*e/d)+'% of held meetings qualified.');
  }
+ if(!root.querySelector('[data-reactivation-calculator]')){
  fields.forEach(x=>x.addEventListener('input',calculate));
  q('[data-reset]').onclick=()=>{for(const x of fields){if(x.tagName==='SELECT')x.selectedIndex=0;else if(x.type==='checkbox')x.checked=false;else x.value=x.defaultValue}calculate()};
  calculate();
+ }
  const btn=q('[data-copy-ref]');btn.hidden=false;
  btn.onclick=async()=>{
   const ref=q('.cp-cite'),status=q('.cp-status');

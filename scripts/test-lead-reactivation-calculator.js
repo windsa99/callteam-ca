@@ -1,0 +1,13 @@
+'use strict';
+const assert = require('node:assert/strict');
+const estimate = require('../src/assets/js/lead-reactivation-calculator.js');
+const base = {leads:500,reach:20,book:10,attend:80,budget:4000};
+assert.deepEqual(estimate(base),{reached:100,booked:10,held:8,cost:500});
+assert.deepEqual(estimate({...base,leads:1000}),{reached:200,booked:20,held:16,cost:250});
+assert.deepEqual(estimate({...base,reach:0}),{reached:0,booked:0,held:0,cost:null});
+assert.deepEqual(estimate({...base,attend:0}),{reached:100,booked:10,held:0,cost:null});
+assert.equal(estimate({...base,budget:0}).cost,0);
+assert.equal(estimate({...base,leads:1}).held,0.016);
+for(const bad of [{leads:-1},{leads:1.5},{leads:1e8+1},{reach:101},{book:-1},{attend:NaN},{budget:-1},{budget:Infinity}]) assert.equal(estimate({...base,...bad}),null);
+assert.deepEqual(estimate({leads:1e8,reach:100,book:100,attend:100,budget:1e8}),{reached:1e8,booked:1e8,held:1e8,cost:1});
+console.log('Lead reactivation calculator: 15 model cases passed.');

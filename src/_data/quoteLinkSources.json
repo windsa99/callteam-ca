@@ -315,5 +315,15 @@
         "placement": "Script introduction"
       }
     ]
+  },
+  "/services/lead-reactivation/": {
+    "name": "B2B lead reactivation services",
+    "links": [
+      {
+        "id": "reactivation-calculator",
+        "placement": "Lead reactivation calculator",
+        "within": "#service-tool"
+      }
+    ]
   }
 }

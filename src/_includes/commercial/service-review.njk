@@ -9,7 +9,9 @@
 <div class="cp-cite" hidden>CallTeam (2026). {{ s[0] }}. {{ s[1] }}. {{ site.url }}{{ s[2] }} · https://doi.org/{{ s[3] }}</div><span class="cp-status" role="status"></span>
 </div></div></section>
 <div class="cp-wrap">
-<section class="cp-section cp-grid" id="service-tool">
+{% if rev.key == "recover" %}
+{% include "commercial/lead-reactivation-calculator.njk" %}
+{% else %}<section class="cp-section cp-grid" id="service-tool">
 <div><div class="cp-label">{{ rev.tool[0] }}</div><h2>{{ rev.tool[1] }}</h2><p>{{ rev.tool[2] }}</p>
 <p class="cp-fine">{{ rev.tool[3] }}</p>
 {% if rev.key=="recover" %}<a class="wave-download" href="/assets/downloads/CallTeam-CRM-Preparation-Checklist.txt" download>Download the CRM preparation checklist ↓</a>{% endif %}</div>
@@ -20,7 +22,7 @@
 {% else %}<input type="number" required min="0" max="{% if x[2]=='pct' %}100{% else %}100000000{% endif %}" step="{% if x[2]=='count' %}1{% else %}0.01{% endif %}" value="{{ campaignRates.monthlyCad if x[1] == 'monthlyCad' else x[1] }}">{% endif %}</label>{% endfor %}
 </fieldset><output aria-live="polite">Change an example to see the result.</output><button type="button" data-reset>Reset example</button></div>
 </section>
-<section class="cp-section cp-demo" id="service-example">
+{% endif %}<section class="cp-section cp-demo" id="service-example">
 <div><div class="cp-label">Illustrative example</div><h2>{{ rev.example[0] }}</h2><p>{{ rev.example[1] }}</p>
 <blockquote>“{{ rev.example[2] }}”</blockquote><p>{{ rev.example[3] }}</p>
 <a href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="{{ rev.key }}-example" target="_blank" rel="noopener">{{ rev.cta }} →</a></div>

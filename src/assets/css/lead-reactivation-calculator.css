@@ -1,0 +1,27 @@
+.cp .lr-calculator-section{padding:55px 0}
+.lr-intro{max-width:800px;margin-bottom:24px}
+.cp .lr-intro h2{margin-bottom:14px}
+.lr-calculator{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid #dcdcd7;border-radius:14px;overflow:hidden}
+.lr-inputs,.lr-results{padding:clamp(20px,3vw,34px)}
+.lr-inputs h3,.lr-results h3{margin-bottom:22px}
+.cp .lr-inputs label{margin-bottom:14px;line-height:1.35;align-items:center}
+.cp .lr-inputs input,.cp.wave .lr-inputs select{width:128px;max-width:44%;height:44px;flex:none;margin:0}
+.cp .lr-inputs select{padding:7px 10px}
+.cp .lr-inputs button{min-height:44px;margin-top:4px}
+.lr-inputs input[aria-invalid="true"]{border:2px solid #a22020}
+.lr-calculator :is(input,select,button,a):focus-visible{outline:3px solid #126ab3;outline-offset:3px}
+.lr-results{background:#151515;color:#fff}
+.cp .lr-results h3,.cp .lr-results p{color:#fff}
+.cp .lr-results output{margin:0;padding:0;border:0;background:none;color:#fff}
+.cp .lr-results output[hidden],.lr-error[hidden]{display:none}
+.lr-estimate,.lr-cost{display:block}
+.lr-estimate strong{display:block;font:900 clamp(48px,5vw,70px)/1 Archivo,sans-serif;color:var(--orange);overflow-wrap:anywhere}
+.lr-estimate span,.lr-cost span{display:block;font-weight:600;margin-top:7px}
+.lr-breakdown{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-top:1px solid #555;border-bottom:1px solid #555;padding:17px 0;margin:20px 0}
+.lr-breakdown strong,.lr-cost strong{display:block;font:800 clamp(22px,3vw,34px)/1.15 Archivo,sans-serif;overflow-wrap:anywhere}
+.lr-breakdown span{font-size:14px}
+.cp .lr-results .lr-note{font-size:13px;color:#e1e1e1;line-height:1.5;margin:18px 0}
+.cp .lr-results .lr-error{color:#ffd1bd;font-weight:600}
+.cp .lr-quote{display:inline-flex;justify-content:center;white-space:normal;text-align:center;max-width:100%;min-height:44px}
+.cp .lr-quote:hover{background:white;color:#111}
+@media(max-width:760px){.cp .lr-calculator-section{padding:34px 0}.lr-calculator{grid-template-columns:1fr}.cp .lr-inputs input,.cp.wave .lr-inputs select{width:104px}.lr-inputs,.lr-results{padding:18px}.lr-results h3{font-size:22px}.cp .lr-quote{width:100%}}

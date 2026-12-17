@@ -1,22 +1,24 @@
 ---
 layout: layouts/base.njk
-pageScripts: ["/assets/js/service-review.js"]
+pageScripts: ["/assets/js/service-review.js", "/assets/js/lead-reactivation-calculator.js"]
 pageStyles:
   - /assets/css/contextual-tools.css
   - /assets/css/section-jump-menu.css
   - /assets/css/commercial-proof.css
   - /assets/css/service-review.css
+  - /assets/css/lead-reactivation-calculator.css
 permalink: "/services/lead-reactivation/"
 title: "B2B Lead Reactivation Services"
 seoTitle: "B2B Lead Reactivation Services | CallTeam"
-description: "Reopen conversations with old B2B leads. CallTeam works your CRM list, follows up, qualifies buyers and books meetings. See campaign results."
+description: "Reopen conversations with old B2B leads. See CallTeam campaign results and estimate qualified meetings and costs with our free lead reactivation calculator."
 canonicalUrl: "https://www.callteam.ca/services/lead-reactivation/"
 contentLanguage: "en-CA"
-modified: "2026-12-14"
+modified: "2026-12-17"
 socialTitle: "B2B Lead Reactivation Services | CallTeam"
 socialDescription: "Put your old CRM leads back to work with live calls, follow-up and qualified meetings from CallTeam."
 reactivationJumpLinks:
   - { label: "Campaign results", href: "#reactivation-case-studies" }
+  - { label: "Calculator", href: "#service-tool" }
   - { label: "Your CRM list", href: "#reactivation-list" }
   - { label: "How it works", href: "#recovery-engine" }
   - { label: "CRM handoff", href: "#reactivation-handoff" }
@@ -30,12 +32,12 @@ faqSchema: |
         "@type": "WebPage",
         "author": {"@type": "Person", "@id": "https://www.callteam.ca/authors/harj-singh/#person", "name": "Harj Singh", "url": "https://www.callteam.ca/authors/harj-singh/"},
         "citation": ["https://www.callteam.ca/resources/b2b-cold-calling-report/", "https://doi.org/10.5281/zenodo.24895572"],
-        "dateModified": "2026-12-14",
+        "dateModified": "2026-12-17",
 
         "@id": "https://www.callteam.ca/services/lead-reactivation/#webpage",
         "url": "https://www.callteam.ca/services/lead-reactivation/",
         "name": "B2B Lead Reactivation Services | CallTeam",
-        "description": "Reopen conversations with old B2B leads. CallTeam works your CRM list, follows up, qualifies buyers and books meetings. See campaign results.",
+        "description": "Reopen conversations with old B2B leads. See CallTeam campaign results and estimate qualified meetings and costs with our free lead reactivation calculator.",
         "inLanguage": "en-CA",
         "isPartOf": { "@id": "https://www.callteam.ca/#website" },
         "about": { "@id": "https://www.callteam.ca/services/lead-reactivation/#service" }
@@ -61,6 +63,7 @@ faqSchema: |
       {
         "@type": "FAQPage",
         "mainEntity": [
+          {"@type": "Question", "name": "How do I estimate meetings from old CRM leads?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply eligible leads by the conversation rate, the qualified booking rate and the attendance rate. Divide your total campaign budget by estimated attended meetings to compare costs. The calculator uses your assumptions, not a promise of results."}},
           {"@type": "Question", "name": "What B2B telemarketing services can help reconnect with inactive prospects?", "acceptedAnswer": {"@type": "Answer", "text": "CallTeam’s lead reactivation service uses live calls to follow up on old inquiries, past quotes and stalled deals. We check what changed, book qualified conversations and update the original CRM record."}},
           {"@type": "Question", "name": "Where can I find an SDR agency to revive conversations with unresponsive leads?", "acceptedAnswer": {"@type": "Answer", "text": "CallTeam works with existing CRM lists in Canada and the U.S. Ask for a sample call opening, a written follow-up plan and a report that separates callbacks, meetings and records to retire."}},
           {
@@ -1296,7 +1299,7 @@ faqSchema: |
         <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="hero">Book a Free 30-Minute Strategy Call</a>
         <a href="#recovery-engine" class="btn-secondary">See How We Work Your List</a>
       </div>
-      <a class="wave-jump" href="#service-tool">Try the database recovery calculator ↓</a>
+      <a class="wave-jump" href="#service-tool">Try the lead reactivation calculator ↓</a>
       {% include "components/opening-research.njk" %}
     </div>
 
@@ -1594,7 +1597,7 @@ faqSchema: |
       <div class="reactivation-pricing-note">CallTeam reviews the lead pool, offer, buyer, data and desired outcome before recommending a reactivation scope.</div>
       <!-- Contextual tools CTA: cta-reactivation-tools -->
       <aside class="context-tool-cta" id="cta-reactivation-tools" data-context-tool-cta="cta-reactivation-tools" aria-label="Plan your lead reactivation campaign">
-        <p>Model a recovery campaign using your reactivation costs, conversion assumptions and customer value. Select “Restart conversations with old leads” in the free campaign preview to explore a relevant follow-up approach.</p>
+        <p>Once you have estimated meetings, compare potential revenue or plan the next steps.</p>
         <div class="context-tool-actions">
           <a class="btn-primary" href="/b2b-lead-generation-roi-calculator/">Calculate Your Campaign ROI</a>
           <a class="btn-secondary" href="/b2b-outbound-campaign-planner/" style="color: var(--black);">See How We’d Run Your Campaign</a>
@@ -1625,6 +1628,7 @@ faqSchema: |
       <div class="section-label">B2B lead reactivation FAQ</div>
       <h2>Questions companies ask before working an old or neglected lead pool.</h2>
       <div class="reactivation-faq-list">
+        <details><summary>How do I estimate meetings from old CRM leads?</summary><p>Multiply eligible leads by the conversation rate, the qualified booking rate and the attendance rate. Divide your total campaign budget by estimated attended meetings to compare costs. The calculator uses your assumptions, not a promise of results.</p></details>
         <details><summary>What B2B telemarketing services can help reconnect with inactive prospects?</summary><p>CallTeam’s lead reactivation service uses live calls to follow up on old inquiries, past quotes and stalled deals. We check what changed, book qualified conversations and update the original CRM record.</p></details>
         <details><summary>Where can I find an SDR agency to revive conversations with unresponsive leads?</summary><p>CallTeam works with existing CRM lists in Canada and the U.S. Ask for a sample call opening, a written follow-up plan and a report that separates callbacks, meetings and records to retire.</p></details>
         <details><summary>What are B2B lead reactivation services?</summary><p>B2B lead reactivation services reconnect with old, dormant, unresponsive or neglected business leads. The work can include auditing and cleaning the data, segmenting the lead pool, preparing the message, human calling, structured follow up, qualification, appointment booking and recording a clear next action.</p></details>

@@ -1,0 +1,32 @@
+<section class="cp-section lr-calculator-section" id="service-tool" data-ct-section="tool" data-tool-script="/assets/js/lead-reactivation-calculator.js" aria-labelledby="lr-title">
+  <div class="lr-intro">
+    <h2 id="lr-title">Lead reactivation calculator</h2>
+    <p>Estimate how many qualified meetings your old CRM leads could produce and what each attended meeting could cost.</p>
+    <p class="cp-fine">Use leads eligible for outreach after removing duplicates, opt-outs and active deals. Enter your own rates and total budget for the same campaign period. No lead information is collected.</p>
+  </div>
+  <div class="lr-calculator" data-reactivation-calculator>
+    <div class="lr-inputs">
+      <h3>Your campaign</h3>
+      <label for="lr-leads">Eligible CRM leads <input id="lr-leads" name="leads" type="number" inputmode="numeric" required min="0" max="100000000" step="1" value="500"></label>
+      <label for="lr-reach">Conversation rate (%) <input id="lr-reach" name="reach" type="number" inputmode="decimal" required min="0" max="100" step="0.01" value="20"></label>
+      <label for="lr-book">Qualified bookings (% of conversations) <input id="lr-book" name="book" type="number" inputmode="decimal" required min="0" max="100" step="0.01" value="10"></label>
+      <label for="lr-attend">Attendance (% of bookings) <input id="lr-attend" name="attend" type="number" inputmode="decimal" required min="0" max="100" step="0.01" value="80"></label>
+      <label for="lr-budget">Total campaign budget <input id="lr-budget" name="budget" type="number" inputmode="decimal" required min="0" max="100000000" step="0.01" value="4000"></label>
+      <label for="lr-currency">Budget currency <select id="lr-currency" name="currency"><option value="USD">USD</option><option value="CAD">CAD</option></select></label>
+      <button type="button" data-lr-reset>Reset example</button>
+    </div>
+    <div class="lr-results">
+      <h3>Estimated campaign results</h3>
+      <output aria-live="polite" aria-atomic="true" data-lr-output>
+        <span class="lr-estimate"><strong data-lr-held>8</strong><span>Qualified meetings attended</span></span>
+        <span class="lr-breakdown"><span><strong data-lr-reached>100</strong> Conversations</span><span><strong data-lr-booked>10</strong> Qualified bookings</span></span>
+        <span class="lr-cost"><strong data-lr-cost>US$500</strong><span>Cost per attended meeting</span></span>
+      </output>
+      <p class="lr-error" data-lr-error role="status" hidden></p>
+      <p class="lr-note">Illustrative estimates, not CallTeam performance rates or guaranteed results. Fractional results are expected averages, not actual people.</p>
+      <noscript><p>Enable JavaScript to change the example.</p></noscript>
+      <a class="btn-primary lr-quote" href="/b2b-appointment-setting-quote/" data-quote-placement="reactivation-calculator">Get a CallTeam Quote</a>
+    </div>
+  </div>
+  <p class="cp-fine">Calculation: eligible leads × conversation rate × qualified booking rate × attendance rate. Cost per attended meeting = budget ÷ expected attended meetings. <a href="/assets/downloads/CallTeam-CRM-Preparation-Checklist.txt" download>Download the CRM preparation checklist.</a></p>
+</section>
