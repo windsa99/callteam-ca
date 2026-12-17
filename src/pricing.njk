@@ -3,13 +3,13 @@ layout: layouts/base.njk
 pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/pricing-plan.css"]
 permalink: "/pricing/"
 title: "B2B Outbound Calling and Appointment Setting Pricing"
-seoTitle: "B2B Appointment Setting Pricing in Canada & the US | CallTeam"
-description: "Compare monthly B2B cold calling and appointment setting rates in Canada and the U.S. See what’s included, what costs extra and how to budget for three months."
+seoTitle: "B2B Appointment Setting Pricing | US$4,000 & C$4,500/mo"
+description: "Managed B2B appointment setting from US$4,000 or C$4,500 monthly with your list. See the scope, list options and get a written quote."
 canonicalUrl: "https://www.callteam.ca/pricing/"
 socialTitle: "CallTeam B2B Outbound Calling Pricing"
 socialDescription: "Compare monthly B2B cold calling and appointment setting rates in Canada and the U.S. See what’s included, what costs extra and how to budget for three months."
 date: 2026-08-15
-modified: "2026-12-15"
+modified: "2026-12-17"
 contentLanguage: "en-CA"
 awardPlacements: true
 ---
@@ -17,7 +17,7 @@ awardPlacements: true
 {% set plan = pricingPlan %}
 {% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
 {% macro arrow(out=false) %}<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{% if out %}M5 19 19 5M6 5h13v13{% else %}M3 12h17m-7-7 7 7-7 7{% endif %}"/></svg>{% endmacro %}
-{% macro quote(url) %}<a class="btn-primary pp-quote" href="{{ url }}">Get a Written Quote {{ arrow() }}</a>{% endmacro %}
+{% macro quote(url) %}<a class="btn-primary pp-quote" href="{{ url }}">Get My Written Quote {{ arrow() }}</a>{% endmacro %}
 {% macro call(url,placement) %}<a class="pp-book" href="{{ url }}" target="_blank" rel="noopener" data-booking-placement="{{ placement }}">Book a Free Call {{ arrow(true) }}</a>{% endmacro %}
 <main id="pp" class="pricing-page">
   <div class="pp-hero">
@@ -27,7 +27,7 @@ awardPlacements: true
         <h1>B2B Appointment Setting <span>Pricing</span></h1>
         <h2>Managed cold calling and appointment setting in Canada and the U.S.</h2>
         <p>Get experienced callers, campaign strategy, scripts, follow-up, lead qualification, appointment booking and weekly reporting in one managed service.</p>
-        <p>With a list ready to call, plans start from {{ campaignRates.ca }} per month in Canada and from {{ plan.fee }} per month in the U.S. We quote new lists separately.</p>
+        <p>With a list ready to call, plans start from {{ campaignRates.ca }} per month in Canada and from {{ plan.fee }} per month in the U.S. We quote new lists separately. Preview your campaign scope without entering an email.</p>
         <div class="pp-actions">{{ quote(plan.quote) }}{{ call(plan.book,"pricing-intro") }}</div>
         <aside id="cta-pricing-tools" data-context-tool-cta="cta-pricing-tools" class="pp-shortcuts" aria-label="Pricing tools">
           <a class="pp-link" href="{{ plan.roi }}">Calculate Your ROI {{ arrow() }}</a>

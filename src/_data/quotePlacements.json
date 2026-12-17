@@ -198,5 +198,26 @@
     "placement": "Guide about / written quote",
     "heading": "Want to add human follow-up?",
     "copy": "Get a written scope for calling and qualification alongside your email campaign."
+  },
+  "/resources/zoominfo-alternatives/": {
+    "id": "zoominfo-2027-guide",
+    "name": "8 ZoomInfo Alternatives for Small Sales Teams in 2027",
+    "placement": "Buyer guide written quote",
+    "heading": "Want CallTeam’s price in writing?",
+    "copy": "Get a managed calling fee and separate list-research costs, with qualification criteria in writing."
+  },
+  "/resources/best-cold-calling-dialers/": {
+    "id": "dialers-2027-guide",
+    "name": "10 Best Cold Calling Dialers in 2027 | Cost for 3 Reps",
+    "placement": "Buyer guide written quote",
+    "heading": "Want CallTeam’s price in writing?",
+    "copy": "Compare managed calling with your in-house dialer budget, including what is covered each month."
+  },
+  "/resources/best-crm-for-outside-sales/": {
+    "id": "fieldcrm-2027-guide",
+    "name": "10 Best CRMs for Outside Sales in 2027 | 5-Rep Pricing",
+    "placement": "Buyer guide written quote",
+    "heading": "Want CallTeam’s price in writing?",
+    "copy": "Get a written campaign scope for prospecting, qualification and territory handoff."
   }
 }

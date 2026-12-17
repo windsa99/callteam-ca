@@ -240,5 +240,35 @@
         "placement": "Script introduction"
       }
     ]
+  },
+  "/resources/zoominfo-alternatives/": {
+    "name": "ZoomInfo alternatives",
+    "links": [
+      {
+        "id": "zoominfo-hero-2027",
+        "placement": "Opening buyer guide quote",
+        "within": ".lp-hero"
+      }
+    ]
+  },
+  "/resources/best-cold-calling-dialers/": {
+    "name": "Cold calling dialers",
+    "links": [
+      {
+        "id": "dialers-hero-2027",
+        "placement": "Opening buyer guide quote",
+        "within": ".lp-hero"
+      }
+    ]
+  },
+  "/resources/best-crm-for-outside-sales/": {
+    "name": "Outside sales CRM",
+    "links": [
+      {
+        "id": "fieldcrm-hero-2027",
+        "placement": "Opening buyer guide quote",
+        "within": ".lp-hero"
+      }
+    ]
   }
 }

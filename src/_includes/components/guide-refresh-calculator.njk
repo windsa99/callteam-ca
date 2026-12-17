@@ -1,0 +1,31 @@
+<section class="lp-section refresh-tool-section" id="decision-tool">
+  <div class="lp-wrap refresh-tool-grid">
+    <div>
+      <p class="lp-kicker">Free interactive calculator</p>
+      {% if upgradeKey == "zoominfo" %}
+      <h2>What does a confirmed phone number cost?</h2>
+      <p>Test two providers against the same buyer list. Count one confirmed right-person number per tested record. An unanswered call is not proof of a bad number.</p>
+      <p>Illustration: a $100 test that confirms 32 of 50 records costs $3.13 per usable record. Edit the numbers for your own sample.</p>
+      {% else %}
+      <h2>How much time must a CRM upgrade save?</h2>
+      <p>Enter the additional annual cost over your existing setup, the number of reps and loaded staff cost. Compare the required time savings with your trial.</p>
+      <p>Illustration: $2,700 in additional fees over 50 selling weeks and five reps at $45 per hour requires about 15 minutes saved per rep each week.</p>
+      {% endif %}
+    </div>
+    <div class="refresh-calculator" data-refresh-tool="{{ upgradeKey }}">
+      {% if upgradeKey == "zoominfo" %}
+      <label>Test cost (USD)<input name="cost" type="number" min="0" max="100000" step=".01" value="100"></label>
+      <label>Records tested<input name="tested" type="number" min="1" max="100000" step="1" value="50"></label>
+      <label>Confirmed records<input name="usable" type="number" min="0" max="100000" step="1" value="32"></label>
+      <output aria-live="polite" data-refresh-result>$3.13 per confirmed number · 64.0% coverage</output>
+      {% else %}
+      <label>Additional annual cost (USD)<input name="cost" type="number" min="0" max="1000000" step=".01" value="2700"></label>
+      <label>Reps<input name="reps" type="number" min="1" max="1000" step="1" value="5"></label>
+      <label>Loaded hourly cost (USD)<input name="rate" type="number" min=".01" max="10000" step=".01" value="45"></label>
+      <label>Selling weeks per year<input name="weeks" type="number" min="1" max="52" step="1" value="50"></label>
+      <output aria-live="polite" data-refresh-result>14.4 minutes per rep per week · 72.0 team minutes</output>
+      {% endif %}
+      <button type="button" data-refresh-reset>Reset estimates</button>
+    </div>
+  </div>
+</section>

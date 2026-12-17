@@ -76,5 +76,53 @@
     "videoLabel": "How to handle a requested callback",
     "about": "We help companies with list research, live human cold calling, personal voicemail and approved drops, follow-up and appointment setting. When your email campaign identifies a relevant account, our team can qualify the conversation and report its outcome in your weekly review.",
     "quote": "Get a written scope for the calling and qualification work alongside your email campaign."
+  },
+  "zoominfo": {
+    "proof": "11 qualified demos in 90 days; four advanced to opportunities in a published B2B software campaign.",
+    "proofLink": "/case-studies/saas-demo-appointment-setting/",
+    "researchTitle": "A contact credit is not a conversation",
+    "researchCopy": "The U.S. calling study tracked 24,901 dials and 1,023 conversations across six callers. Treat connected conversations as a distinct outcome. In a matched-list trial, record wrong numbers separately from unanswered calls; the research is not a vendor accuracy test.",
+    "exampleTitle": "Test the same 50 contacts",
+    "exampleQuote": "“Is this the person who handles your fleet maintenance contracts?”",
+    "exampleCopy": "Illustrative trial: spend $100 on a batch of 50 contacts, verify 32 right-person numbers and log each unanswered call separately. That works out to $3.13 per confirmed number. Use the calculator above to compare another vendor.",
+    "video": "which-prospect-first",
+    "videoSlug": "which-prospect-to-call-first",
+    "videoWidth": 540,
+    "videoHeight": 960,
+    "videoLabel": "Which prospect should you call first?",
+    "about": "We research B2B accounts or work with your supplied list, make live calls, leave appropriate personal voicemails or approved voicemail drops, and track each next action. Our weekly reports separate call outcomes and booked meetings.",
+    "quote": "Get a managed calling fee and separate list-research costs, with qualification criteria in writing."
+  },
+  "dialers": {
+    "proof": "2,841 dials → 10 booked calls → eight held meetings → one signed client in a separate U.S. calling campaign.",
+    "proofLink": "/resources/cold-call-to-signed-client-study/",
+    "researchTitle": "Speed is useful only when the call outcome is clear",
+    "researchCopy": "In the six-rep U.S. study, 201 calls were marked booked across 24,901 dials, approximately 124 dials per booking. That is not a held-meeting rate or a guaranteed result. Compare connected buyer conversations per caller hour and the accuracy of your callback records.",
+    "exampleTitle": "Evaluate the callback, not just the dial count",
+    "exampleQuote": "“I’m heading into a meeting. Try me Thursday morning.”",
+    "exampleCopy": "Illustrative test: record Thursday in the buyer’s time zone, save the owner, and verify the next attempt opens the earlier note. Compare live voicemail, approved voicemail drop and no-answer logging; count a callback request separately from an appointment.",
+    "video": "call-me-next-week",
+    "videoSlug": "call-me-next-week",
+    "videoWidth": 432,
+    "videoHeight": 768,
+    "videoLabel": "How to handle a requested callback",
+    "about": "Our live callers can operate a managed calling workflow with human conversations, personal voicemail or approved voicemail drops, qualification and calendar booking. Weekly reporting covers attempts, dispositions and meetings rather than promising outcomes based only on dial volume.",
+    "quote": "Compare managed calling with your in-house dialer budget, including what is covered each month."
+  },
+  "fieldcrm": {
+    "proof": "11 demos booked in 90 days; four sales opportunities in a published software campaign.",
+    "proofLink": "/case-studies/saas-demo-appointment-setting/",
+    "researchTitle": "A booked appointment needs a useful handoff",
+    "researchCopy": "A separate U.S. calling study tracked ten booked calls, eight held meetings, four quotes and one signed client by December 12, 2026. Field sales teams should record agreed visit dates, territory owner and quote status as separate stages. This was a phone campaign, not a CRM product trial.",
+    "exampleTitle": "One visit, one clear next step",
+    "exampleQuote": "“Send the case pricing by Friday, then we can schedule the site visit.”",
+    "exampleCopy": "Illustrative CRM handoff: buyer requests case pricing; owner East territory rep; due Friday; site visit not booked yet. Test the note offline, reconnect and check that the correct owner sees the action without a duplicate record.",
+    "video": "sales-meeting-handoff",
+    "videoSlug": "sales-meeting-handoff",
+    "videoWidth": 432,
+    "videoHeight": 768,
+    "videoLabel": "How to hand off a qualified sales meeting",
+    "about": "We help your territory sales team research or work existing accounts, make live calls, leave suitable voicemails and qualify interest before booking meetings. We record agreed next steps and route notes for the designated sales owner.",
+    "quote": "Get a written campaign scope for prospecting, qualification and territory handoff."
   }
 }

@@ -78,8 +78,8 @@ function mock(clipboard, fallback) {
     assert.equal(all(n=>n.name==="h1").length,1);
     assert.equal(walk(main,n=>n.name==="article").length,8);
     assert.equal(walk(main,n=>n.name==="details").length,8);
-    assert.equal(walk(main,n=>n.name==="button").length,1,"Only one resource button");
-    assert.equal(walk(main,n=>["input","select","textarea","form"].includes(n.name)).length,0,"No resource form");
+    assert.equal(walk(main,n=>n.name==="button").length,4,"Checklist, calculator reset, citation and video controls");
+    const tool=walk(main,n=>n.attribs?.["data-refresh-tool"]==="zoominfo")[0]; assert.ok(tool); assert.equal(walk(main,n=>n.name==="form").length,0); assert.deepEqual(walk(tool,n=>n.name==="input").map(n=>n.attribs.name),["cost","tested","usable"]);
     assert.equal(walk(main,n=>n.name==="tbody")[0].children.filter(n=>n.name==="tr").length,9);
     const ids=all(n=>n.attribs && n.attribs.id).map(n=>n.attribs.id);
     assert.equal(new Set(ids).size,ids.length,"Unique IDs");

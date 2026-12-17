@@ -1,0 +1,26 @@
+.refresh-guide .lp-hero{align-items:start}
+.refresh-guide .lp-hero h1{font-size:clamp(34px,4vw,57px);line-height:1.08}
+.refresh-guide .lp-hero .bd-proof{margin:19px 0 14px;padding:14px 16px;border-left:4px solid #ff5a1f;background:#f5f4f2;color:#161616}
+.refresh-guide .lp-hero .bd-proof a{display:block;font-size:14px;margin-top:5px;color:#161616}
+.refresh-guide .lp-hero .refresh-updated{margin-top:12px}
+.refresh-guide .lp-actions{flex-wrap:wrap}
+.refresh-guide .refresh-tool-section{background:#f4f3f0}
+.refresh-tool-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,55px);align-items:start}
+.refresh-tool-grid h2{font-size:clamp(27px,3vw,38px);line-height:1.13}
+.refresh-calculator{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;padding:25px;border-radius:12px;color:#fff;background:#121b24}
+.refresh-calculator label{display:grid;align-content:start;gap:5px;font-size:14px;line-height:1.4;color:#fff}
+.refresh-calculator input{box-sizing:border-box;width:100%;min-width:0;padding:11px;border-radius:4px;border:1px solid #cfcfcf;font:inherit;color:#111;background:#fff}
+.refresh-calculator output{grid-column:1/-1;background:#fff;color:#111;padding:15px;font-weight:700;border-left:4px solid #ff5a1f}
+.refresh-calculator button{justify-self:start;padding:9px 14px;border:1px solid #fff;background:transparent;color:#fff;border-radius:4px;cursor:pointer;font:inherit}
+.refresh-guide .bd-bio{margin-top:36px}
+@media(max-width:730px){.refresh-tool-grid{grid-template-columns:1fr}.refresh-calculator{padding:18px;gap:12px}.refresh-guide .lp-hero h1{font-size:36px}}
+@media(max-width:380px){.refresh-calculator{grid-template-columns:1fr}}
+.refresh-guide .refresh-quote{display:inline-block;margin-top:11px;font-weight:700;color:#171717;text-decoration:underline;text-underline-offset:3px}
+.lp-page.refresh-guide .lp-hero h1{font-size:clamp(32px,3.7vw,51px);letter-spacing:-.047em;margin-bottom:16px;text-wrap:balance}
+.lp-page.refresh-guide .lp-hero .lp-intro{max-width:640px;font-size:17px;line-height:1.5;margin-bottom:12px}
+.lp-page.refresh-guide .lp-hero .lp-kicker{margin-bottom:12px}
+.lp-page.refresh-guide .lp-hero .lp-actions{margin-top:14px;gap:12px}
+.lp-page.refresh-guide .lp-hero .bd-proof{padding:10px 14px;margin:12px 0;font-size:15px}
+.lp-page.refresh-guide .lp-hero .ct-research-note{font-size:14px;line-height:1.5;margin:12px 0}
+.lp-page.refresh-guide .lp-hero .refresh-updated{padding-bottom:0}
+@media(max-width:730px){.lp-page.refresh-guide .lp-hero h1{font-size:35px}.lp-page.refresh-guide .lp-hero{padding-top:28px}.lp-page.refresh-guide .lp-hero .lp-intro{font-size:16px}}

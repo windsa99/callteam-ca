@@ -88,4 +88,13 @@ add('/resources/best-waterfall-enrichment-tools/',us,
   'six U.S. callers logged 1,023 conversations across 24,901 dials from October 23 to December 1, 2026. Test how many enriched records become right-person conversations.');
 add('/resources/best-cold-email-software/',solo,
   'one U.S. calling campaign reported eight meetings held and four quotes by December 12, 2026. Record attendance and quotes separately when a caller follows up on an email prospect.');
+add('/resources/zoominfo-alternatives/',us,
+  'six U.S. callers recorded '+e.conversations+' conversations across '+e.calls+' dials (October 23–December 1, 2026).',
+  'Compare right-person numbers and actual conversations in your own test batch.');
+add('/resources/best-cold-calling-dialers/',us,
+  'six U.S. reps recorded '+e.books+' calls marked booked across '+e.calls+' dials (October 23–December 1, 2026).',
+  'Track booked and held meetings separately when trialling a dialer.');
+add('/resources/best-crm-for-outside-sales/',solo,
+  'a U.S. calling campaign reached '+e.quotes+' quotes from '+e.held+' held meetings, with outcomes through December 12, 2026.',
+  'Track the owner, visit status and next commercial step in your field CRM.');
 module.exports = facts;
