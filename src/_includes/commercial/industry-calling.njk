@@ -56,7 +56,7 @@
 
   <section class="mp-section" id="buyers">
     <div class="mp-wrap">
-      <div class="mp-heading"><h2>{{ service.buyers.title }}</h2>{% if service.placement == "staffing-agency" %}<p><a href="/resources/staffing-employer-opportunities/">See three North Texas projects and the first question to ask each employer</a>.</p>{% endif %}</div>
+      <div class="mp-heading"><h2>{{ service.buyers.title }}</h2></div>
       <div class="mp-scope-grid">
         {% for group in service.buyers.groups %}
         <article><h3>{{ group.name }}</h3><p>{{ group.detail }}</p></article>

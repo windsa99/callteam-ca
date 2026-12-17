@@ -11,3 +11,7 @@ Opener: “{{ resource.opening | escape }}”
 Full script: {{ canonicalUrl }}?utm_source=team_share&amp;utm_medium=referral&amp;utm_campaign=script_library
 
 Check your own opener: https://www.callteam.ca/cold-call-script-checker/?utm_source=team_share&amp;utm_medium=referral&amp;utm_campaign=script_library</template>
+
+{% if resource.slug in ['warehouse-staffing-cold-call-script-logistics','manufacturing-staffing-cold-call-script-plant-hr-leaders'] %}
+<p>Looking for employers to call? <a href="/resources/staffing-employer-opportunities/">Compare three North Texas projects and download the call list</a>.</p>
+{% endif %}
