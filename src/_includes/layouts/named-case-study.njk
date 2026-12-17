@@ -148,8 +148,8 @@ pageStyles:
         <article><span>Example call</span><h3>What to say first</h3><p>{{ exampleCall.opener }}</p></article>
         <article><span>Example follow-up</span><h3>{{ exampleCall.followHeading }}</h3><p>{{ exampleCall.followUp }}</p></article>
       </div>{% endif %}
-      {% set contextToolCta = campaignTool %}
-      {% include "components/contextual-tool-cta.njk" %}
+      {% if campaignTool.inline %}<p class="cs2-intro" id="{{ campaignTool.id }}">{{ campaignTool.copy }} <a href="{{ campaignTool.href }}">{{ campaignTool.label }}</a>.</p>{% else %}{% set contextToolCta = campaignTool %}
+      {% include "components/contextual-tool-cta.njk" %}{% endif %}
       <div class="cs2-related-grid named-case-related">
         <a href="{{ serviceLink.url }}"><span>Related service</span><strong>{{ serviceLink.name }}</strong><small>{{ serviceLink.description }}</small></a>
         <a href="{{ relatedCase.url }}"><span>Related case study</span><strong>{{ relatedCase.name }}</strong><small>{{ relatedCase.description }}</small></a>
@@ -168,7 +168,15 @@ pageStyles:
         {% endfor %}
       </div>
     </div>
-  </section>
+  </section>{% if caseAbout %}
+
+  <section id="case-about-company" aria-labelledby="case-about-company-title">
+    <div class="container-wide">
+      <h2 id="case-about-company-title">About CallTeam</h2>
+      <p class="cs2-intro">{{ caseAbout }}</p>
+      <p class="case-about-meta"><a href="/about/">Learn more about CallTeam</a>. Updated <time datetime="{{ modified | sitemapDate }}">{{ modified | readableDate }}</time>.</p>
+    </div>
+  </section>{% endif %}
 
   <section class="cta-band">
     <div class="section-label">Talk to CallTeam</div>
