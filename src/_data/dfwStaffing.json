@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Medline",
+    "place": "Midlothian, TX",
+    "when": "Q2 2027 expected completion",
+    "why": "Medline expects to complete a 1.2 million-square-foot distribution center in the second quarter of 2027.",
+    "owner": "the distribution operations lead",
+    "ask": "When will you decide how to cover the first warehouse shifts, and who reviews outside staffing firms?",
+    "next": "If the shifts are still being planned, ask which month to call back.",
+    "source": "https://newsroom.medline.com/company-news/midlothian-dc-groundbreaking/",
+    "label": "Medline announcement"
+  },
+  {
+    "name": "Carrier",
+    "place": "Fort Worth, TX",
+    "when": "2027 planned start",
+    "why": "Carrier plans to start operations in 2027 and projects 1,500 jobs across manufacturing, engineering and other roles.",
+    "owner": "the plant hiring lead",
+    "ask": "Which production roles, if any, can an outside agency help you fill as the plant opens?",
+    "next": "Confirm approved supplier requirements before you offer candidates.",
+    "source": "https://ir.carrier.com/news/news-details/2026/Carrier-to-Invest-More-Than-600-Million-to-Expand-Advanced-U-S--Manufacturing-and-Engineering-Capacity/",
+    "label": "Carrier announcement"
+  },
+  {
+    "name": "Lineage",
+    "place": "Hutchins, TX",
+    "when": "Late 2027 expected opening",
+    "why": "Project supplier TGW expects this automated cold storage facility to go live at the end of 2027.",
+    "owner": "the site operations manager",
+    "ask": "With the new automation, which tasks will still need people on each shift?",
+    "next": "Check for a specific role and shift before discussing headcount.",
+    "source": "https://www.tgw-group.com/en/news/detail/lineage-automates-next-generation-refrigerated-warehouse-in-texas-with-tgw-logistics-1/",
+    "label": "TGW project details"
+  }
+]

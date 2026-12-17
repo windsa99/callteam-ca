@@ -1,0 +1,32 @@
+CALLTEAM RESEARCH
+U.S. outbound calling | Media brief | December 16, 2026
+
+What happened before the booking?
+42 of 201 calls marked booked followed an earlier unanswered attempt to the same prospect and phone number in the same sequence. That is 20.9% of booking calls. It does not measure the probability of booking after an unanswered attempt or show that the retry caused a booking.
+
+What a sales manager can check
+Start with the booked calls. Match earlier attempts by person, number and sequence. Then look separately at all eligible unanswered calls and see how often each was retried. These are two different questions.
+
+Sample and definitions
+Six callers, U.S. prospects, October 23 through December 1, 2026.
+24,901 dials including repeat attempts
+3,523 dialer connections
+1,023 conversations logged
+201 calls marked booked
+123.89 dials per booking call
+
+These are campaign records. Bookings, attendance and sales are separate measures. The results do not represent the entire industry.
+
+Suggested citation
+CallTeam Research (2026). U.S. B2B cold calling benchmarks from 24,901 dials. Six callers, October 23 to December 1, 2026.
+https://doi.org/10.5281/zenodo.24895572
+
+Report and definitions
+https://www.callteam.ca/resources/us-cold-calling-benchmarks/
+Data table
+https://www.callteam.ca/assets/downloads/2027-cold-calling-benchmark-data.csv
+See the row for Earlier no-answer in same sequence.
+
+Interview and data requests
+hello@callteam.ca
+https://www.callteam.ca/research/#press

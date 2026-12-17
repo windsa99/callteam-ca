@@ -1,0 +1,34 @@
+{% set contact = resource.edition.audience[1] or resource.fieldGuide.forBuyer or resource.buyers[0] %}
+<aside id="script-manager" aria-label="Plan a calling campaign" data-nosnippet hidden>
+  <button type="button" data-plan-close aria-label="Close the calling plan">×</button>
+  <h3>Who will make the calls?</h3>
+  <p>Give us your buyer’s role and toughest objection when you book. You play the buyer. We’ll pitch your offer live.</p>
+  <div class="ct-plan-row">
+    <a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="script-demo">Hear us pitch your offer</a>
+    <button type="button" data-plan-open aria-expanded="false" aria-controls="ct-plan-editor">Share a plan with my manager</button>
+  </div>
+  <div id="ct-plan-editor" hidden data-clarity-mask="true">
+    <label for="ct-plan-message">Edit this example, then choose who receives it.</label>
+    <textarea id="ct-plan-message" rows="8" autocomplete="off" spellcheck="false" data-clarity-mask="true">Could we test this approach on our next account list?
+
+Script — {{ resource.title | escape }}
+Buyer — {{ contact | escape }}
+First question — “{{ resource.opening | escape }}”
+
+For example, 300 contacts with up to four attempts each would take up to 1,200 calls. Who can cover the calls and follow-up?
+
+If we need help, could we ask CallTeam to try our pitch and give us a written quote?
+
+Read the script
+{{ canonicalUrl | escape }}?utm_source=manager_share&amp;utm_medium=referral&amp;utm_campaign={{ resource.slug | escape }}
+
+Request a quote
+https://www.callteam.ca/b2b-appointment-setting-quote/?utm_source=manager_share&amp;utm_medium=referral&amp;utm_campaign={{ resource.slug | escape }}#quote-builder</textarea>
+    <div class="ct-plan-row">
+      <button type="button" data-plan-email>Open email draft</button>
+      <button type="button" data-plan-copy>Copy plan</button>
+    </div>
+    <small>Nothing is sent automatically. Leave private contact details out of the example.</small>
+    <span role="status" data-plan-status></span>
+  </div>
+</aside>

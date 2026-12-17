@@ -1,5 +1,7 @@
 ---
 layout: layouts/base.njk
+pageStyles: ["/assets/css/script-manager.css"]
+pageScripts: ["/assets/js/script-manager.js"]
 pagination:
   data: scriptPages
   size: 1
@@ -410,6 +412,7 @@ eleventyComputed:
   </section>
 {% if resource.slug in ["msp-cold-call-script-managed-it-services", "microsoft-365-managed-services-cold-call-script", "ucaas-cold-call-script-it-leaders", "sd-wan-cold-call-script-network-it-leaders", "disaster-recovery-services-cold-call-script"] %}<section class="section"><div class="container"><p>Need a team to put an IT prospecting campaign into practice? Explore <a href="/services/msp-lead-generation/">MSP lead generation services</a>, with territory, service fit, provider timing and technical handoff agreed before outreach.</p></div></section>{% endif %}</main>
 
+{% include "components/script-manager.njk" %}
 <script>
 (function () {
   function copyText(text, button) {
@@ -429,6 +432,7 @@ eleventyComputed:
       button.dataset.originalLabel = original;
       button.textContent = 'Copied';
       button.classList.add('is-copied');
+      if (button.dataset.copyTarget === 'full-script') button.dispatchEvent(new CustomEvent('ct-script-copied', {bubbles:true}));
       clearTimeout(button.resetTimer);
       button.resetTimer = setTimeout(function () { button.textContent = original; button.classList.remove('is-copied'); }, 1800);
     }
@@ -454,6 +458,11 @@ eleventyComputed:
       button.parentElement.insertAdjacentElement('afterend', panel);
       area.focus();
       area.select();
+      if (button.dataset.copyTarget === 'full-script') {
+        area.addEventListener('copy', function () {
+          button.dispatchEvent(new CustomEvent('ct-script-copied', {bubbles:true}));
+        }, {once:true});
+      }
     }
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(done).catch(manualCopy);

@@ -1,0 +1,15 @@
+#script-manager[hidden],#ct-plan-editor[hidden]{display:none!important}
+#script-manager{position:relative;box-sizing:border-box;max-width:100%;min-width:0;margin:18px 0;padding:clamp(16px,3vw,24px);border:1px solid #dededd;border-top:4px solid var(--orange);border-radius:7px;background:#fff;color:#161616;text-align:left;font:400 16px/1.5 Inter,sans-serif;overflow-wrap:anywhere}
+#script-manager h3{font:700 23px/1.2 Archivo,sans-serif;color:#111;letter-spacing:-.02em;margin:0 30px 8px 0}
+#script-manager p{font:400 16px/1.5 Inter,sans-serif;color:#333;margin:0 0 14px}
+#script-manager .ct-plan-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+#script-manager button,#script-manager .ct-plan-row a{box-sizing:border-box;max-width:100%;display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:transparent;border:0;padding:5px 0;color:#171717;cursor:pointer;font:600 14px/1.45 Inter,sans-serif;text-decoration:underline;text-underline-offset:3px;white-space:normal;text-align:center}
+#script-manager .ct-plan-row a,#script-manager [data-plan-email]{background:var(--orange);text-decoration:none;padding:11px 15px;border-radius:5px}
+#script-manager .ct-plan-row a:hover,#script-manager [data-plan-email]:hover{background:#111;color:white}
+#script-manager [data-plan-close]{position:absolute;right:4px;top:3px;width:42px;text-decoration:none;font-size:25px}
+#script-manager :focus-visible{outline:3px solid #121212;outline-offset:3px}
+#ct-plan-editor{margin-top:16px;border-top:1px solid #ddd;padding-top:14px}
+#ct-plan-editor label,#ct-plan-editor small,#ct-plan-editor [role=status]{display:block;font-size:14px;line-height:1.5}
+#ct-plan-editor textarea{width:100%;box-sizing:border-box;padding:12px;border:1px solid #696969;border-radius:5px;font:400 16px/1.5 Inter,sans-serif;resize:vertical;color:#111;background:#fff;margin:10px 0}
+#ct-plan-editor small{margin-top:10px;color:#555}
+@media(max-width:550px){#script-manager .ct-plan-row>*{width:100%}}

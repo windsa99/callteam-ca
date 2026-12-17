@@ -1,0 +1,47 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/staffing-employer-opportunities/"
+title: "Employer opportunities for staffing agencies"
+seoTitle: "Staffing Agency Leads to Research in North Texas | CallTeam"
+description: "Compare three Dallas–Fort Worth expansion projects, the people to call, project timelines and questions to ask before offering staffing help."
+canonicalUrl: "https://www.callteam.ca/resources/staffing-employer-opportunities/"
+date: "2026-12-16"
+modified: "2026-12-16"
+pageStyles: ["/assets/css/outbound-pillars.css"]
+---
+<main class="op-page" id="staffing-research">
+<header class="op-hero"><div class="op-wrap">
+<nav class="op-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/services/staffing-agency-lead-generation/">Staffing agency sales</a> / Employer research</nav>
+<div class="op-hero-grid"><div>
+  <p class="section-label">Staffing desk weekly · Issue 01 · December 16, 2026</p>
+  <h1>Which North Texas employer <span>would you call first?</span></h1>
+  <p class="op-intro">For a warehouse staffing agency, start with Medline in Midlothian. Its planned second-quarter completion gives you a specific reason to ask when shift planning starts.</p>
+  <div class="op-actions"><a class="op-button" href="#employers">Compare three projects</a><a href="/assets/downloads/dfw-staffing-2026-12-16.csv" download>Download the call list (CSV)</a></div>
+</div>
+<aside class="op-panel op-panel--dark"><h2>Before you send a résumé</h2>
+<p>All three projects have public announcements. None of the sources below confirms a request for agency staff.</p>
+<dl class="op-fields"><div><dt>Timing</dt><dd>When does the first shift start?</dd></div><div><dt>Access</dt><dd>Can this location approve a staffing firm?</dd></div><div><dt>Next step</dt><dd>Who owns the decision and when will they review suppliers?</dd></div></dl></aside>
+</div></div></header>
+<section class="op-section" id="employers"><div class="op-wrap">
+<div class="op-heading"><h2>Three Dallas–Fort Worth projects</h2><p>Pick the employer that needs the kind of workers your team can place. Check the project timeline again before calling.</p></div>
+<div class="op-grid">
+{% for item in dfwStaffing %}
+<article><p class="section-label">{{ item.place }}</p><h3>{{ item.name }}</h3>
+<p>{{ item.why }}</p>
+<p><strong>Ask for {{ item.owner }}.</strong></p>
+<p>“{{ item.ask }}”</p>
+<p>{{ item.next }}</p>
+<a href="{{ item.source }}">{{ item.label }} ↗</a>
+</article>
+{% endfor %}
+</div></div></section>
+<section class="op-section op-alt"><div class="op-wrap op-split">
+<div><h2>What counts as an opportunity?</h2>
+<p>If an employer says, “We already have an agency,” ask who covers the shifts that agency cannot fill. If every shift is covered, thank them and close the record.</p>
+<p>When a supplier review is months away, agree on a callback date. Book a meeting when the employer describes a gap your agency can fill and agrees to discuss it.</p>
+<div class="op-actions"><a href="/resources/cold-call-scripts/warehouse-staffing-cold-call-script-logistics/">Get the warehouse call script</a><a href="/resources/staffing-agency-job-posting-sales-call/">Check an open role</a></div></div>
+<aside class="op-panel"><h3>Hear us pitch your staffing agency</h3>
+<p>Tell us your territory, the jobs you fill and the toughest objection you hear. You play the hiring manager. We’ll show you how we would open the call.</p>
+<div class="op-actions"><a class="op-button" data-booking-placement="staffing-weekly-demo" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">Book a live demo</a><a href="/services/staffing-agency-lead-generation/">How we call employers</a></div>
+</aside></div></section>
+</main>
