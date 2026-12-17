@@ -1,6 +1,13 @@
 {
   "tools": [
     {
+      "url": "/resources/trade-show-exhibitor-kit/",
+      "label": "Exhibitor kit",
+      "title": "Free trade show exhibitor follow-up kit",
+      "description": "Download a calling card, lead tracker and calendars for NRF, AHR Expo and ProMat.",
+      "terms": "exhibitor event trade show conference badge scan follow up calling scripts calendar template"
+    },
+    {
       "url": "/b2b-lead-generation-roi-calculator/",
       "label": "ROI calculator",
       "title": "B2B lead generation ROI calculator",
@@ -525,3 +532,4 @@
     }
   ]
 }
+

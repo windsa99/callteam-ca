@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CallTeam//Exhibitor Follow Up 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:NRF follow-up by CallTeam
+BEGIN:VEVENT
+UID:nrf-2027-prepare@callteam.ca
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:NRF | Assign the booth follow-up team
+DESCRIPTION:Choose who owns demo requests\, quotes and callbacks. Agree 
+ on what counts as a qualified meeting. Download the tracker and test on
+ e sample handoff before the show.\n\nAsk which sales channels and store
+  systems need to work together. Write down the task that still takes ma
+ nual work.\n\nFree tracking sheet from CallTeam\nhttps://www.callteam.c
+ a/services/trade-show-lead-follow-up/?utm_source=exhibitor_calendar&utm
+ _medium=calendar&utm_campaign=nrf_2027&utm_content=prepare#ef-checklist
+URL:https://www.callteam.ca/services/trade-show-lead-follow-up/?utm_sour
+ ce=exhibitor_calendar&utm_medium=calendar&utm_campaign=nrf_2027&utm_con
+ tent=prepare#ef-checklist
+END:VEVENT
+BEGIN:VEVENT
+UID:nrf-2027-booth@callteam.ca
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:NRF | Capture the next step at the booth
+DESCRIPTION:Ask: "What would be useful after the show\, and when should 
+ we get back to you?" Record the request\, preferred channel\, timing an
+ d owner. Handle urgent requests today.\n\nAsk which sales channels and 
+ store systems need to work together. Write down the task that still tak
+ es manual work.\n\nBooth note template from CallTeam\nhttps://www.callt
+ eam.ca/services/trade-show-lead-follow-up/?utm_source=exhibitor_calenda
+ r&utm_medium=calendar&utm_campaign=nrf_2027&utm_content=booth#ef-checkl
+ ist
+URL:https://www.callteam.ca/services/trade-show-lead-follow-up/?utm_sour
+ ce=exhibitor_calendar&utm_medium=calendar&utm_campaign=nrf_2027&utm_con
+ tent=booth#ef-checklist
+END:VEVENT
+BEGIN:VEVENT
+UID:nrf-2027-first_call@callteam.ca
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:NRF | Call visitors who requested follow-up
+DESCRIPTION:Start with promised callbacks and demo requests. Use only de
+ tails the visitor confirmed.\n\n"Hi [Name]\, this is [Rep] from [Compan
+ y]. You spoke with [Colleague] at NRF about [topic]. Which part of the 
+ store workflow would you like to see in the demo?"\n\nIf the visitor wa
+ nts to proceed\, agree on a date and name the person responsible.\n\nFo
+ llow-up planning and calling support from CallTeam\nhttps://www.calltea
+ m.ca/services/trade-show-lead-follow-up/?utm_source=exhibitor_calendar&
+ utm_medium=calendar&utm_campaign=nrf_2027&utm_content=first_call
+URL:https://www.callteam.ca/services/trade-show-lead-follow-up/?utm_sour
+ ce=exhibitor_calendar&utm_medium=calendar&utm_campaign=nrf_2027&utm_con
+ tent=first_call
+END:VEVENT
+BEGIN:VEVENT
+UID:nrf-2027-open_requests@callteam.ca
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:NRF | Check outstanding requests
+DESCRIPTION:Check that promised materials went out and follow up where a
+ greed.\n\n"Would a one-store test answer your question\, or does the te
+ am need to see how this works across locations?"\n\nSample voicemail fo
+ r a confirmed request: "Hi [Name]\, this is [Rep] from [Company] follow
+ ing up on NRF. I have a demo agenda based on the store workflow you des
+ cribed. You can reach me at [number]."\n\nReview your opener from CallT
+ eam\nhttps://www.callteam.ca/cold-call-script-checker?utm_source=exhibi
+ tor_calendar&utm_medium=calendar&utm_campaign=nrf_2027&utm_content=open
+ _requests
+URL:https://www.callteam.ca/cold-call-script-checker?utm_source=exhibito
+ r_calendar&utm_medium=calendar&utm_campaign=nrf_2027&utm_content=open_r
+ equests
+END:VEVENT
+BEGIN:VEVENT
+UID:nrf-2027-manager_review@callteam.ca
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+SUMMARY:NRF | Review meetings and opportunities
+DESCRIPTION:Review the same group of leads from start to finish. Count r
+ equested follow-ups\, completed conversations\, bookings\, held meeting
+ s\, sales-accepted meetings and opportunities. Separate pending meeting
+ s from missed ones. Assign an owner and next date to every open request
+ .\n\nCheck meeting outcomes from CallTeam\nhttps://www.callteam.ca/b2b-
+ meeting-quality-check/?utm_source=exhibitor_calendar&utm_medium=calenda
+ r&utm_campaign=nrf_2027&utm_content=manager_review
+URL:https://www.callteam.ca/b2b-meeting-quality-check/?utm_source=exhibi
+ tor_calendar&utm_medium=calendar&utm_campaign=nrf_2027&utm_content=mana
+ ger_review
+END:VEVENT
+END:VCALENDAR

@@ -38,7 +38,8 @@ module.exports = [
     ['/b2b-lead-generation-roi-calculator/', 'Estimate return on investment'],
     ['/b2b-meeting-quality-check/', 'Evaluate meeting quality'],
     ['/lead-generation-proposal-comparison/', 'Compare proposals'],
-    ['/cold-call-script-checker/', 'Check a script']
+    ['/cold-call-script-checker/', 'Check a script'],
+    ['/resources/trade-show-exhibitor-kit/', 'Free exhibitor calling card, lead tracker and 2027 follow-up calendars']
   ]],
   ['Scripts and educational resources', [
     ['/resources/cold-call-scripts/', 'Cold call script library'],
@@ -65,3 +66,4 @@ module.exports = [
     ['/videos/', 'Video examples and transcripts']
   ]]
 ];
+

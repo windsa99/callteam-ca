@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CallTeam//Exhibitor Follow Up 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:AHR Expo follow-up by CallTeam
+BEGIN:VEVENT
+UID:ahr-2027-prepare@callteam.ca
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:AHR Expo | Assign the booth follow-up team
+DESCRIPTION:Choose who owns demo requests\, quotes and callbacks. Agree 
+ on what counts as a qualified meeting. Download the tracker and test on
+ e sample handoff before the show.\n\nRecord the building type\, equipme
+ nt and project stage. Identify whether the next conversation belongs wi
+ th the contractor\, engineer or building owner.\n\nFree tracking sheet 
+ from CallTeam\nhttps://www.callteam.ca/services/trade-show-lead-follow-
+ up/?utm_source=exhibitor_calendar&utm_medium=calendar&utm_campaign=ahr_
+ 2027&utm_content=prepare#ef-checklist
+URL:https://www.callteam.ca/services/trade-show-lead-follow-up/?utm_sour
+ ce=exhibitor_calendar&utm_medium=calendar&utm_campaign=ahr_2027&utm_con
+ tent=prepare#ef-checklist
+END:VEVENT
+BEGIN:VEVENT
+UID:ahr-2027-booth@callteam.ca
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:AHR Expo | Capture the next step at the booth
+DESCRIPTION:Ask: "What would be useful after the show\, and when should 
+ we get back to you?" Record the request\, preferred channel\, timing an
+ d owner. Handle urgent requests today.\n\nRecord the building type\, eq
+ uipment and project stage. Identify whether the next conversation belon
+ gs with the contractor\, engineer or building owner.\n\nBooth note temp
+ late from CallTeam\nhttps://www.callteam.ca/services/trade-show-lead-fo
+ llow-up/?utm_source=exhibitor_calendar&utm_medium=calendar&utm_campaign
+ =ahr_2027&utm_content=booth#ef-checklist
+URL:https://www.callteam.ca/services/trade-show-lead-follow-up/?utm_sour
+ ce=exhibitor_calendar&utm_medium=calendar&utm_campaign=ahr_2027&utm_con
+ tent=booth#ef-checklist
+END:VEVENT
+BEGIN:VEVENT
+UID:ahr-2027-first_call@callteam.ca
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+TRANSP:TRANSPARENT
+SUMMARY:AHR Expo | Call visitors who requested follow-up
+DESCRIPTION:Start with promised callbacks and demo requests. Use only de
+ tails the visitor confirmed.\n\n"Hi [Name]\, this is [Rep] from [Compan
+ y]. You spoke with [Colleague] at AHR Expo about [topic]. Is this for a
+  replacement you need soon or a project that is still being specified?"
+ \n\nIf the visitor wants to proceed\, agree on a date and name the pers
+ on responsible.\n\nFollow-up planning and calling support from CallTeam
+ \nhttps://www.callteam.ca/services/trade-show-lead-follow-up/?utm_sourc
+ e=exhibitor_calendar&utm_medium=calendar&utm_campaign=ahr_2027&utm_cont
+ ent=first_call
+URL:https://www.callteam.ca/services/trade-show-lead-follow-up/?utm_sour
+ ce=exhibitor_calendar&utm_medium=calendar&utm_campaign=ahr_2027&utm_con
+ tent=first_call
+END:VEVENT
+BEGIN:VEVENT
+UID:ahr-2027-open_requests@callteam.ca
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:AHR Expo | Check outstanding requests
+DESCRIPTION:Check that promised materials went out and follow up where a
+ greed.\n\n"What does your team need before the next review\, a specific
+ ation sheet\, a budget estimate or a site visit?"\n\nSample voicemail f
+ or a confirmed request: "Hi [Name]\, this is [Rep] from [Company] follo
+ wing up on AHR Expo. I have the equipment information you requested for
+  the project. You can reach me at [number]."\n\nReview your opener from
+  CallTeam\nhttps://www.callteam.ca/cold-call-script-checker?utm_source=
+ exhibitor_calendar&utm_medium=calendar&utm_campaign=ahr_2027&utm_conten
+ t=open_requests
+URL:https://www.callteam.ca/cold-call-script-checker?utm_source=exhibito
+ r_calendar&utm_medium=calendar&utm_campaign=ahr_2027&utm_content=open_r
+ equests
+END:VEVENT
+BEGIN:VEVENT
+UID:ahr-2027-manager_review@callteam.ca
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:AHR Expo | Review meetings and opportunities
+DESCRIPTION:Review the same group of leads from start to finish. Count r
+ equested follow-ups\, completed conversations\, bookings\, held meeting
+ s\, sales-accepted meetings and opportunities. Separate pending meeting
+ s from missed ones. Assign an owner and next date to every open request
+ .\n\nCheck meeting outcomes from CallTeam\nhttps://www.callteam.ca/b2b-
+ meeting-quality-check/?utm_source=exhibitor_calendar&utm_medium=calenda
+ r&utm_campaign=ahr_2027&utm_content=manager_review
+URL:https://www.callteam.ca/b2b-meeting-quality-check/?utm_source=exhibi
+ tor_calendar&utm_medium=calendar&utm_campaign=ahr_2027&utm_content=mana
+ ger_review
+END:VEVENT
+END:VCALENDAR
