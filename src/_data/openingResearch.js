@@ -97,4 +97,7 @@ add('/resources/best-cold-calling-dialers/',us,
 add('/resources/best-crm-for-outside-sales/',solo,
   'a U.S. calling campaign reached '+e.quotes+' quotes from '+e.held+' held meetings, with outcomes through December 12, 2026.',
   'Track the owner, visit status and next commercial step in your field CRM.');
+add('/resources/trade-show-exhibitor-kit/',attendance,
+  'an Alberta fleet repair campaign recorded '+outcomes.booked+' bookings and '+outcomes.held+' confirmed meetings held by December 3, 2026. Some meetings were still ahead.',
+  'Track both numbers after your show.');
 module.exports = facts;

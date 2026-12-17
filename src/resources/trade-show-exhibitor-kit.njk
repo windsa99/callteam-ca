@@ -2,13 +2,28 @@
 layout: layouts/base.njk
 permalink: "/resources/trade-show-exhibitor-kit/"
 title: "Free Trade Show Exhibitor Kit: Follow-Up Scripts & Tracker"
-seoTitle: "Free Trade Show Exhibitor Kit | Scripts, Tracker & 2027 Calendar"
+seoTitle: "Free Trade Show Follow-Up Scripts & Lead Tracker | CallTeam"
 description: "Download three trade show follow-up call scripts, a voicemail, a lead tracker and free 2027 follow-up calendars for NRF, AHR Expo and ProMat. No signup."
 canonicalUrl: "https://www.callteam.ca/resources/trade-show-exhibitor-kit/"
 authorKey: "harjSingh"
-pageStyles: ["/assets/css/exhibitor-kit.css"]
+pageStyles: ["/assets/css/commercial-proof.css", "/assets/css/process-video-preview.css", "/assets/css/exhibitor-kit.css"]
 pageScripts: ["/assets/js/exhibitor-kit.js"]
-hasInlineContact: true
+companyService:
+  key: "meet"
+  about: "For exhibitors, our callers work from your booth notes, confirm what each buyer needs and book the right person for the next conversation. Your rep gets the request, the timing and the agreed next step."
+  proofLink: "/resources/2027-b2b-appointment-setting-outcomes-report/"
+  proofLabel: "How we measure meeting outcomes"
+kitFaq:
+  - q: "When should I call trade show leads?"
+    a: "Follow the date and channel the visitor requested. Handle urgent requests during the show. For other agreed calls, reserve time on the first business day after the show."
+  - q: "What if I have a badge scan but no notes?"
+    a: "Check with the booth team first. A scan alone tells you little about interest or contact preferences. If follow-up is permitted, ask what would be useful and close the record if the visitor declines."
+  - q: "Can I use this kit for a different event?"
+    a: "Yes. The scripts and spreadsheet work for any show. Only the calendar files have fixed dates. For another show, set your own dates for preparation, booth notes, calls, outstanding requests and review."
+  - q: "Do I need to upload my lead list?"
+    a: "No. Download the blank CSV and keep your records in your own spreadsheet or CRM. The kit requires no registration."
+  - q: "What should I send my sales manager after the event?"
+    a: "Report open requests, overdue promises, appointments booked and meetings held. Include an owner and a due date for each unresolved request."
 date: "2026-12-17"
 modified: "2026-12-17"
 ---
@@ -16,54 +31,89 @@ modified: "2026-12-17"
 {
  "@context":"https://schema.org",
  "@graph":[
-  {"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"isPartOf":{"@id":"{{ site.websiteId }}"},"author":{"@id":"{{ authors.harjSingh.id }}"},"publisher":{"@id":"{{ site.organizationId }}"},"datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"en","mainEntity":{"@id":"{{ canonicalUrl }}#kit"},"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"}},
+  {"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"isPartOf":{"@id":"{{ site.websiteId }}"},"author":{"@id":"{{ authors.harjSingh.id }}"},"publisher":{"@id":"{{ site.organizationId }}"},"datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"en","citation":["{{ site.url }}{{ openingResearch[page.url].report }}","https://doi.org/{{ albertaFleetUpdate.doi }}"],"mainEntity":{"@id":"{{ canonicalUrl }}#kit"},"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"}},
   {"@type":"CreativeWork","@id":"{{ canonicalUrl }}#kit","name":"CallTeam 2027 Exhibitor Follow-Up Kit","url":"{{ canonicalUrl }}","isAccessibleForFree":true,"creator":{"@id":"{{ site.organizationId }}"},"encoding":{"@type":"MediaObject","contentUrl":"{{ site.url }}/assets/downloads/exhibitor-kit/CallTeam-2027-Exhibitor-Kit.zip","encodingFormat":"application/zip"}},
+  {"@type":"Person","@id":"{{ authors.harjSingh.id }}","url":"{{ site.url }}{{ authors.harjSingh.url }}","name":"Harj Singh","description":{{ authors.harjSingh.description | json | safe }}},
+  {"@type":"FAQPage","@id":"{{ canonicalUrl }}#faq","mainEntity":[{% for item in kitFaq %}{"@type":"Question","name":{{ item.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]},
   {"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Outbound Sales Library","item":"{{ site.url }}/resources/outbound-sales-library/"},{"@type":"ListItem","position":3,"name":"Exhibitor Kit","item":"{{ canonicalUrl }}"}]}
  ]
 }
 </script>
-<main class="exkit">
- <nav class="exkit-wrap exkit-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/resources/outbound-sales-library/">Sales library</a> / <span aria-current="page">Exhibitor kit</span></nav>
- <section class="exkit-hero exkit-wrap">
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+<main class="cp exkit">
+ <nav class="cp-wrap cp-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/resources/outbound-sales-library/">Outbound sales library</a> / <span aria-current="page">Exhibitor kit</span></nav>
+ <section class="cp-wrap cp-hero" aria-labelledby="kit-title">
   <div>
-   <h1>Free trade show exhibitor follow-up kit</h1>
-   <p class="exkit-lead">Turn booth conversations into clear next steps. Get three ready-to-use call openers, a voicemail, a lead tracker and follow-up calendars for major 2027 trade shows.</p>
-   <p class="exkit-byline">By <a href="/authors/harj-singh/">Harj Singh</a> · Updated <time datetime="2026-12-17">December 17, 2026</time></p>
-   <a class="exkit-primary" data-kit-download="complete-kit" href="/assets/downloads/exhibitor-kit/CallTeam-2027-Exhibitor-Kit.zip" download>Download the free kit (ZIP)</a>
-   <p class="exkit-note">No email, account or signup required.</p>
+   <h1 id="kit-title">Trade show follow-up <span>scripts &amp; lead tracker</span></h1>
+   <p class="cp-intro">Call the visitors you promised to help first. Use the booth notes to open the call, confirm what the buyer needs and give one person responsibility for the next step.</p>
+   <div class="cp-actions"><a class="btn-primary" data-kit-download="complete-kit" href="/assets/downloads/exhibitor-kit/CallTeam-2027-Exhibitor-Kit.zip" download>Download the free exhibitor kit <span aria-hidden="true">↓</span></a><a href="#scripts">Read the scripts</a></div>
+   <p class="cp-fine">ZIP · No signup required · <a href="{{ authors.harjSingh.url }}" rel="author">Harj Singh</a> · December 17, 2026</p>
+   {% include "components/opening-research.njk" %}
   </div>
-  <div class="exkit-downloads" id="downloads">
-   <h2>Pick what you need</h2>
-   <a data-kit-download="calling-card" href="/assets/downloads/exhibitor-kit/CallTeam-Exhibitor-Calling-Card.pdf" download><span><b>Calling card</b><small>Print one page for your sales team</small></span><span>PDF ↓</span></a>
-   <a data-kit-download="tracker" href="/assets/downloads/trade-show-follow-up-intake-template.csv" download><span><b>Lead follow-up tracker</b><small>Open in Excel or Google Sheets</small></span><span>CSV ↓</span></a>
-   <a href="#calendars"><span><b>2027 show calendars</b><small>Five actionable dates per event</small></span><span>ICS ↓</span></a>
-  </div>
+  <aside class="cp-case" id="downloads"><div class="cp-label">Free exhibitor downloads</div>
+   <a data-kit-download="calling-card" href="/assets/downloads/exhibitor-kit/CallTeam-Exhibitor-Calling-Card.pdf" download><span>One-page calling card<small>Three openers and a voicemail</small></span><b>PDF ↓</b></a>
+   <a data-kit-download="tracker" href="/assets/downloads/trade-show-follow-up-intake-template.csv" download><span>Lead follow-up tracker<small>17 columns for Excel or Google Sheets</small></span><b>CSV ↓</b></a>
+   <a href="#calendars"><span>2027 show calendars<small>NRF, AHR Expo and ProMat</small></span><b>ICS ↓</b></a>
+   <button type="button" data-kit-share hidden>Copy link for your team</button>
+  </aside>
  </section>
- <section class="exkit-wrap exkit-section" id="scripts">
-  <h2>What to say on the first call after a trade show</h2>
-  <p>Read the booth notes first. Choose the opening that matches the visitor’s request and pause for the answer. Follow up only where permitted.</p>
+ <section class="cp-tint" id="scripts"><div class="cp-wrap">
+  <h2>What do you say on the first call after a trade show?</h2>
+  <p>Choose the script that matches the conversation. Replace the brackets with details your team can confirm, then pause for the answer.</p>
   <div class="exkit-script-grid">
    <article class="exkit-card"><h3>They asked for a demo</h3><blockquote id="exkit-demo">Hi [Name], this is [Rep] from [Company]. Our team noted you wanted to see [feature] at [Show]. What would you like us to walk through first?</blockquote><p>Offer a time with the person who can show it.</p><button type="button" data-kit-copy="exkit-demo" hidden>Copy script</button></article>
    <article class="exkit-card"><h3>They mentioned a project</h3><blockquote id="exkit-project">Hi [Name], [Rep] here from [Company]. You spoke with [Colleague] at [Show] about [project]. What still needs to happen before you can get started?</blockquote><p>Confirm the next decision and who needs to be involved.</p><button type="button" data-kit-copy="exkit-project" hidden>Copy script</button></article>
-   <article class="exkit-card"><h3>Only a badge scan</h3><blockquote id="exkit-scan">Hi [Name], this is [Rep] from [Company]. I have your details from [Show], but no notes about what caught your eye. Was there anything you wanted us to send over?</blockquote><p>If they say no, thank them and close the record.</p><button type="button" data-kit-copy="exkit-scan" hidden>Copy script</button></article>
-   <article class="exkit-card"><h3>Voicemail for a specific request</h3><blockquote id="exkit-voicemail">Hi [Name], this is [Rep] from [Company]. You asked about [topic] at [Show]. I can send you [specific example] or walk you through it. You can reach me at [number]. Again, that is [number].</blockquote><p>Leave a callback number your team actually monitors.</p><button type="button" data-kit-copy="exkit-voicemail" hidden>Copy voicemail</button></article>
+   <article class="exkit-card"><h3>You have a scan but no notes</h3><blockquote id="exkit-scan">Hi [Name], this is [Rep] from [Company]. I have your details from [Show], but no notes about what caught your eye. Was there anything you wanted us to send over?</blockquote><p>If they say no, thank them and close the record.</p><button type="button" data-kit-copy="exkit-scan" hidden>Copy script</button></article>
+   <article class="exkit-card"><h3>Voicemail for a specific request</h3><blockquote id="exkit-voicemail">Hi [Name], this is [Rep] from [Company]. You asked about [topic] at [Show]. I can send you [specific example] or walk you through it. You can reach me at [number]. Again, that is [number].</blockquote><p>Use a number someone on your team can answer.</p><button type="button" data-kit-copy="exkit-voicemail" hidden>Copy voicemail</button></article>
   </div>
   <p role="status" aria-live="polite" id="exkit-copy-status"></p>
- </section>
- <section class="exkit-band" id="calendars"><div class="exkit-wrap exkit-section">
-  <h2>Import your 2027 trade show follow-up calendar</h2>
-  <p>Each file adds five optional all-day tasks: assign owners, capture requests at the booth, make the first calls, resolve open requests and review the handoff. Import only your chosen show into Outlook, Apple Calendar or Google Calendar. Check the dates before importing, and avoid importing twice.</p>
-  <div class="exkit-calendar-grid">
-   <article class="exkit-card"><h3>NRF Retail’s Big Show</h3><p>January 10–12, 2027<br><strong>First post-show calls: January 13</strong></p><p>Ask what store workflow or retail system the buyer wants to see.</p><a data-kit-download="nrf" href="/assets/downloads/exhibitor-kit/CallTeam-NRF-2027.ics" download>Download NRF calendar ↓</a><a class="exkit-source" href="https://nrfbigshow.nrf.com/attend/faqs">Organizer information ↗</a></article>
-   <article class="exkit-card"><h3>AHR Expo</h3><p>January 25–27, 2027<br><strong>First post-show calls: January 28</strong></p><p>Confirm the equipment, application and project timeline discussed at the booth.</p><a data-kit-download="ahr" href="/assets/downloads/exhibitor-kit/CallTeam-AHR-2027.ics" download>Download AHR calendar ↓</a><a class="exkit-source" href="https://www.ahrexpo.com/about">Organizer information ↗</a></article>
-   <article class="exkit-card"><h3>ProMat</h3><p>April 19–21, 2027<br><strong>First post-show calls: April 22</strong></p><p>Confirm the facility, material flow problem and next operational decision.</p><a data-kit-download="promat" href="/assets/downloads/exhibitor-kit/CallTeam-ProMat-2027.ics" download>Download ProMat calendar ↓</a><a class="exkit-source" href="https://www.promatshow.com/attendees/faq">Organizer information ↗</a></article>
-  </div><p class="exkit-note">These are CallTeam planning resources, not official event calendars. Honour earlier commitments to visitors and check organizer sites for changes.</p>
+
+  <p class="cp-fine">Writing your own opener? <a href="/cold-call-script-checker/">Check your script</a> or <a href="/resources/cold-call-scripts/">find an example for your industry</a>.</p>
  </div></section>
- <section class="exkit-wrap exkit-section exkit-two"><div><h2>How to keep track of exhibitor leads</h2><p>Record the original conversation, the action the visitor requested, the owner and the due date. Review requests that still have no next step. The tracker has no sample contact data and stays in your own system.</p><a href="/services/trade-show-lead-follow-up/#ef-checklist">View the follow-up checklist →</a></div><div><h2>Give your calling team the right tools</h2><ul><li><a href="/resources/cold-call-scripts/">Browse free industry-specific cold calling scripts</a></li><li><a href="/cold-call-script-checker/">Check a call opener before the show</a></li><li><a href="/b2b-meeting-quality-check/">Measure which booked meetings actually take place</a></li><li><a href="/cold-call-script-chrome-extension/">Use the free Script Picker in Chrome</a></li></ul></div></section>
- <section class="exkit-wrap exkit-section exkit-faq"><h2>Frequently asked questions</h2>
-  <h3>When should exhibitors follow up after a trade show?</h3><p>Start with promised callbacks and urgent requests, including during the show. For others who requested follow-up, plan the first outreach as soon as practical after the event. The calendars suggest the next day as a starting point, not a universal rule.</p>
-  <h3>Can our entire team use the kit?</h3><p>Yes. Share this page or the free kit with your team. Adapt the scripts to match real conversations and your business. Associations may link to the page as a resource.</p>
-  <h3>Can CallTeam handle our event follow-up?</h3><p>Yes. <a href="/services/trade-show-lead-follow-up/">See CallTeam’s managed trade show lead follow-up service</a> if you need people to call, qualify and schedule the next conversation for you.</p>
+ <section class="cp-wrap cp-section" id="handoff">
+  <div class="cp-demo"><div>
+   <div class="cp-label">Example from a retail booth</div>
+   <h2>What belongs in the lead tracker?</h2>
+   <p>A retailer asks how to handle returns across stores. A note that says “interested in software” leaves the next caller guessing.</p>
+   <blockquote>“Could you show our operations lead how a return works when the customer bought online?”</blockquote>
+   <p>Record the request in the visitor’s words. Then confirm who will respond and when.</p>
+  </div><div class="kit-record"><h3>Sample follow-up record</h3><dl>
+   <dt>Request</dt><dd>Demo of an online order returned in store</dd>
+   <dt>Contact preference</dt><dd>Email first. Include the operations lead.</dd>
+   <dt>Owner</dt><dd>Priya, retail account executive</dd>
+   <dt>Due</dt><dd>January 13, 2027, before noon Eastern</dd>
+   <dt>Next action</dt><dd>Send two demo times and confirm who will attend.</dd>
+   <dt>Status</dt><dd>Awaiting a reply</dd>
+  </dl><a href="/services/trade-show-lead-follow-up/#ef-checklist">See the full follow-up checklist →</a></div></div>
  </section>
- <section class="exkit-wrap exkit-section exkit-end"><div><h2>About CallTeam</h2><p>CallTeam is a Calgary-based B2B lead generation agency serving companies in Canada and the United States through human-led calling, appointment setting and sales development. The kit is based on practical sales handoffs and confirmed booth requests, not a claim about results from any particular trade show.</p><a href="/about/">Learn about CallTeam</a></div><div><h2>Need people to make the calls?</h2><p>We can discuss your target accounts, contact permissions and follow-up capacity.</p><a class="exkit-primary" data-booking-placement="exhibitor-kit-consultation" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">Book a conversation</a><button class="exkit-share" type="button" data-kit-share hidden>Copy link for your team</button></div></section>
+ <section class="cp-tint" id="calendars"><div class="cp-wrap">
+  <h2>Choose your 2027 trade show calendar</h2>
+  <p>Import one ICS file into your calendar. It adds five all-day tasks to assign owners, capture requests, make calls, check open items and review results. Each task leaves your availability open.</p>
+  <div class="exkit-calendar-grid">
+   <article class="exkit-card"><h3>NRF Retail’s Big Show</h3><p>January 10–12, 2027<br><strong>Suggested calls · January 13</strong></p><p>Ask what store workflow or retail system the buyer wants to see.</p><a data-kit-download="nrf" href="/assets/downloads/exhibitor-kit/CallTeam-NRF-2027.ics" download>Download NRF calendar ↓</a><a target="_blank" rel="noopener" class="exkit-source" href="https://nrfbigshow.nrf.com/attend/faqs">Official show dates ↗</a></article>
+   <article class="exkit-card"><h3>AHR Expo</h3><p>January 25–27, 2027<br><strong>Suggested calls · January 28</strong></p><p>Confirm the equipment, application and project timeline discussed at the booth.</p><a data-kit-download="ahr" href="/assets/downloads/exhibitor-kit/CallTeam-AHR-2027.ics" download>Download AHR calendar ↓</a><a target="_blank" rel="noopener" class="exkit-source" href="https://www.ahrexpo.com/about">Official show dates ↗</a></article>
+   <article class="exkit-card"><h3>ProMat</h3><p>April 19–21, 2027<br><strong>Suggested calls · April 22</strong></p><p>Confirm the facility, material flow problem and next operational decision.</p><a data-kit-download="promat" href="/assets/downloads/exhibitor-kit/CallTeam-ProMat-2027.ics" download>Download ProMat calendar ↓</a><a target="_blank" rel="noopener" class="exkit-source" href="https://www.promatshow.com/attendees/faq">Official show dates ↗</a></article>
+
+  </div><p class="cp-fine">CallTeam chose the task dates. Check the official show dates before importing and use each file once. The event organizers are unaffiliated with this kit.</p>
+ </div></section>
+ <section class="cp-wrap cp-section" id="research">
+  <div class="cp-demo"><div><h2>Which meetings actually happened?</h2>
+   <p>Give the sales manager two totals. Count a booking when the buyer agrees to a time. Count a meeting as held once the rep confirms it took place. Keep future appointments open.</p>
+   <p>The Alberta study compared two reporting dates for one commercial vehicle repair campaign. It illustrates how to track attendance. It does not estimate trade show conversion rates.</p>
+   <div class="cp-links"><a href="/resources/2027-b2b-appointment-setting-outcomes-report/">Read the study</a><a href="{{ appointmentOutcomes.downloadPath }}">Download the data (CSV)</a><a href="https://doi.org/{{ albertaFleetUpdate.doi }}">Source data on Zenodo</a></div>
+  </div><aside class="kit-record"><h3>Review your event results</h3><p>Enter your own booked, held and sales-accepted meetings to see where follow-up stalled.</p><a href="/b2b-meeting-quality-check/">Check meeting quality →</a></aside></div>
+ </section>
+ <section class="cp-tint" id="support"><div class="cp-wrap cp-demo">
+  <div><h2>Who will call your booth leads?</h2>
+   <p><strong>Have your reps call</strong> when they know the visitors and can meet the promised deadlines. Keep the relevant scripts beside your dialer with the <a href="/cold-call-script-chrome-extension/">free Chrome Script Picker</a>.</p>
+   <p><strong>Bring in CallTeam</strong> when your team is back on the road and demo requests are waiting. We can confirm interest, arrange meetings and return the conversation notes to your reps.</p>
+   <a href="/services/trade-show-lead-follow-up/">Explore managed trade show follow-up →</a>
+  </div>
+  {{ processVideoPreview("How CallTeam handles a sales handoff", "Watch how a caller qualifies interest and passes the next step to a sales rep.", "exhibitor-support") }}
+ </div></section>
+ <section class="cp-wrap cp-section" id="faq"><h2>Exhibitor follow-up questions</h2>
+ {% for item in kitFaq %}<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>{% endfor %}
+ </section>
+ {% include "commercial/agency-profile.njk" %}
+ <section class="cp-close"><div class="cp-wrap"><h2>Plan your post-show calls with CallTeam</h2><a class="btn-primary" data-booking-placement="exhibitor-kit" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">Book a free call <span aria-hidden="true">↗</span></a></div></section>
 </main>

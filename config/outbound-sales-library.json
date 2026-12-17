@@ -1,13 +1,6 @@
 {
   "tools": [
     {
-      "url": "/resources/trade-show-exhibitor-kit/",
-      "label": "Exhibitor kit",
-      "title": "Free trade show exhibitor follow-up kit",
-      "description": "Download a calling card, lead tracker and calendars for NRF, AHR Expo and ProMat.",
-      "terms": "exhibitor event trade show conference badge scan follow up calling scripts calendar template"
-    },
-    {
       "url": "/b2b-lead-generation-roi-calculator/",
       "label": "ROI calculator",
       "title": "B2B lead generation ROI calculator",
@@ -65,6 +58,7 @@
     }
   ],
   "shortcuts": [
+    {"url": "/resources/trade-show-exhibitor-kit/", "type": "Kit", "track": "tools", "title": "Free trade show exhibitor follow-up kit", "description": "Copy a call script, download the booth lead tracker or import a follow-up calendar for NRF, AHR Expo or ProMat.", "terms": "exhibitor trade show conference badge scans post event lead follow up calling scripts voicemail tracker template calendar"},
     {"url": "/resources/best-b2b-telemarketing-companies/", "type": "Guide", "title": "7 Best B2B Telemarketing Companies in 2027 | Cost & Call Quality", "description": "Compare 7 B2B telemarketing companies in the US and Canada by cost, caller coverage, voicemail and handoff. Calculate your cost per qualified meeting held.", "terms": "B2B telemarketing comparison costs 2027"},
     {"url": "/resources/best-b2b-appointment-setting-software/", "type": "Guide", "title": "Best B2B Appointment Setting Software for 2027 | 5 Platforms", "description": "Compare five B2B appointment setting platforms by routing, round robin and annual cost. Price your team and see when a booking link needs a human follow-up.", "terms": "Appointment setting software comparison costs 2027"},
     {"url": "/resources/best-call-center-crm-software/", "type": "Guide", "title": "Best Affordable Call Center CRM Software for 2027 | CallTeam", "description": "Compare call center CRM costs for 3, 5 or 10 agents. Add phone charges, check minimum seats and see which plans include power dialing and voicemail drops.", "terms": "Call center CRM comparison costs 2027"},
@@ -532,4 +526,3 @@
     }
   ]
 }
-
