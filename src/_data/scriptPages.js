@@ -19,8 +19,9 @@ module.exports = library.map(original => {
     return hotel;
   }
   const e = editions[original.id];
-  if (!e) return original;
+  if (!e && !workshops[original.id]) return original;
   const page = JSON.parse(JSON.stringify(original));
+  if (e) {
   const service = '/services/' + e.service[0] + '/';
   page.edition = {...e, serviceURL:service};
   page.seoTitle = e.title;
@@ -62,14 +63,37 @@ module.exports = library.map(original => {
     page.whyBreakdown[0]={label:'What to listen for',text:e.coaching?.[0] || e.questions[0]};
     page.whyBreakdown[page.whyBreakdown.length-1]={label:'Give the meeting a purpose',text:e.coaching?.[1] || e.ask};
   }
+  }
   const w=workshops[page.id];
   if(w) {
     page.seoTitle=w.title;
-    page.title=w.head+' '+w.accent;
+    if (!w.practice) page.title=w.head+' '+w.accent;
     page.metaDescription=w.desc;
     page.modifiedDate=w.updated;
     page.enhancedSchema=true;
     page.opening=w.line;
+    if (w.practice) {
+      page.publishedDate ||= '2026-08-15';
+      page.objections=w.objections.map(([objection,response])=>({objection,response}));
+      if (w.alternatives) page.alternatives=w.alternatives.map(([label,script])=>({label,script}));
+      if (w.faqs) page.faqs=w.faqs.map(([question,answer])=>({question,answer}));
+      if (w.notes) page.fieldGuide={worksheetHeading:w.worksheet,worksheetLabels:w.notes.map(x=>x[0]),worksheetExample:w.notes.map(x=>x[1]),faqHeading:w.faqTitle};
+      if (w.labels) page.fieldGuide.worksheetSources=page.sources;
+      if (w.key==='voice') page.questions[1]='Which answers can you give without looking up an account?';
+      if (w.key==='staff') page.questions[0]='How will you judge whether the contractor had a successful first week?';
+      if (w.key==='trade') {
+        page.fieldGuide.worksheetExample=[
+          'Calgary office fit-outs. The estimator is open to another electrical firm.',
+          'Calgary and Airdrie. Our usual electrical package is C$50,000 to C$250,000. The next package value is unknown.',
+          'Electrical estimator. Confirm the contact before sending a file.',
+          'Trade Partners portal, electrical category. Check the GC’s actual form.',
+          'Two office projects, service area and package range.',
+          'Application requested. No invitation or meeting yet.',
+          'Estimating lead to apply, then send the confirmation and agreed examples.'
+        ];
+      }
+      if (w.key==='voice') page.related=['ai-customer-support-software-cold-call-script','itsm-software-cold-call-script','b2b-saas-cold-call-script'];
+    }
     if(w.doi) page.sources=[...(page.sources||[]),{title:'CallTeam Research dataset',url:w.doi}];
     if(w.key==='meeting') {
       page.objections=page.objections.filter(x=>!x.objection.includes('suppliers') && !x.objection.includes('email'));

@@ -158,3 +158,21 @@
 .sw .sw-proof strong{font-size:clamp(28px,9vw,42px)}
 .sw .sw-proof>div:first-child{max-width:100%}
 }
+.sw .sw-brief #sw-result{white-space:pre-line;font:500 17px/1.53 Inter,sans-serif;letter-spacing:0;margin:18px 0 22px}
+.sw .sw-brief .sw-number:not(:empty){font:900 clamp(26px,2.65vw,36px)/1.1 Archivo,sans-serif;letter-spacing:-.035em;margin-top:20px}
+.sw .sw-checks{margin:23px 0 0;padding:0;border:0;min-width:0}
+.sw .sw-checks legend{font:600 14px/1.5 Inter,sans-serif}
+.sw .sw-checks label{display:flex;gap:11px;align-items:center;cursor:pointer;background:white;border:1px solid var(--line);border-radius:7px;font-weight:500;padding:11px 13px;margin:7px 0 0}
+.sw .sw-checks input{flex:0 0 19px;width:19px;height:19px;accent-color:#14222d;margin:0;padding:0;cursor:pointer}
+.sw .sw-checks label:has(:checked){border-color:#c2d0cc;background:#f0f6f2}
+.sw .sw-checks label:hover{border-color:#111}
+.sw[data-workshop="trade"] #bid-list-status{margin-top:20px}
+.sw .sw-brief button{white-space:normal}
+.sw[data-workshop="voice"] .sw-result{align-self:start}
+@media(max-width:510px){.sw .sw-brief #sw-result{font-size:16px}.sw .sw-brief{padding:21px}.sw[data-workshop="freight"] .sw-quick{column-gap:16px}}
+
+.sw .sw-proof .sw-timing{width:min(34%,360px);max-width:100%}
+.sw .sw-timing h2{font-size:clamp(25px,2.1vw,32px);line-height:1.1;margin:0}
+.sw .sw-proof .sw-workflow{margin-top:9px}
+.sw[data-workshop="freight"] .sw-proof p:first-child{color:var(--ink);font-weight:500;font-size:16px}
+@media(max-width:850px){.sw .sw-proof .sw-timing{width:100%}.sw[data-workshop="freight"] .sw-proof{gap:14px}}

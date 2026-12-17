@@ -54,7 +54,7 @@ function verify(p,dir,get=read){
    dir.full.includes(md) && tags(doc,'link').some(n=>att(n,'href')===row.markdown&&att(n,'type')==='text/markdown') &&
    tags(doc,'link').some(n=>att(n,'rel')==='describedby'&&att(n,'href')===origin+'/llms.txt'),'featured AI discovery');
  const kind=att(proof,'data-evidence'),cite=txt(id(main,'sw-citation'));
- must(['research','record','example'].includes(kind) && kind===w.evidenceType &&
+ must(['research','record','example','case'].includes(kind) && kind===w.evidenceType &&
    txt(proof).includes(w.stat) && md.includes(w.evidence) && copy('sw-citation') && cite.includes(w.cite) &&
    article.citation?.includes(origin+w.proof),'relevant evidence and copyable source');
  if(kind==='research'){
@@ -62,6 +62,10 @@ function verify(p,dir,get=read){
      article.citation.includes(w.doi) && cite.includes(w.doi) && md.includes(w.doi) && md.includes(w.dataset) &&
      md.includes('[According to CallTeam Research]('+origin+w.proof+')') && /20\d\d/.test(w.evidence) &&
      get(w.dataset).length>100,'dated research, DOI, report or data');
+ }else if(kind==='case'){
+   must(w.proof.startsWith('/case-studies/') && hasLink(proof,w.proof) &&
+     cite.includes(origin+w.proof) && md.includes(origin+w.proof) && /[0-9]/.test(w.stat) &&
+     /campaign|case study/i.test(cite) && /days|weeks|months/i.test(w.evidence),'case study source, period and outcomes');
  }else if(kind==='record'){
    const links=p.fieldGuide?.worksheetSources||[];
    must(links.length>=2 && links.every(s=>hasLink(proof,s.url)&&article.citation.includes(s.url)&&
@@ -70,6 +74,7 @@ function verify(p,dir,get=read){
    must(/example|illustrat/i.test(w.unit) && /example|illustrat/i.test(cite) &&
      !txt(proof).includes('According to CallTeam Research') && hasLink(proof,w.proof),'identify illustrative example');
  }
+ if(w.pdf) must(hasLink(main,w.pdf) && get(w.pdf).startsWith('%PDF-'),'missing printable script');
  const tool=id(main,'workshop'),js='/assets/js/script-workshop.js';
  must(tool && find(tool,n=>Object.hasOwn(n.attribs,'data-field')).length>=2 && copy('sw-result') &&
    find(tool,n=>Object.hasOwn(n.attribs,'data-reset')).length && tags(doc,'script').some(n=>att(n,'src')===js) &&

@@ -78,6 +78,7 @@ const guides = {
   mail:'You mentioned [backlog] orders missed [cutoff]. If you can share the volume by order type, we’ll check the packing time and pickup window before quoting. Which day is the next promotion?'
  }
 };
+Object.assign(guides,require('./scriptBatchTwo'));
 for (const g of Object.values(guides)) {
  if(!g.videoKey) continue;
  g.media=media.find(v=>v.asset==='callteam-'+g.videoKey);

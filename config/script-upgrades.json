@@ -2,12 +2,16 @@
   "required": {
     "CT-R101": "b2b-appointment-setting-cold-call-script",
     "CT-R104": "commercial-real-estate-cold-calling-script-property-owners",
-    "CT-R023": "3pl-fulfillment-cold-call-script"
+    "CT-R023": "3pl-fulfillment-cold-call-script",
+    "CT-R110": "subcontractor-cold-call-script-general-contractors",
+    "CT-R029": "ai-voice-agent-cold-call-script",
+    "CT-R116": "freight-broker-cold-call-script-shipper-bid-list",
+    "CT-R102": "it-staffing-cold-call-script-hiring-managers",
+    "CT-R003": "cybersecurity-risk-assessment-cold-call-script"
   },
   "legacy": {
     "CT-R001": "b999ea110c737a5105f9a698873303e5450e446f51afa2899fe0edb8915a0d69",
     "CT-R002": "b19e12306309cd9fa468ea4dc65547d9a40c406a98a23f8235cdf09957c280c1",
-    "CT-R003": "6a8f2cdfe83ba4de7eca8f79a87664b1207a2d14240cfc44b820693e5326efb6",
     "CT-R004": "9d8f7f7b31bfb03d74bbc9b2bcec1b22fb9cb2ea763f8e67d6c638351a2e0924",
     "CT-R005": "8d80f96cb50f9d4ecd2974f0965885016a92ae446a35aab3800b539fc48a9948",
     "CT-R006": "191da7e91123550d60088796702b6ede8c2a33fb23298061ae159d5f597db078",
@@ -32,7 +36,6 @@
     "CT-R026": "f95cfbf4e64516a2d03cf4605bdddc2c1d94c8ea84296ea3ec8075a7fff208d2",
     "CT-R027": "cef6cae805089040255dccb4c99e742fcb4b8bed5abd9a9fa3af00daf7009bbc",
     "CT-R028": "bcb79a83cfaae7f7f4f35152f8fa9110626dc76a6e9be91a9bcf6d278f0e8dee",
-    "CT-R029": "313c400e3a63a8ef687f71a792cc617470d9508348f93ecf2a5e0d6fdfcd0b96",
     "CT-R030": "b416fe0835a1d32f78966d26d409c17b7c9f4c21d2c2cf0fc26d6cbe63d7175c",
     "CT-R031": "e9872a5a2cff90b5f42d3ef9f54ab0fcddf97cc6e9624ccc889a2dfc115b5db6",
     "CT-R032": "bddaf78d68358a9b666bb9b0ff2e22ebafb4b59cb6774e4c44543cf45ba1c69f",
@@ -104,19 +107,16 @@
     "CT-R098": "4282c065a134eaee096454c51f2c43acc97f735be7e92f7b3479539542b9fdcb",
     "CT-R099": "5008273b54892cd374739cfd18d44bb7f16622fd3d8beb7770953326f13108c0",
     "CT-R100": "d322783089ee20e1d31aedfa8a16749f45bca53c6f3b795e00bd6a3ca7f57f32",
-    "CT-R102": "1679eda8b787f9f1d5efcc99769c06f9683087853b41d6f84f098f7059a87fa2",
     "CT-R103": "8e4a6bc1ae2e44cd3ad8b373d1a7b3a643a1854d2cb894a1b452dda09e91b6d8",
     "CT-R105": "6bd023a493ab5b5d3fe7e47281bd88f650f7512bbbcf1e937944ec0dc15103e4",
     "CT-R106": "4f1830e38cf0894b36447950e156a407ae5ae3ea6454a43dea3439379e009f7f",
     "CT-R107": "4746c34dd7cd3ac7ba6c53bfddde4d1f1685d396793e9fc0a6b6795bcef97fc0",
     "CT-R108": "495c85470094c8425b87c78ecb9b7b809ab25c067dcc526501f2bba535e5c777",
     "CT-R109": "5fc6527a10c9703cc52e1a8bd55315ce51b95c0666e8eac06edbc500d0c03edc",
-    "CT-R110": "739624d8fe23c559df6425727f763aa7c3f17e0b8cdfb720f0136fc2a4160ef2",
     "CT-R111": "972d7593a31aeddd3d51c2c935b788e3f055c63d432b683cdf7a5b9c663c08a9",
     "CT-R112": "3156a0c0ed7b8c18db6445f65baddba4bcacc0d1030306159f408bcb1aa1839f",
     "CT-R113": "c12793b6898c8d80f079e0fcd55eeb23204522547892f861c92b023da0e2ede3",
     "CT-R114": "6dc1a937e1db02c3344969a9529b0ddfb0b280eaae49c58619dfeef1521f8fb3",
-    "CT-R115": "7080863e78152d7ed9329d2351b641aa80a18d43272a99bdd1d1a8bfed75148d",
-    "CT-R116": "c7cd0f6421e651fcce442fddf5ee9f93b60457237f42cbed764d505b2d9a6098"
+    "CT-R115": "7080863e78152d7ed9329d2351b641aa80a18d43272a99bdd1d1a8bfed75148d"
   }
 }

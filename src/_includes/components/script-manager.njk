@@ -9,13 +9,16 @@
   </div>
   <div id="ct-plan-editor" hidden data-clarity-mask="true">
     <label for="ct-plan-message">Edit this example, then choose who receives it.</label>
-    <textarea id="ct-plan-message" rows="8" autocomplete="off" spellcheck="false" data-clarity-mask="true">Could we test this approach on our next account list?
+    <textarea id="ct-plan-message" rows="8" autocomplete="off" spellcheck="false" data-clarity-mask="true">{% if w.manager %}{{ w.manager | escape }}
+
+Buyer — {{ contact | escape }}
+Opening — “{{ resource.opening | escape }}”{% else %}Could we test this approach on our next account list?
 
 Script — {{ resource.title | escape }}
 Buyer — {{ contact | escape }}
 First question — “{{ resource.opening | escape }}”
 
-For example, 300 contacts with up to four attempts each would take up to 1,200 calls. Who can cover the calls and follow-up?
+For example, 300 contacts with up to four attempts each would take up to 1,200 calls. Who can cover the calls and follow-up?{% endif %}
 
 If we need help, could we ask CallTeam to try our pitch and give us a written quote?
 

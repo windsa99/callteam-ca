@@ -35,3 +35,6 @@ if(legacy){
   assert.throws(()=>verify({...legacy,seoTitle:legacy.seoTitle+' revised'},d),/registration/);count++;
 }
 console.log(count+' negative cases blocked.');
+reject('CT-R003',h=>h.replace('data-evidence="case"','data-evidence="example"'),/evidence and copy/);
+reject('CT-R116',h=>h.replaceAll('href="/assets/downloads/CallTeam-Freight-Broker-Call-Sheet.pdf"','href="#"'),/printable/);
+console.log('Campaign evidence and freight download regression checks passed.');

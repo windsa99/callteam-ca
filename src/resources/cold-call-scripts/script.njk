@@ -39,7 +39,7 @@ eleventyComputed:
       "@id": "https://www.callteam.ca/resources/cold-call-scripts/{{ resource.slug }}/#article",
       "mainEntityOfPage": "https://www.callteam.ca/resources/cold-call-scripts/{{ resource.slug }}/",
       "isAccessibleForFree": true,
-      "citation": [{% if resource.edition %}{{ ("https://www.callteam.ca" + (w.proof or resource.edition.evidence[0])) | json | safe }}{% if resource.sources and resource.sources.length %}, {% endif %}{% endif %}{% for source in resource.sources %}{{ source.url | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}]{% endif %}
+      "citation": [{% if resource.edition or w %}{{ ("https://www.callteam.ca" + (w.proof or resource.edition.evidence[0])) | json | safe }}{% if resource.sources and resource.sources.length %}, {% endif %}{% endif %}{% for source in resource.sources %}{{ source.url | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}]{% endif %}
     },
     {
       "@type": "BreadcrumbList",

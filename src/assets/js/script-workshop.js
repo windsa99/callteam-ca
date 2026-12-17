@@ -10,12 +10,57 @@
   const number = one('[data-number]');
   const copy = one('[data-copy-target="sw-result"]');
   const fmt = n => n.toLocaleString('en-US');
+  const route=one('#sw-route');
+  const direction=one('#sw-direction');
+  const steps=all('[data-step]');
+  function compose([a,b,c,d]){
+    const branch=route?.selectedIndex || 0;
+    switch(root.dataset.workshop){
+      case 'trade': {
+        const pending=steps.filter(field=>!field.checked);
+        const title=(steps.length-pending.length)+' of '+steps.length+' checked';
+        const todo=['Identify the person who reviews this trade.','Confirm the form and trade category.','Ask which completed projects to include.','Check the submission deadline.'];
+        return [title, [a+' · '+b, ...steps.map((field,i)=>field.checked?null:'□ '+todo[i]),pending.length?'Hold the application until these items are clear.':'Ready for a final document check. Save the submission receipt and wait for the GC’s decision.'].filter(Boolean).join('\n')];
+      }
+      case 'voice': {
+        const end=['I can try connecting you to '+d+'. Would you like me to transfer you now?','I can take a callback request for '+d+'. Would you like to leave a message?','I can’t reach '+d+' tonight. Please call back during business hours.'][branch];
+        const intro='“Hi, I’m the automated assistant for '+a+'. ';
+        const opening=direction.selectedIndex ? intro+'You asked us to call about '+b+'. Is now a good time?”\n\nIf no, end the call. If yes, give the approved answer.' : intro+'How can I help?”\n\nIf asked about '+b;
+        return [['Live transfer','Callback','Desk closed'][branch], 'Greeting\n'+opening+'\n“'+c+'.”\n\nIf they ask for a person, stop and say\n“'+end+'”'];
+      }
+      case 'freight': {
+        const note=a+' · '+b+'\nList review · '+c+'\nBid window · '+d;
+        return [['Coverage requested','Register first','Close this lead'][branch],branch===2?a+'\nDirect carriers only. Close the lead. No callback.':branch===1?a+' · '+b+'\nRegister in the shipper’s portal and save the receipt. No callback agreed.':note+'\n\nSend one page about the route. Call back during the list review. No invitation yet.'];
+      }
+      case 'staff': {
+        if(branch===3) return ['Job filled',a+' · Close the job and stop looking for candidates.'];
+        if(branch===2) return ['No new agencies',a+' · This employer is not accepting new agencies. Do not submit candidates.'];
+        return [branch?'Get approval first':'Call the manager',a+'\nWeek one · '+b+'\nStart · '+c+'\n\n'+(branch?'Ask the hiring team how to register. Wait for approval before sending résumés.':'Confirm the rate, contract length and where to send résumés.')];
+      }
+      case 'cyber': {
+        if(branch===2) return ['Review complete',a+' · Close the request. No further meeting needed.'];
+        return [branch?'Wait for the provider':'Offer a short call',a+' · '+b+'\nTiming · '+c+'\n\n'+(branch?'Let their provider check first. Ask if they want a call if anything is still open.':'Ask for 15 minutes to review the open question, see what’s covered and agree who will follow up.')];
+      }
+    }
+  }
   function render() {
     const [a,b,c] = fields.map(f => f.value.trim().replace(/[.!?]+$/,''));
-    let error = fields.some(f => !f.value.trim().replace(/[.!?]+$/,'')) ? 'Complete each field to get a copyable result.' : '';
+    // When a buyer rules out the work, skip details the caller no longer needs.
+    const branch=route?.selectedIndex;
+    const limit=root.dataset.workshop==='staff' && branch>=2 ? 1 :
+      root.dataset.workshop==='freight' && branch>=1 ? (branch===2 ? 1 : 2) :
+      root.dataset.workshop==='cyber' && branch===2 ? 1 : fields.length;
+    if(route) fields.forEach((field,i)=>{
+      field.hidden=i>=limit;
+      field.disabled=field.hidden;
+      field.labels[0].hidden=field.hidden;
+    });
+    let error = fields.some(f => !f.disabled && !f.value.trim().replace(/[.!?]+$/,'')) ? (route||steps?'Fill in the empty field to continue.':'Complete each field to get a copyable result.') : '';
     number.textContent = '';
     let output;
-    if (root.dataset.workshop === 'meeting') {
+    if (steps.length || route) {
+      if(!error) [number.textContent,output]=compose(fields.map(f=>f.value.trim().replace(/[.!?]+$/,'')));
+    } else if (root.dataset.workshop === 'meeting') {
       output = 'You mentioned '+a+'. Could we take ten minutes with '+b+' to '+c+'?';
     } else if (select) {
       const next = [
@@ -50,9 +95,15 @@
   }
   all('[data-switch]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.switch)));
   if (select) select.addEventListener('change',()=>show(select.value));
+  if(direction) direction.addEventListener('change',render);
+  if(route) route.addEventListener('change',render);
+  steps.forEach(f=>f.addEventListener('change',render));
   fields.forEach(f=>f.addEventListener('input', render));
   one('[data-reset]').addEventListener('click',()=>{
     fields.forEach(f=>f.value=f.defaultValue);
+    if(route) route.selectedIndex=0;
+    if(direction) direction.selectedIndex=0;
+    steps.forEach(f=>f.checked=f.defaultChecked);
     if (select) show('0');
     render();
   });
@@ -63,7 +114,7 @@
   script.replaceChildren();
   for (const [i,line] of lines.entries()){
     if (i) script.append('\n');
-    const part = line.match(/^(\[.*\]$|Buyer:|Owner:|You:)/);
+    const part = line.match(/^(\[.*\]$|Buyer:|Owner:|You:|Broker:|Shipper:|IT director:)/);
     if (!part) { script.append(line); continue; }
     const prefix = document.createElement('span');
     prefix.className = line.startsWith('[') ? 'sw-cue' : 'sw-speaker';

@@ -270,5 +270,50 @@
         "within": ".lp-hero"
       }
     ]
+  },
+  "/resources/cold-call-scripts/subcontractor-cold-call-script-general-contractors/": {
+    "name": "Subcontractor bid invitations and estimator checklist",
+    "links": [
+      {
+        "id": "trade-call-script",
+        "placement": "Script introduction"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/ai-voice-agent-cold-call-script/": {
+    "name": "AI voice agent sales script and after-hours call flow builder",
+    "links": [
+      {
+        "id": "voice-call-script",
+        "placement": "Script introduction"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/freight-broker-cold-call-script-shipper-bid-list/": {
+    "name": "Freight broker lane worksheet, call script and follow-up PDF",
+    "links": [
+      {
+        "id": "freight-call-script",
+        "placement": "Script introduction"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/it-staffing-cold-call-script-hiring-managers/": {
+    "name": "IT staffing hiring manager script and recruiter intake tool",
+    "links": [
+      {
+        "id": "staff-call-script",
+        "placement": "Script introduction"
+      }
+    ]
+  },
+  "/resources/cold-call-scripts/cybersecurity-risk-assessment-cold-call-script/": {
+    "name": "Cybersecurity assessment script, manufacturing case and scope call agenda",
+    "links": [
+      {
+        "id": "cyber-call-script",
+        "placement": "Script introduction"
+      }
+    ]
   }
 }

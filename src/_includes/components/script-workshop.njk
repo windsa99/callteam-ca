@@ -11,7 +11,7 @@
     <div class="sw-label">Free script · Updated <time datetime="{{ resource.modifiedDate }}">{{ resource.modifiedDate | readableDate }}</time></div>
     <h1>{{ w.head }} <span>{{ w.accent }}</span></h1>
     <p class="sw-lead">{{ w.intro }}</p>
-    <div class="sw-opening"><b>Opening line</b><p><span id="sw-opener">{{ w.line }}</span></p><div class="sw-quick" data-nosnippet>{{ copyTo("sw-opener","Copy opener") }}<a href="#workshop">{{ w.toolNav }} ↓</a></div></div>
+    <div class="sw-opening"><b>Opening line</b><p><span id="sw-opener">{{ w.line }}</span></p><div class="sw-quick" data-nosnippet>{{ copyTo("sw-opener","Copy opener") }}<a href="#workshop">{{ w.toolNav }} ↓</a>{% if w.pdf %}<a href="{{ w.pdf }}" download>Get the PDF</a>{% endif %}</div></div>
     <div class="script-hero-actions">
      <button type="button" class="sw-btn" data-copy-target="full-script" aria-live="polite">Copy full script</button>
      <a class="sw-btn sw-outline" href="#complete-script">Read full script</a>
@@ -19,7 +19,7 @@
     </div>
    </div>
    <div class="sw-practice" id="call-brief">
-    <div class="sw-pr-top"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M7 3H4Q2 3 3 8Q6 18 16 21Q21 22 21 20V16L16 14L14 16Q10 14 8 10L10 8Z" stroke-linejoin="round"/><path d="M14 4A7 7 0 0 1 20 10M14 8Q16 8 16 10" stroke-linecap="round"/></svg> {% if w.key=="meeting" %}Practice call · Parts supplier{% elif w.key=="owner" %}Practice call · Property owner{% else %}Practice call · Fulfillment{% endif %}</span><span class="sw-count" aria-hidden="true" data-count>01 / 03</span></div>
+    <div class="sw-pr-top"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M7 3H4Q2 3 3 8Q6 18 16 21Q21 22 21 20V16L16 14L14 16Q10 14 8 10L10 8Z" stroke-linejoin="round"/><path d="M14 4A7 7 0 0 1 20 10M14 8Q16 8 16 10" stroke-linecap="round"/></svg> {% if w.practice %}Practice call · {{ w.practice }}{% elif w.key=="meeting" %}Practice call · Parts supplier{% elif w.key=="owner" %}Practice call · Property owner{% else %}Practice call · Fulfillment{% endif %}</span><span class="sw-count" aria-hidden="true" data-count>01 / 03</span></div>
     <h2>What if they say…</h2>
     <div class="sw-tabs" role="group" aria-label="Choose a buyer response">
     {% for a in w.options %}<button type="button" data-switch="{{ loop.index0 }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ a[0] }}</button>{% endfor %}
@@ -36,26 +36,27 @@
    </div>
   </div>
   <div class="sw-proof" id="callteam-evidence" data-evidence="{{ w.evidenceType }}">
-    <div><strong>{{ w.stat }}</strong> <span>{{ w.unit }}</span></div>
+    {% if w.key == 'freight' %}<div class="sw-timing"><h2>{{ w.stat }}</h2></div>{% else %}<div><strong>{{ w.stat }}</strong> <span>{{ w.unit }}</span></div>{% endif %}
     <div class="sw-finding">
      <p>{% if w.evidenceType == 'research' %}<a href="{{ w.proof }}">According to CallTeam Research</a>, {% endif %}{{ w.evidence }}</p>
-     <div class="sw-sources">
+     {% if w.key == 'freight' %}<p class="sw-workflow">Before quoting, confirm the lane and weekly volume, as <a href="{{ resource.fieldGuide.worksheetSources[1].url }}">Schneider recommends in its RFP guide</a>. If the shipper uses DAT, double-check the email address. <a href="{{ resource.fieldGuide.worksheetSources[0].url }}">DAT ties bid access to the address that received the invitation</a>.</p>{% endif %}<div class="sw-sources">
      {% if w.evidenceType == 'research' %}<a href="{{ w.doi }}">Dataset DOI</a><a href="{{ w.dataset }}" download>Download data (CSV)</a>
-     {% elif w.evidenceType == 'record' %}{% for item in resource.fieldGuide.worksheetSources %}<a href="{{ item.url }}">{{ 'City sale record' if loop.first else 'Avison Young report' }}</a>{% endfor %}
-     {% else %}<a href="{{ w.proof }}">3PL prospecting guide</a>{% endif %}
+     {% elif w.key == 'freight' %}{% elif w.evidenceType == 'record' %}{% for item in resource.fieldGuide.worksheetSources %}<a href="{{ item.url }}">{% if w.labels %}{{ w.labels[loop.index0] }}{% else %}{{ 'City sale record' if loop.first else 'Avison Young report' }}{% endif %}</a>{% endfor %}
+     {% else %}{% if w.key=='staff' %}<a href="{{ resource.sources[1].url }}">O*NET role profile</a>{% endif %}<a href="{{ w.proof }}">{{ w.proofLabel or "3PL prospecting guide" }}</a>{% endif %}
      {{ copyTo('sw-citation','Copy example' if w.evidenceType=='example' else 'Copy citation') }}
      </div>
      <template id="sw-citation">{{ w.cite }}{% if w.evidenceType=='record' %}{% for item in resource.fieldGuide.worksheetSources %}
-{{ item.url }}{% endfor %}{% elif w.evidenceType=='example' %}
+{{ item.url }}{% endfor %}{% elif w.evidenceType=='case' %}
+https://www.callteam.ca{{ w.proof }}{% elif w.evidenceType=='example' %}
 {{ canonicalUrl }}{% endif %}</template>
     </div>
   </div>
 </div></div>
-<nav class="sw-links" aria-label="On this page"><div class="sw-width"><a href="#complete-script">Full script</a><a href="#workshop">{{ w.toolNav }}</a>{% if w.media %}<a href="#practice-video">Watch · {{ w.media.shortTime }}</a>{% else %}<a href="#pickup-window">Pickup test</a>{% endif %}<a href="#objections">Objections</a><a href="#alternatives">Voicemail &amp; email</a><a href="#faq">FAQs</a></div></nav>
+<nav class="sw-links" aria-label="On this page"><div class="sw-width"><a href="#complete-script">Full script</a><a href="#workshop">{{ w.toolNav }}</a>{% if w.media %}<a href="#practice-video">Watch · {{ w.media.shortTime }}</a>{% else %}<a href="#pickup-window">{{ w.decision[0] or "Pickup test" }}</a>{% endif %}<a href="#objections">Objections</a><a href="#alternatives">Voicemail &amp; email</a><a href="#faq">FAQs</a></div></nav>
 <div class="sw-width">
  <section id="complete-script" class="sw-section sw-grid">
   <div class="sw-side">
-   <div class="sw-label">01 / Worked example</div>
+   <div class="sw-label">{% if w.practice %}Full script{% else %}01 / Worked example{% endif %}</div>
    <h2>{{ w.scriptTitle }}</h2>
    <p>{{ w.scriptLead }}</p>
    <div class="sw-extra" id="who-it-is-for"><strong>Who to call</strong><p>{{ w.whoText }}</p></div>
@@ -71,14 +72,16 @@
 </div>
 <section id="workshop" class="sw-tint">
  <div class="sw-width sw-section sw-grid">
-  <div><div class="sw-label">02 / Try it yourself</div>
+  <div><div class="sw-label">{% if w.practice %}Optional tool{% else %}02 / Try it yourself{% endif %}</div>
    <h2>{{ w.toolTitle }}</h2><p>{{ w.method }}</p>
    <div data-clarity-mask="true">
-   {% if w.key == 'owner' %}<label for="sw-choice">Owner’s response</label><select id="sw-choice"><option value="0">Holding the property</option><option value="1">Considering a sale</option><option value="2">Represented · no follow-up</option></select>{% endif %}
-   {% for f in w.fields %}<label for="sw-field-{{ loop.index }}">{{ f[0] }}</label><input id="sw-field-{{ loop.index }}" data-field type="{{ 'number' if w.key == 'overflow' else 'text' }}" {% if w.key == 'overflow' %}min="{{ '1' if loop.last else '0' }}" max="10000000" step="1"{% else %}maxlength="120"{% endif %} value="{{ f[1] | escape }}" autocomplete="off">{% endfor %}
-   <div class="sw-form-row"><button type="button" data-reset>Reset example</button><small>Keep customer details private.</small></div></div>
+   {% if w.key=='voice' %}<label for="sw-direction">Call direction</label><select id="sw-direction"><option>Customer calls in</option><option>Customer asked for a callback</option></select>{% endif %}{% if w.key == 'owner' %}<label for="sw-choice">Owner’s response</label><select id="sw-choice"><option value="0">Holding the property</option><option value="1">Considering a sale</option><option value="2">Represented · no follow-up</option></select>{% endif %}
+   {% if w.select %}
+   <label for="sw-route">{{ w.select[0] }}</label><select id="sw-route">{% for choice in w.select %}{% if not loop.first %}<option>{{ choice }}</option>{% endif %}{% endfor %}</select>{% endif %}{% for f in w.fields %}{% if w.practice %}
+   {% endif %}<label for="sw-field-{{ loop.index }}">{{ f[0] }}</label><input id="sw-field-{{ loop.index }}" data-field type="{{ 'number' if w.key == 'overflow' else 'text' }}" {% if w.key == 'overflow' %}min="{{ '1' if loop.last else '0' }}" max="10000000" step="1"{% else %}maxlength="120"{% endif %} value="{{ f[1] | escape }}" autocomplete="off">{% endfor %}
+   {% if w.checks %}<fieldset class="sw-checks"><legend>What have you confirmed?</legend>{% for item in w.checks %}<label><input type="checkbox" data-step {% if w.defaults[loop.index0] %}checked{% endif %}>{{ item }}</label>{% endfor %}</fieldset>{% endif %}<div class="sw-form-row"><button type="button" data-reset>Reset example</button><small>Keep customer details private.</small></div></div>
   </div>
-  <aside class="sw-result" data-clarity-mask="true">
+  <aside class="sw-result{% if w.practice %} sw-brief{% endif %}" data-clarity-mask="true">
    <div class="sw-label">{{ w.output }}</div>
    <div aria-live="polite" aria-atomic="true"><div class="sw-number" data-number></div><p id="sw-result"></p></div>
    {{ copyTo("sw-result",w.copy) }}
@@ -90,13 +93,18 @@
 <div class="sw-width">
  {% if w.media %}
  <section class="sw-section sw-grid" id="practice-video">
-  <div><div class="sw-label">03 / CallTeam video · {{ w.media.shortTime }}</div>
+  <div><div class="sw-label">{% if w.practice %}Sample call{% else %}03 / CallTeam video{% endif %} · {{ w.media.shortTime }}</div>
   <h2>{{ w.videoHead }}</h2><p>{{ w.videoNote }}</p>
   <details><summary>Read the transcript</summary>
    {% for cue in w.media.cues %}<p><small>{{ cue.time }}</small> {% if cue.speaker %}<b>{{ cue.speaker }}</b> · {% endif %}{{ cue.words }}</p>{% endfor %}
   </details><p><a href="/videos/{{ w.media.slug }}/">Open video page <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13 13 3M4 3h9v9"/></svg></a></p>
   </div>
   <div class="sw-movie{% if w.media.vertical %} sw-vertical{% endif %}">{{ videoPlayer(w.media.asset,w.media.width,w.media.height,w.media.title,{poster:true,captions:true,placement:"script-"+w.key}) }}</div>
+ </section>
+ {% elif w.decision %}
+ <section class="sw-section sw-grid" id="pickup-window">
+  <div><div class="sw-label">{% if w.practice %}{{ w.decision[0] }}{% else %}03 / {{ w.decision[0] }}{% endif %}</div><h2>{{ w.decision[1] }}</h2><p>{{ w.decision[2] }}</p>{% if w.pdf %}<p><a href="{{ w.pdf }}" download>Freight broker script, voicemail and follow-up email (PDF)</a></p>{% endif %}</div>
+  <div class="sw-sheet"><h3>{{ w.decision[3] }}</h3><p id="pickup-question">{{ w.decision[4] }}</p>{{ copyTo('pickup-question','Copy this line') }}<p>{{ w.decision[5] }}</p></div>
  </section>
  {% else %}
  <section class="sw-section sw-grid" id="pickup-window">
@@ -110,9 +118,9 @@
  </section>
  {% endif %}
  <section id="qualification" class="sw-section sw-grid">
-  <div id="buyer-signal-radar"><div class="sw-label">04 / Qualification</div>
-   <h2>{% if w.key == 'owner' %}Before you compare properties{% elif w.key == 'meeting' %}Before you ask for time{% else %}Before you quote capacity{% endif %}</h2>
-   <ol>{% for item in resource.questions %}<li>{{ item }}</li>{% endfor %}</ol>
+  <div id="buyer-signal-radar"><div class="sw-label">{% if w.practice %}Questions to ask{% else %}04 / Qualification{% endif %}</div>
+   <h2>{% if w.qualify %}{{ w.qualify }}{% elif w.key == 'owner' %}Before you compare properties{% elif w.key == 'meeting' %}Before you ask for time{% else %}Before you quote capacity{% endif %}</h2>
+   <ol>{% for item in resource.questions %}<li>{{ item }}</li>{% endfor %}</ol>{% if w.key=='trade' %}<details id="bid-list-status"><summary>Four stages of a bid</summary><dl class="sw-sheet">{% for row in resource.fieldGuide.routingRows %}<dt>{{ row[0] }}</dt><dd>{{ row[1] }}</dd>{% endfor %}</dl></details>{% endif %}
   </div>
   <div id="handoff" class="sw-sheet">
    <h3 id="campaign-plan">{{ resource.fieldGuide.worksheetHeading or 'How to use this script for B2B appointment setting' }}</h3>
@@ -126,31 +134,31 @@
  </section>
  <div class="sw-section sw-pair">
   <section id="objections" class="script-objection-list">
-   <div class="sw-label">05 / Buyer replies</div><h2>More buyer questions</h2>
+   {% if not w.practice %}<div class="sw-label">05 / Buyer replies</div>{% endif %}<h2>{{ 'Handling objections' if w.practice else 'More buyer questions' }}</h2>
    {% for item in resource.objections %}<details><summary>“{{ item.objection | escape }}”</summary><p>{{ item.response | escape }}</p></details>{% endfor %}
   </section>
-  <section id="alternatives"><div class="sw-label" id="personalization">06 / More scripts</div><h2>Voicemail &amp; follow-up</h2>
+  <section id="alternatives">{% if w.practice %}<span id="personalization"></span>{% else %}<div class="sw-label" id="personalization">06 / More scripts</div>{% endif %}<h2>Voicemail &amp; follow-up</h2>
    {% for item in resource.alternatives %}<details><summary>{{ item.label }}</summary><pre id="alternative-{{ loop.index }}">{{ item.script | escape }}</pre>{{ copyTo('alternative-'+loop.index,'Copy this version') }}</details>{% endfor %}
    <details><summary>Follow-up email</summary><pre id="sample-email">{{ w.mail }}</pre>{{ copyTo('sample-email','Copy email') }}</details>
   </section>
  </div>
  <section id="faq" class="sw-section sw-grid">
-  <div><div class="sw-label">07 / FAQs</div><h2>{{ resource.fieldGuide.faqHeading or 'Using this script in a real outbound campaign' }}</h2></div>
+  <div><div class="sw-label">{% if w.practice %}FAQs{% else %}07 / FAQs{% endif %}</div><h2>{{ resource.fieldGuide.faqHeading or 'Using this script in a real outbound campaign' }}</h2></div>
   <div>{% for f in resource.faqs %}<details><summary>{{ f.question | escape }}</summary><p>{{ f.answer | escape }}</p></details>{% endfor %}</div>
  </section>
- <aside class="sw-plan"><div><h3>Plan your first call list</h3><p>{{ w.plan }}</p></div><a href="/b2b-outbound-campaign-planner/">See How We’d Run Your Campaign</a></aside>
+ <aside class="sw-plan"{% if w.key=='cyber' %} id="cta-cyber-script-service"{% endif %}><div><h3>Plan your first call list</h3><p>{{ w.plan }}</p></div><a href="/b2b-outbound-campaign-planner/">See How We’d Run Your Campaign</a></aside>
  <section id="about-callteam" class="sw-section sw-grid">
   <div><div class="sw-label">CallTeam / Script library</div><h2>About CallTeam</h2>
    <p>CallTeam is a B2B lead generation agency helping companies in Canada and the U.S. We research accounts or work from your list, make live calls, leave personal voicemails or approved voicemail drops and follow up with interested buyers.</p>
-   <p>{% if w.key=='meeting' %}For a parts supplier, we pass along the component, the buyer’s purchasing authority and the agreed time.{% elif w.key=='owner' %}For a brokerage, we distinguish a request for a sale record from an agreed owner meeting.{% else %}For a fulfillment provider, we record the order type, the pickup deadline and who can approve overflow work.{% endif %} You can review calls and meetings in your dashboard and discuss buyer feedback with our team each week.</p>
+   <p>{% if w.about %}{{ w.about }}{% elif w.key=='meeting' %}For a parts supplier, we pass along the component, the buyer’s purchasing authority and the agreed time.{% elif w.key=='owner' %}For a brokerage, we distinguish a request for a sale record from an agreed owner meeting.{% else %}For a fulfillment provider, we record the order type, the pickup deadline and who can approve overflow work.{% endif %} You can review calls and meetings in your dashboard and discuss buyer feedback with our team each week.</p>
    <p class="sw-credit">Prepared by <a href="/about/">CallTeam</a>. Our sales practitioner <a href="{{ authors.harjSingh.url }}">{{ authors.harjSingh.name }}</a> has 20 years of experience across banking, SaaS and outbound sales. <a href="/research/">Research and methods</a></p>
   </div>
   <div id="supporting-guides">
-   <h3>Related guides</h3>
-   {% for guide in scriptArticleLinks[resource.slug] %}{% if guide.url != w.proof %}<a class="sw-item" href="{{ guide.url }}">{{ guide.title }}</a>{% endif %}{% endfor %}
+   <h3>Related guides</h3>{% if w.labels %}<a class="sw-item" href="{{ w.proof }}">{{ 'Reaching procurement before the bid' if w.key=='trade' else 'Working with shippers that have carriers' }}</a>{% endif %}{% if w.key=='freight' %}<a class="sw-item" href="/articles/logistics-sales-prospecting-playbook/">Logistics sales playbook</a>{% elif w.key=='staff' %}<a class="sw-item" href="/resources/cold-calling-script-examples/#open-it-role">Compare hiring manager responses</a>{% elif w.key=='cyber' %}<a class="sw-item" href="/resources/manufacturing-cybersecurity-assessment-call/">Manufacturing assessment call</a>{% endif %}
+   {% for guide in scriptArticleLinks[resource.slug] %}{% if guide.url != w.proof and not (w.key=='trade' and guide.url=='/articles/what-makes-b2b-appointment-qualified-practical-standard/') %}<a class="sw-item" href="{{ guide.url }}">{{ guide.title }}</a>{% endif %}{% endfor %}
    {% if w.key == "meeting" %}<a class="sw-item" href="/articles/send-me-information-sales-objection/">How to answer “send me information”</a><a class="sw-item" href="/resources/us-cold-calling-benchmarks/">Compare weekly U.S. calling results</a>{% endif %}
    {% if w.key == "owner" %}<a class="sw-item" href="{{ w.proof }}">MaxWell Realty Canada · 36 brokerage appointments in six months</a>{% endif %}
-   {% for source in resource.sources %}{% if source.url != w.doi and (w.key != 'owner' or loop.last) %}<a class="sw-item" href="{{ source.url }}">{{ source.title }}</a>{% endif %}{% endfor %}
+   {% for source in resource.sources %}{% if not w.labels and not (w.key=='staff' and loop.last) and source.url != w.doi and (w.key != 'owner' or loop.last) %}<a class="sw-item" href="{{ source.url }}">{{ source.title }}</a>{% endif %}{% endfor %}
    <h3>More scripts</h3>
    <div class="script-related-grid">{% for slug in resource.related %}{% for s in scriptPages %}{% if s.slug==slug %}<a class="sw-item" href="/resources/cold-call-scripts/{{ slug }}/">{{ s.title }}</a>{% endif %}{% endfor %}{% endfor %}</div>
    <h3>Calling services</h3>
