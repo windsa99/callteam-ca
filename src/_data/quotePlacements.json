@@ -21,48 +21,78 @@
     "copy": "Price a managed calling team that handles callbacks, records buyer feedback and puts qualified meetings on your calendar."
   },
   "/resources/b2b-lead-generation-pricing-report/": {
-    "id": "pricing-report", "name": "Lead Generation Pricing Report", "placement": "Agency price comparison",
-    "heading": "What would CallTeam charge?", "copy": "Compare our monthly calling fee, list research and meeting criteria with the other proposals on your desk.",
+    "id": "pricing-report",
+    "name": "Lead Generation Pricing Report",
+    "placement": "Agency price comparison",
+    "heading": "What would CallTeam charge?",
+    "copy": "Compare our monthly calling fee, list research and meeting criteria with the other proposals on your desk.",
     "booking": "lead-generation-pricing-report"
   },
   "/resources/best-pay-per-appointment-companies/": {
-    "id": "pay-per-appointment", "name": "Pay-Per-Appointment Companies", "placement": "Managed campaign quote",
-    "heading": "What would a monthly campaign cost?", "copy": "Compare CallTeam’s monthly fee with a per-meeting offer. We’ll spell out the calls, follow-up and list research included.",
+    "id": "pay-per-appointment",
+    "name": "Pay-Per-Appointment Companies",
+    "placement": "Managed campaign quote",
+    "heading": "What would a monthly campaign cost?",
+    "copy": "Compare CallTeam’s monthly fee with a per-meeting offer. We’ll spell out the calls, follow-up and list research included.",
     "booking": "pay-per-appointment-guide"
   },
   "/resources/best-outsourced-sdr-companies/": {
-    "id": "sdr-companies", "name": "Outsourced SDR Companies", "placement": "Staffing costs",
-    "heading": "What would it cost to outsource your calls?", "copy": "See who handles prospect research, calling and CRM updates, with the monthly fee and any extra costs in writing."
+    "id": "sdr-companies",
+    "name": "Outsourced SDR Companies",
+    "placement": "Staffing costs",
+    "heading": "What would it cost to outsource your calls?",
+    "copy": "See who handles prospect research, calling and CRM updates, with the monthly fee and any extra costs in writing."
   },
   "/resources/best-msp-lead-generation-companies/": {
-    "id": "msp-companies", "name": "MSP Lead Generation Companies", "placement": "MSP pricing example",
-    "heading": "What would it cost to reach local IT buyers?", "copy": "Tell us your service area and ideal client size. We’ll price the outreach and define what qualifies an MSP meeting."
+    "id": "msp-companies",
+    "name": "MSP Lead Generation Companies",
+    "placement": "MSP pricing example",
+    "heading": "What would it cost to reach local IT buyers?",
+    "copy": "Tell us your service area and ideal client size. We’ll price the outreach and define what qualifies an MSP meeting."
   },
   "/b2b-lead-generation-canada/": {
-    "id": "canada-budget", "name": "Canadian Lead Generation", "placement": "90-day budget planner",
-    "heading": "Want a quote in Canadian dollars?", "copy": "Get a monthly calling fee in CAD and see what it would cost to find and verify new contacts.",
+    "id": "canada-budget",
+    "name": "Canadian Lead Generation",
+    "placement": "90-day budget planner",
+    "heading": "Want a quote in Canadian dollars?",
+    "copy": "Get a monthly calling fee in CAD and see what it would cost to find and verify new contacts.",
     "booking": "canadian-budget-review"
   },
   "/b2b-lead-generation-roi-calculator/": {
-    "id": "roi-calculator", "name": "ROI Calculator", "placement": "Business case results",
-    "heading": "Check your cost estimate", "copy": "Use our written price to recalculate your break-even point."
+    "id": "roi-calculator",
+    "name": "ROI Calculator",
+    "placement": "Business case results",
+    "heading": "Check your cost estimate",
+    "copy": "Use our written price to recalculate your break-even point."
   },
   "/b2b-outbound-campaign-planner/": {
-    "id": "campaign-planner", "name": "Campaign Planner", "placement": "Campaign preview results",
-    "heading": "What would it cost to run this campaign?", "copy": "Get the calling plan, monthly fee and meeting criteria in writing. Your preview stays open here."
+    "id": "campaign-planner",
+    "name": "Campaign Planner",
+    "placement": "Campaign preview results",
+    "heading": "What would it cost to run this campaign?",
+    "copy": "Get the calling plan, monthly fee and meeting criteria in writing. Your preview stays open here."
   },
   "/b2b-lead-generation-rfp-template/": {
-    "id": "rfp-brief", "name": "RFP Generator", "placement": "Generated agency brief",
-    "heading": "Want CallTeam to quote on your brief?", "copy": "Copy the key requirements into the quote form. Your brief stays here until you choose what to share."
+    "id": "rfp-brief",
+    "name": "RFP Generator",
+    "placement": "Generated agency brief",
+    "heading": "Want CallTeam to quote on your brief?",
+    "copy": "Copy the key requirements into the quote form. Your brief stays here until you choose what to share."
   },
   "/resources/b2b-cold-calling-pricing/": {
-    "id": "calling-prices", "name": "Cold Calling Pricing", "placement": "Market pricing",
-    "heading": "What would it cost to call your market?", "copy": "See the monthly fee, planned call volume and any extra cost for prospect research.",
+    "id": "calling-prices",
+    "name": "Cold Calling Pricing",
+    "placement": "Market pricing",
+    "heading": "What would it cost to call your market?",
+    "copy": "See the monthly fee, planned call volume and any extra cost for prospect research.",
     "booking": "cold-calling-pricing-final"
   },
   "/case-studies/": {
-    "id": "case-studies", "name": "Case Studies", "placement": "Campaign results table",
-    "heading": "What would a campaign for your business cost?", "copy": "Tell us which buyers you want to reach. We’ll outline the work, the monthly fee and what your sales team receives."
+    "id": "case-studies",
+    "name": "Case Studies",
+    "placement": "Campaign results table",
+    "heading": "What would a campaign for your business cost?",
+    "copy": "Tell us which buyers you want to reach. We’ll outline the work, the monthly fee and what your sales team receives."
   },
   "/articles/best-b2b-lead-generation-companies-canada/": {
     "id": "canada-agencies",
@@ -147,5 +177,26 @@
     "placement": "Practice library campaign enquiry",
     "heading": "Want our team to make the calls?",
     "copy": "Get the list options, monthly fee and meeting criteria in writing."
+  },
+  "/resources/best-crm-for-outbound-sales/": {
+    "id": "outbound-crm-2027",
+    "name": "Outbound CRM comparison",
+    "placement": "Guide about / written quote",
+    "heading": "Need a team to make the calls?",
+    "copy": "Get the calling scope, monthly fee, list options and reporting in writing."
+  },
+  "/resources/best-waterfall-enrichment-tools/": {
+    "id": "waterfall-2027",
+    "name": "Waterfall enrichment comparison",
+    "placement": "Guide about / written quote",
+    "heading": "Need help working the list?",
+    "copy": "Get a managed calling quote with separate list-building and validation costs."
+  },
+  "/resources/best-cold-email-software/": {
+    "id": "cold-email-2027",
+    "name": "Cold email software comparison",
+    "placement": "Guide about / written quote",
+    "heading": "Want to add human follow-up?",
+    "copy": "Get a written scope for calling and qualification alongside your email campaign."
   }
 }

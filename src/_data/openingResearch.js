@@ -82,4 +82,10 @@ add('/resources/best-b2b-appointment-setting-software/',us,
   'among '+e.books+' booking calls in a study of '+e.calls+' US dials, the median call lasted '+e.mins+' minutes and '+e.secs+' seconds. Give the seller the buyer’s reason for booking.');
 add('/resources/best-call-center-crm-software/',us,
   'in a study of '+e.calls+' US dials, '+e.after+' of '+e.books+' booking calls followed an unanswered dial. Test whether your CRM keeps the next attempt visible.');
+add('/resources/best-crm-for-outbound-sales/',us,
+  '42 of 201 calls marked booked followed an earlier unanswered attempt in the same sequence (October 23–December 1, 2026). Test whether your CRM keeps the last attempt and promised callback visible.');
+add('/resources/best-waterfall-enrichment-tools/',us,
+  'six U.S. callers logged 1,023 conversations across 24,901 dials from October 23 to December 1, 2026. Test how many enriched records become right-person conversations.');
+add('/resources/best-cold-email-software/',solo,
+  'one U.S. calling campaign reported eight meetings held and four quotes by December 12, 2026. Record attendance and quotes separately when a caller follows up on an email prospect.');
 module.exports = facts;

@@ -79,7 +79,7 @@
       "plan": "Pro",
       "annualRate": 39,
       "minSeats": 1,
-      "price": "USD 39/user/month billed annually, or USD 47 on monthly billing.",
+      "price": "USD 39/user/month billed annually; confirm current monthly billing with Freshsales.",
       "costNote": "Phone numbers and calling credits are extra. Confirm the exact phone package.",
       "strength": "Pro includes sales sequences with email, call and task steps, alongside built-in phone. That is a relevant starting point when a small team wants organised follow-up without the subscription price of some larger platforms.",
       "drawback": "Phone credits are separate. The power-dialer help page limits access to eligible Freshsales Suite accounts, so confirm eligibility for the product and plan in your quote.",
@@ -87,7 +87,6 @@
       "check": "Confirm power-dialer access, number availability and usage charges. Pro currently lists ten sequences per user. Run the same callback and import checks you would run on the more expensive CRMs.",
       "sources": [
         {"label": "Pro features and annual price", "url": "https://www.freshworks.com/crm/pricing/"},
-        {"label": "Monthly and annual price list", "url": "https://dam.freshworks.com/m/4bf615e1eea87a7/original/Freshworks-Price-List.pdf"},
         {"label": "Sequence limits", "url": "https://crmsupport.freshworks.com/support/solutions/articles/50000002443"},
         {"label": "Power-dialer eligibility", "url": "https://crmsupport.freshworks.com/support/solutions/articles/50000005947"},
         {"label": "Phone credits", "url": "https://crmsupport.freshworks.com/support/solutions/articles/50000014392-buy-phone-credits"}

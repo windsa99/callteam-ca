@@ -1,0 +1,41 @@
+<section class="bd-tool ct27-tool" data-buyer-tool="{{ upgradeKey }}" id="decision-tool" aria-labelledby="ct27-tool-title">
+ <p class="bd-top">Interactive calculator <span>Free · No email</span></p>
+ <h2 id="ct27-tool-title">{{ u.toolTitle }}</h2>
+ <p class="bd-scenario">{{ u.toolIntro }}</p>
+ {% if upgradeKey == "crm" %}
+ <label for="ct27-fit">What does your team need?<select id="ct27-fit" data-field="fit"><option value="phone">Phone-first sales team</option><option value="pipeline">Pipeline with a separate dialer</option><option value="budget">Lower-cost seats</option><option value="existing">Existing enterprise CRM</option><option value="visual">Visual coordination and mobile calls</option></select></label>
+ <p class="ct27-suggestion" data-suggestion>Start with Close Growth; compare calling usage and callback workflow.</p>
+ <label for="ct27-provider">Price a specific CRM<select id="ct27-provider" data-field="provider">{% for p in guide.providers %}<option value="{{ p.id }}" data-rate="{{ p.annualRate if p.annualRate else '' }}">{{ p.name }} · {{ p.plan }}</option>{% endfor %}</select></label>
+ <div class="bd-fields">
+  <label for="ct27-seats">Reps<input id="ct27-seats" data-field="seats" type="number" min="1" max="100" step="1" value="5"></label>
+  <label for="ct27-minutes">Minutes per rep / month<input id="ct27-minutes" data-field="minutes" type="number" min="0" max="20000" value="1000" step="1"></label>
+  <label for="ct27-rate">Calling cost per minute ($)<input id="ct27-rate" data-field="rate" type="number" min="0" max="10" step=".01" value=".02"></label>
+  <label for="ct27-extra">Other monthly costs ($)<input id="ct27-extra" data-field="extra" type="number" min="0" max="100000" step=".01" value="50"></label>
+ </div>
+ <p class="bd-hint">Phone usage is an editable assumption, not a vendor quote. Annual billing, paid-seat minimums and known onboarding included where applicable.</p>
+ {% elif upgradeKey == "waterfall" %}
+ <div class="bd-fields">
+  <label for="ct27-cost">Batch spend ($)<input id="ct27-cost" data-field="cost" type="number" min="0" max="100000" step=".01" value="55"></label>
+  <label for="ct27-records">Records tested<input id="ct27-records" data-field="records" type="number" min="1" max="100000" step="1" value="50"></label>
+  <label for="ct27-returned">Numbers returned<input id="ct27-returned" data-field="returned" type="number" min="0" max="100000" step="1" value="50"></label>
+  <label for="ct27-duplicates">Duplicates / existing<input id="ct27-duplicates" data-field="duplicates" type="number" min="0" max="100000" step="1" value="8"></label>
+  <label for="ct27-wrong">Wrong-person numbers<input id="ct27-wrong" data-field="wrong" type="number" min="0" max="100000" step="1" value="7"></label>
+  <label for="ct27-unconfirmed">Not yet confirmed<input id="ct27-unconfirmed" data-field="unconfirmed" type="number" min="0" max="100000" step="1" value="0"></label>
+ </div>
+ <p class="bd-hint">Count at most one returned number per record. Exclude every unusable number once, with non-overlapping categories.</p>
+ {% else %}
+ <div class="bd-fields">
+  <label for="ct27-contacts">New contacts / month<input id="ct27-contacts" data-field="contacts" type="number" min="0" max="1000000" step="1" value="1000"></label>
+  <label for="ct27-followups">Follow-ups per contact<input id="ct27-followups" data-field="followups" type="number" min="0" max="10" step="1" value="2"></label>
+  <label for="ct27-plan">Software / month ($)<input id="ct27-plan" data-field="plan" type="number" min="0" max="100000" step=".01" value="94"></label>
+  <label for="ct27-mailboxes">Mailboxes<input id="ct27-mailboxes" data-field="mailboxes" type="number" min="0" max="1000" step="1" value="10"></label>
+  <label for="ct27-boxcost">Each mailbox / month ($)<input id="ct27-boxcost" data-field="boxcost" type="number" min="0" max="1000" step=".01" value="5"></label>
+  <label for="ct27-domains">Domains<input id="ct27-domains" data-field="domains" type="number" min="0" max="1000" step="1" value="2"></label>
+  <label for="ct27-domaincost">Each domain / year ($)<input id="ct27-domaincost" data-field="domaincost" type="number" min="0" max="1000" step=".01" value="15"></label>
+  <label for="ct27-data">Data &amp; other monthly ($)<input id="ct27-data" data-field="data" type="number" min="0" max="100000" step=".01" value="25"></label>
+ </div>
+ <p class="bd-hint">Maximum sends assumes every contact gets all steps. Replies, bounces, and opt-outs reduce the actual total.</p>
+ {% endif %}
+ <output aria-live="polite" data-result>{% if upgradeKey == "crm" %}Estimated monthly cost: $645.00 · Year one: $7,740.00{% elif upgradeKey == "waterfall" %}35 usable numbers · $1.57 per usable number{% else %}3,000 maximum sends · $171.50 monthly estimate{% endif %}</output>
+ <button data-bd-reset type="button">Reset estimates</button>
+</section>

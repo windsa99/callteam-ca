@@ -45,6 +45,9 @@ module.exports = [
     ['/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/', 'Corporate hotel sales script, buyer replies and room-night calculation'],
     ['/resources/cold-call-audio-examples/', 'Nine B2B cold call practice recordings with transcripts and coaching notes'],
     ['/resources/outbound-sales-library/', 'Outbound sales library'],
+    ['/resources/best-crm-for-outbound-sales/', '2027 outbound CRM reviews, calling costs and trial checklist'],
+    ['/resources/best-waterfall-enrichment-tools/', '2027 waterfall phone enrichment comparisons and usable-number cost calculator'],
+    ['/resources/best-cold-email-software/', '2027 cold email platforms, costs and follow-up'],
     ['/articles/cold-call-objection-handling/', 'Objection handling'],
     ['/videos/', 'Video examples and transcripts']
   ]]

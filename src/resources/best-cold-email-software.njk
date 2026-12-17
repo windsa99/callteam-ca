@@ -1,29 +1,23 @@
 ---
 layout: layouts/base.njk
 permalink: "/resources/best-cold-email-software/"
-title: "10 Best Cold Email Software Tools for B2B Sales"
-seoTitle: "10 Best Cold Email Software Tools: Prices & Verdicts | CallTeam"
-description: "Compare Instantly, Smartlead, Apollo, lemlist and six more cold email tools. See monthly prices, team costs, limits and CallTeam's blunt buying advice."
+title: "10 Best Cold Email Software Tools for B2B Sales in 2027"
+seoTitle: "10 Best Cold Email Software Tools for B2B Sales in 2027"
+description: "Compare ten cold email platforms for B2B sales, monthly and annual prices, campaign capacity, mailbox and domain costs, and an all-in cost calculator."
 canonicalUrl: "https://www.callteam.ca/resources/best-cold-email-software/"
-modified: "2026-11-08"
+modified: "2026-12-16"
 contentLanguage: "en-CA"
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/guide-resources.css", "/assets/css/cold-email-software.css"]
-pageScripts: ["/assets/js/simple-buying-guide.js"]
+pageStyles: ["/assets/css/buyer-decision.css", "/assets/css/quote-action.css", "/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/guide-resources.css", "/assets/css/cold-email-software.css", "/assets/css/guide-2027.css"]
+pageScripts: ["/assets/js/guide-2027.js", "/assets/js/simple-buying-guide.js"]
 ---
 {% set guide = coldEmail %}
+{% set upgradeKey = "coldemail" %}
 {% include "components/cold-email-schema.njk" %}
-<main class="lp-page ce-page" id="simple-guide">
-  <div class="lp-hero-shell"><div class="lp-wrap">
-    <nav class="lp-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span>/</span><span aria-current="page">Cold email software</span></nav>
-    <div class="lp-hero">
-      <div><p class="lp-kicker">The CallTeam buying desk / Email outreach</p><h1>10 best <span>cold email<br> software tools.</span> <small>For B2B sales. Prices and our verdict.</small></h1><p class="lp-intro">See what each tool costs, what is included and when you will have to pay more.</p><div class="lp-actions"><a class="lp-button" href="#prices">Compare prices ↓</a><a class="lp-text-link" href="#team-costs">See team costs →</a></div><p class="sg-brands">Instantly · Smartlead · lemlist · Apollo · Reply.io · Saleshandy · Mailshake · Woodpecker · QuickMail · Snov.io</p></div>
-      <aside class="lp-brief"><p class="lp-kicker">Before another subscription</p><h2>What will your<br>campaign cost?</h2><ol><li><span>01</span><div><strong>People and email accounts</strong><p>Who needs a login? How many email accounts will you use?</p></div></li><li><span>02</span><div><strong>Contacts and follow-ups</strong><p>Count the first email and every follow-up.</p></div></li><li><span>03</span><div><strong>Replies and next steps</strong><p>Who will read the replies and follow up?</p></div></li></ol><a href="#trial-checklist">Copy the five trial checks →</a></aside>
-    </div>
-    <p class="lp-direct-answer"><strong>Quick answer:</strong> {{ guide.quickAnswer }}</p>
-    <p class="lp-method"><strong>Prices and features checked {{ guide.reviewed }}.</strong> Official sources are linked with each review.</p>
-  </div></div>
-  <nav class="lp-jump" aria-label="On this page"><div class="lp-wrap"><a href="#prices">Compare 10 &amp; prices</a><a href="#team-costs">Team costs</a><a href="#reviews">Blunt verdicts</a><a href="#calling">Email + calling</a><a href="#trial-checklist">Free checklist</a><a href="#questions">FAQs</a></div></nav>
+<main class="lp-page ce-page ct27-page" id="simple-guide">
+  {% include "components/guide-2027-hero.njk" %}
+  <nav class="lp-jump" aria-label="On this page"><div class="lp-wrap"><a href="#decision-tool">Campaign calculator</a><a href="#prices">Compare 10 &amp; prices</a><a href="#team-costs">Team costs</a><a href="#reviews">Blunt verdicts</a><a href="#calling">Email + calling</a><a href="#trial-checklist">Free checklist</a><a href="#questions">FAQs</a></div></nav>
 
+  {% include "components/guide-2027-evidence.njk" %}
   <div class="lp-wrap"><p class="lp-small">Narrowed it to two tools? Read our <a href="/resources/instantly-vs-smartlead/">Instantly vs Smartlead comparison</a> for contact limits, team access and the cost of mailboxes and domains. For team sequences, calling and coaching, compare <a href="/resources/outreach-vs-salesloft/">Outreach vs Salesloft</a>.</p></div>
 <section class="lp-section" id="prices"><div class="lp-wrap">
     <div class="lp-heading"><p class="lp-kicker">01 / The price comparison</p><h2>Cold email software prices:<br>what does each plan include?</h2><p>Prices are in USD, before tax. The annual column shows the monthly rate and the full yearly payment. Email accounts, domains and lead data can cost extra.</p></div>
@@ -37,7 +31,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
     <div class="lp-heading"><p class="lp-kicker">02 / Same campaign, different prices</p><h2>What will a seller,<br>sales team or agency pay?</h2><p>Monthly software costs for the setup in each box. These examples assume you already have your list and email accounts. Domains, data, email accounts and tax are extra.</p></div>
     <div class="ce-budget-grid">{% for b in guide.budgets %}<article class="ce-budget" data-budget="{{ loop.index }}"><h3>{{ b.title }}</h3><p>{{ b.description }}</p><table><caption>{{ b.title }}: monthly software cost in USD</caption><tbody>{% for row in b.rows %}<tr><th scope="row">{{ row.name }}</th><td>${{ row.price }}<small>/month</small></td></tr>{% endfor %}</tbody></table><p class="ce-budget-take">{{ b.take }}</p></article>{% endfor %}</div>
     <p class="sg-sources">Agency calculations: Smartlead $94 + (3 × $29); lemlist 3 × $69; QuickMail $299 + $49. <a href="https://www.smartlead.ai/pricing" target="_blank" rel="noopener">Smartlead client fees ↗</a> · <a href="https://help.lemlist.com/en/articles/4452690-create-a-team-in-lemlist" target="_blank" rel="noopener">lemlist team billing ↗</a> · <a href="https://quickmail.com/pricing" target="_blank" rel="noopener">QuickMail workspaces ↗</a></p>
-    <div class="ce-budget-rule"><h3>Count your follow-ups too.</h3><p>One email and two follow-ups to 1,000 people can mean 3,000 sends. Some messages will stop after a reply or bounce. Buy enough capacity for the full campaign.</p><p>Before buying more software, check whether your <a href="/resources/best-crm-for-outbound-sales/">outbound CRM</a> already covers the sequence and call tasks you need.</p></div>
+    <div class="ce-budget-rule"><h3>Budget for every scheduled follow-up.</h3><p>Use the calculator above to size your sequence and compare the maximum message count with each plan.</p><p>Before buying more software, check whether your <a href="/resources/best-crm-for-outbound-sales/">outbound CRM</a> already covers the sequence and call tasks you need.</p></div>
     <div class="sg-mid-cta"><p><strong>Already emailing the right companies?</strong> Hire CallTeam to make the calls, qualify interest and follow up alongside your email campaign.</p><a class="lp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="email-cost">Talk to CallTeam ↗</a></div>
   </div></section>
 
@@ -49,7 +43,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
 
   <section class="lp-section lp-paper" id="calling"><div class="lp-wrap">
     <div class="lp-heading"><p class="lp-kicker">04 / Give the campaign a caller</p><h2>How cold calling can support<br>your email campaign.</h2><p>A call lets you ask a question and hear the answer. Find the right person, understand what is holding them back and agree on the next step.</p></div>
-    <div class="sg-flow"><div><h3>A company you want to reach has not replied.</h3><p>Call with a clear reason. Explain the problem you help solve and ask whether they face it. Skip “Did you read my email?”</p><p>Choose the route with our <a href="/resources/how-to-buy-cold-calling-leads/">mobile vs company number guide</a>.</p></div><div><h3>You are reaching the wrong person.</h3><p>Ask who handles the decision. Update the contact, stop the old follow-ups and send the right person a useful message.</p><p>Record who will follow up and when.</p></div><div><h3>An interested prospect goes quiet.</h3><p>Call to ask about timing or answer the question holding things up. Agree on what happens next, then send the details.</p><p>Update the CRM so another rep knows where things stand.</p></div></div>
+    <div class="lp-table-scroll" tabindex="0" role="region" aria-label="Email and calling approaches"><table class="lp-table"><caption>Choose a channel by what you need to learn</caption><thead><tr><th scope="col">Approach</th><th scope="col">Best fit</th><th scope="col">What to measure</th></tr></thead><tbody><tr><th scope="row">Email only</th><td>A clear offer with a written next step</td><td>Positive replies, meetings booked and actual attendance</td></tr><tr><th scope="row">Live cold calling</th><td>Complex offers where a conversation helps qualify the buyer</td><td>Right-person conversations, callbacks, meetings held</td></tr><tr><th scope="row">Combined</th><td>Priority accounts that need more than one contact route</td><td>Agreed next action and unique pipeline outcomes across both channels</td></tr></tbody></table></div><div class="sg-flow"><div><h3>A company you want to reach has not replied.</h3><p>Call with a clear reason. Explain the problem you help solve and ask whether they face it. Skip “Did you read my email?”</p><p>Choose the route with our <a href="/resources/how-to-buy-cold-calling-leads/">mobile vs company number guide</a>.</p></div><div><h3>You are reaching the wrong person.</h3><p>Ask who handles the decision. Update the contact, stop the old follow-ups and send the right person a useful message.</p><p>Record who will follow up and when.</p></div><div><h3>An interested prospect goes quiet.</h3><p>Call to ask about timing or answer the question holding things up. Agree on what happens next, then send the details.</p><p>Update the CRM so another rep knows where things stand.</p></div></div>
     <p class="sg-note"><strong>Track conversations and meetings people attend.</strong> Email opens tell you little about buying interest. Call companies that fit your offer. Honour requests to stop contact across both email and phone.</p>
     <div class="gr-resources"><h3>Prepare an opening that fits the buyer.</h3><p>Use a free calling script, then check the wording before your first session.</p>{% include "components/free-calling-resources.njk" %}</div>
   </div></section>
@@ -59,5 +53,6 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
   </div></section>
 
   <section class="lp-section" id="questions"><div class="lp-wrap lp-faq-wrap"><div class="lp-heading"><p class="lp-kicker">06 / Direct answers</p><h2>Cold email software<br>questions answered.</h2></div><div class="lp-faqs">{% for faq in guide.faqs %}<details><summary>{{ faq.q }}</summary><p>{{ faq.a }}</p></details>{% endfor %}</div></div></section>
+  {% include "components/guide-2027-about.njk" %}
   <section class="lp-section lp-paper lp-close" id="hire-callteam"><div class="lp-wrap"><div class="lp-close-grid"><div><p class="lp-kicker">Get help with the calls</p><h2>You have the leads.<br>Let CallTeam call them.</h2><p>Keep sending your emails. CallTeam can make the calls, qualify interest, follow up and book appointments.</p><p>Bring your offer, target market and list. We will agree on who to call and how to pass interested prospects to your team.</p><div class="lp-actions"><a class="lp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="email-final">Book a free 30-minute call ↗</a><a class="lp-text-link" href="/services/b2b-cold-calling/">See our cold calling service →</a></div></div><aside><h3>Plan the next step.</h3><a href="/b2b-outbound-campaign-planner/">See how we would run your campaign<span>Targeting, the opening and qualification questions →</span></a><a href="/case-studies/saas-demo-appointment-setting/">Read a B2B calling case study<span>How the campaign and appointment handoff worked →</span></a><a href="/resources/best-cold-calling-dialers/">Compare cold calling dialers<span>Prices and limits if your team will make the calls →</span></a></aside></div></div></section>
 </main>

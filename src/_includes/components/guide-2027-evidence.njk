@@ -1,0 +1,21 @@
+{% from "components/inline-video.njk" import videoPlayer %}
+{% set u = guide2027[upgradeKey] %}
+{% set solo = upgradeKey == "coldemail" %}
+<section class="bd-research" id="callteam-research" aria-labelledby="ct27-research-title">
+ <div class="bd-width bd-grid">
+  <div>
+   <p class="bd-tag">CallTeam Research</p>
+   <h2 id="ct27-research-title">{{ u.researchTitle }}</h2>
+   <p>{{ u.researchCopy }}</p>
+   <p class="bd-period">{% if solo %}October 26–December 9, 2026 · outcomes through December 12{% else %}October 23–December 1, 2026 · six U.S. callers{% endif %}</p>
+   <div class="bd-sources">
+    {% if solo %}<a href="/resources/cold-call-to-signed-client-study/">Read the study</a><a href="{{ dialToClientStudy.archive.doiUrl }}">Dataset DOI</a><a href="{{ dialToClientStudy.archive.funnelUrl }}">CSV data</a>{% else %}<a href="/resources/b2b-cold-calling-report/">Read the study</a><a href="https://doi.org/10.5281/zenodo.24895572">Dataset DOI</a><a href="{{ callEvidence.usFile }}">CSV data</a>{% endif %}
+   </div>
+   <button type="button" class="ct27-copy" data-copy-citation>Copy research citation</button><p role="status" class="ct27-copy-status" data-citation-status></p>
+  </div>
+  <div class="bd-example">
+   <div><p class="bd-tag">Worked example</p><h3>{{ u.exampleTitle }}</h3><blockquote>{{ u.exampleQuote }}</blockquote><p>{{ u.exampleCopy }}</p></div>
+   <div class="bd-watch">{{ videoPlayer("callteam-"+u.video,u.videoWidth,u.videoHeight,u.videoLabel,{poster:true,captions:true,placement:upgradeKey+"-example"}) }}<a href="/videos/{{ u.videoSlug }}/">Read transcript</a></div>
+  </div>
+ </div>
+</section>

@@ -263,15 +263,15 @@
       "name": "Snov.io",
       "plan": "Starter",
       "fit": "Finding email addresses and contacting prospects",
-      "monthly": "$39",
+      "monthly": "$49",
       "unit": "per team / month",
-      "annual": "$29.25/month equivalent",
-      "annualTotal": "$351/year",
-      "monthlyValue": 39,
-      "annualValue": 29.25,
-      "capacity": "Unlimited users; 1,000 credits; 5,000 recipients; three email warm-ups.",
-      "extra": "Finding and checking email addresses uses credits. Adding phone numbers or other contact details can cost more.",
-      "good": "Starter lets the whole team find contacts, check email addresses and send sequences. Follow-ups to the same person do not use another recipient allowance within that billing period.",
+      "annual": "$36.75/month equivalent",
+      "annualTotal": "$441/year",
+      "monthlyValue": 49,
+      "annualValue": 36.75,
+      "capacity": "Unlimited team seats; 1,500 credits; 5,000 recipients; unlimited warm-ups; 100 enrichment tokens.",
+      "extra": "Phone and other enrichment uses tokens; LinkedIn slots are purchased separately.",
+      "good": "Starter includes email sequences, verification and unlimited team seats. Follow-ups to a recipient do not consume another recipient allowance in the same billing period.",
       "weak": "The plan lets you email 5,000 people, but it does not include finding 5,000 new addresses. Finding and checking addresses share a smaller credit allowance. Phone numbers have separate limits and charges.",
       "verdict": "Good value for a small team that wants data and sending together. If you are building a fresh list, count the lookup credits first. You can run out before reaching the email limit.",
       "sources": [
@@ -297,7 +297,7 @@
         },
         {
           "name": "Snov.io Starter",
-          "price": 39
+          "price": 49
         },
         {
           "name": "Saleshandy Starter",
@@ -320,7 +320,7 @@
       "rows": [
         {
           "name": "Snov.io Starter",
-          "price": 39
+          "price": 49
         },
         {
           "name": "QuickMail Starter",

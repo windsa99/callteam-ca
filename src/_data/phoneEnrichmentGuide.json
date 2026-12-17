@@ -32,7 +32,7 @@
     [
       "<a href='#bettercontact'>BetterContact</a>",
       "$15 for 200 credits or $49 for 1,000",
-      "A small batch and a vendor-defined likelihood score",
+      "Small batch; Pro lists additional scoring and verification features",
       "10 credits per mobile. Count right-person outcomes yourself"
     ],
     [
@@ -97,9 +97,9 @@
     {
       "id": "bettercontact",
       "title": "BetterContact: a low-cost first test",
-      "what": "The 200-credit Starter plan can cover up to 20 chargeable mobiles. BetterContact describes those results as numbers it scores as more likely to connect.",
-      "action": "Use the score to decide which numbers to call first.",
-      "why": "A high score is BetterContact’s estimate. Check who owns the number and count actual conversations in the trial.",
+      "what": "The 200-credit Starter plan covers up to 20 chargeable mobiles if all credits are used on phone numbers. Confirm the plan’s scoring and verification features; the pricing comparison lists enhanced connect scoring on Pro.",
+      "action": "Compare right-person outcomes on the same batch.",
+      "why": "A vendor score estimates the likelihood of reaching someone. Confirm who actually owns the number.",
       "sources": [
         [
           "BetterContact price, credits and scoring",
@@ -151,10 +151,9 @@
     {
       "id": "cost-per-usable-number",
       "title": "What did a usable phone number actually cost?",
-      "intro": "Say you spend $55 and get 50 numbers back. Eight are duplicates and seven belong to someone else. You confirm the remaining 35 reach the right people. That’s $55 ÷ 35 = $1.57 per usable number.",
+      "intro": "Use the calculator above to exclude duplicates, wrong-person and unconfirmed numbers from the batch before comparing spend.",
       "copy": [
         "Mark a number as usable after your team has evidence it reaches the intended buyer. Keep unconfirmed numbers in a separate column. A number that rings can still reach the wrong person.",
-        "Track the extra numbers your second provider added. If most are already in your CRM, the cheaper subscription can still cost more for each new number.",
         "Use the <a href='/resources/b2b-lead-providers/'>B2B lead database guide</a> when you still need to find the right people. Use <a href='/resources/apollo-vs-clay/'>Apollo vs Clay</a> for a wider platform decision."
       ]
     },

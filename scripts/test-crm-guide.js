@@ -110,7 +110,7 @@ function harness(options = {}) {
   assert(template.includes('layout: layouts/base.njk'));
   assert(!template.includes('Written by') && !template.includes('aggregateRating'));
   assert.equal((template.match(/data-booking-placement="crm-/g)||[]).length,2);
-  assert(template.includes("No budget form to fill in"));
+  assert(template.includes("Subscription and phone costs"));
   const download=fs.readFileSync(path.join(__dirname,"../src/assets/downloads/outbound-crm-trial-checklist.txt"),"utf8");
   data.checks.forEach(c=>assert(download.includes(c.title) && download.includes(c.text)));
   const hosting=JSON.parse(fs.readFileSync(path.join(__dirname,"../vercel.json"),"utf8"));
@@ -128,15 +128,15 @@ function harness(options = {}) {
     const main=all.find(n=>n.attribs?.id==="crm-guide");
     assert.equal(byTag("h1").length,1);
     assert(txt(main).includes("7 best CRMs for outbound sales"));
-    const costs={close:[99,297,495],hubspot:[90,270,450],pipedrive:[39,117,195],freshsales:[39,117,195],zoho:[14,42,70],salesforce:[null,null,null],monday:[84,84,140]};
+    const costs={close:[99,297,495,990],hubspot:[90,270,450,900],pipedrive:[39,117,195,390],freshsales:[39,117,195,390],zoho:[14,42,70,140],salesforce:[null,null,null,null],monday:[84,84,140,280]};
     const rows=byTag("tr").filter(n=>n.attribs["data-cost-provider"]);
     assert.equal(rows.length,7);
     for(const row of rows){
       const id=row.attribs["data-cost-provider"];
       const cells=row.children.filter(n=>n.name==="td"&&n.attribs["data-user-count"]);
-      assert.equal(cells.length,3);
+      assert.equal(cells.length,4);
       cells.forEach((cell,index)=>{
-        assert.equal(Number(cell.attribs["data-user-count"]),[1,3,5][index]);
+        assert.equal(Number(cell.attribs["data-user-count"]),[1,3,5,10][index]);
         assert(txt(cell).includes(costs[id][index]===null?"Confirm setup":"USD "+costs[id][index]));
       });
       if(id==="monday")assert(txt(cells[0]).includes("3 paid seats"));
@@ -150,7 +150,7 @@ function harness(options = {}) {
       const review=all.find(n=>n.attribs?.id===p.id);
       assert(review && txt(review).includes(p.verdict) && txt(review).includes(p.check));
     }
-    console.log("Rendered CRM guard: 21 cost cells, two worked examples, all seven reviews, FAQs, download text and CTA placements passed.");
+    console.log("Rendered CRM guard: 28 cost cells, two worked examples, all seven reviews, FAQs, download text and CTA placements passed.");
   }
   console.log("CRM tool checks: "+combinations+" provider/checklist combinations; persistence, switching, reset isolation, corrupted/blocked storage, copy success/fallback/failure and repeated initialisation passed.");
 })().catch(error=>{console.error(error);process.exit(1);});

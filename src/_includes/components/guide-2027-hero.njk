@@ -1,0 +1,18 @@
+{% set u = guide2027[upgradeKey] %}
+<header class="ct27-hero">
+ <div class="bd-width">
+  <nav class="bd-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/resources/outbound-sales-library/">Outbound Sales Library</a><span>/</span><span aria-current="page">{{ u.tag | replace(" · 2027","") }}</span></nav>
+  <div class="bd-start">
+   <div class="bd-copy">
+    <p class="bd-tag">{{ u.tag }}</p>
+    <h1>{{ u.heading | replace(u.accent,"<span>" + u.accent + "</span>") | safe }}</h1>
+    <p class="bd-answer">{{ u.answer }}</p>
+    <div class="bd-actions"><a class="bd-action" href="{{ u.compare }}">Compare the tools <span aria-hidden="true">↓</span></a><a class="bd-link" href="{{ u.check }}">Free evaluation checklist</a></div>
+    <div class="bd-proof"><strong>{{ u.proof }}</strong><a href="{{ u.proofLink }}">{{ u.proofLabel }} →</a></div>
+    {% include "components/opening-research.njk" %}
+    <p class="ct27-date">Updated <time datetime="{{ modified }}">{{ modified | readableDate }}</time> · {{ u.priceNote }}</p>
+   </div>
+   {% include "components/guide-2027-tool.njk" %}
+  </div>
+ </div>
+</header>
