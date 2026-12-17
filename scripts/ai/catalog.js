@@ -63,7 +63,7 @@ module.exports = [
     ['/resources/best-waterfall-enrichment-tools/', '2027 waterfall phone enrichment comparisons and usable-number cost calculator'],
     ['/resources/best-cold-email-software/', '2027 cold email platforms, costs and follow-up'],
     ['/articles/cold-call-objection-handling/', 'Objection handling'],
-    ['/videos/', 'Video examples and transcripts']
+    ['/videos/', 'B2B sales videos, cold calling practice, scripts and transcripts']
   ]]
 ];
 

@@ -51,10 +51,33 @@
   const search = root.querySelector('.vl-search input');
   const normalize = text => text.toLowerCase().replace(/[^a-z0-9]/g, '');
   const cards = [...root.querySelectorAll('.vl-card')].map(card => ({
-    card, words:normalize(card.innerText+' '+card.dataset.words+' '+card.dataset.summary)
+    card, words:normalize(card.textContent+' '+(card.dataset.words||'')+' '+card.dataset.summary)
   }));
   const buttons = [...root.querySelectorAll('[data-filter]')];
-  let topic = '';
+  const practiceHash = '#cold-calling-practice';
+  const practiceTopic = 'Cold Calling Practice';
+  let topic = location.hash === practiceHash ? practiceTopic : '';
+  function selectTopic(value) {
+    topic = value;
+    if (topic === practiceTopic || location.hash === practiceHash)
+      history.replaceState(null, '', location.pathname + location.search + (topic === practiceTopic ? practiceHash : '#clips'));
+    update();
+  }
+  window.addEventListener('hashchange', () => {
+    if (location.hash === practiceHash || location.hash === '#clips' || !location.hash) {
+      search.value = '';
+      topic = location.hash === practiceHash ? practiceTopic : '';
+      update();
+    }
+  });
+  root.querySelectorAll('.vl-hero a[href="#cold-calling-practice"], .vl-hero a[href="#clips"]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      search.value = '';
+      topic = link.hash === practiceHash ? practiceTopic : '';
+      update();
+    });
+  });
   function update() {
     let count = 0;
     const query = normalize(search.value);
@@ -66,9 +89,9 @@
     root.querySelector('#vl-count').textContent = count + (count===1?' clip':' clips');
     root.querySelector('#vl-none').hidden = count!==0;
   }
-  for (const b of buttons) b.addEventListener('click', () => { topic=b.dataset.filter; update(); });
+  for (const b of buttons) b.addEventListener('click', () => { selectTopic(b.dataset.filter); });
   root.querySelector('#vl-none button').addEventListener('click', () => {
-    search.value=''; topic=''; update(); search.focus();
+    search.value=''; selectTopic(''); search.focus();
   });
   search.addEventListener('input', update);
   search.parentElement.hidden=false;
@@ -97,6 +120,7 @@
       dialog.querySelector('h2').textContent=details.textContent;
       dialog.querySelector('p').textContent=clip.summary;
       dialog.querySelector('.vl-open').setAttribute('href',details.getAttribute('href'));
+      dialog.querySelector('.vl-open').textContent=clip.topic===practiceTopic?'Open script and transcript':'Open video and transcript';
       player.poster=clip.poster;
       player.src=clip.src;
       const captions=document.createElement('track');

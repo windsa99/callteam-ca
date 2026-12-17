@@ -3,9 +3,9 @@ layout: layouts/base.njk
 permalink: "/videos/"
 canonicalUrl: "https://www.callteam.ca/videos/"
 title: "B2B Cold Calling & Appointment Setting Videos | CallTeam"
-description: "Watch CallTeam’s B2B lead generation process. Hear cold call openers, objection replies and voicemails, then see how callers qualify sales meetings."
+description: "Watch B2B cold calling examples for staffing, freight, real estate and more. Read the scripts, practise objection handling and hear how callers book meetings."
 date: "2026-12-13"
-modified: "2026-12-13"
+modified: "2026-12-17"
 contentLanguage: "en-CA"
 socialImage: "https://www.callteam.ca/assets/images/callteam-video-library.png"
 socialImageWidth: 1200
@@ -22,7 +22,7 @@ pageScripts: ["/assets/js/video-library.js"]
     <div>
       <div class="vl-kicker">CallTeam video library</div>
       <h1>B2B cold calling <span>&amp; appointment setting videos</span></h1>
-      <p>Watch our 78-second process demo, hear practice calls and see how pricing, qualification and follow-up work.</p>
+      <p>Hear a buyer and caller work through a sales conversation. Choose <a href="#cold-calling-practice">Cold Calling Practice</a> to watch a short role-play and open the matching script.</p>
       <div class="vl-actions">{{ call("Book a strategy call","library-hero") }}<a href="#clips">Browse {{ videoLibrary.all.length }} videos ↓</a></div>
     </div>
     <div class="vl-focus">
@@ -32,7 +32,7 @@ pageScripts: ["/assets/js/video-library.js"]
   </div>
   <section id="clips" class="vl-library" aria-labelledby="clip-list">
     <div class="vl-wrap">
-      <div class="vl-between"><h2 id="clip-list">Browse the videos</h2>
+      <div class="vl-between" id="cold-calling-practice"><h2 id="clip-list">Browse the videos</h2>
         <label class="vl-search" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg><input type="search" aria-label="Search clips and transcripts" placeholder="Search clips and transcripts" aria-controls="video-cards" data-clarity-mask="true"></label>
       </div>
       <div class="vl-filters" role="group" aria-label="Filter videos by topic" hidden>
@@ -42,17 +42,25 @@ pageScripts: ["/assets/js/video-library.js"]
       </div>
       <div class="vl-grid" id="video-cards">
       {% for c in videoLibrary.cards %}
-        <article class="vl-card" data-topic="{{ c.category }}" data-key="{{ c.key }}" data-src="{{ c.src }}" data-poster="{{ c.poster }}" data-caption="/assets/video/{{ c.asset }}-en.vtt" data-summary="{{ c.answer | escape }}" data-words="{{ c.full | escape }}">
+        <article class="vl-card" data-topic="{{ c.category }}" data-key="{{ c.key }}" data-src="{{ c.src }}" data-poster="{{ c.poster }}" data-caption="{% if c.practice %}{{ c.caption }}{% else %}/assets/video/{{ c.asset }}-en.vtt{% endif %}" data-summary="{{ c.answer | escape }}" {% if not c.practice %}data-words="{{ c.full | escape }}"{% endif %}>
           <a class="vl-launch" href="{{ c.watch }}" data-quick="{{ c.key }}" aria-label="Play {{ c.title | escape }}">{{ cover(c) }}</a>
           <div class="vl-small">{{ c.category }}</div>
           <h3><a href="{{ c.watch }}">{{ c.card | escape }}</a></h3>
           <p>{{ c.summary | escape }}</p>
-          <a class="vl-full" href="{{ c.watch }}#{% if c.key=='cold-call-opener' %}opener-transcript{% else %}transcript{% endif %}">Read transcript</a>
+          {% if c.practice %}
+          <div class="vl-practice-links">
+            <a class="vl-full" href="{{ c.watch }}">Open call script</a>
+            <details>
+              <summary>Read transcript</summary>
+              {% for cue in c.cues %}<p><strong>{{ cue.who | escape }}</strong> {{ cue.text | escape }}</p>{% endfor %}
+            </details>
+          </div>
+          {% else %}<a class="vl-full" href="{{ c.watch }}#{% if c.key=='cold-call-opener' %}opener-transcript{% else %}transcript{% endif %}">Read transcript</a>{% endif %}
         </article>
       {% endfor %}
       </div>
       <p id="vl-none" hidden>No matches. <button type="button">Clear filters</button></p>
-      <p class="vl-disclosure">The practice calls use scripts based on our campaign materials. For client results, <a href="/case-studies/">see the case studies</a>.</p>
+      <p class="vl-disclosure">Cold Calling Practice uses simulated voices to demonstrate sample conversations. For client results, <a href="/case-studies/">see the case studies</a>.</p>
     </div>
   </section>
   {{ about() }}

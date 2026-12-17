@@ -13,7 +13,7 @@
 .vl .btn-primary {color:var(--black);padding:14px 21px;line-height:1.45}
 .vl .btn-primary:hover {color:white;background:var(--black)}
 .vl :focus-visible {outline:3px solid #18739b;outline-offset:4px}
-.vl :is(#clips,#watch,#transcript) {scroll-margin-top:100px}
+.vl :is(#clips,#watch,#transcript,#cold-calling-practice) {scroll-margin-top:100px}
 .vl-hero,.vl-playing,.vl-study-grid,.vl-about-grid {display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1fr);align-items:center;gap:5%}
 .vl-hero {padding-block:clamp(40px,5vw,72px)}
 .vl-kicker,.vl-small {font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;font-weight:700}
@@ -56,6 +56,13 @@
 .vl-card h3 {font-size:22px;line-height:1.21}
 .vl-card h3 a:not(:hover) {text-decoration:none!important}
 .vl-card p {font-size:15px;margin:8px 0 15px;line-height:1.55}
+.vl-practice-links {margin-top:auto;display:grid;grid-template-columns:auto 1fr;align-items:start;gap:8px 18px;font:600 14px/1.6 Inter,Arial,sans-serif}
+.vl-practice-links .vl-full {margin-top:0}
+.vl-practice-links summary {cursor:pointer}
+.vl-practice-links summary:hover {text-decoration:underline;text-decoration-color:var(--orange)}
+.vl-practice-links details[open] {grid-column:1/-1}
+.vl-practice-links details p {font-weight:400;margin-bottom:10px}
+.vl-practice-links details strong {display:block;font-size:13px}
 .vl-full {margin-top:auto;align-self:flex-start;font-size:14px;font-weight:600}
 #vl-none button {text-decoration:underline}
 .vl-disclosure {margin-top:38px;border-top:1px solid var(--rule);padding-top:18px;font-size:14px}
