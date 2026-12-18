@@ -103,4 +103,9 @@ add('/resources/trade-show-exhibitor-kit/',attendance,
 for (const guide of Object.values(require('./inboundGuides.json'))) {
   add(guide.route,guide.report,guide.early,guide.takeaway);
 }
+add('/partners/',us,"42 of 201 U.S. booking calls followed an earlier unanswered attempt in the same sequence.","Check the last conversation before writing off a missed call.");
+add('/partners/sales-capacity-planner/',us,"six reps averaged about 124 U.S. dials per booking call.","Use your own dial pace to budget time for callbacks and notes.");
+add('/partners/white-label-sales-report/',us,"a U.S. study recorded 3,523 dialler connects and 1,023 conversations.","Keep contact attempts and actual conversations separate in a client review.");
+add('/partners/outsourced-cold-calling-for-agencies/',us,"six callers logged 24,901 U.S. dials and 201 calls marked booked.","Agree on what counts as a qualified meeting before launch.");
+add('/partners/appointment-setting-referral-program/',us,"six callers logged 1,023 conversations with U.S. prospects.","Ask who will take meetings before you make the introduction.");
 module.exports = facts;

@@ -370,5 +370,50 @@
         "placement": "After script and replies"
       }
     ]
+  },
+  "/partners/": {
+    "name": "Partner resources • CRM audit",
+    "links": [
+      {
+        "id": "partner-audit",
+        "placement": "Client campaign scope"
+      }
+    ]
+  },
+  "/partners/sales-capacity-planner/": {
+    "name": "Partner resources • Capacity planner",
+    "links": [
+      {
+        "id": "partner-plan",
+        "placement": "Client campaign scope"
+      }
+    ]
+  },
+  "/partners/white-label-sales-report/": {
+    "name": "Partner resources • Report generator",
+    "links": [
+      {
+        "id": "partner-report",
+        "placement": "Client campaign scope"
+      }
+    ]
+  },
+  "/partners/outsourced-cold-calling-for-agencies/": {
+    "name": "Partner resources • Agency calling",
+    "links": [
+      {
+        "id": "partner-agency",
+        "placement": "Client campaign scope"
+      }
+    ]
+  },
+  "/partners/appointment-setting-referral-program/": {
+    "name": "Partner resources • Refer a client",
+    "links": [
+      {
+        "id": "partner-refer",
+        "placement": "Client campaign scope"
+      }
+    ]
   }
 }

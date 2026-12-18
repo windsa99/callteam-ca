@@ -12,6 +12,13 @@
     form.elements.namedItem('quote_placement').value = origin.placement;
   }
 
+  // Partner references carry a random code only. Never copy arbitrary query text.
+  const partner = new URLSearchParams(location.search).get('ctref');
+  if (origin?.id.startsWith('partner-') && /^ct-[a-f0-9]{12}$/.test(partner || '')) {
+    const ref = document.createElement('input');
+    ref.type = 'hidden'; ref.name = 'partner_reference'; ref.value = partner;
+    form.appendChild(ref);
+  }
   const market = document.getElementById('quote-market');
   const buyer = document.getElementById('quote-buyer');
   const list = document.getElementById('quote-list');

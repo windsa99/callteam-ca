@@ -1,0 +1,250 @@
+{
+  "audit": {
+    "route": "/partners/",
+    "nav": "CRM audit",
+    "title": "Free CRM Lead Audit Tool & Partner Resources | CallTeam",
+    "desc": "Find dormant CRM leads worth reviewing, estimate bookings and download a calling plan. No login or list upload. Includes six free tools for partner websites.",
+    "label": "Partner resource centre",
+    "h": "Free CRM",
+    "orange": "lead audit",
+    "lead": "How many old leads are worth a call? Enter four counts from your CRM to estimate meetings and create a plan for your client.",
+    "ex": "Work the right list first",
+    "story": "A CRM migration uncovers 1,000 old enquiries. Set aside 80 duplicate rows, 50 exclusions and 120 deals already owned by a seller. That leaves 750 for review.",
+    "words": "Is the loading dock project still on your calendar, or did you choose a supplier?",
+    "note": "If the project has moved, record the new date. If another rep owns the deal, send that rep the buyer’s update.",
+    "opt1": "Audit the records yourself",
+    "a": "Use the client’s CRM filters to remove duplicates first. Then remove opt-outs, unusable numbers and other exclusions. Last, separate open deals.",
+    "opt2": "Bring us a cleared list",
+    "b": "Your client approves the audience. We can call about stalled quotes, qualify renewed interest and return a next step to the account owner.",
+    "cta": "Review my CRM project",
+    "about": "For an older database, we check prior conversations and agreed callback dates before reopening an account.",
+    "faq": [
+      [
+        "Does the audit inspect individual records?",
+        "The audit uses totals only. To review individual phone numbers, use the lead list checker in the resource directory."
+      ],
+      [
+        "How do I handle overlapping exclusions?",
+        "Remove a record from the running total the first time it fails a check. Count a duplicate that also opted out only in the duplicate group. Keep the original opt-out suppressed."
+      ],
+      [
+        "How do I estimate meetings from dormant leads?",
+        "Multiply eligible records by the share that become conversations, the share of conversations that book and the share that attend. Replace the example rates with your own."
+      ],
+      [
+        "Can I use this with a client without joining a programme?",
+        "Yes. Use the tools during a review, share the worksheet or export a report without registering. An introduction to CallTeam is optional."
+      ]
+    ],
+    "proof": "HomeLife Realty",
+    "value": "18",
+    "storyProof": "Follow-up appointments booked in six months. CallTeam also recorded 36 webinar registrations while reconnecting with older residential and commercial real estate leads.",
+    "caseLink": "/case-studies/homelife-realty-lead-reactivation/",
+    "evidence": "Which leads deserve a second call?",
+    "service": "Lead reactivation",
+    "link": "/services/lead-reactivation/",
+    "linkLabel": "Plan a lead reactivation campaign",
+    "caption": "Choosing accounts",
+    "clip": "See how the team agrees on a list and decides who to call first."
+  },
+  "plan": {
+    "route": "/partners/sales-capacity-planner/",
+    "nav": "Capacity planner",
+    "title": "Free Sales Capacity Planner for Outbound Calls | CallTeam",
+    "desc": "Calculate calls per rep, hours needed and the gap between your list and your deadline. Export a CSV or turn the numbers into a client report.",
+    "label": "For sales leaders and fractional CROs",
+    "h": "Sales capacity",
+    "orange": "planner",
+    "lead": "Can your reps finish the list on time? Enter their available hours and dial pace to see how many contacts they can cover.",
+    "ex": "What fits into four weeks?",
+    "story": "Two reps each have 12 hours a week at 20 dials an hour. That gives them 1,920 attempts. A four-call plan for 750 leads needs up to 3,000.",
+    "words": "Can we protect another 54 hours, or should we start with the 480 accounts we can cover?",
+    "note": "Review completed attempts after the first week. Include time spent logging call outcomes when you update the pace.",
+    "opt1": "Reduce the first list",
+    "a": "Start with recent requests and quotes that have a decision date. Keep enough time for the promised callbacks.",
+    "opt2": "Add calling capacity",
+    "b": "If the deadline is fixed, ask CallTeam to scope a separate queue. Assign one owner per account so the teams never call the same buyer twice.",
+    "cta": "Discuss a capacity gap",
+    "about": "Our callers can work a defined segment while the client’s sellers keep ownership of open opportunities.",
+    "faq": [
+      [
+        "How do you calculate outbound sales capacity?",
+        "Multiply reps by weekly calling hours per rep, dials per hour and weeks. Round down to complete attempts. Divide by planned attempts per lead to see how many complete sequences fit."
+      ],
+      [
+        "How should I account for meetings and time off?",
+        "Enter the average hours genuinely available for outbound work. Deduct onboarding, holidays, internal meetings and other commitments first."
+      ],
+      [
+        "Does every lead get every attempt?",
+        "No. The plan shows a maximum workload. Stop after a clear outcome, an opt-out or a change in ownership."
+      ],
+      [
+        "How is this different from a revenue forecast?",
+        "It measures calling time. Close rates, contract values and sales cycles are separate questions. A covered list cannot guarantee revenue."
+      ]
+    ],
+    "proof": "MaxWell Realty Canada",
+    "value": "36",
+    "storyProof": "Appointments booked in six months through calls about private listings and property needs. Use your own team’s pace when sizing your list.",
+    "caseLink": "/case-studies/maxwell-realty-canada-appointment-setting/",
+    "evidence": "Allow time for repeat calls",
+    "service": "Outbound sales capacity planning",
+    "link": "/services/outsourced-sdr/",
+    "linkLabel": "Compare outsourced SDR support",
+    "caption": "Dividing the workload",
+    "clip": "See which tasks a calling team can take on while your sellers handle meetings."
+  },
+  "report": {
+    "route": "/partners/white-label-sales-report/",
+    "nav": "Report generator",
+    "title": "Free White Label Sales Report Generator | CallTeam",
+    "desc": "Turn an outbound calling plan into a one-page PDF. Add your logo, show the staffing gap and write a client recommendation. No signup required.",
+    "label": "For consultants and agencies",
+    "h": "White-label",
+    "orange": "sales report generator",
+    "lead": "Give your client a decision they can make today. Show what the team can cover and how many extra hours the full list would take.",
+    "ex": "What should the client approve?",
+    "story": "A distributor wants to reach 750 accounts before a buying season. The sales manager needs to choose between a smaller list and more caller time.",
+    "words": "Would you rather start with the highest-priority accounts or add hours to cover the full list this month?",
+    "note": "Record the agreed owner and review date in your recommendation. Send the PDF with the next meeting invitation.",
+    "opt1": "Use your own brand",
+    "a": "Select white label to keep your logo and recommendation on the document. The exported page contains no CallTeam credit.",
+    "opt2": "Invite CallTeam to help",
+    "b": "Choose co-branding to include CallTeam and a link to discuss the workload. You decide who receives the PDF.",
+    "cta": "Walk through a client plan",
+    "about": "We help partners define what qualifies as an appointment and how to report a callback, a booking and a held meeting separately.",
+    "faq": [
+      [
+        "Can I remove CallTeam branding from the PDF?",
+        "Yes. White label is the default. You can choose a co-branded report instead."
+      ],
+      [
+        "Where are my logo and client details stored?",
+        "Your browser creates the PDF. The logo and client name stay on the page until you leave or reset it. Only planning numbers carry between tools in this tab."
+      ],
+      [
+        "Can I use it without an audit?",
+        "Yes. Open the plan inputs and enter the client’s eligible leads, attempts, team hours, dial pace and deadline."
+      ],
+      [
+        "Is this an activity report from a CRM?",
+        "It is a forward-looking workload report. It does not connect to a CRM or certify completed calls, sales or meeting attendance."
+      ]
+    ],
+    "proof": "Real estate data software",
+    "value": "11",
+    "storyProof": "Demos booked in 90 days. The campaign produced four opportunities and two customers within six months. A client report should distinguish each outcome.",
+    "caseLink": "/case-studies/saas-demo-appointment-setting/",
+    "evidence": "Separate bookings from attendance",
+    "service": "White-label sales report generator",
+    "link": "/b2b-meeting-quality-check/",
+    "linkLabel": "Check meeting quality after launch",
+    "caption": "From a call to a client update",
+    "clip": "Follow the information a seller receives after a buyer agrees to meet."
+  },
+  "agency": {
+    "route": "/partners/outsourced-cold-calling-for-agencies/",
+    "nav": "Agency calling",
+    "title": "Outsourced Cold Calling Partner for Agencies | CallTeam",
+    "desc": "Build a client campaign brief, set meeting criteria and compare US and Canadian starting prices. CallTeam calls leads and returns qualified meetings to your team.",
+    "label": "Your B2B calling partner",
+    "h": "Outsourced cold calling",
+    "orange": "for agencies",
+    "lead": "Your agency brings in the leads. CallTeam calls them, qualifies buyers and books meetings for your client. You approve the script and review buyer feedback each week.",
+    "ex": "A demo request goes quiet",
+    "story": "Your agency generated a factory software enquiry. The prospect asked for a demo but never chose a time. Give the caller the original request and one question to answer.",
+    "words": "You asked about scheduling across two plants. Is that still the issue you want to see in a demo?",
+    "note": "CRM note — Operations lead wants a two-site walkthrough. The account executive owns the demo. Confirm the technical lead can join before booking.",
+    "opt1": "Keep calls with the client",
+    "a": "Keep open negotiations, pricing exceptions and technical decisions with the rep who knows the account.",
+    "opt2": "Give CallTeam a specific list",
+    "b": "Give CallTeam the approved accounts. Callers leave live voicemails or approved drops, confirm interest and return notes to the right seller.",
+    "cta": "Scope a client campaign",
+    "about": "We support B2B agencies with dedicated follow-up on campaign responses, older enquiries and event leads.",
+    "faq": [
+      [
+        "Can CallTeam work under our brand?",
+        "We agree on the caller introduction and client approvals in writing before launch. A white-label calling arrangement is not included automatically."
+      ],
+      [
+        "Who owns the client conversation?",
+        "You agree with your client who approves the script, receives updates and handles sales meetings. We confirm the contact points before calling."
+      ],
+      [
+        "What do we get each week?",
+        "Review activity, buyer objections, callback dates and meetings with our team. Your reporting dashboard helps separate effort from outcomes."
+      ],
+      [
+        "Can we bring our own list?",
+        "Yes. Bring a cleaned list with ownership and exclusions. If contacts need research, we scope that work separately."
+      ],
+      [
+        "What happens on the first call?",
+        "Bring a typical objection and tell us who the buyer is. Play the buyer while we demonstrate an opening and a follow-up question."
+      ]
+    ],
+    "proof": "Bellwether Technologies",
+    "value": "27+",
+    "storyProof": "New clients reported over 12 months of outbound calling for telephone town halls, mass texting and polling services.",
+    "caseLink": "/case-studies/bellwether-technologies-outbound-client-acquisition/",
+    "evidence": "What should an agency report?",
+    "service": "Outsourced B2B cold calling for agencies",
+    "link": "/services/b2b-appointment-setting/",
+    "linkLabel": "See how we qualify appointments",
+    "caption": "How CallTeam works with your team",
+    "clip": "Watch the steps from campaign preparation to passing a meeting to your client."
+  },
+  "refer": {
+    "route": "/partners/appointment-setting-referral-program/",
+    "nav": "Refer a client",
+    "title": "Appointment Setting Referral Partner Program | CallTeam",
+    "desc": "Refer a B2B client for appointment setting. Draft an introduction, create a partner link and agree on roles and reporting before sharing client records.",
+    "label": "Appointment setting referral program",
+    "h": "Refer a client",
+    "orange": "to CallTeam.",
+    "lead": "Know a business with leads and nobody to call them? Ask permission, make the introduction and decide whether to join the first conversation.",
+    "ex": "When a referral makes sense",
+    "story": "A CRM consultant has finished a migration. The client has a list of expired quotes and a sales manager willing to review interested buyers.",
+    "words": "Would it help if I introduced you to a team that can call about those quotes and send your reps the replies?",
+    "note": "Once the client agrees, introduce both teams. Let the client confirm scope and ownership before sharing a list.",
+    "opt1": "Make one introduction",
+    "a": "Connect us with a willing client. The client decides whether to ask for a proposal. Agree on any updates they want us to share with you.",
+    "opt2": "Stay in the project",
+    "b": "Help define the CRM handoff on the first call and review results together if the client agrees.",
+    "cta": "Discuss a referral",
+    "about": "We work with consultants, trainers and event teams when their clients need live calls, qualification and appointment setting.",
+    "faq": [
+      [
+        "Is a referral commission guaranteed?",
+        "No fee or exclusivity is assumed. Discuss attribution, payment and any other terms with CallTeam before relying on a referral arrangement."
+      ],
+      [
+        "Do I need to send a client list?",
+        "No. Start with the business problem, the buyer role and the timing. Leave contact records with the client until everyone agrees on scope and access."
+      ],
+      [
+        "Who should I refer?",
+        "A B2B team with an offer, a defined market, budget for managed calling and a seller who can take meetings. A client still choosing a market may benefit from the free planning tools first."
+      ],
+      [
+        "What does the referral link track?",
+        "It labels the visit with a reference code. A booking or quote request can carry that code. A click alone never establishes a paid referral."
+      ],
+      [
+        "Will my client hear from you automatically?",
+        "No. Drafting an email stays in your browser. You choose whether to send it and who should receive it."
+      ]
+    ],
+    "proof": "MaxSold",
+    "value": "5+",
+    "storyProof": "Estate referral partnerships for MaxSold following outreach to estate law firms and trust companies. This was a client campaign, separate from introductions to CallTeam.",
+    "caseLink": "/case-studies/maxsold-partnership-outreach/",
+    "evidence": "What does a booked call tell you?",
+    "service": "B2B appointment setting referrals",
+    "link": "/partners/outsourced-cold-calling-for-agencies/",
+    "linkLabel": "Compare a managed agency campaign",
+    "caption": "Before you make an introduction",
+    "clip": "Show your client how CallTeam qualifies a buyer and passes on the next step."
+  }
+}

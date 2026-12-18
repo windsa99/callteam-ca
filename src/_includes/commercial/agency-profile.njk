@@ -3,10 +3,11 @@
   <div class="ct-profile-inner">
     <div class="ct-profile-body">
       <h2 id="ct-profile-title">About CallTeam</h2>
-      <p>CallTeam is a B2B lead generation agency based in Calgary, Alberta. We help companies in Canada and the U.S. {% if profile.key == "train" or profile.key == "lab" %}train their sales teams and improve how they handle buyer conversations.{% else %}reach business buyers through live cold calling, follow-up and appointment setting.{% endif %}</p>
+      <p>CallTeam is a B2B lead generation agency{% if not partnerProfile %} based in Calgary, Alberta{% endif %}. We help companies in Canada and the U.S. {% if profile.key == "train" or profile.key == "lab" %}train their sales teams and improve how they handle buyer conversations.{% else %}reach business buyers through live cold calling, follow-up and appointment setting.{% endif %}</p>
       <p>{{ profile.about }}</p>
       {% if profile.key == "train" or profile.key == "lab" %}
       <p>Our coaching draws on CallTeam’s outbound work across more than 150 campaigns. We publish our <a href="/research/">calling research and methods</a> so managers can see how we measure sales activity.</p>
+      {% elif partnerProfile %}
       {% elif profile.key == "meet" %}
       <p>We track bookings and attendance separately in your dashboard. Each week, we review buyer feedback with your team and agree on the next calls.</p>
       {% else %}

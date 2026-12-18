@@ -1,0 +1,72 @@
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set partnerProfile = true %}
+{% set companyService = {key:'meet',about:t.about,proofLink:'/resources/us-cold-calling-benchmarks/',proofLabel:'See the U.S. calling benchmarks'} %}
+{% set service = {name:t.title,serviceType:t.nav,summary:t.lead,countries:['Canada','United States']} %}
+{% set decisionKey = "partner" %}
+{% set research = "/resources/b2b-cold-calling-report/" %}
+{% set doi = "https://doi.org/10.5281/zenodo.24895572" %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","url":"{{ canonicalUrl }}","name":{{ title|json|safe }},"description":{{ description|json|safe }},"inLanguage":"en-CA","author":{"@id":"{{ authors.harjSingh.id }}"},"publisher":{"@id":"{{ site.organizationId }}"},"dateModified":"{{ modified }}","citation":["{{ site.url }}{{ research }}","{{ doi }}"],"mainEntity":{"@id":"{{ canonicalUrl }}#service"}},
+{"@type":"Service","@id":"{{ canonicalUrl }}#service","serviceType":{{ t.service|json|safe }},"name":{{ title|json|safe }},"url":"{{ canonicalUrl }}","provider":{"@id":"{{ site.organizationId }}"}},
+{% if k in ['audit','plan','report'] %}{"@type":"WebApplication","name":{{ title|json|safe }},"applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"{{ canonicalUrl }}","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}},{% endif %}
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CallTeam","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Partner resources","item":"{{ site.url }}/partners/"}{% if k!='audit' %},{"@type":"ListItem","position":3,"name":"{{ t.nav }}","item":"{{ canonicalUrl }}"}{% endif %}]},
+{"@type":"FAQPage","mainEntity":[{% for v in t.faq %}{"@type":"Question","name":{{ v[0]|json|safe }},"acceptedAnswer":{"@type":"Answer","text":{{ v[1]|json|safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}]}
+</script>
+{% macro num(id,name,value,max=1000000,min=0,step=1) %}<label>{{ name }}<input id="{{ id }}" type="number" step="{{ step }}" required min="{{ min }}" max="{{ max }}" value="{{ value }}"></label>{% endmacro %}
+{% macro plan() %}{{ num('leads','Eligible leads',750) }}{{ num('tries','Attempts per lead',4,20,1) }}{{ num('reps','Available reps',2,1000) }}{{ num('hours','Hours per rep / week',12,168,0,0.25) }}{{ num('pace','Dials per hour',20,300,1) }}{{ num('weeks','Weeks available',4,104,1) }}{% endmacro %}
+{% macro book(label,place) %}<a class="pk-btn" href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="{{ k }}-{{ place }}" target="_blank" rel="noopener">{{ label }} ↗</a>{% endmacro %}
+<main class="pk" data-partner="{{ k }}">
+<nav aria-label="Partner tools" class="pk-nav"><div class="pw"><a href="/partners/" class="pk-home">Partner centre</a>{% for key,item in partnerTools %}<a href="{{ item.route }}"{% if key==k %} aria-current="page"{% endif %}>{{ item.nav }}</a>{% endfor %}<a href="/partners/#embed">Website tools ↗</a></div></nav>
+<section class="pk-top bd-start" data-ct-section="hero"><div class="pw pk-grid" data-us="{{ campaignRates.us }}" data-ca="{{ campaignRates.ca }}" data-ct-section="tool" data-tool-script="/assets/js/partner.js">
+<div><div class="pk-label">{{ t.label }}</div>
+<h1>{{ t.h }} <em>{{ t.orange }}</em></h1>
+<p class="pk-lead" data-ct-section="answer">{{ t.lead }}</p>
+<div id="inputs">
+{% if k=='audit' %}
+<div class="fields">{{ num('total','Dormant records',1000) }}{{ num('dupes','Duplicate rows',80) }}{{ num('skip','Opt-outs or bad numbers',50) }}{{ num('active','Open deals or active leads',120) }}</div>
+<details><summary>Adjust reactivation estimates</summary><div class="fields">{{ num('reach','Conversation rate (%)',20,100,0,0.1) }}{{ num('book','Bookings per conversation (%)',10,100,0,0.1) }}{{ num('attend','Attendance rate (%)',80,100,0,0.1) }}</div></details>
+{% elif k=='plan' %}<div class="fields">{{ plan() }}</div>
+{% elif k=='report' %}
+<div class="fields"><label>Prepared by<input id="by" maxlength="36" placeholder="Your agency"></label><label>Prepared for<input id="client" maxlength="36" placeholder="Client name"></label>
+<label>Branding<select id="brand"><option>White label</option><option>With CallTeam</option></select></label><label>Accent colour<input id="accent" type="color" value="#ff5a1f"></label>
+<label class="wide">Logo · PNG or JPEG up to 2 MB<input type="file" accept="image/png,image/jpeg" id="logo"></label>
+<label class="wide">Your recommendation<textarea rows="2" id="next" maxlength="150" placeholder="Use the suggested next step or write your own"></textarea></label></div>
+<details><summary>Review or change plan inputs</summary><div class="fields">{{ plan() }}</div></details>
+{% elif k=='agency' %}
+<div class="fields"><label>Client campaign<select id="job"><option>Stalled quotes</option><option>Trade show leads</option><option>Demo requests</option><option>New accounts</option></select></label><label>Market<select id="market"><option>United States</option><option>Canada</option></select></label>
+{{ num('accounts','Contacts to work',300,1000000,1) }}{{ num('attempts','Attempts per contact',4,20,1) }}
+<label class="wide">Who takes qualified meetings?<input id="owner" maxlength="48" placeholder="Client sales director"></label></div>
+{% else %}
+<div class="fields"><label class="wide">What does your client need?<select id="need"><option>Follow up on stalled quotes</option><option>Call trade show leads</option><option>Qualify new enquiries</option><option>Reach new accounts</option></select></label>
+<label>Your role<select id="role"><option>Make an introduction</option><option>Join the first call</option></select></label><label>Client approval<select id="ok"><option>Ask permission first</option><option>Approved introduction</option></select></label></div>
+{% endif %}
+</div>
+<div class="pk-reset"><button id="reset">Reset example</button> {% if k in ['audit','report','plan'] %}Free · No signup or list upload{% else %}You choose what to share{% endif %}</div>
+<div data-ct-section="proof">{% include "components/opening-research.njk" %}</div>
+</div>
+<div class="pk-side">
+<div class="pk-card"><div class="pk-cap"><strong>{% if k=='audit' %}Lead breakdown{% elif k=='plan' %}Call coverage{% elif k=='report' %}PDF preview{% elif k=='agency' %}Campaign brief{% else %}Your email draft{% endif %}</strong><span id="tag">Example</span></div>
+<div id="error" role="alert" hidden></div>
+<div id="valid" aria-live="polite"><div id="result" aria-live="polite"></div>
+<div class="pk-actions">{% if k=='audit' %}<a class="pk-btn" href="{{ partnerTools.plan.route }}">Plan the calls →</a><button id="csv">Download CSV ↓</button>
+{% elif k=='plan' %}<a class="pk-btn" href="{{ partnerTools.report.route }}">Create client report →</a><button id="csv">Download CSV ↓</button>
+{% elif k=='report' %}<button class="pk-btn" id="pdf">Download PDF ↓</button><button data-copy="summary">Copy summary</button>
+{% elif k=='agency' %}{{ book(t.cta,'scope') }}<button data-copy="summary">Copy brief</button>
+{% else %}<button class="pk-btn" data-copy="summary">Copy email</button><a id="draft" href="mailto:">Open email draft ↗</a>{% endif %}</div></div>
+<div id="feedback" role="status"></div></div>
+<div class="pk-foot">{% if k=='audit' %}Ready for a client review? <a href="{{ partnerTools.report.route }}">Build a branded PDF →</a>{% elif k=='plan' %}<a href="/partners/">Audit the list first</a> or <a href="{{ partnerTools.agency.route }}">price outsourced calling →</a>{% elif k=='report' %}Planning numbers carry over in this tab. Your logo and client name stay on this page.{% elif k=='agency' %}Prefer an introduction? <a href="{{ partnerTools.refer.route }}">Refer a client →</a>{% else %}<a href="#linkbox">Create a referral link</a> · <a data-booking-placement="refer-partnership" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">Discuss a partnership ↗</a>{% endif %}</div>
+</div></div><noscript>Turn on JavaScript to edit the example and export your results.</noscript></section>
+{% if k=='audit' %}{% include "partners/directory.njk" %}{% endif %}
+{% if k=='refer' %}<section class="pw block pk-grid"><div><div class="pk-label">Referral tracking</div><h2>Share a tool with your client.</h2><p>Choose a destination and save the reference code. Your approved introduction uses the same code so CallTeam can match the enquiry to your business.</p></div>
+<div class="pk-box" id="linkbox"><label>Where should the client start?<select id="dest">{% for name,v in partnerTools %}{% if name!='refer' %}<option value="{{ v.route }}">{{ v.nav }}</option>{% endif %}{% endfor %}</select></label>{% include "partners/ref.njk" %}<label>Referral URL<input id="link" readonly></label><button data-copy="link" class="pk-btn">Copy referral link</button></div></section>{% endif %}
+<section class="pw block pk-grid" data-ct-section="example"><div><div class="pk-label">Client example</div><h2>{{ t.ex }}</h2><p>{{ t.story }}</p><blockquote>“{{ t.words }}”</blockquote><p>{{ t.note }}</p><a href="{{ t.link }}">{{ t.linkLabel }} →</a></div><div data-ct-section="video">{{ processVideoPreview(t.caption,t.clip, "partner-"+k) }}</div></section>
+<section class="pk-dark"><div class="pw block"><div class="pk-label">Working with CallTeam</div><h2>{% if k=='plan' %}How will you cover the gap?{% elif k=='refer' %}What happens after the introduction?{% elif k=='report' %}Whose name goes on the plan?{% elif k=='agency' %}Who owns the follow-up?{% else %}Ready to put the list to work?{% endif %}</h2>
+<div class="pk-grid" data-ct-section="comparison"><div><h3>{{ t.opt1 }}</h3><p>{{ t.a }}</p></div><div><h3>{{ t.opt2 }}</h3><p>{{ t.b }}</p></div></div>
+<div class="pk-price" data-ct-section="pricing">{{ campaignRates.brief }} <a href="/pricing/">See pricing</a></div>
+<div class="pk-actions">{{ book(t.cta if k!='agency' else 'Hear us pitch your offer','call') }}<a href="/b2b-appointment-setting-quote/">Get a written quote →</a></div></div></section>
+<section class="pw block pk-grid"><div id="research"><div class="pk-label">Evidence</div><h2>{{ t.evidence }}</h2><p id="cp-fact">{% if k=='audit' %}CallTeam Research found that 52 of 201 U.S. booking calls came on a later attempt between October 23 and December 1, 2026.{% elif k=='plan' %}CallTeam Research measured a median booking call of 3 minutes and 16 seconds in the six-rep U.S. study from October 23 to December 1, 2026.{% elif k=='report' %}CallTeam Research recorded 201 booking calls in the October 23 to December 1, 2026 U.S. sample.{% elif k=='agency' %}CallTeam Research counted 3,523 dialler connects from October 23 to December 1, 2026 among six reps calling U.S. prospects.{% else %}CallTeam Research recorded a 0.81% booking rate per dial across 24,901 U.S. dials between October 23 and December 1, 2026.{% endif %}</p><p>{{ t.tip or '' }}{% if k=='report' %}The study did not track attendance. In your own report, leave future meetings open until the rep confirms what happened.{% elif k=='plan' %}A successful call can take longer than a missed one. Use a full week of dialling, conversations and notes to estimate calls per hour.{% elif k=='agency' %}Only 1,023 became logged conversations. Ask for the buyer’s response, the next action and the person responsible.{% elif k=='refer' %}A caller marking a meeting as booked does not establish that the buyer attended or signed a contract.{% else %}The 42 follow-up bookings show why a call history matters. They cannot tell you the likelihood of booking after any single missed call.{% endif %}</p><div class="pk-actions"><a href="{{ research }}">Cold calling study</a><a href="{{ doi }}">Research archive</a><a href="/assets/downloads/2027-cold-calling-benchmark-data.csv">Data CSV</a><button data-copy="cite">Copy citation</button></div></div>
+<div class="pk-box"><h3>{{ t.proof }}</h3><div class="pk-num">{{ t.value }}</div><p>{{ t.storyProof }}</p><a href="{{ t.caseLink }}">Read the case study →</a></div></section>
+<section id="faq" class="pw block"><h2>{% if k=='refer' %}Referral questions{% elif k=='agency' %}Agency partnership questions{% else %}{{ t.nav }} questions{% endif %}</h2>{% for v in t.faq %}<details><summary>{{ v[0] }}</summary><p>{{ v[1] }}</p></details>{% endfor %}</section>
+{% include "commercial/agency-profile.njk" %}
+</main>

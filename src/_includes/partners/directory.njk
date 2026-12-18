@@ -1,0 +1,17 @@
+<section id="directory" class="pw block"><div class="pk-label">Partner resource directory</div><h2>What is your client working on?</h2><p>Use a tool in your next client meeting or <a href="#embed">add one to your website</a>.</p>
+<div class="pk-resources">
+{% for name,job,copy,link,action in [
+['CRM consultants','A database migration','Check which phone numbers need attention before assigning accounts.','/b2b-lead-list-checker/','Check a lead list'],
+['Sales trainers','A new class of callers','Keep opening lines and objection replies beside the dialler.','/cold-call-script-chrome-extension/','Get the Chrome extension'],
+['Event teams','A list of badge scans','Give exhibitors a printable calling card, tracker and follow-up calendar.','/resources/trade-show-exhibitor-kit/','Get the exhibitor kit'],
+['Sales leaders','A short deadline','Find the hours needed to finish a calling sequence.','/partners/sales-capacity-planner/','Compare capacity'],
+['Agencies','Leads waiting for a call','Define what qualifies for a meeting and who takes it.','/partners/outsourced-cold-calling-for-agencies/','Prepare a brief'],
+['Advisers','A client introduction','Ask permission and invite the buyer to a conversation.','/partners/appointment-setting-referral-program/','Draft an introduction']] %}
+<article><small>{{ name }}</small><h3>{{ job }}</h3><p>{{ copy }}</p><a href="{{ link }}">{{ action }} →</a></article>{% endfor %}</div>
+<p class="pk-foot">Have a useful B2B template? <a href="mailto:hello@callteam.ca?subject=Partner%20resource%20suggestion&amp;body=Resource%20title%3A%20%0APublic%20URL%3A%20%0AWho%20it%20helps%3A%20%0AWhat%20it%20does%3A%20">Suggest a resource for review ↗</a></p></section>
+<section id="embed" class="pk-top"><div class="pw pk-grid block"><div><div class="pk-label">Embeddable sales tools</div><h2>Free tools for your website</h2><p>Offer lead reactivation, calling ROI, sales capacity, SDR cost, trade show follow-up or a script check. Match the accent to your brand. Copy the code into a custom HTML block that supports scripted iframes. Test it on a draft page first.</p>
+<div class="fields"><label>Website tool<select id="tool"><option>Lead reactivation</option><option>Cold calling ROI</option><option>Sales capacity</option><option>SDR hiring cost</option><option>Trade show follow-up</option><option>Cold call script checker</option></select></label><label>Accent colour<input type="color" id="colour" value="#ff5a1f"></label></div>
+{% include "partners/ref.njk" %}
+<div class="pk-actions"><button class="pk-btn" data-copy="snippet">Copy embed code</button><button id="saveWidget">Save HTML ↓</button></div>
+<details><summary>View code and tracking details</summary><p>Calculations run on the visitor’s device. Only a click through to CallTeam carries the tool name and partner reference. Keep the same reference across your site and include it when you contact us.</p><textarea id="snippet" readonly rows="4" aria-label="Embed code"></textarea></details></div>
+<div><div class="pk-label">Live preview</div><div id="widget"></div></div></div></section>

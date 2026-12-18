@@ -40,6 +40,11 @@ module.exports = [
     ['/resources/trade-show-lead-follow-up-companies/', '4 Trade Show Lead Follow-Up Companies']
   ]],
   ['Calculators and free tools', [
+    ['/partners/', 'Free CRM Lead Audit Tool & Partner Resources'],
+    ['/partners/sales-capacity-planner/', 'Free Sales Capacity Planner for Outbound Calls'],
+    ['/partners/white-label-sales-report/', 'Free White Label Sales Report Generator'],
+    ['/partners/outsourced-cold-calling-for-agencies/', 'Outsourced Cold Calling Partner for Agencies'],
+    ['/partners/appointment-setting-referral-program/', 'Appointment Setting Referral Partner Program'],
     ['/cold-calling-benchmark-calculator/', 'Compare your funnel with the U.S. study'],
     ['/b2b-lead-generation-roi-calculator/', 'Estimate return on investment'],
     ['/b2b-meeting-quality-check/', 'Evaluate meeting quality'],
