@@ -3,13 +3,14 @@ layout: layouts/base.njk
 permalink: "/case-studies/"
 canonicalUrl: "https://www.callteam.ca/case-studies/"
 contentLanguage: "en-CA"
-modified: "2026-12-14"
+modified: "2026-12-18"
 pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/case-results.css", "/assets/css/written-quote.css"]
 pageScripts: ["/assets/js/case-results.js", "/assets/js/written-quote.js"]
 ---
 {% from "components/inline-video.njk" import videoPlayer %}
 {% set book = caseBook %}
 {% set named = collections.namedCaseStudies | groupby("fileSlug") %}
+{% set csn = named["csn-collision-repair-client-acquisition"][0].data %}
 {% set company = named["mainstreet-research-lead-generation"][0].data %}
 {% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
 {% macro arrow(diagonal=false) %}<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{% if diagonal %}M5 19 19 5M6 5h13v13{% else %}M3 12h17m-7-7 7 7-7 7{% endif %}"/></svg>{% endmacro %}
@@ -20,85 +21,33 @@ pageScripts: ["/assets/js/case-results.js", "/assets/js/written-quote.js"]
       <div class="cr-text">
         <nav aria-label="Breadcrumb" class="cr-breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span>Case studies</nav>
         <h1>B2B Lead Generation <span>and Appointment Setting</span> <em>Case Studies</em></h1>
-        <p>Explore {{ book.rows.length }} CallTeam case studies covering B2B cold calling, appointment setting, outsourced SDR services and lead reactivation. See how our team helped businesses book qualified meetings, win new customers and recover opportunities from existing leads.</p>
+        <p>Compare {{ book.rows.length }} CallTeam campaigns by industry, service and outcome. See who we called and what business our clients won.</p>
+        <p class="cr-opening-data"><a class="cr-link" href="{{ book.usa.path }}">According to CallTeam Research</a>, one U.S. campaign recorded {{ book.usa.booked }} bookings, {{ book.usa.held }} meetings held and one signed client by <time datetime="{{ book.usa.cutoff }}">{{ book.usa.cutoff | readableDate }}</time>.</p>
         <div class="cr-actions">
           <a class="btn-primary" href="#named-case-studies">Compare results <span aria-hidden="true">↓</span></a>
-          <a class="cr-link" href="#client-reviews">Client reviews</a>
+          <a class="cr-link" href="#client-reviews">More client reviews</a>
           <a class="cr-link" href="#campaign-reports">Campaign data</a>
         </div>
       </div>
-      <a class="cr-feature" id="featured-case-study" href="{{ book.featured.path }}">
-        <img src="/assets/images/merchant-payment-terminal.jpg" alt="" fetchpriority="high">
-        <span class="cr-chip">FinTech <i>·</i> 90 days</span>
-        <span class="cr-feature-copy">
-          <strong>15 qualified demos.<br>3 closed deals.</strong>
-          <span>A payments platform turned 20% of its demos into deals worth six figures combined.</span>
-          <b>View the featured case study {{ arrow() }}</b>
-        </span>
-      </a>
+      <figure class="cr-spotlight" id="csn-directory-review">
+        <div class="cr-spothead">
+          <a class="csn-location" href="{{ csn.client.url }}" target="_blank" rel="noopener"><img src="{{ csn.client.logo }}" alt="Visit CSN Fort Saskatchewan" width="135" height="53" decoding="async"></a>
+          <span class="cr-label">Client review</span>
+        </div>
+        <blockquote cite="{{ csn.reviewSource }}">“{{ csn.clientReview.outcome }} {{ csn.clientReview.quote }}”</blockquote>
+        <figcaption><strong>{{ csn.clientReview.name }}</strong><span>{{ csn.clientReview.title }} · CSN collision repair campaign</span></figcaption>
+        <div class="cr-spotlinks">
+          <a class="cr-link" href="{{ csn.permalink }}">Read the CSN case study {{ arrow() }}</a>
+          <a class="cr-link" href="{{ csn.reviewSource }}" target="_blank" rel="noopener">Verified Clutch review {{ arrow(true) }}</a>
+        </div>
+      </figure>
     </div>
   </header>
-
-  <section class="cr-compare" id="named-case-studies" aria-labelledby="named-case-studies-title">
-    <div class="cr-wrap">
-      <div class="cr-head">
-        <h2 id="named-case-studies-title">Compare campaign results</h2>
-        <span class="cr-total" role="status" aria-live="polite" aria-atomic="true" id="cr-count">{{ book.rows.length }} of {{ book.rows.length }} case studies</span>
-      </div>
-      <div role="group" id="cr-filters" aria-label="Filter case studies" hidden>
-        {% for filter in book.filters %}
-        <label><span>{{ filter.label }}</span>
-          <select name="{{ filter.key }}" aria-controls="cr-body">
-            <option value="">{{ filter.all }}</option>
-            {% for key, label in filter.options %}<option value="{{ key }}">{{ label }}</option>{% endfor %}
-          </select>
-        </label>
-        {% endfor %}
-        <button class="cr-reset" type="button" disabled><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3.5 10a8.6 8.6 0 1 1 1.3 7"/></svg>Reset filters</button>
-      </div>
-      <div class="cr-table-frame">
-        <table role="table" id="cr-table">
-          <caption class="sr-only">CallTeam campaign results, audiences and reporting periods. Each client name opens the full case study.</caption>
-          <thead role="rowgroup"><tr role="row">
-            <th scope="col" role="columnheader">Client and industry</th>
-            <th scope="col" role="columnheader">Who we called</th>
-            <th scope="col" role="columnheader">Results</th>
-            <th scope="col" role="columnheader">Timeframe</th>
-            <th scope="col" role="columnheader" class="cr-js" hidden>Source</th>
-          </tr></thead>
-          <tbody id="cr-body" role="rowgroup">
-          {% for r in book.rows %}
-            <tr role="row" data-industry="{{ r.industry }}" data-service="{{ r.service }}" data-outcome="{{ r.outcome }}">
-              <th scope="row" role="rowheader">
-                <a href="{{ r.path }}" class="cr-client">{{ r.client }} {{ arrow(true) }}</a>
-                <small>{{ book.industries[r.industry] }}{% if not r.named %} · Confidential{% endif %}</small>
-              </th>
-              <td role="cell" class="cr-who">{{ r.buyer }}</td>
-              <td role="cell" class="cr-outcome">{% for metric in r.results %}<span>{{ metric }}</span>{% endfor %}</td>
-              <td role="cell" class="cr-when">{{ r.period }}{% if r.note %}<small>{{ r.note }}</small>{% endif %}</td>
-              <td role="cell" class="cr-source cr-js" hidden>
-                <button type="button" class="cr-cite" data-citation="{{ r.citation | escape }}" aria-label="Cite {{ r.client }}" aria-haspopup="dialog">{{ citeIcon() }} Cite</button>
-              </td>
-            </tr>
-          {% endfor %}
-          </tbody>
-        </table>
-        <div class="cr-empty" hidden><strong>No case studies match those filters.</strong><button type="button" class="cr-link">Show all {{ book.rows.length }} case studies</button></div>
-      </div>
-      <div class="cr-note">
-        <p>{{ book.counts.publicLabel }} clients are named. {{ book.counts.confidentialLabel }} studies protect the client’s identity. Each timeframe applies to that campaign.</p>
-        <a class="cr-link" href="/should-you-hire-callteam/">See appointment setting benchmarks {{ arrow() }}</a>
-      </div>
-      <aside id="cta-case-studies-campaign" data-context-tool-cta="cta-case-studies-campaign" aria-label="Plan or price your campaign">
-        {% include "components/written-quote.njk" %}
-      </aside>
-    </div>
-  </section>
 
   <section class="cr-reviews" id="client-reviews" aria-labelledby="client-reviews-title">
     <div class="cr-wrap">
       <div class="cr-head">
-        <div><div class="cr-label">Client reviews</div><h2 id="client-reviews-title">What clients say about CallTeam</h2></div>
+        <div><h2 id="client-reviews-title">More client reviews</h2></div>
         {% include "components/clutch-review-proof.njk" %}
       </div>
       <div class="cr-review-grid">
@@ -119,10 +68,71 @@ pageScripts: ["/assets/js/case-results.js", "/assets/js/written-quote.js"]
         </article>
       {% endfor %}
       </div>
-      <div class="cr-clutch-comment">
-        <blockquote cite="https://clutch.co/profile/callteam#reviews">“We've added two clients so far, which includes four jobs overall.”</blockquote>
-        <a class="cr-link" href="https://clutch.co/profile/callteam#reviews" target="_blank" rel="noopener noreferrer">Verified review on Clutch {{ arrow(true) }}</a>
+    </div>
+  </section>
+
+  <section class="cr-compare" id="named-case-studies" aria-labelledby="named-case-studies-title">
+    <div class="cr-wrap">
+      <div class="cr-head">
+        <h2 id="named-case-studies-title">Compare campaign results</h2>
+        <span class="cr-total" role="status" aria-live="polite" aria-atomic="true" id="cr-count">{{ book.rows.length }} of {{ book.rows.length }} case studies</span>
       </div>
+      <div role="group" id="cr-filters" aria-label="Filter case studies" hidden>
+        {% for filter in book.filters %}
+        <label><span>{{ filter.label }}</span>
+          <select name="{{ filter.key }}" aria-controls="cr-body">
+            <option value="">{{ filter.all }}</option>
+            {% for key, label in filter.options %}<option value="{{ key }}">{{ label }}</option>{% endfor %}
+          </select>
+        </label>
+        {% endfor %}
+        <button class="cr-reset" type="button" disabled><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3.5 10a8.6 8.6 0 1 1 1.3 7"/></svg>Reset filters</button>
+      </div>
+      <div class="cr-table-frame">
+        <table role="table" id="cr-table">
+          <caption class="sr-only">CallTeam services, audiences, results and reporting periods. Each client name opens the full case study.</caption>
+          <thead role="rowgroup"><tr role="row">
+            <th scope="col" role="columnheader">Client and industry</th>
+            <th scope="col" role="columnheader">Service and audience</th>
+            <th scope="col" role="columnheader">Results</th>
+            <th scope="col" role="columnheader">Timeframe</th>
+            <th scope="col" role="columnheader" class="cr-js" hidden>Source</th>
+          </tr></thead>
+          <tbody id="cr-body" role="rowgroup">
+          {% for r in book.rows %}
+            <tr role="row"{% if r.slug == "csn-collision-repair-client-acquisition" %} id="csn-result"{% endif %} data-industry="{{ r.industry }}" data-service="{{ r.service }}" data-outcome="{{ r.outcome }}">
+              <th scope="row" role="rowheader">
+                <a href="{{ r.path }}" class="cr-client">{{ r.client }} {{ arrow(true) }}</a>
+                <small class="cr-industry">{{ book.industries[r.industry] }}{% if not r.named %} · Confidential{% endif %}</small>
+              </th>
+              <td role="cell" class="cr-who"><strong class="cr-service">{{ r.serviceLabel }}</strong><span>{{ r.buyer }}</span></td>
+              <td role="cell" class="cr-outcome">{% for metric in r.results %}<span>{{ metric }}</span>{% endfor %}</td>
+              <td role="cell" class="cr-when"><span>{{ r.period }}</span>{% if r.note %}<small>{{ r.note }}</small>{% endif %}</td>
+              <td role="cell" class="cr-source cr-js" hidden>
+                <button type="button" class="cr-cite" data-citation="{{ r.citation | escape }}" aria-label="Cite {{ r.client }}" aria-haspopup="dialog">{{ citeIcon() }} Cite</button>
+              </td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+        <div class="cr-empty" hidden><strong>No case studies match those filters.</strong><button type="button" class="cr-link">Show all {{ book.rows.length }} case studies</button></div>
+      </div>
+      <div class="cr-note">
+        <p>{{ book.counts.publicLabel }} clients are named. {{ book.counts.confidentialLabel }} studies protect the client’s identity. Each timeframe applies to that campaign.</p>
+        <a class="cr-link" href="/should-you-hire-callteam/">See appointment setting benchmarks {{ arrow() }}</a>
+      </div>
+      <a class="cr-feature cr-compact-feature" id="featured-case-study" href="{{ book.featured.path }}">
+        <img src="/assets/images/merchant-payment-terminal.jpg" alt="" loading="lazy">
+        <span class="cr-chip">FinTech <i>·</i> 90 days</span>
+        <span class="cr-feature-copy">
+          <strong>15 qualified demos.<br>3 closed deals.</strong>
+          <span>A payments platform turned 20% of its demos into deals worth six figures combined.</span>
+          <b>View the featured case study {{ arrow() }}</b>
+        </span>
+      </a>
+      <aside id="cta-case-studies-campaign" data-context-tool-cta="cta-case-studies-campaign" aria-label="Plan or price your campaign">
+        {% include "components/written-quote.njk" %}
+      </aside>
     </div>
   </section>
 
@@ -139,7 +149,7 @@ pageScripts: ["/assets/js/case-results.js", "/assets/js/written-quote.js"]
           <div class="cr-body">
             <h3>30 meetings booked in Alberta</h3>
             <p>In November 2026, we made 1,013 outbound calls for a commercial vehicle repair company and booked 26 meetings. Inbound responses brought the total to 30.</p>
-            <p>By November 30, the team had confirmed 14 meetings took place. The campaign lead later reported <strong>two new customers</strong>. The records don’t identify which meetings led to those wins.</p>
+            <p>By November 30, the team had confirmed 14 meetings took place.</p>
             <div class="cr-sources"><a class="cr-link" href="{{ book.canada.path }}">Read the Canadian report {{ arrow() }}</a><a class="cr-link" href="{{ book.canada.doi }}" target="_blank" rel="noopener">Cite the dataset {{ arrow(true) }}</a></div>
           </div>
         </article>
@@ -175,7 +185,7 @@ pageScripts: ["/assets/js/case-results.js", "/assets/js/written-quote.js"]
         <a class="btn-primary" data-booking-placement="case-studies-about" href="{{ booking }}" target="_blank" rel="noopener">Book a free strategy call {{ arrow(true) }}</a>
       </div>
       <div>
-        <p>CallTeam is a Calgary-based B2B lead generation agency helping companies in Canada and the U.S. with <a href="/services/b2b-cold-calling/">cold calling</a>, <a href="/services/b2b-appointment-setting/">appointment setting</a>, <a href="/services/lead-reactivation/">lead reactivation</a> and <a href="/services/outsourced-sdr/">outsourced SDR services</a>.</p>
+        <p>CallTeam is a B2B lead generation agency helping companies in Canada and the U.S. with <a href="/services/b2b-cold-calling/">cold calling</a>, <a href="/services/b2b-appointment-setting/">appointment setting</a>, <a href="/services/lead-reactivation/">lead reactivation</a> and <a href="/services/outsourced-sdr/">outsourced SDR services</a>.</p>
         <p>We build your prospect list or work from yours. Our callers speak with buyers, follow up and qualify meetings. When a call goes to voicemail, they leave a personal message or use an approved prerecorded voicemail drop. Your sales team gets the calendar invite and CRM notes. For <a href="/services/fleet-lead-generation/">fleet repair</a>, that might include who approves a second shop and when a vehicle needs service.</p>
         <p>You can track calls and meetings in your dashboard. Each week, we review buyer feedback with you and decide what to change.</p>
         <a class="cr-link" href="/about/">Meet the team {{ arrow() }}</a>

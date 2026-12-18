@@ -1,0 +1,5 @@
+<style>.csn-routes{display:flex;flex-wrap:wrap;gap:10px 22px;margin:22px 0;line-height:1.55;text-align:left}.csn-routes a,.csn-routes a:visited{color:inherit;font:600 15px/1.5 Inter,sans-serif;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--orange)}.csn-routes a:hover{color:var(--orange)}</style>
+<nav {% if csnAnchor == "client-testimonial" %}class="csn-routes csn-with-brand" id="csn-cold"{% else %}class="csn-routes" id="csn-links"{% endif %} aria-label="Related CSN campaign pages">{% if csnAnchor == 'client-testimonial' %}{% include "components/csn-review-logo.njk" %}<div class="csn-review-nav">{% endif %}
+  <a href="/case-studies/csn-collision-repair-client-acquisition/">{{ csnMain }} →</a>
+  <a href="/case-studies/csn-collision-repair-client-acquisition/#{{ csnAnchor }}">{{ csnDetail }} →</a>{% if csnAnchor == 'client-testimonial' %}</div>{% endif %}
+</nav>

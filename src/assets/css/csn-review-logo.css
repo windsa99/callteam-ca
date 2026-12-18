@@ -1,0 +1,15 @@
+a.csn-review-logo, a.csn-review-logo:visited{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:136px;max-width:100%;height:54px;flex:none;background:white;border-radius:6px;padding:5px 10px;line-height:1;text-decoration:none;vertical-align:middle}
+a.csn-review-logo img{display:block;object-fit:contain;width:100%;height:100%;margin:0}
+a.csn-review-logo:hover,a.csn-review-logo:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.csn-review-head,#csn-canada,.csn-routes.csn-with-brand{display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px}
+.csn-review-head{margin-bottom:18px}
+.csn-review-head h2,#csn-appointment-review .csn-review-head h3{margin:0}
+#csn-client-review .csn-review-logo{margin:0}
+#csn-canada{background:#f5f5f3;border-radius:8px;border-left:4px solid var(--orange);padding:18px 20px;margin:24px 0}
+#canada-lead-generation #csn-canada a.csn-review-link{color:var(--black) !important;font:600 16px/1.5 Inter,sans-serif;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:4px}
+#canada-lead-generation #csn-canada a.csn-review-link:hover{text-decoration-thickness:2px}
+#csn-appointment-review .csn-review-head h3{flex:1 1 290px}
+#csn-cold .csn-review-logo{margin:0;background:#fff;padding:6px 10px}
+#csn-cold .csn-review-nav{display:flex;flex-wrap:wrap;gap:10px 24px;flex:1 1 300px}
+@media(max-width:920px){#csn-client-review{display:block}#csn-client-review .csn-home-actions{margin-top:16px;min-width:0}#csn-client-review .csn-review-logo{margin-bottom:14px}}
+@media(max-width:600px){.csn-review-head{align-items:flex-start;flex-direction:column;gap:12px}#csn-appointment-review .csn-review-head h3{flex:auto}.csn-routes.csn-with-brand{flex-direction:column;align-items:flex-start}#csn-cold .csn-review-nav{flex:auto;flex-direction:column;text-align:left}}

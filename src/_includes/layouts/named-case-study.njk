@@ -19,7 +19,7 @@ pageStyles:
       "isPartOf": { "@id": "{{ site.websiteId }}" },
       "mainEntity": { "@id": "{{ canonicalUrl }}#article" },
       "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
-      "inLanguage": "en"
+      "inLanguage": "{{ contentLanguage or 'en' }}"
     },
     {
       "@type": "Article",
@@ -33,9 +33,12 @@ pageStyles:
       "author": { "@id": "{{ site.organizationId }}" },
       "publisher": { "@id": "{{ site.organizationId }}" },
       "about": [
-        { "@type": "Organization", "name": {{ client.name | json | safe }}, "url": {{ client.url | json | safe }} }
+        { "@type": "Organization", "name": {{ (client.campaignName or client.name) | json | safe }}, "url": {{ client.url | json | safe }} }
         {% for topic in caseTopics %},{ "@type": "Thing", "name": {{ topic | json | safe }} }{% endfor %}
-      ]{% if publicEvidence %},
+      ]{% if reviewSource %},
+      "citation": {{ reviewSource | json | safe }},
+      "image": {{ socialImage | json | safe }},
+      "inLanguage": {{ contentLanguage | json | safe }}{% elif publicEvidence %},
       "citation": {{ publicEvidence.url | json | safe }}{% endif %}
     },
     {
@@ -77,18 +80,18 @@ pageStyles:
       </div>
     </div>
 
-    <aside class="cs2-console" aria-label="{{ client.name }} campaign snapshot">
+    <aside class="cs2-console"{% if reviewFirst %} id="csn-snapshot"{% endif %} aria-label="{{ client.name }} campaign snapshot">
       <div class="cs2-console-head"><span>CAMPAIGN SNAPSHOT</span><strong>OUTBOUND CALLING</strong></div>
       <div class="named-case-client">
-        <img src="{{ client.logo }}" alt="" width="128" height="64" decoding="async">
-        <div><span>Company we worked for</span><strong>{{ client.name }}</strong></div>
+        {% if client.locationLabel %}<a href="{{ client.url }}" target="_blank" rel="noopener"><img src="{{ client.logo }}" alt="Visit {{ client.locationLabel }}" width="128" height="64" decoding="async"></a>{% else %}<img src="{{ client.logo }}" alt="" width="128" height="64" decoding="async">{% endif %}
+        <div>{% if client.locationLabel %}<span>{{ client.campaignLabel }}</span><strong>{{ client.name }} Collision</strong>{% else %}<span>Company we worked for</span><strong>{{ client.name }}</strong>{% endif %}</div>
       </div>
       <div class="cs2-console-results">
         {% for result in caseResults %}
         <div><strong>{{ result.value }}</strong><span>{{ result.label }}</span></div>
         {% endfor %}
       </div>
-      <p class="named-case-measurement">{{ measurementNote }}</p>
+      <p class="named-case-measurement">{{ measurementNote }}{% if reviewSource %} <a href="{{ reviewSource }}" target="_blank" rel="noopener">Perry’s verified review on Clutch ↗</a>{% endif %}</p>
     </aside>
   </section>
 
@@ -103,17 +106,17 @@ pageStyles:
         <article><span>{{ result.label }}</span><strong>{{ result.value }}</strong><small>{{ result.detail }}</small></article>
         {% endfor %}
       </div>
-      <div class="cs2-evidence"><strong>Campaign figures.</strong> {{ measurementNote }}</div>
+      <div class="cs2-evidence">{% if resultContext %}{{ resultContext }}{% else %}<strong>Campaign figures.</strong> {{ measurementNote }}{% endif %}</div>
     </div>
   </section>
 
-  {% if clientReview %}
+  {% if clientReview and not reviewFirst %}
   <section id="client-testimonial" class="case-testimonial" aria-labelledby="case-client-review-title">
     <div class="container-wide">
-      <h2 id="case-client-review-title">Client review</h2>
+      {% if client.locationLabel and reviewSource %}<div class="csn-review-head">{% include "components/csn-review-logo.njk" %}<h2 id="case-client-review-title">Client review</h2></div>{% else %}<h2 id="case-client-review-title">Client review</h2>{% endif %}
       <figure class="client-quote">
-        <blockquote><p>“{{ clientReview.quote }}”</p></blockquote>
-        <figcaption><strong>{{ clientReview.name }}</strong>, {{ clientReview.title }}, {{ client.name }}</figcaption>
+        <blockquote{% if reviewSource %} cite="{{ reviewSource }}"{% endif %}><p>“{{ clientReview.quote }}”</p></blockquote>
+        <figcaption><strong>{{ clientReview.name }}</strong>, {{ clientReview.title }}{% if reviewSource %} · <a href="{{ reviewSource }}" target="_blank" rel="noopener">Verified Clutch review, December 11, 2026 ↗</a>{% else %}, {{ client.name }}{% endif %}</figcaption>
       </figure>
     </div>
   </section>
@@ -143,7 +146,7 @@ pageStyles:
       <div class="section-label">Apply the approach</div>
       <h2 id="case-apply-title">{{ applyHeading }}</h2>
       <p class="cs2-intro">{{ applyCopy }}</p>{% if relatedScript %}
-      <p class="cs2-intro">{{ relatedScript.before }} <a href="{{ relatedScript.url }}">{{ relatedScript.label }}</a> {{ relatedScript.after }}</p>{% endif %}{% if exampleCall %}
+      <p class="cs2-intro">{{ relatedScript.before }} <a href="{{ relatedScript.url }}">{{ relatedScript.label }}</a> {{ relatedScript.after }}{% if checklistUrl %} <a href="{{ checklistUrl }}">Copy the fleet account checklist</a>.{% endif %}</p>{% endif %}{% if exampleCall %}
       <div class="cs2-signal-grid" aria-label="Example call for a similar campaign">
         <article><span>Example call</span><h3>What to say first</h3><p>{{ exampleCall.opener }}</p></article>
         <article><span>Example follow-up</span><h3>{{ exampleCall.followHeading }}</h3><p>{{ exampleCall.followUp }}</p></article>
@@ -182,6 +185,6 @@ pageStyles:
     <div class="section-label">Talk to CallTeam</div>
     <h2>{{ bookingHeading }}</h2>
     <p>{{ bookingCopy }}</p>
-    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener" data-booking-placement="closing">Book a Free Strategy Call</a>
+    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener" data-booking-placement="closing">Book a Free Strategy Call</a>{% if writtenQuote %}<a class="csn-quote" href="/b2b-appointment-setting-quote/#quote-builder">Get a written quote</a>{% endif %}
   </section>
 </main>

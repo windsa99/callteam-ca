@@ -230,3 +230,7 @@
     gap: 16px;
   }
 }
+
+#csn-appointment-review{border-left:4px solid var(--orange);padding:6px 0 6px 20px;margin:22px 0}
+#csn-appointment-review :is(p,blockquote){font-size:16px;line-height:1.6;margin:10px 0}
+#csn-appointment-review blockquote{font-weight:600}

@@ -1,6 +1,8 @@
-{# Link only the six companies with published campaign results. #}
+{# CSN links to its local shop. The other named logos link to the corresponding studies. #}
 {% set featuredCases = collections.namedCaseStudies | groupby("fileSlug") %}
 <ul class="experience-brand-grid client-case-links" aria-label="Companies we’ve worked with">
+  {% set csn = featuredCases["csn-collision-repair-client-acquisition"][0].data %}
+  <li id="csn-logo"><a class="csn-location" href="{{ csn.client.url }}" target="_blank" rel="noopener"><img src="{{ csn.client.logo }}" alt="Visit CSN Fort Saskatchewan" loading="lazy" decoding="async" width="136" height="54"></a></li>
   {% for slug in ["mainstreet-research-lead-generation", "bellwether-technologies-outbound-client-acquisition", "maxwell-realty-canada-appointment-setting", "homelife-realty-lead-reactivation", "anytime-fitness-membership-reactivation", "maxsold-partnership-outreach"] %}
     {% set study = featuredCases[slug][0] %}
     <li><a href="{{ study.url }}" aria-label="Read the {{ study.data.client.name }} case study">

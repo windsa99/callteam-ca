@@ -69,7 +69,7 @@
 
       <section id="objections" class="script-content-section">
         <span class="script-kicker">What to say next</span><h2>{{ guide.objectionHeading }}</h2>
-        <div class="script-objection-list">{% for item in resource.objections %}<details{% if loop.first %} open{% endif %}><summary>“{{ item.objection }}”</summary><p>{{ item.response }}</p></details>{% endfor %}</div>
+        <div class="script-objection-list">{% for item in resource.objections %}<details{% if loop.first %} open{% endif %}><summary>“{{ item.objection }}”</summary><p>{{ item.response }}</p></details>{% endfor %}</div>{% if resource.slug == 'fleet-account-cold-calling-script-auto-body-shops' %}{% set csnMain = "CSN collision repair results" %}{% set csnDetail = "Read the backup shop booking note" %}{% set csnAnchor = "handoff" %}{% include "components/csn-links.njk" %}{% endif %}
       </section>
 
       <section id="alternatives" class="script-content-section">

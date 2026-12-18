@@ -37,6 +37,26 @@ function readPage(html, url, modified) {
     if(t==='br')return ' ';
     if(t==='pre')return block(dom.textContent(n).trim().split('\n').map(l=>'> '+safe(l)).join('\n'));
     if(t==='table'){
+      // The interactive Cite button has no text equivalent. Give each record
+      // a permanent source in the text table, using the same visible row link.
+      if (a.id==='cr-table' && new URL(url).pathname==='/case-studies/') {
+        const cell=v=>clean(v).replace(/\|/g,'\\|');
+        const lines=['| Client | Industry | Service | Audience | Results | Timeframe | Source |',
+                     '| --- | --- | --- | --- | --- | --- | --- |'];
+        for(const row of tags(n,'tbody').flatMap(body=>tags(body,'tr'))){
+          const anchor=tags(row,'a')[0], cols=tags(row,'td');
+          const source=new URL(anchor.attribs.href,url).href;
+          links.add(source);
+          const fields=[linkText(label(anchor)),label(tags(row,'small')[0]),
+            label(tags(cols[0],'strong')[0]),label(tags(cols[0],'span')[0]),
+            tags(cols[1],'span').map(label).join(' · '),
+            cols[2].children.filter(c=>c.name).map(label).join(' · '),
+            '[Case study]('+bracket(source)+')'];
+          assert(fields.every(Boolean),'Incomplete case-study record at '+source);
+          lines.push('| '+fields.map(cell).join(' | ')+' |');
+        }
+        return block(lines.join('\n'));
+      }
       const rows=tags(n,'tr').map(row=>row.children.filter(c=>c.name==='td'||c.name==='th').map(c=>clean(render(c)).replace(/\|/g,'\\|')));
       if(!rows.length) return '';
       const size=Math.max(...rows.map(r=>r.length));

@@ -63,7 +63,7 @@
     <tr role="row" id="company-{{ loop.index }}"><th scope="row" role="rowheader"><a href="{{ r[1] }}">{{ r[0] }}</a><small>{{ r[2] }}</small></th>
       <td role="cell" data-label="{{ g.headings[1] }}">{{ r[3] }}{% if r[7]=='Language coverage' %} <a href="{{ r[6] }}">{{ r[7] }}</a>{% endif %}</td>
       <td role="cell" data-label="{{ g.headings[2] }}">{{ r[4] }}{% if r[6] and r[7]!='Language coverage' %} <a href="{{ r[6] }}">{{ r[7] }}</a>{% endif %}</td>
-      <td role="cell" data-label="{{ g.headings[3] }}">{{ r[5] }}{% if loop.first %} <a href="#delivery">See what’s included</a>{% endif %}</td>
+      <td role="cell" data-label="{{ g.headings[3] }}">{{ r[5] }}{% if loop.first %} <a href="#delivery">See what’s included</a>{% if briefKey == "canada" and r[0] == "CallTeam" %} · <a id="csn-comparison" href="/case-studies/csn-collision-repair-client-acquisition/">CSN case study</a>{% endif %}{% endif %}</td>
     </tr>{% endfor %}</tbody>
   </table></div>
 </section>

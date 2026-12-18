@@ -9,6 +9,7 @@ canonicalUrl: "https://www.callteam.ca/services/b2b-appointment-setting/"
 contentLanguage: "en-CA"
 modified: "2026-12-15"
 pageStyles:
+  - "/assets/css/csn-review-logo.css"
   - "/assets/css/clutch-review-proof.css"
   - "/assets/css/commercial-services.css"
   - "/assets/css/appointment-setting-pillar.css"
@@ -280,6 +281,11 @@ appointmentFaqs:
         <div class="mp-heading">
           <h2 id="appointment-resources-title">More ways to plan your campaign</h2>
         </div>
+        {% set csn = (collections.namedCaseStudies | groupby("fileSlug"))["csn-collision-repair-client-acquisition"][0].data %}
+        <div class="csn-service" id="csn-appointment-review"><div class="csn-review-head">{% include "components/csn-review-logo.njk" %}<h3>What the seller knew before the meeting</h3></div>
+        <p>One buyer cared about estimate speed. The booking note told Perry Brooks to cover quote timing and repair turnaround on the call.</p>
+        <blockquote cite="{{ csn.reviewSource }}">“{{ csn.clientReview.quote }}” — Perry Brooks</blockquote>
+        <a href="{{ csn.permalink }}#handoff">See the CSN appointment handoff</a></div>
         {% include "components/clutch-review-proof.njk" %}
         <ul>
           <li><a href="/articles/best-b2b-appointment-setting-companies/">Compare appointment setting providers</a></li>

@@ -8,13 +8,14 @@ const seoTitle = 'B2B Lead Generation & Appointment Setting Case Studies | CallT
 const pathUtil = require('node:path');
 const matter = require('gray-matter');
 const industries = {
-  communications:'Communications', research:'Market research', property:'Real estate', fitness:'Fitness',
+  automotive:'Automotive', communications:'Communications', research:'Market research', property:'Real estate', fitness:'Fitness',
   auctions:'Auctions', payments:'FinTech', security:'Cybersecurity', software:'Software & SaaS',
   lending:'Credit unions', consulting:'Professional services', finance:'Financial services', it:'IT services'
 };
 const services = {calling:'Cold calling', meetings:'Appointment setting', sdr:'Outsourced SDR', recovery:'Lead reactivation', partners:'Partner recruitment'};
 const outcomes = {clients:'New clients & deals', meetings:'Meetings booked', demos:'Product demos', pipeline:'Sales opportunities', proposals:'Proposals', signups:'Registrations & sign-ups', referrals:'Referral partners'};
 const records = [
+  ['named','csn-collision-repair-client-acquisition','CSN','automotive','calling meetings','clients','People who choose collision shops for company vehicles',['2 new clients','4 repair jobs in total'],'November to December 2026','Reported December 11, campaign ongoing'],
   ['named','bellwether-technologies-outbound-client-acquisition','Bellwether Technologies','communications','calling sdr','clients','Political organizations buying town halls, texting and polling',['27+ new clients'],'12 months'],
   ['named','mainstreet-research-lead-generation','Mainstreet Research','research','calling','clients','Companies, agencies and nonprofits planning research',['4+ research deals'],'First 90 days','April 2024 to February 2025 campaign'],
   ['named','maxwell-realty-canada-appointment-setting','MaxWell Realty Canada','property','calling meetings','meetings','Buyers looking for commercial properties and private listings',['36 appointments booked'],'6 months'],
@@ -41,9 +42,13 @@ const rows = records.map(([visibility,slug,client,industry,service,outcome,buyer
   }
   const path='/case-studies/'+slug+'/';
   const url=site.url+path;
+  const serviceLabel = service.split(' ').map(key => {
+    if (!services[key]) throw new Error('Unknown service for '+slug);
+    return services[key];
+  }).join(' · ');
   const result = results.join(', ') + '. ' + period + (note ? '. '+note : '') + '.';
-  const citation='CallTeam. '+client+' ('+industries[industry]+(named?'':', confidential client')+'). '+result+' '+url;
-  return {slug,client,industry,service,outcome,buyer,results,period,note,path,url,named,result,citation};
+  const citation='CallTeam. '+client+' ('+industries[industry]+(named?'':', confidential client')+'). '+serviceLabel+'. '+result+' '+url;
+  return {slug,client,industry,service,serviceLabel,outcome,buyer,results,period,note,path,url,named,result,citation,reviewSource:data.reviewSource};
 });
 const description = 'Compare '+rows.length+' CallTeam case studies by industry, service and outcome. See meetings booked, customers won and the time each outbound campaign took.';
 const countWord = n => ['zero','one','two','three','four','five','six','seven','eight','nine','ten'][n] || String(n);
@@ -59,7 +64,7 @@ const faq = [
   ['How can I verify the results and cite a case study?', 'Open a client name for the full campaign or use Cite to copy the figures, timeframe and source link. ' + counts.publicLabel + ' studies name the client. ' + counts.confidentialLabel + ' describe the business without identifying it. The two separate calling reports include their data and counting rules.', 'Browse CallTeam research', '/research/']
 ];
 const canada = {path:'/resources/canadian-b2b-cold-calling-report/',doi:'https://doi.org/10.5281/zenodo.24771557'};
-const usa = {path:'/resources/cold-call-to-signed-client-study/',doi:us.archive.doiUrl};
+const usa = {path:'/resources/cold-call-to-signed-client-study/',doi:us.archive.doiUrl,cutoff:us.outcomeCutoff,booked:us.funnel[0].count,held:us.funnel[1].count};
 const ref=id=>({'@id':id});
 const studies=canonicalUrl+'#case-study-list';
 const crumb=canonicalUrl+'#breadcrumb';
@@ -71,7 +76,8 @@ const schema={'@context':'https://schema.org','@graph':[
     citation:[site.url+canada.path,canada.doi,site.url+usa.path,usa.doi]},
   {'@type':'ItemList','@id':studies,name:'CallTeam campaign results',numberOfItems:rows.length,
     itemListElement:rows.map((r,i)=>({'@type':'ListItem',position:i+1,item:{
-      '@type':'Article','@id':r.url+'#article',name:r.client+' case study',url:r.url,description:r.result,
+      '@type':'Article','@id':r.url+'#article',name:r.client+' case study',url:r.url,description:r.serviceLabel+'. '+r.result,
+      ...(r.reviewSource?{citation:r.reviewSource}:{}),
       publisher:ref(site.organizationId)}}))},
   {'@type':'BreadcrumbList','@id':crumb,itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:site.url+'/'},{'@type':'ListItem',position:2,name:'Case studies',item:canonicalUrl}]},
   {'@type':'FAQPage','@id':questions,mainEntity:faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))},

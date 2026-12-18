@@ -1,0 +1,2 @@
+{% set shop = (collections.namedCaseStudies | groupby("fileSlug"))["csn-collision-repair-client-acquisition"][0].data.client -%}
+<a class="csn-review-logo" href="{{ shop.url }}" target="_blank" rel="noopener"><img src="{{ shop.logo }}" alt="Visit {{ shop.locationLabel }}" width="136" height="54" loading="lazy" decoding="async"></a>

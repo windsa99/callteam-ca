@@ -1,4 +1,8 @@
 {
+  "/case-studies/csn-collision-repair-client-acquisition/": {
+    "name": "CSN collision repair case study",
+    "links": [{"id":"csn-repair-quote","placement":"Case study closing","within":".cta-band"}]
+  },
   "/": {
     "name": "CallTeam homepage",
     "links": [

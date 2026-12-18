@@ -245,3 +245,10 @@
   #ab .ab-clutch{padding:16px 11px}
   #ab .ab-clutch .ct-clutch-proof{padding:4px 2px 8px}
 }
+
+#ab .ab-card.csn-ab{grid-column:1/-1;display:grid;grid-template-columns:minmax(160px,1fr) minmax(250px,2.1fr) minmax(300px,1.5fr);gap:20px;align-items:center}
+#ab .csn-ab blockquote{border:0;padding:0;font-size:18px}
+#ab .csn-ab .ab-link{display:inline-block;margin-top:10px}
+#ab .csn-ab .ab-result{margin-bottom:0}
+#ab .csn-ab .ct-clutch-proof{min-width:0}
+@media(max-width:990px){#ab .ab-card.csn-ab{grid-template-columns:1fr}}

@@ -17,6 +17,7 @@ module.exports = [
   ]],
   ['Client results and review sources', [
     ['/case-studies/', 'All case studies and client reviews'],
+    ['/case-studies/csn-collision-repair-client-acquisition/', 'CSN — two new commercial clients and four collision repair jobs'],
     ['/case-studies/bellwether-technologies-outbound-client-acquisition/', 'Bellwether Technologies — client acquisition'],
     ['/case-studies/mainstreet-research-lead-generation/', 'Mainstreet Research — research contracts'],
     ['/case-studies/maxwell-realty-canada-appointment-setting/', 'MaxWell Realty Canada — appointments'],

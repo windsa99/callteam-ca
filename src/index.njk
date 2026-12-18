@@ -1,12 +1,12 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css", "/assets/css/home-client-highlight.css", "/assets/css/client-logos.css", "/assets/css/client-testimonial.css", "/assets/css/home-buyer-path.css"]
+pageStyles: ["/assets/css/csn-review-logo.css", "/assets/css/clutch-review-proof.css", "/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css", "/assets/css/home-client-highlight.css", "/assets/css/client-logos.css", "/assets/css/client-testimonial.css", "/assets/css/home-buyer-path.css"]
 hasInlineContact: true
 title: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
 seoTitle: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
 description: "Done-for-you B2B outbound calling, prospect list building, lead follow-up, qualification, and appointment setting that creates better sales conversations."
 canonicalUrl: "https://www.callteam.ca/"
-modified: "2026-12-16"
+modified: "2026-12-18"
 socialTitle: "B2B Outbound Calling & Appointment Setting | CallTeam"
 socialDescription: "We can build the list or use the leads you already have, make the calls, follow up, qualify the opportunity, and book the conversation."
 eleventyComputed:
@@ -154,6 +154,7 @@ awardPlacements: true
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% from "partials/client-campaign-results.njk" import campaignCard with context %}
 {% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
+{% set csn = cases["csn-collision-repair-client-acquisition"][0].data %}
 {% set bellwether = cases["bellwether-technologies-outbound-client-acquisition"][0] %}
 {% set mainstreet = cases["mainstreet-research-lead-generation"][0] %}
 {% set maxSold = cases["maxsold-partnership-outreach"][0] %}
@@ -191,6 +192,13 @@ awardPlacements: true
         <h2 id="home-testimonial-heading">Client reviews</h2>
         {% include "components/clutch-review-proof.njk" %}
         <div class="home-testimonial-grid">
+          <figure class="client-quote csn-home" id="csn-client-review">
+            {% include "components/csn-review-logo.njk" %}
+            <div><h3>CSN collision repair · Alberta</h3>
+            <blockquote cite="{{ csn.reviewSource }}"><p>“{{ csn.clientReview.outcome }} {{ csn.clientReview.quote }}”</p></blockquote>
+            <figcaption><strong>{{ csn.clientReview.name }}</strong>, {{ csn.clientReview.title }}</figcaption></div>
+            <div class="csn-home-actions"><a href="{{ csn.permalink }}">Read the CSN case study →</a><a href="{{ csn.reviewSource }}" target="_blank" rel="noopener">Read Perry’s Clutch review ↗</a></div>
+          </figure>
           <figure class="client-quote">
             <blockquote><p>“{{ bellwetherTestimonial.opening }}”</p></blockquote>
             <figcaption><strong>{{ bellwetherTestimonial.name }}</strong>, {{ bellwetherTestimonial.company }}</figcaption>
@@ -225,8 +233,8 @@ awardPlacements: true
           "A separate calling campaign secured " ~ maxSold.data.caseResults[0].value ~ " estate referral partnerships.", maxSold.url) }}
         <article class="client-campaign-card">
           <h3>Alberta fleet repair campaign</h3>
-          <p class="client-campaign-result">2 new customers</p>
-          <p>Of the <strong>30 meetings booked in November</strong>, 14 were confirmed held by month-end. Bookings include inbound responses. The campaign lead later reported both customer wins.</p>
+          <p class="client-campaign-result">14 meetings held</p>
+          <p>The team booked <strong>30 meetings in November</strong>, including inbound responses, and checked attendance at month-end.</p>
           <a href="/resources/canadian-b2b-cold-calling-report/">Read the Canadian campaign report</a>
         </article>
       </div>

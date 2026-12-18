@@ -1,0 +1,40 @@
+.cs2-named-page #case-title + .cs2-lead{color:var(--black)}
+.cs2-named-page :is(#csn-brief,#handoff,#case-about-company,#case-apply-title + p,.csn-more) p,.cs2-named-page .cs2-intro{color:var(--black);line-height:1.65}
+.cs2-named-page :is(#handoff,#csn-brief,#case-about-company,.client-quote,.cs2-intro) a{color:var(--black);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--orange)}
+.cs2-named-page :is(#handoff,#csn-brief,#case-about-company,.client-quote,.cs2-intro) a:hover{color:var(--orange)}
+.cs2-named-page .named-case-client a{display:block}
+.cs2-named-page .named-case-client strong{line-height:1.2}
+.cs2-named-page .cs2-console .named-case-measurement a,.cs2-named-page .cta-band .csn-quote{color:white;text-decoration:underline;text-decoration-color:var(--orange);font-weight:600}
+.cs2-named-page .cs2-console .named-case-measurement a{display:block;padding-top:6px}
+.csn-duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);gap:clamp(28px,5vw,72px)}
+.csn-duo p{font-size:16px;line-height:1.65;margin:0 0 16px}
+#csn-brief{background:#f5f5f3}
+#handoff{background:white;scroll-margin-top:98px}
+#handoff .cs2-intro{max-width:810px}
+.csn-demo{margin:30px auto 22px;align-items:start}
+.csn-demo h3{font-size:23px;margin:0 0 15px;line-height:1.25}
+.csn-demo .csn-small,.csn-demo .csn-transcript,.csn-more,.case-about-meta{font-size:14px}
+.csn-demo .ct-inline-watch{margin:18px 0 8px}
+.csn-demo video{display:block;width:100%;height:auto}
+.csn-demo-card{border:1px solid #ddd;background:#f7f7f5;border-radius:12px;padding:clamp(15px,2vw,26px)}
+.csn-tabs:not([hidden]){display:flex;gap:6px;margin-bottom:22px}
+.csn-tabs button{font:600 14px Inter,sans-serif;cursor:pointer;flex:1;border:1px solid #ccc;background:white;border-radius:6px;color:var(--black);padding:13px 8px}
+.csn-tabs button[aria-pressed=true]{background:var(--black);border-color:var(--black);color:white}
+.csn-demo-card .csn-label{font-weight:600;font-size:14px;border-left:3px solid var(--orange);padding-left:12px;margin:0}
+.cs2-named-page :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.cs2-named-page .case-about-meta{margin:8px 0 0}
+.cs2-named-page .cs2-intro+.cs2-intro{margin-top:14px}
+.cs2-named-page .cta-band .csn-quote{display:block;margin:20px auto 0;width:fit-content}
+.cs2-named-page .cs2-hero .named-case-actions a:not(.btn-primary){text-decoration:underline;text-decoration-color:var(--orange)}
+@media(max-width:880px){.csn-duo{grid-template-columns:1fr;gap:18px}.csn-duo h2{margin-bottom:0}}
+@media(max-width:520px){.csn-tabs:not([hidden]){flex-direction:column}.csn-demo h3{font-size:20px}.cs2-named-page .named-case-client strong{font-size:16px}}
+
+.cs2-named-page #case-title{text-wrap:balance}
+.cs2-named-page .cs2-hero #case-title + .cs2-lead{font-weight:500}
+.cs2-named-page .cs2-console-results span,.cs2-named-page .cs2-console .named-case-measurement,.cs2-named-page .cs2-result-grid small,.cs2-named-page .cs2-evidence{font-size:14px;line-height:1.55}
+.cs2-named-page .cs2-result-grid span{font-size:12px;margin-bottom:20px}
+.cs2-named-page .cs2-related-grid small{font-size:14px;line-height:1.5}
+.cs2-named-page section:not(.hero):not(.cta-band){padding-block:clamp(44px,5vw,74px)}
+.cs2-named-page #case-about-company .cs2-intro,.cs2-named-page .cs2-faq-list{max-width:850px}
+.cs2-named-page .cs2-faq-list p{font-size:16px}
+@media(max-width:370px){.cs2-named-page .cs2-console-results>div{padding:9px}.cs2-named-page .cs2-console-results span{font-size:13px}}

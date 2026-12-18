@@ -9,13 +9,14 @@ canonicalUrl: "https://www.callteam.ca/pricing/"
 socialTitle: "CallTeam B2B Outbound Calling Pricing"
 socialDescription: "Compare monthly B2B cold calling and appointment setting rates in Canada and the U.S. See what’s included, what costs extra and how to budget for three months."
 date: 2026-08-15
-modified: "2026-12-17"
+modified: "2026-12-18"
 contentLanguage: "en-CA"
 awardPlacements: true
 ---
 {% from "components/inline-video.njk" import videoPlayer %}
 {% set plan = pricingPlan %}
 {% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
+{% set csn = cases["csn-collision-repair-client-acquisition"][0].data %}
 {% macro arrow(out=false) %}<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{% if out %}M5 19 19 5M6 5h13v13{% else %}M3 12h17m-7-7 7 7-7 7{% endif %}"/></svg>{% endmacro %}
 {% macro quote(url) %}<a class="btn-primary pp-quote" href="{{ url }}">Get My Written Quote {{ arrow() }}</a>{% endmacro %}
 {% macro call(url,placement) %}<a class="pp-book" href="{{ url }}" target="_blank" rel="noopener" data-booking-placement="{{ placement }}">Book a Free Call {{ arrow(true) }}</a>{% endmacro %}
@@ -88,7 +89,7 @@ awardPlacements: true
         {% endfor %}
       </div>
       <aside class="pp-clutch" aria-label="Verified Clutch review">
-        <div><div class="pp-tag">Verified client review on Clutch</div><blockquote cite="https://clutch.co/profile/callteam#reviews">“We've added two clients so far, which includes four jobs overall.”</blockquote></div>
+        <div id="csn-pricing"><a class="csn-location" href="{{ csn.client.url }}" target="_blank" rel="noopener"><img src="{{ csn.client.logo }}" alt="Visit CSN Fort Saskatchewan" loading="lazy" decoding="async" width="136" height="54"></a><div class="pp-tag">Perry Brooks · CSN collision repair</div><blockquote cite="{{ csn.reviewSource }}">“{{ csn.clientReview.outcome }}”</blockquote><p>Perry received the buyer’s contact details, the meeting time and the reason for the conversation.</p><a class="pp-link" href="{{ csn.permalink }}">See what Perry received {{ arrow() }}</a></div>
         {% include "components/clutch-review-proof.njk" %}
       </aside>
     </div>
@@ -151,7 +152,6 @@ awardPlacements: true
           <h3>Fleet repair campaign</h3>
           <dl><div><dt>Calls</dt><dd>1,013</dd></div><div><dt>Bookings</dt><dd>30</dd></div><div><dt>Meetings held</dt><dd>14</dd></div></dl>
           <p>Outbound calls produced 26 bookings. Inbound responses brought the total to 30. By November 30, the team had confirmed 14 meetings took place.</p>
-          <p>The campaign lead later reported <strong>two new customers</strong>. The records don’t link those wins to specific meetings.</p>
           <div class="pp-sources"><a class="pp-link" href="{{ plan.canada.path }}">Read the Canadian report {{ arrow() }}</a><a class="pp-link" href="{{ plan.canada.doi }}">Cite the data {{ arrow(true) }}</a></div>
         </article>
         <article>
