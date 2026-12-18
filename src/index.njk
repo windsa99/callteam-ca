@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/csn-review-logo.css", "/assets/css/clutch-review-proof.css", "/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css", "/assets/css/home-client-highlight.css", "/assets/css/client-logos.css", "/assets/css/client-testimonial.css", "/assets/css/home-buyer-path.css"]
+pageStyles: ["/assets/css/csn-review-logo.css", "/assets/css/chrome-extension.css", "/assets/css/contextual-tools.css", "/assets/css/home-campaign-proof.css", "/assets/css/client-campaign-proof.css", "/assets/css/process-video-preview.css", "/assets/css/home-simple-process.css", "/assets/css/home-client-highlight.css", "/assets/css/client-logos.css", "/assets/css/client-testimonial.css", "/assets/css/home-buyer-path.css", "/assets/css/home-client-reviews.css"]
 hasInlineContact: true
 title: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
 seoTitle: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
@@ -189,37 +189,64 @@ awardPlacements: true
   <section id="home-client-proof" class="home-client-proof" aria-labelledby="home-client-proof-heading">
     <div class="container-wide">
       <div id="client-testimonials" class="home-client-testimonials" role="region" aria-labelledby="home-testimonial-heading">
-        <h2 id="home-testimonial-heading">Client reviews</h2>
-        {% include "components/clutch-review-proof.njk" %}
+        <h2 id="home-testimonial-heading">CallTeam client reviews</h2>
+        {% set perryReview = csn.reviewSource | replace("#reviews", "#review-515756") %}
         <div class="home-testimonial-grid">
-          <figure class="client-quote csn-home" id="csn-client-review">
+          <article class="client-quote csn-home" id="csn-client-review" aria-labelledby="csn-home-title">
             {% include "components/csn-review-logo.njk" %}
-            <div><h3>CSN collision repair · Alberta</h3>
-            <blockquote cite="{{ csn.reviewSource }}"><p>“{{ csn.clientReview.outcome }} {{ csn.clientReview.quote }}”</p></blockquote>
-            <figcaption><strong>{{ csn.clientReview.name }}</strong>, {{ csn.clientReview.title }}</figcaption></div>
-            <div class="csn-home-actions"><a href="{{ csn.permalink }}">Read the CSN case study →</a><a href="{{ csn.reviewSource }}" target="_blank" rel="noopener">Read Perry’s Clutch review ↗</a></div>
-          </figure>
-          <figure class="client-quote">
-            <blockquote><p>“{{ bellwetherTestimonial.opening }}”</p></blockquote>
-            <figcaption><strong>{{ bellwetherTestimonial.name }}</strong>, {{ bellwetherTestimonial.company }}</figcaption>
-            <a class="client-quote-source" style="text-decoration-color:var(--orange);text-decoration-thickness:2px" href="{{ bellwetherTestimonial.permalink }}">{{ bellwetherTestimonial.label }}</a>
-          </figure>
-          <figure class="client-quote">
-            <blockquote><p>“{{ maxwellTestimonial.outcome }}”</p></blockquote>
-            <figcaption><strong>{{ maxwellTestimonial.name }}</strong>, {{ maxwellTestimonial.company }}</figcaption>
-            <a class="client-quote-source" style="text-decoration-color:var(--orange);text-decoration-thickness:2px" href="{{ maxwellTestimonial.permalink }}">{{ maxwellTestimonial.label }}</a>
-          </figure>
-          <article class="client-quote home-anytime-result" id="anytime-fitness-calgary" aria-labelledby="home-anytime-heading">
-            <h3 id="home-anytime-heading">Anytime Fitness in Calgary</h3>
-            <p><strong>27 former members signed up again</strong> in six months. Our callers reached out with an offer to rejoin.</p>
-            <a class="client-quote-source" style="text-decoration-color:var(--orange);text-decoration-thickness:2px" href="{{ anytimeFeedback.permalink }}">{{ anytimeFeedback.label }}</a>
+            <div>
+              <h3 id="csn-home-title">CSN Fort Saskatchewan · Collision repair</h3>
+              <figure>
+                <blockquote cite="{{ perryReview }}"><p>“{{ csn.clientReview.outcome }} {{ csn.clientReview.quote }}”</p></blockquote>
+                <figcaption><strong>{{ csn.clientReview.name }}</strong>, {{ csn.clientReview.title }}</figcaption>
+              </figure>
+              <div class="csn-home-actions">
+                <a id="clutch-review-proof" href="{{ perryReview }}" target="_blank" rel="noopener">Read Perry’s review on Clutch <span aria-hidden="true">↗</span></a>
+                <a href="{{ csn.permalink }}">Read the CSN case study <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
           </article>
           <figure class="client-quote">
-            <blockquote><p>“{{ mainstreet.data.clientReview.quote }}”</p></blockquote>
-            <figcaption><strong>{{ mainstreet.data.clientReview.name }}</strong>, {{ mainstreet.data.clientReview.title }}, {{ mainstreet.data.client.name }}</figcaption>
-            <a class="client-quote-source" style="text-decoration-color:var(--orange);text-decoration-thickness:2px" href="{{ mainstreet.url }}#client-testimonial">Read {{ mainstreet.data.clientReview.name }}’s review</a>
+            <blockquote cite="{{ bellwetherTestimonial.permalink }}"><p>“{{ bellwetherTestimonial.opening }}”</p></blockquote>
+            <figcaption><strong>{{ bellwetherTestimonial.name }}</strong>, {{ bellwetherTestimonial.company }}
+              <a class="client-quote-source" href="{{ bellwetherTestimonial.permalink }}">{{ bellwetherTestimonial.label }}</a>
+            </figcaption>
+          </figure>
+          <figure class="client-quote">
+            <blockquote cite="{{ maxwellTestimonial.permalink }}"><p>“{{ maxwellTestimonial.outcome }}”</p></blockquote>
+            <figcaption><strong>{{ maxwellTestimonial.name }}</strong>, {{ maxwellTestimonial.company }}
+              <a class="client-quote-source" href="{{ maxwellTestimonial.permalink }}">{{ maxwellTestimonial.label }}</a>
+            </figcaption>
+          </figure>
+          <figure class="client-quote" id="anytime-fitness-calgary" aria-labelledby="home-anytime-heading">
+            <p class="home-rejoin-summary">CallTeam called former members with an offer to rejoin. In six months, 27 signed up again.</p>
+            <figcaption><span id="home-anytime-heading"><strong>Rob F.</strong>, Owner, Anytime Fitness in Calgary</span>
+              <a class="client-quote-source" href="{{ anytimeFeedback.permalink }}">{{ anytimeFeedback.label }}</a>
+            </figcaption>
+          </figure>
+          <figure class="client-quote">
+            <blockquote cite="{{ mainstreet.url }}#client-testimonial"><p>“{{ mainstreet.data.clientReview.quote }}”</p></blockquote>
+            <figcaption><strong>{{ mainstreet.data.clientReview.name }}</strong>, {{ mainstreet.data.clientReview.title }}, {{ mainstreet.data.client.name }}
+              <a class="client-quote-source" href="{{ mainstreet.url }}#client-testimonial">Read {{ mainstreet.data.clientReview.name }}’s review</a>
+            </figcaption>
           </figure>
         </div>
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          "@id": "{{ site.url }}/#client-testimonials",
+          "name": "CallTeam client reviews",
+          "numberOfItems": 5,
+          "itemListElement": [
+            {"@type":"ListItem","position":1,"name":"Perry Brooks, CSN Fort Saskatchewan","url":"{{ perryReview }}"},
+            {"@type":"ListItem","position":2,"name":"Ferd Longo, Bellwether Technologies","url":"{{ site.url }}{{ bellwetherTestimonial.permalink }}"},
+            {"@type":"ListItem","position":3,"name":"Robert Fyfe, MaxWell Realty Canada","url":"{{ site.url }}{{ maxwellTestimonial.permalink }}"},
+            {"@type":"ListItem","position":4,"name":"Rob F., Anytime Fitness in Calgary","url":"{{ site.url }}{{ anytimeFeedback.permalink }}"},
+            {"@type":"ListItem","position":5,"name":"Quito Maggi, Mainstreet Research","url":"{{ site.url }}{{ mainstreet.url }}#client-testimonial"}
+          ]
+        }
+        </script>
       </div>
       <h2 id="home-client-proof-heading">Companies we’ve worked with</h2>
       {% include "components/client-logos.njk" %}

@@ -1,0 +1,39 @@
+/* Homepage client reviews only. */
+#client-testimonials .client-quote { min-width: 0; scroll-margin-top: 105px; }
+#csn-client-review figure { margin: 0; }
+#csn-client-review .csn-home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 26px;
+  margin-top: 15px;
+  min-width: 0;
+}
+#client-testimonials .client-quote-source,
+#csn-client-review .csn-home-actions a {
+  font: 600 1rem/1.5 'Inter', sans-serif;
+  color: var(--black);
+  text-decoration: underline var(--orange) 2px;
+  text-underline-offset: 4px;
+}
+#client-testimonials .client-quote-source {
+  display: block;
+  width: fit-content;
+  margin-top: 8px;
+}
+#client-testimonials a:not(.csn-review-logo):hover { text-decoration-thickness: 3px; }
+#client-testimonials .client-quote:not(.csn-home) {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#client-testimonials .home-rejoin-summary,
+#client-testimonials blockquote p {
+  margin: 0;
+  color: var(--black);
+  font: 500 clamp(1.125rem, 1.6vw, 1.375rem)/1.5 'Inter', sans-serif;
+}
+#clutch-review-proof { scroll-margin-top: 108px; }
+@media (max-width: 600px) {
+  #csn-client-review .csn-home-actions { flex-direction: column; align-items: flex-start; }
+  #client-testimonials .client-quote-source, #csn-client-review .csn-home-actions a { padding-block: 4px; }
+}
