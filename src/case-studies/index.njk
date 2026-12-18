@@ -20,7 +20,7 @@ pageScripts: ["/assets/js/case-results.js", "/assets/js/written-quote.js"]
       <div class="cr-text">
         <nav aria-label="Breadcrumb" class="cr-breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span>Case studies</nav>
         <h1>B2B Lead Generation <span>and Appointment Setting</span> <em>Case Studies</em></h1>
-        <p>Explore 14 CallTeam case studies covering B2B cold calling, appointment setting, outsourced SDR services and lead reactivation. See how our team helped businesses book qualified meetings, win new customers and recover opportunities from existing leads.</p>
+        <p>Explore {{ book.rows.length }} CallTeam case studies covering B2B cold calling, appointment setting, outsourced SDR services and lead reactivation. See how our team helped businesses book qualified meetings, win new customers and recover opportunities from existing leads.</p>
         <div class="cr-actions">
           <a class="btn-primary" href="#named-case-studies">Compare results <span aria-hidden="true">↓</span></a>
           <a class="cr-link" href="#client-reviews">Client reviews</a>
@@ -83,10 +83,10 @@ pageScripts: ["/assets/js/case-results.js", "/assets/js/written-quote.js"]
           {% endfor %}
           </tbody>
         </table>
-        <div class="cr-empty" hidden><strong>No case studies match those filters.</strong><button type="button" class="cr-link">Show all 14 case studies</button></div>
+        <div class="cr-empty" hidden><strong>No case studies match those filters.</strong><button type="button" class="cr-link">Show all {{ book.rows.length }} case studies</button></div>
       </div>
       <div class="cr-note">
-        <p>Six clients are named. Eight studies protect the client’s identity. Each timeframe applies to that campaign.</p>
+        <p>{{ book.counts.publicLabel }} clients are named. {{ book.counts.confidentialLabel }} studies protect the client’s identity. Each timeframe applies to that campaign.</p>
         <a class="cr-link" href="/should-you-hire-callteam/">See appointment setting benchmarks {{ arrow() }}</a>
       </div>
       <aside id="cta-case-studies-campaign" data-context-tool-cta="cta-case-studies-campaign" aria-label="Plan or price your campaign">

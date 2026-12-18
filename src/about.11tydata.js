@@ -8,7 +8,7 @@ const org = {'@id': site.organizationId};
 const canonicalUrl = site.url + '/about/';
 const title = 'About CallTeam';
 const seoTitle = 'About CallTeam | B2B Lead Generation & Appointment Setting';
-const description = '650,000+ calls made · 150+ clients served. Read client reviews, 14 case studies and original B2B calling research.';
+const description = '650,000+ calls made · 150+ clients served. Read client reviews, '+caseBook.rows.length+' case studies and original B2B calling research.';
 const modified = '2026-12-14';
 const booking = 'https://calendly.com/hello-callteam/new-meeting';
 const clutch = 'https://clutch.co/profile/callteam';
@@ -22,7 +22,7 @@ const faqs = [
   ['Where is CallTeam based and which markets do you serve?', 'CallTeam is based in Calgary, Alberta, Canada. We call buyers in English across Canada, the United States and other international markets. We also help companies outside North America reach their first U.S. buyers.', 'Explore U.S. market entry', '/services/us-market-entry-sales/'],
   ['Who actually speaks to our prospects?', 'A human caller represents your company. You approve the message before we dial. We use AI to research accounts and prepare for calls. The caller listens, handles objections and decides with the buyer whether a meeting makes sense.', 'How we use AI for research', '/ai-lead-generation-services/'],
   ['What counts as a qualified appointment?', 'Before launch, we agree on the company size, buyer role and business need. For example, a software company might want finance leaders at distributors with several locations. If a controller asks for a call next month, we schedule a callback. We record a booking only when the buyer agrees to meet.', 'Check meeting quality', '/b2b-meeting-quality-check/'],
-  ['How can I verify your results?', 'Start with the six named campaigns above. You can read the original client feedback, check the review on Clutch and compare campaign dates. Our research reports include the data and explain how we counted bookings and attendance.', 'Read the verified Clutch review', clutch+'#reviews'],
+  ['How can I verify your results?', 'Start with the '+caseBook.counts.named+' named campaigns above. You can read the original client feedback, check the review on Clutch and compare campaign dates. Our research reports include the data and explain how we counted bookings and attendance.', 'Read the verified Clutch review', clutch+'#reviews'],
   ['How do I know if CallTeam is a good fit?', 'We work best when you can describe the buyer you want to reach, the problem you solve and who will take the meeting. If you already have a sales team, we can work from your list, test a new market or follow up with buyers who went quiet.', 'Check campaign fit and benchmarks', '/should-you-hire-callteam/'],
   ['How much does CallTeam cost?', 'Managed outbound calling and appointment setting start at US$4,000 a month for a campaign with a defined market and a list ready to call. If you need us to source contacts, we price the research and data based on the size and complexity of the list.', 'See current pricing and what’s included', '/pricing/']
 ];
@@ -53,6 +53,6 @@ const graph = [
 ];
 module.exports={title,seoTitle,description,canonicalUrl,modified,
   faqSchema:JSON.stringify({'@context':'https://schema.org','@graph':graph},null,2).replace(/</g,'\\u003c'),
-  teamPage:{services,faqs,honours,clutch,author,booking,video,named,count:caseBook.rows.length,
+  teamPage:{services,faqs,honours,clutch,author,booking,video,named,namedCount:caseBook.counts.named,count:caseBook.rows.length,
     canada:caseBook.canada,usa:caseBook.usa,study}
 };
