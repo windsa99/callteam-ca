@@ -35,7 +35,10 @@ pageStyles:
       "about": [
         { "@type": "Organization", "name": {{ (client.campaignName or client.name) | json | safe }}, "url": {{ client.url | json | safe }} }
         {% for topic in caseTopics %},{ "@type": "Thing", "name": {{ topic | json | safe }} }{% endfor %}
-      ]{% if reviewSource %},
+      ]{% if proofKey %},
+      "image": {{ socialImage | json | safe }},
+      "inLanguage": "en",
+      "mentions": {"@type":"Service","name":{{ serviceLink.name | json | safe }},"url":"{{ site.url }}{{ serviceLink.url }}","provider":{"@id":"{{ site.organizationId }}"}}{% elif reviewSource %},
       "citation": {{ reviewSource | json | safe }},
       "image": {{ socialImage | json | safe }},
       "inLanguage": {{ contentLanguage | json | safe }}{% elif publicEvidence %},
@@ -64,14 +67,14 @@ pageStyles:
 </script>
 {% include "components/case-study-v2-styles.njk" %}
 
-<main class="cs2-page cs2-named-page">
+<main class="cs2-page cs2-named-page{% if proofKey %} proof-page{% endif %}">
   <nav class="breadcrumb-trail" aria-label="Breadcrumb">
     <div class="container"><a href="/">Home</a> / <a href="/case-studies/">Case Studies</a> / <span aria-current="page">{{ client.name }}</span></div>
   </nav>
 
   <section class="hero cs2-hero" aria-labelledby="case-title">
     <div>
-      <div class="cs2-eyebrow">CallTeam client case study</div>
+      <div class="cs2-eyebrow">{{ caseLabel + " · Case study" if proofKey else "CallTeam client case study" }}</div>
       <h1 id="case-title">{{ headline }} <span class="highlight">{{ headlineResult }}</span></h1>
       <p class="cs2-lead">{{ caseLead }}</p>
       <div class="named-case-actions">
@@ -80,18 +83,18 @@ pageStyles:
       </div>
     </div>
 
-    <aside class="cs2-console"{% if reviewFirst %} id="csn-snapshot"{% endif %} aria-label="{{ client.name }} campaign snapshot">
+    <aside class="cs2-console"{% if reviewFirst and not proofKey %} id="csn-snapshot"{% endif %} aria-label="{{ client.name }} campaign snapshot">
       <div class="cs2-console-head"><span>CAMPAIGN SNAPSHOT</span><strong>OUTBOUND CALLING</strong></div>
       <div class="named-case-client">
-        {% if client.locationLabel %}<a href="{{ client.url }}" target="_blank" rel="noopener"><img src="{{ client.logo }}" alt="Visit {{ client.locationLabel }}" width="128" height="64" decoding="async"></a>{% else %}<img src="{{ client.logo }}" alt="" width="128" height="64" decoding="async">{% endif %}
-        <div>{% if client.locationLabel %}<span>{{ client.campaignLabel }}</span><strong>{{ client.name }} Collision</strong>{% else %}<span>Company we worked for</span><strong>{{ client.name }}</strong>{% endif %}</div>
+        {% if client.locationLabel %}<a href="{{ client.url }}" target="_blank" rel="noopener"><img src="{{ client.logo }}" alt="Visit {{ client.locationLabel }}" width="128" height="64" decoding="async"></a>{% elif proofKey %}<a class="client-site" href="{{ client.url }}" target="_blank" rel="noopener"><img src="{{ client.logo }}" alt="Visit {{ client.name }}" width="128" height="64" decoding="async"></a>{% else %}<img src="{{ client.logo }}" alt="" width="128" height="64" decoding="async">{% endif %}
+        <div>{% if client.locationLabel %}<span>{{ client.campaignLabel }}</span><strong>{{ client.name }} Collision</strong>{% else %}{% if not proofKey %}<span>Company we worked for</span>{% endif %}<strong>{{ client.name }}</strong>{% endif %}</div>
       </div>
       <div class="cs2-console-results">
         {% for result in caseResults %}
         <div><strong>{{ result.value }}</strong><span>{{ result.label }}</span></div>
         {% endfor %}
       </div>
-      <p class="named-case-measurement">{{ measurementNote }}{% if reviewSource %} <a href="{{ reviewSource }}" target="_blank" rel="noopener">Perry’s verified review on Clutch ↗</a>{% endif %}</p>
+      <p class="named-case-measurement">{{ measurementNote }}{% if reviewLink %} <a href="{{ reviewLink }}">Read the client review ↓</a>{% endif %}{% if reviewSource %} <a href="{{ reviewSource }}" target="_blank" rel="noopener">Perry’s verified review on Clutch ↗</a>{% endif %}</p>
     </aside>
   </section>
 
@@ -177,7 +180,10 @@ pageStyles:
     <div class="container-wide">
       <h2 id="case-about-company-title">About CallTeam</h2>
       <p class="cs2-intro">{{ caseAbout }}</p>
-      <p class="case-about-meta"><a href="/about/">Learn more about CallTeam</a>. Updated <time datetime="{{ modified | sitemapDate }}">{{ modified | readableDate }}</time>.</p>
+      {% if proofKey %}<div class="work-with"><h3>How we work with you</h3>
+        <p>{{ workCopy }}</p>
+        <p>We follow up with personal voicemails or approved voicemail drops. You can track calls and outcomes in your dashboard and review buyer feedback with us each week.</p>
+        <a href="{{ campaignService }}">{{ campaignLabel }} →</a></div>{% endif %}<p class="case-about-meta"><a href="/about/">Learn more about CallTeam</a>. Updated <time datetime="{{ modified | sitemapDate }}">{{ modified | readableDate }}</time>.</p>
     </div>
   </section>{% endif %}
 

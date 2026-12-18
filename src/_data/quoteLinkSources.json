@@ -1,4 +1,24 @@
 {
+  "/case-studies/mainstreet-research-lead-generation/": {
+    "name": "Mainstreet Research case study",
+    "links": [{"id":"case-mainstreet","placement":"Case study closing","within":".cta-band"}]
+  },
+  "/case-studies/bellwether-technologies-outbound-client-acquisition/": {
+    "name": "Bellwether Technologies case study",
+    "links": [{"id":"case-bellwether","placement":"Case study closing","within":".cta-band"}]
+  },
+  "/case-studies/maxwell-realty-canada-appointment-setting/": {
+    "name": "MaxWell Realty Canada case study",
+    "links": [{"id":"case-maxwell","placement":"Case study closing","within":".cta-band"}]
+  },
+  "/case-studies/anytime-fitness-membership-reactivation/": {
+    "name": "Anytime Fitness case study",
+    "links": [{"id":"case-anytime","placement":"Case study closing","within":".cta-band"}]
+  },
+  "/case-studies/maxsold-partnership-outreach/": {
+    "name": "MaxSold case study",
+    "links": [{"id":"case-maxsold","placement":"Case study closing","within":".cta-band"}]
+  },
   "/case-studies/financial-services-appointment-setting/": {
     "name": "Financial services case study",
     "links": [{"id":"case-analyst","placement":"Case study closing","within":"#case-enquiry"}]
