@@ -96,7 +96,7 @@
     return tag.slice(0, 255);
   }
 
-  function bookingUrl(value, href, visit, placement) {
+  function bookingUrl(value, href, visit, placement, sid) {
     if (!visit || !isBookingUrl(value, href)) return value;
     var url = parseUrl(value, href);
     var current = parseUrl(href);
@@ -112,7 +112,13 @@
     Object.keys(values).forEach(function (key) {
       if (!url.searchParams.get(key) && values[key]) url.searchParams.set(key, clean(values[key], 255));
     });
-    url.searchParams.set('utm_content', contentTag(visit, current.pathname, placement, oldContent));
+    var tag = contentTag(visit, current.pathname, placement, oldContent);
+    if (/^[a-f0-9]{32}$/.test(sid || '')) {
+      var extra = '|sid=' + sid;
+      var split = tag.indexOf('|campaign_content=');
+      tag = (split < 0 ? tag + extra : tag.slice(0,split) + extra + tag.slice(split)).slice(0,255);
+    }
+    url.searchParams.set('utm_content', tag);
     return url.toString();
   }
 
@@ -154,7 +160,7 @@
       if (!original || !isBookingUrl(original, win.location.href)) return;
       var position = typeof index === 'number' && index >= 0 ? index :
         Array.prototype.indexOf.call(doc.querySelectorAll('a[href]'), anchor);
-      var next = bookingUrl(original, win.location.href, visit, placementFor(anchor, position));
+      var next = bookingUrl(original, win.location.href, visit, placementFor(anchor, position), win.ctVisitId && win.ctVisitId());
       originals.set(anchor, { original: original, decorated: next });
       if (raw !== next) anchor.setAttribute('href', next);
     }
@@ -188,10 +194,11 @@
       observer.observe(doc.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['href'] });
     }
     win.addEventListener('pageshow', refresh);
+    win.addEventListener('ct-visit-ready', refresh);
     var api = Object.freeze({
       version: 1,
       snapshot: function () { return Object.assign({}, visit, { storageAvailable: persisted }); },
-      urlFor: function (value, placement) { return bookingUrl(value, win.location.href, visit, placement || 'body'); }
+      urlFor: function (value, placement) { return bookingUrl(value, win.location.href, visit, placement || 'body', win.ctVisitId && win.ctVisitId()); }
     });
     win.CallTeamBookingAttribution = api;
     return api;

@@ -104,6 +104,7 @@
 {% for script in pageScripts %}<script src="{{ script }}" defer></script>{% endfor %}
 {% if quoteLinkSources[page.url] %}<script src="/assets/js/written-quote.js" defer></script>
 {% endif %}<script src="/assets/js/booking-attribution.js" defer></script>
+{% if not disableSessionReplay %}<script src="/assets/js/ct-traffic.js" defer></script>{% endif %}
 <script src="/assets/js/award-engagement.js" defer></script>
 <script src="/assets/js/inline-video.js" defer></script>
 </body>
