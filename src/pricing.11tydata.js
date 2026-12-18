@@ -46,7 +46,11 @@ const stages = [
 const find = slug => caseBook.rows.find(r=>r.slug===slug);
 const clients=['bellwether-technologies-outbound-client-acquisition','maxwell-realty-canada-appointment-setting','mainstreet-research-lead-generation'].map(find);
 const examples=['fintech-payment-platform-appointment-setting','manufacturing-cybersecurity-appointment-setting','saas-demo-appointment-setting'].map(find);
+const { perryReview, clientResults } = require('./_includes/csn-client-evidence.js');
+const evidence = clientResults(url, 'client-results', 'What our clients achieved',
+  [...clients, find('csn-collision-repair-client-acquisition')]);
 const page = {
+  perryReview,
   price,fee,faqs,scope,compare,stages,clients,examples,video,study,
   count:caseBook.rows.length,canada:caseBook.canada,usa:caseBook.usa,
   quote:'/b2b-appointment-setting-quote/',roi:'/b2b-lead-generation-roi-calculator/',
@@ -55,8 +59,9 @@ const page = {
 };
 const schema = (data) => ({
   '@context':'https://schema.org','@graph':[
+    evidence,
     {'@type':'WebPage',...id('webpage'),url,name:data.seoTitle,description:data.description,
-      isPartOf:{'@id':site.websiteId},publisher:org,about:id('service'),mainEntity:id('service'),
+      isPartOf:{'@id':site.websiteId},publisher:org,mentions:[{'@id':evidence['@id']}],about:id('service'),mainEntity:id('service'),
       breadcrumb:id('breadcrumb'),hasPart:id('faq'),video:{'@id':video.video['@id']},
       citation:[caseBook.canada,caseBook.usa].flatMap(s=>[site.url+s.path,s.doi]),
       inLanguage:'en-CA',dateModified:data.modified},

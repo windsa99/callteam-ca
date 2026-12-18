@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/pricing-plan.css"]
+pageStyles: ["/assets/css/pricing-plan.css", "/assets/css/csn-client-evidence.css"]
 permalink: "/pricing/"
 title: "B2B Outbound Calling and Appointment Setting Pricing"
 seoTitle: "B2B Appointment Setting Pricing | US$4,000 & C$4,500/mo"
@@ -88,9 +88,19 @@ awardPlacements: true
         </article>
         {% endfor %}
       </div>
-      <aside class="pp-clutch" aria-label="Verified Clutch review">
-        <div id="csn-pricing"><a class="csn-location" href="{{ csn.client.url }}" target="_blank" rel="noopener"><img src="{{ csn.client.logo }}" alt="Visit CSN Fort Saskatchewan" loading="lazy" decoding="async" width="136" height="54"></a><div class="pp-tag">Perry Brooks · CSN collision repair</div><blockquote cite="{{ csn.reviewSource }}">“{{ csn.clientReview.outcome }}”</blockquote><p>Perry received the buyer’s contact details, the meeting time and the reason for the conversation.</p><a class="pp-link" href="{{ csn.permalink }}">See what Perry received {{ arrow() }}</a></div>
-        {% include "components/clutch-review-proof.njk" %}
+      <aside class="pp-clutch" id="csn-pricing" aria-label="CSN Fort Saskatchewan client review">
+        <div class="csn-byline">
+          <a class="csn-location" href="{{ csn.client.url }}" target="_blank" rel="noopener"><img src="{{ csn.client.logo }}" alt="Visit CSN Fort Saskatchewan" loading="lazy" decoding="async" width="136" height="54"></a>
+          <p class="pp-attrib"><strong>{{ csn.clientReview.name }}</strong><br>{{ csn.clientReview.title }}<br>{{ csn.client.locationLabel }}</p>
+        </div>
+        <div class="csn-feedback">
+          <blockquote cite="{{ plan.perryReview }}">“{{ csn.clientReview.outcome }}”</blockquote>
+          <p>For each meeting, CallTeam sent Perry the buyer’s contact details, the meeting time and the reason for the call.</p>
+          <div class="csn-evidence-links">
+            <a class="pp-link" id="clutch-review-proof" href="{{ plan.perryReview }}" target="_blank" rel="noopener">Read Perry’s review on Clutch {{ arrow(true) }}</a>
+            <a class="pp-link" href="{{ csn.permalink }}">Read the CSN case study {{ arrow() }}</a>
+          </div>
+        </div>
       </aside>
     </div>
   </section>

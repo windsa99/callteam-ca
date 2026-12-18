@@ -6,7 +6,7 @@ modified: "2026-12-18"
 contentLanguage: "en-CA"
 date: 2026-08-15
 awardPlacements: true
-pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/about-team.css"]
+pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"]
 ---
 {% from "components/inline-video.njk" import videoPlayer %}
 {% set t = teamPage %}
@@ -61,12 +61,16 @@ pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/about-team.css"
           {% set client = cases[row.slug][0].data.client %}
           {% if row.industry == "automotive" %}
           <article class="ab-card csn-ab" id="csn-about">
-            <div><h3><a class="csn-location" href="{{ csn.client.url }}" target="_blank" rel="noopener"><img src="{{ csn.client.logo }}" alt="Visit CSN Fort Saskatchewan" loading="lazy" decoding="async" width="136" height="54"></a></h3><p class="ab-result"><strong>2 new clients</strong><span>4 repair jobs in total</span></p></div>
-            <div><blockquote cite="{{ csn.reviewSource }}">“{{ csn.clientReview.quote }}”</blockquote>
-            <p class="ab-name"><strong>Perry Brooks</strong>, Business Development Manager</p>
-            <p>Each week, Perry and CallTeam reviewed the meetings ahead and chose the next companies to contact.</p>
-            <a class="ab-link" href="{{ row.path }}">CSN collision repair case study {{ arrow() }}</a></div>
-            {% include "components/clutch-review-proof.njk" %}
+            <div><h3><a class="csn-location" href="{{ csn.client.url }}" target="_blank" rel="noopener"><img src="{{ csn.client.logo }}" alt="Visit CSN Fort Saskatchewan" loading="lazy" decoding="async" width="136" height="54"></a></h3><p class="ab-result"><strong>{{ row.results[0] }}</strong><span>{{ row.results[1] }}</span></p></div>
+            <div class="csn-feedback">
+              <blockquote cite="{{ t.perryReview }}">“{{ csn.clientReview.quote }}”</blockquote>
+              <p class="ab-name"><strong>{{ csn.clientReview.name }}</strong>, {{ csn.clientReview.title }}, {{ csn.client.locationLabel }}</p>
+              <p>Each week, Perry and CallTeam reviewed upcoming meetings and chose which companies to call next.</p>
+              <div class="csn-evidence-links">
+                <a class="ab-link" id="clutch-review-proof" href="{{ t.perryReview }}" target="_blank" rel="noopener">Read Perry’s review on Clutch {{ arrow(true) }}</a>
+                <a class="ab-link" href="{{ row.path }}">Read the CSN case study {{ arrow() }}</a>
+              </div>
+            </div>
           </article>
           {% else %}
           {% if row.slug == "bellwether-technologies-outbound-client-acquisition" %}{% set review = bellwetherTestimonial %}{% set quote = review.opening %}{% set source = review.permalink %}
