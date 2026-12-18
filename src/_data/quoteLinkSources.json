@@ -1,4 +1,12 @@
 {
+  "/case-studies/credit-union-income-verification-appointment-setting/": {
+    "name": "Credit union lending case study",
+    "links": [{"id":"case-credit-income","placement":"Case study closing","within":"#case-enquiry"}]
+  },
+  "/case-studies/professional-services-appointment-setting/": {
+    "name": "Professional services case study",
+    "links": [{"id":"case-professional-services","placement":"Case study closing","within":"#case-enquiry"}]
+  },
   "/case-studies/manufacturing-cybersecurity-appointment-setting/": {
     "name": "Manufacturing cybersecurity case study",
     "links": [{"id":"case-cyber-manufacturing","placement":"Case study closing","within":"#case-enquiry"}]
