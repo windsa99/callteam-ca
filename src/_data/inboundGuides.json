@@ -1,0 +1,578 @@
+{
+  "callbox": {
+    "key": "callbox",
+    "route": "/compare/callbox-alternatives/",
+    "title": "4 Callbox Alternatives for B2B Lead Generation | CallTeam",
+    "desc": "Compare CallTeam, Belkins, SalesHive and SalesRoads with Callbox. Check the cost of a second market, dedicated callers and the terms behind each quote.",
+    "h1": "Callbox alternatives for",
+    "orange": "B2B lead generation",
+    "answer": "Start with CallTeam for managed calling in the U.S. or Canada. For a dedicated sales development rep, compare SalesRoads. If you need several markets, check whether one Callbox team can cover them before paying for a second.",
+    "proof": [
+      "11 demos",
+      "Location data software",
+      "Four buyers became sales opportunities in 90 days. Two signed within six months.",
+      "/case-studies/saas-demo-appointment-setting/",
+      "SaaS campaign"
+    ],
+    "report": "/resources/b2b-cold-calling-report/",
+    "doi": "https://doi.org/10.5281/zenodo.24895572",
+    "csv": "/assets/downloads/2027-cold-calling-benchmark-data.csv",
+    "table": "Which part of the Callbox offer do you need?",
+    "providers": [
+      [
+        "CallTeam",
+        "/pricing/",
+        "One accountable calling team for a defined buyer list",
+        "US$4,000 a month in the U.S. or C$4,500 in Canada with a ready list. New research costs extra.",
+        "Who handles a callback if the account moves to another territory?"
+      ],
+      [
+        "Belkins",
+        "https://belkins.io/pay-per-appointment",
+        "An offer buyers can evaluate by email and LinkedIn",
+        "From $750 per appointment plus $1,500 setup. The starter package covers ten appointments.",
+        "How are existing opportunities excluded from the package?"
+      ],
+      [
+        "SalesHive",
+        "https://saleshive.com/pricing/",
+        "Choosing U.S. or offshore callers with optional email",
+        "Monthly quote based on team location, channels and volume.",
+        "Which hours overlap with each buyer’s working day?"
+      ],
+      [
+        "SalesRoads",
+        "https://salesroads.com/pricing/",
+        "Reserving a dedicated sales development rep",
+        "One SDR starts at $11,950 per four weeks.",
+        "Who covers the inbox and return calls when that rep is away?"
+      ]
+    ],
+    "focus": [
+      "Price the second territory separately",
+      "Callbox’s estimator shows US$7,667 per month for one campaign team, called a pod. Its terms describe a six-month minimum for most programmes. At an unchanged rate that is US$46,002 over six months for one pod.",
+      "A second region may share the first team’s capacity. Ask for two written versions of the same proposal, one with shared coverage and one with separate staff. Compare the extra caller hours, language support and cost.",
+      [
+        [
+          "Callbox estimator",
+          "https://www.callboxinc.com/lead-generation-pricing/"
+        ],
+        [
+          "Contract length",
+          "https://www.callboxinc.com/faqs/minimum-contract-length/"
+        ],
+        [
+          "Starting fee and market coverage",
+          "https://www.callboxinc.com/faqs/lead-pricing/"
+        ]
+      ]
+    ],
+    "example": [
+      "A Canadian division calls back",
+      "We buy through our U.S. office, but the Canadian branch chooses the installer.",
+      "Keep one account owner. Record who can approve the supplier, who chooses the installer and when the branch expects a return call. Give the seller both names and the reason for the introduction."
+    ],
+    "faq": [
+      [
+        "Is a Callbox pod the same as one SDR?",
+        "A pod includes several campaign functions, such as account management, research and outreach. Request a staffing breakdown before comparing its fee with a dedicated rep."
+      ],
+      [
+        "Which option fits a North American phone campaign?",
+        "Shortlist CallTeam when your sales team can take qualified meetings and wants someone else to run the list, callbacks and booking. Request multilingual coverage separately if it is essential."
+      ],
+      [
+        "Should I switch agencies before a new market launch?",
+        "First check notice periods, data ownership and how open callbacks transfer. If the incumbent has a working list and active buyers, agree on a handover date before starting another dial sequence."
+      ],
+      [
+        "Can one team cover Canada and the U.S.?",
+        "Ask the agency to map caller hours to each time zone and confirm the languages it can staff. CallTeam runs English-language campaigns. For French-speaking buyers, arrange French coverage before assigning accounts."
+      ],
+      [
+        "What happens to accounts that span two territories?",
+        "Use one account owner for the parent company. Before either team calls, agree on who handles local branches and where the last conversation is recorded."
+      ]
+    ],
+    "about": "For a software client, our callers identified who used location data and why a product demonstration would be useful. We pass that context to the seller in the CRM.",
+    "links": [
+      [
+        "CallTeam vs Callbox",
+        "/compare/callteam-vs-callbox/"
+      ],
+      [
+        "Dedicated SDR costs",
+        "/compare/callteam-vs-salesroads/"
+      ],
+      [
+        "Compare written proposals",
+        "/lead-generation-proposal-comparison/"
+      ],
+      [
+        "How Belkins bills for meetings",
+        "/compare/belkins-alternatives/"
+      ]
+    ],
+    "quote": [
+      "Price your calling territory",
+      "Get the calling scope, research costs and handoff requirements for your market in writing."
+    ],
+    "category": "Agency comparison",
+    "takeaway": "Ask who owns the second call when territories overlap.",
+    "short": "Callbox alternatives",
+    "source": "Account coverage",
+    "quoteId": "buyer-callbox-scope",
+    "fee": "Most CallTeam programmes start with three months. At the U.S. starting rate, that is US$12,000 before tax or list work. Ask each firm for the same term and currency.",
+    "proofLink": "/case-studies/saas-demo-appointment-setting/",
+    "proofLabel": "How the software demos were booked",
+    "selection": "We chose alternatives with different staffing or billing models. CallTeam publishes this guide and appears first. The other options are alphabetical.",
+    "videoIntro": "See who owns the callback",
+    "studyTitle": "U.S. cold calling report",
+    "researchTitle": "What the first attempt misses",
+    "sourceLinks": [
+      "/pricing/",
+      "https://belkins.io/pay-per-appointment",
+      "https://saleshive.com/pricing/",
+      "https://salesroads.com/pricing/",
+      "https://www.callboxinc.com/lead-generation-pricing/",
+      "https://www.callboxinc.com/faqs/minimum-contract-length/",
+      "https://www.callboxinc.com/faqs/lead-pricing/"
+    ],
+    "anchor": "Compare outreach teams",
+    "videoKey": "process-demo",
+    "keypoint": "Territory check",
+    "talk": "Talk through your markets",
+    "early": "42 of 201 U.S. booking calls followed a missed attempt in the same sequence from October 23 to December 1, 2026.",
+    "shortmethod": "Six reps made 24,901 U.S. dials during the study. CallTeam matched prior attempts by number, prospect and sequence. The study measured booking activity. Attendance was outside its scope.",
+    "caption": "See how research, callbacks and a qualified sales handoff fit together.",
+    "service": "/services/outsourced-sdr/",
+    "citation": "U.S. outbound call data, Oct 23–Dec 1, 2026. See the prior-attempt analysis.",
+    "aboutIntro": "CallTeam is an international B2B lead generation agency. Our callers reach decision-makers in the U.S. and Canada, follow up across territories and book meetings for your sales team."
+  },
+  "belkins": {
+    "key": "belkins",
+    "route": "/compare/belkins-alternatives/",
+    "title": "4 Belkins Alternatives for Appointment Setting | CallTeam",
+    "desc": "Compare four Belkins alternatives by billing model, channel and meeting rules. See a worked example for missed meetings, replacements and setup fees.",
+    "h1": "Belkins alternatives for",
+    "orange": "appointment setting",
+    "answer": "If your buyers need a live conversation before they agree to meet, start with CallTeam. For a dedicated rep, consider SalesRoads. If email is the entire campaign, compare Sales.co with the email work in your Belkins offer.",
+    "proof": [
+      "9 meetings",
+      "Manufacturing buyers",
+      "A cybersecurity campaign led to three sales opportunities in 90 days.",
+      "/case-studies/manufacturing-cybersecurity-appointment-setting/",
+      "Cybersecurity campaign"
+    ],
+    "report": "/resources/cold-call-to-signed-client-study/",
+    "doi": "https://doi.org/10.5281/zenodo.25132839",
+    "csv": "https://zenodo.org/records/25132839/files/callteam-dial-to-client-funnel-v1.0.0.csv?download=1",
+    "table": "How do you want to pay for outreach?",
+    "providers": [
+      [
+        "CallTeam",
+        "/pricing/",
+        "Managed calls, callbacks and meeting confirmation",
+        "Monthly from US$4,000 in the U.S. or C$4,500 in Canada with a ready list.",
+        "Which buyer roles and business needs must be confirmed before booking?"
+      ],
+      [
+        "Sales.co",
+        "https://sales.co/pricing",
+        "An email campaign with a defined test period",
+        "A 90-day pilot lists $4,500 billed at approval. The monthly option lists $2,500.",
+        "Who takes the first call when an email reply turns positive?"
+      ],
+      [
+        "SalesHive",
+        "https://saleshive.com/pricing/",
+        "U.S. or offshore reps on phone-only or mixed campaigns",
+        "Monthly quote based on caller location, channel and daily volume.",
+        "Can we move time from email to phone during the test?"
+      ],
+      [
+        "SalesRoads",
+        "https://salesroads.com/pricing/",
+        "Dedicated SDR time with coaching and research",
+        "The one-rep plan lists $11,950 every four weeks. A full 52 weeks contains 13 billing periods.",
+        "Which prospecting and management tasks stay with our team?"
+      ]
+    ],
+    "focus": [
+      "What does a missed appointment cost?",
+      "Belkins lists ten appointments from $750 each plus a $1,500 setup fee. That is $9,000 at the starting rate. Under its package rules, no-shows and meetings outside the agreed criteria do not consume a slot.",
+      "If eight appointments qualify and two buyers miss the call, two slots remain. Ask how long the agency has to replace them and what evidence you need to dispute a meeting.",
+      [
+        [
+          "Belkins package rules",
+          "https://belkins.io/pay-per-appointment"
+        ],
+        [
+          "Belkins phone service",
+          "https://belkins.io/cold-calling-services"
+        ]
+      ]
+    ],
+    "example": [
+      "The buyer asks for an email",
+      "Send me the information and I’ll take a look.",
+      "Ask which problem the buyer wants the email to address. Log the request and agree on a callback if invited. Only create a meeting when the buyer accepts a time and a reason to speak."
+    ],
+    "faq": [
+      [
+        "Does Belkins offer phone calls?",
+        "Yes. Belkins markets cold calling separately. Its appointment package describes email and LinkedIn outreach. Confirm the channels in the proposal you receive."
+      ],
+      [
+        "How do I compare a retainer with an appointment package?",
+        "Choose the same evaluation period. Add setup, research and recurring fees, then divide the spend by meetings held that met your written criteria. Keep any unused credits visible."
+      ],
+      [
+        "When is a package a better fit?",
+        "A repeatable offer with a large pool of similar buyers can suit a package. A small account list with several decision-makers usually needs more research and patient follow-up."
+      ],
+      [
+        "How do we avoid paying for a meeting with an existing customer?",
+        "Share the exclusion list before launch and agree on a matching rule for subsidiaries. Have the agency confirm how it handles a record added to the list after booking."
+      ],
+      [
+        "What counts as evidence if we dispute a meeting?",
+        "Ask for the accepted invitation, the agreed job role and the caller’s qualification notes. Put the dispute deadline and the credit process in the agreement."
+      ]
+    ],
+    "about": "Our cybersecurity callers asked manufacturing leaders about downtime and recovery. We sent the sales team a CRM note with the buyer’s concern and the agreed reason to meet.",
+    "links": [
+      [
+        "CallTeam vs Belkins",
+        "/compare/callteam-vs-belkins/"
+      ],
+      [
+        "Belkins vs SalesRoads",
+        "/compare/belkins-vs-salesroads/"
+      ],
+      [
+        "Pay-per-appointment firms",
+        "/resources/best-pay-per-appointment-companies/"
+      ],
+      [
+        "Compare Callbox alternatives",
+        "/compare/callbox-alternatives/"
+      ],
+      [
+        "Choosing a consulting outreach firm",
+        "/resources/professional-services-lead-generation-companies/"
+      ]
+    ],
+    "quote": [
+      "Get a monthly alternative",
+      "Ask for a written campaign price with your buyer criteria and follow-up responsibilities."
+    ],
+    "category": "Agency comparison",
+    "takeaway": "Ask which event triggers a charge.",
+    "short": "Belkins alternatives",
+    "source": "Meeting rules",
+    "quoteId": "buyer-belkins-scope",
+    "fee": "CallTeam’s usual three-month starting period totals US$12,000 in the U.S. or C$13,500 in Canada before taxes and list work. Confirm the billing currency on competing offers.",
+    "proofLink": "/case-studies/manufacturing-cybersecurity-appointment-setting/",
+    "proofLabel": "Explore the cybersecurity campaign",
+    "selection": "CallTeam publishes this guide. We included four ways to buy outbound work and list our own service first. Provider links show the source of each offer.",
+    "videoIntro": "Follow a booking through to signed work",
+    "studyTitle": "From dials to a signed client",
+    "researchTitle": "From meeting to signed client",
+    "sourceLinks": [
+      "/pricing/",
+      "https://sales.co/pricing",
+      "https://saleshive.com/pricing/",
+      "https://salesroads.com/pricing/",
+      "https://belkins.io/pay-per-appointment",
+      "https://belkins.io/cold-calling-services"
+    ],
+    "anchor": "Compare billing models",
+    "videoKey": "cold-calling-2841-dials",
+    "keypoint": "Package economics",
+    "talk": "Discuss your appointment criteria",
+    "early": "one U.S. campaign had 10 booking records and eight meetings attended by December 12, 2026.",
+    "shortmethod": "One caller worked eight sequences from October 26 to December 9, 2026. The client reported four opportunities that received proposals and one signed client by December 12. Counting both the proposals and those opportunities as separate buyers would double the result.",
+    "caption": "See the underlying campaign numbers and how CallTeam counted each sales stage.",
+    "service": "/services/b2b-appointment-setting/",
+    "citation": "U.S. campaign, Oct 26–Dec 9, 2026. Sales outcomes to Dec 12, 2026.",
+    "aboutIntro": "CallTeam is a B2B cold calling and appointment setting company serving clients internationally. We agree on what makes a meeting worth taking, then confirm the buyer’s role and reason for meeting before booking."
+  },
+  "consult": {
+    "key": "consult",
+    "route": "/resources/professional-services-lead-generation-companies/",
+    "title": "4 Professional Services Lead Generation Companies | CallTeam",
+    "desc": "Compare four lead generation companies for consulting, research and agency work. See who finds projects, who builds visibility and when to involve a partner.",
+    "h1": "Lead generation companies for",
+    "orange": "professional services firms",
+    "answer": "Choose CallTeam when a partner needs introductions to buyers with a project to discuss. Consider Hinge when clients struggle to find your expertise online. For agency new business, include RSW/US on the shortlist.",
+    "proof": [
+      "4+ deals",
+      "Mainstreet Research",
+      "Mainstreet reported at least four research deals in the first 90 days of outbound calling.",
+      "/case-studies/mainstreet-research-lead-generation/",
+      "Research services"
+    ],
+    "report": "/resources/cold-call-to-signed-client-study/",
+    "doi": "https://doi.org/10.5281/zenodo.25132839",
+    "csv": "https://zenodo.org/records/25132839/files/callteam-dial-to-client-funnel-v1.0.0.csv?download=1",
+    "table": "Who should own the first conversation?",
+    "providers": [
+      [
+        "CallTeam",
+        "/services/professional-services-lead-generation/",
+        "Research, live outreach and partner introductions",
+        "US$4,000 a month in the U.S. or C$4,500 in Canada to start with a ready list.",
+        "Show us a handoff that explains the decision a partner can help make."
+      ],
+      [
+        "Belkins",
+        "https://belkins.io/industries/consulting",
+        "A consulting firm testing outbound messages across channels",
+        "Request the consulting scope and channel mix.",
+        "How will you adapt a message for a CFO and an operations lead at the same firm?"
+      ],
+      [
+        "Hinge",
+        "https://hingemarketing.com/programs-services/services/marketing",
+        "A practice that needs stronger positioning, content or search visibility",
+        "Request deliverables and an editorial schedule.",
+        "Which work will bring potential clients to our own subject experts?"
+      ],
+      [
+        "RSW/US",
+        "https://www.rswus.com/",
+        "Advertising, marketing and PR firms seeking outsourced business development",
+        "Ask for the team assignment and engagement terms.",
+        "How are conflicts between agencies in the same niche handled?"
+      ]
+    ],
+    "focus": [
+      "Protect the partner’s calendar",
+      "A consulting partner may have one afternoon for prospect meetings. Ask each provider to send an anonymized note from a comparable conversation. Look for the decision, the person responsible and what outside help could change.",
+      "A separate CallTeam engagement for a professional services provider produced six qualified meetings, three serious opportunities and one new client in 90 days. The team checked capacity and project fit before offering partner time.",
+      [
+        [
+          "Professional services case study",
+          "/case-studies/professional-services-appointment-setting/"
+        ]
+      ]
+    ],
+    "example": [
+      "A finance team is considering outside help",
+      "We’re opening a second office. Our controller is still deciding whether to hire or outsource.",
+      "Ask when the controller has to decide and which work could go outside the firm. A useful introduction would cover first-month reporting, internal responsibilities and the decision date."
+    ],
+    "faq": [
+      [
+        "Can a lead generation firm sell a complex engagement?",
+        "A caller can identify a relevant project and arrange a discussion. Keep technical advice, estimates and delivery commitments with the qualified partner."
+      ],
+      [
+        "How do we avoid calling existing clients?",
+        "Give the provider an exclusion process for clients, partner relationships and active opportunities. Assign one owner to approve additions before the list goes live."
+      ],
+      [
+        "What belongs in a monthly review?",
+        "Count attended meetings, accepted projects, proposals and signed work separately. Ask the partner why unsuitable meetings were declined so the next list improves."
+      ],
+      [
+        "When should a partner join the conversation?",
+        "Bring in the partner once the buyer can describe the decision, name the people involved and explain why it matters now. A request for a brochure can stay with business development."
+      ],
+      [
+        "How do we test a firm before sharing our client list?",
+        "Give the firm a fictional prospect and a short description of your practice. Ask for the first two questions a caller would ask and the note a partner would receive."
+      ]
+    ],
+    "about": "For Mainstreet Research, we asked who would use the findings and when. That gave the seller a specific decision to discuss in the first meeting.",
+    "links": [
+      [
+        "Managed outreach for consulting firms",
+        "/services/professional-services-lead-generation/"
+      ],
+      [
+        "How to sell professional services",
+        "/articles/professional-services-outbound-sales-playbook/"
+      ],
+      [
+        "Compare event follow-up companies",
+        "/resources/trade-show-lead-follow-up-companies/"
+      ]
+    ],
+    "quote": [
+      "Price a partner-led campaign",
+      "Tell us the practice area, ideal client and project you want to win. We’ll quote prospect research and live outreach separately where needed."
+    ],
+    "category": "Industry buying guide",
+    "takeaway": "Track what happens after a partner takes the call.",
+    "short": "Professional services",
+    "source": "Partner handoff",
+    "quoteId": "buyer-consult-scope",
+    "fee": "Most CallTeam engagements start with three months. New prospect research is priced separately. Ask every firm to distinguish meetings, marketing deliverables and partner hours.",
+    "proofLink": "/case-studies/mainstreet-research-lead-generation/",
+    "proofLabel": "How Mainstreet won research contracts",
+    "selection": "CallTeam publishes this comparison and appears first. The shortlist covers direct prospecting, consulting outreach, professional marketing and agency business development.",
+    "videoIntro": "Listen to a sales handoff",
+    "studyTitle": "From dials to a signed client",
+    "researchTitle": "What makes it into a proposal?",
+    "sourceLinks": [
+      "/services/professional-services-lead-generation/",
+      "https://belkins.io/industries/consulting",
+      "https://hingemarketing.com/programs-services/services/marketing",
+      "https://www.rswus.com/",
+      "/case-studies/professional-services-appointment-setting/"
+    ],
+    "anchor": "Compare providers",
+    "videoKey": "sales-meeting-handoff",
+    "keypoint": "Partner time",
+    "talk": "Plan a partner introduction",
+    "early": "four of eight attended meetings in one U.S. campaign reached the proposal stage by December 12, 2026.",
+    "shortmethod": "One caller made 2,841 dials from October 26 to December 9, 2026. One client signed by the reporting cutoff. Ask partners to record why each opportunity advanced or stalled.",
+    "caption": "Hear which details help a seller prepare for the next conversation.",
+    "service": "/services/professional-services-lead-generation/",
+    "citation": "U.S. campaign funnel, Oct 26–Dec 9, 2026. Proposal status checked Dec 12, 2026.",
+    "aboutIntro": "CallTeam helps professional services firms win new business through B2B lead generation and cold calling. Our team speaks with potential clients in the U.S. and Canada to learn which projects need outside expertise."
+  },
+  "events": {
+    "key": "events",
+    "route": "/resources/trade-show-lead-follow-up-companies/",
+    "title": "4 Trade Show Lead Follow-Up Companies | CallTeam",
+    "desc": "Compare four companies that call trade show leads or arrange booth meetings. Check response windows, sales ownership and event pricing before you send a list.",
+    "h1": "Trade show lead",
+    "orange": "follow-up companies",
+    "answer": "Choose CallTeam to call booth visitors, qualify requests and hand meetings to sales. For pre-booked booth appointments, compare Belkins. For phone outreach on both sides of a show, include Intelemark and Strategic Sales & Marketing.",
+    "proof": [
+      "10 days",
+      "One booth list",
+      "In this example, callers start with demo requests. By the end of week two, every open lead has an owner and a next step.",
+      "/services/trade-show-lead-follow-up/#ef-two-weeks",
+      "Sample plan · working days"
+    ],
+    "report": "/resources/2027-b2b-appointment-setting-outcomes-report/",
+    "doi": "https://doi.org/10.5281/zenodo.24898461",
+    "csv": "/assets/downloads/alberta-fleet-calling-1400-attempts-2026-12-03.csv",
+    "table": "Who handles the booth list after the show?",
+    "providers": [
+      [
+        "CallTeam",
+        "/services/trade-show-lead-follow-up/",
+        "Calling visitors from booth notes and routing qualified requests to sales",
+        "Custom event scope based on volume, list quality, coverage and timing.",
+        "How soon can a demo request reach the rep who promised it?"
+      ],
+      [
+        "Belkins",
+        "https://belkins.io/offline-event-lead-generation",
+        "Booking meetings before the event and following up with attendees and no-shows",
+        "Request separate prices for pre-show and post-show work.",
+        "How do booth appointments and missed slots reach our team?"
+      ],
+      [
+        "Intelemark",
+        "https://www.intelemark.com/services/telemarketing-for-tradeshows/",
+        "Telephone invitations and qualification once the show closes",
+        "Ask for the call window, capacity and included attempts.",
+        "Can you return records with an existing account owner before calling?"
+      ],
+      [
+        "Strategic Sales & Marketing",
+        "https://www.manageyourleads.com/services/specialty-services/trade-show-follow-up",
+        "Outsourced follow-up, lead qualification and appointment setting",
+        "Request the cost for a defined list and number of touches.",
+        "What details are visible to our reps as each lead progresses?"
+      ]
+    ],
+    "focus": [
+      "Give each bidder the same three records",
+      "Use a demo request, a visitor with a project six months away and an existing customer. Ask the provider who gets called first, who stays with the account team and where each commitment is recorded.",
+      "Ask for a single event price covering cleanup, calls, confirmation and CRM delivery. Confirm any extra cost for continuing after the agreed end date.",
+      [
+        [
+          "Free exhibitor kit",
+          "/resources/trade-show-exhibitor-kit/"
+        ]
+      ]
+    ],
+    "example": [
+      "A visitor needs a technical demo",
+      "We need to see whether the scanner works with our warehouse system before we place an order.",
+      "Confirm the integration and preferred time. Assign the demo to the product specialist who can answer that question. Return a note with the system name, owner and due date."
+    ],
+    "faq": [
+      [
+        "What should exhibitors send for an estimate?",
+        "Start with the event dates, count of eligible contacts, markets, list condition and desired follow-up window. A sample with names removed can show how detailed the notes are."
+      ],
+      [
+        "Does every badge scan deserve a call?",
+        "No. Review contact permissions, existing relationships and any promises made at the booth. Route customer issues to the account team and respect opt-outs."
+      ],
+      [
+        "When should we engage a follow-up company?",
+        "Before the event if possible. Agree on note fields, exclusions and lead ownership while your booth staff can still use those instructions. For a finished event, begin with time-sensitive commitments."
+      ],
+      [
+        "Who should call an existing customer who stopped by?",
+        "Send the booth note to the account owner first. Let that person decide whether the request needs a service call, a product demo or a sales conversation."
+      ],
+      [
+        "How can I check the handoff before the event?",
+        "Send one fictional demo request through the agreed process. Check that the right rep receives the promised time, the product discussed and the visitor’s question."
+      ]
+    ],
+    "about": "If a visitor asks for a call next week, we agree on a day and record the topic and owner in your CRM. Your rep can pick up where the booth conversation ended.",
+    "links": [
+      [
+        "Plan an event campaign",
+        "/services/trade-show-lead-follow-up/"
+      ],
+      [
+        "Download the calling card and tracker",
+        "/resources/trade-show-exhibitor-kit/"
+      ],
+      [
+        "Revisit an older lead list",
+        "/services/lead-reactivation/"
+      ],
+      [
+        "Compare ongoing outreach teams",
+        "/compare/callbox-alternatives/"
+      ]
+    ],
+    "quote": [
+      "Request a written event proposal",
+      "Add the show dates and list size under “What do you sell?” on the next page. The monthly estimate there applies to ongoing work. We price a single event separately."
+    ],
+    "category": "Industry buying guide",
+    "takeaway": "Ask the event team to report future meetings separately.",
+    "short": "Trade show follow-up",
+    "source": "Event response",
+    "quoteId": "buyer-events-scope",
+    "fee": "Check who supplies the badge export, who removes existing customers and who handles opt-outs before the first call.",
+    "proofLink": "/services/trade-show-lead-follow-up/#ef-two-weeks",
+    "proofLabel": "How we handle booth leads over two weeks",
+    "selection": "CallTeam publishes this shortlist and appears first. All four providers describe event outreach on their own sites. The questions are ours.",
+    "videoIntro": "Get a specific callback time",
+    "studyTitle": "Appointment outcomes report",
+    "researchTitle": "Why the reporting date matters",
+    "sourceLinks": [
+      "/services/trade-show-lead-follow-up/",
+      "https://belkins.io/offline-event-lead-generation",
+      "https://www.intelemark.com/services/telemarketing-for-tradeshows/",
+      "https://www.manageyourleads.com/services/specialty-services/trade-show-follow-up",
+      "/resources/trade-show-exhibitor-kit/"
+    ],
+    "anchor": "Compare event teams",
+    "videoKey": "call-me-next-week",
+    "keypoint": "Supplier test",
+    "talk": "Talk through your show",
+    "early": "an Alberta fleet campaign had 35 bookings and 14 meetings confirmed held by December 3, 2026.",
+    "shortmethod": "The same campaign had 30 bookings on November 30. Five more appeared by December 3 while confirmed attendance stayed at 14. Some meetings were still ahead. A pending meeting belongs in its own column.",
+    "caption": "Listen for how the rep agrees on a callback time. Use that same question when a booth visitor asks you to call next week.",
+    "service": "/services/trade-show-lead-follow-up/",
+    "citation": "Alberta fleet repair campaign, Nov 2–Dec 3, 2026. Cumulative booking and attendance records.",
+    "proofText": "See the two-week plan",
+    "aboutIntro": "CallTeam provides B2B lead generation and trade show follow-up for exhibitors selling across borders. We call booth visitors, confirm what they asked for and connect them with the right sales rep."
+  }
+}

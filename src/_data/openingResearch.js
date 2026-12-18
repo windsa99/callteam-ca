@@ -100,4 +100,7 @@ add('/resources/best-crm-for-outside-sales/',solo,
 add('/resources/trade-show-exhibitor-kit/',attendance,
   'an Alberta fleet repair campaign recorded '+outcomes.booked+' bookings and '+outcomes.held+' confirmed meetings held by December 3, 2026. Some meetings were still ahead.',
   'Track both numbers after your show.');
+for (const guide of Object.values(require('./inboundGuides.json'))) {
+  add(guide.route,guide.report,guide.early,guide.takeaway);
+}
 module.exports = facts;

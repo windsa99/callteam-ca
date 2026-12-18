@@ -33,6 +33,12 @@ module.exports = [
     ['/services/outsourced-sdr/', 'Outsourced sales development'],
     ['/services/lead-reactivation/', 'Lead reactivation']
   ]],
+  ['Provider selection guides', [
+    ['/compare/callbox-alternatives/', '4 Callbox Alternatives for B2B Lead Generation'],
+    ['/compare/belkins-alternatives/', '4 Belkins Alternatives for Appointment Setting'],
+    ['/resources/professional-services-lead-generation-companies/', '4 Professional Services Lead Generation Companies'],
+    ['/resources/trade-show-lead-follow-up-companies/', '4 Trade Show Lead Follow-Up Companies']
+  ]],
   ['Calculators and free tools', [
     ['/cold-calling-benchmark-calculator/', 'Compare your funnel with the U.S. study'],
     ['/b2b-lead-generation-roi-calculator/', 'Estimate return on investment'],

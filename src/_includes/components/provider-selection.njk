@@ -1,0 +1,69 @@
+{% from "components/inline-video.njk" import videoPlayer %}
+{% set company = site.url %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title|json|safe }},"inLanguage":"en-CA","isPartOf":{"@id":"{{ site.websiteId }}"},"description":{{ description|json|safe }},"mainEntity":{"@id":"{{ canonicalUrl }}#article"},"breadcrumb":{"@id":"{{ canonicalUrl }}#trail"}},
+{"@type":"Article","@id":"{{ canonicalUrl }}#article","headline":{{ title|json|safe }},"description":{{ description|json|safe }},"mainEntityOfPage":{"@id":"{{ canonicalUrl }}#webpage"},"author":{"@type":"Organization","name":"CallTeam","@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"datePublished":"{{ date|sitemapDate }}","dateModified":"{{ modified|sitemapDate }}","inLanguage":"en-CA","about":{"@id":"{{ canonicalUrl }}#providers"},"citation":["{{ company }}{{ g.report }}","{{ g.doi }}","{{ company }}{{ g.proofLink }}"{% for href in g.sourceLinks %},"{% if href[0]=='/' %}{{ company }}{% endif %}{{ href }}"{% endfor %}]},
+{"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#trail","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ company }}/"},{"@type":"ListItem","position":2,"name":"Outbound Sales Library","item":"{{ company }}/resources/outbound-sales-library/"},{"@type":"ListItem","position":3,"name":{{ g.short|json|safe }},"item":"{{ canonicalUrl }}"}]},
+{"@type":"ItemList","@id":"{{ canonicalUrl }}#providers","numberOfItems":{{ g.providers|length }},"itemListOrder":"https://schema.org/ItemListUnordered","name":{{ g.table|json|safe }},"itemListElement":[{% for row in g.providers %}{"@type":"ListItem","position":{{ loop.index }},"item":{"@type":"Organization","name":{{ row[0]|json|safe }},"url":"{% if row[1][0]=='/' %}{{ company }}{% endif %}{{ row[1] }}"}}{% if not loop.last %},{% endif %}{% endfor %}]},
+{"@type":"FAQPage","@id":"{{ canonicalUrl }}#faq","mainEntity":[{% for f in g.faq %}{"@type":"Question","name":{{ f[0]|json|safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f[1]|json|safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+]}
+</script>
+<main class="ps" id="main-content">
+<div class="ps-top"><div class="ps-wrap">
+<nav class="ps-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/resources/outbound-sales-library/">Outbound Sales Library</a> / {{ g.short }}</nav>
+<div class="bd-start ps-hero">
+<div><div class="ps-label">{{ g.category }} · 2027</div>
+<h1>{{ g.h1 }} <span>{{ g.orange }}</span></h1>
+<p class="ps-lead">{{ g.answer }}</p>
+{% include "components/opening-research.njk" %}
+<div class="ps-actions"><a class="btn-primary" href="#providers">{{ g.anchor }} ↓</a><a href="#quote-option">Get a written quote</a></div>
+</div>
+<aside class="ps-proof"><div class="ps-label">{{ g.proof[4] }}</div>
+<strong>{{ g.proof[0] }}</strong><b>{{ g.proof[1] }}</b><p>{{ g.proof[2] }}</p><a href="{{ g.proof[3] }}">{{ g.proofText or "Read the case study" }} →</a></aside>
+</div></div></div>
+<section class="ps-row ps-wrap" id="providers">
+<div class="ps-label">Provider shortlist</div><h2>{{ g.table }}</h2>
+<p class="ps-text">{{ g.selection }} Sources checked <time datetime="{{ modified|sitemapDate }}">{{ modified|readableDate }}</time>.</p>
+<table aria-label="{{ g.table }}"><thead><tr><th scope="col">Provider</th><th scope="col">Best fit</th><th scope="col">Pricing basis</th><th scope="col">Ask before signing</th></tr></thead>
+<tbody>{% for r in g.providers %}<tr><th scope="row"><a href="{{ r[1] }}">{{ r[0] }}</a></th>
+<td data-name="Best fit">{{ r[2] }}</td><td data-name="Pricing basis">{{ r[3] }}</td><td data-name="Ask before signing">{{ r[4] }}</td></tr>{% endfor %}</tbody></table>
+<p class="ps-fee">{{ g.fee }} <a href="/pricing/">CallTeam rates and terms</a></p>
+</section>
+<section class="ps-paper"><div class="ps-wrap ps-row ps-grid">
+<div><div class="ps-label">{{ g.keypoint }}</div><h2>{{ g.focus[0] }}</h2><p>{{ g.focus[1] }}</p><p>{{ g.focus[2] }}</p>
+<div class="ps-links">{% for l in g.focus[3] %}<a href="{{ l[1] }}">{{ l[0] }} ↗</a>{% endfor %}</div>
+</div>
+<aside class="ps-example"><div class="ps-label">Example conversation</div><h3>{{ g.example[0] }}</h3>
+<blockquote>“{{ g.example[1] }}”</blockquote><p>{{ g.example[2] }}</p></aside>
+</div></section>
+<div class="ps-wrap" id="quote-option">{% include "components/quote-action.njk" %}</div>
+<section class="ps-paper" id="research"><div class="ps-wrap ps-row ps-grid">
+<div><div class="ps-label">Study method</div><h2>{{ g.researchTitle }}</h2><p>{{ g.shortmethod }}</p>
+<p class="ps-credit">CallTeam Research. {{ g.studyTitle }}. {{ g.citation }} {{ g.doi }}</p>
+<div class="ps-links"><a href="{{ g.report }}">Full study</a><a href="{{ g.doi }}">DOI record</a><a href="{{ g.csv }}">Data CSV</a></div></div>
+{% for v in videoLibrary.all %}{% if v.key==g.videoKey %}
+<figure class="ps-video{% if v.vertical %} ps-portrait{% endif %}">
+{{ videoPlayer(v.asset,v.width,v.height,v.title,{poster:true,captions:true,placement:g.key}) }}
+<figcaption><b>{{ g.videoIntro }} · {{ v.shortTime }}</b>{{ g.caption }} <a href="{{ v.watch }}#transcript">Transcript</a></figcaption></figure>
+{% endif %}{% endfor %}
+</div></section>
+<section class="ps-row ps-wrap ps-grid" id="faq"><div><div class="ps-label">Buyer questions</div><h2>Before you decide</h2>
+{% for f in g.faq %}<details><summary>{{ f[0] }}</summary><p>{{ f[1] }}</p></details>{% endfor %}</div>
+<aside class="ps-next"><h3>Related resources</h3>{% for l in g.links %}<a href="{{ l[1] }}">{{ l[0] }} →</a>{% endfor %}<a class="btn-primary" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="guide-{{ g.key }}">{{ g.talk }} ↗</a></aside></section>
+<section class="ct-profile" id="about-callteam" aria-labelledby="ct-profile-title">
+  <div class="ct-profile-inner">
+    <div class="ct-profile-body">
+      <h2 id="ct-profile-title">About CallTeam</h2>
+      <p>{{ g.aboutIntro }}</p>
+      <p>{{ g.about }}</p>
+    </div>
+    <aside class="ct-profile-source" aria-label="Experience and evidence">
+      <h3>About the author</h3>
+      <p><a href="{{ authors.harjSingh.url }}">{{ authors.harjSingh.name }}</a> brings 20 years of sales experience across banking, financial services and technology, including work with Fortune 100 and Fortune 500 companies.</p>
+      <a class="ct-profile-proof" href="{{ g.proofLink }}">{{ g.proofLabel }} <span aria-hidden="true">→</span></a>
+      <p class="ct-profile-date">Updated <time datetime="{{ modified | sitemapDate }}">{{ modified | readableDate }}</time> · <a href="/about/">Meet CallTeam</a></p>
+    </aside>
+  </div>
+</section>
+</main>

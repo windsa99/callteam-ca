@@ -219,5 +219,33 @@
     "placement": "Buyer guide written quote",
     "heading": "Want CallTeam’s price in writing?",
     "copy": "Get a written campaign scope for prospecting, qualification and territory handoff."
+  },
+  "/compare/callbox-alternatives/": {
+    "id": "buyer-callbox-scope",
+    "name": "Callbox alternatives",
+    "placement": "After buying example",
+    "heading": "Price your calling territory",
+    "copy": "Get the calling scope, research costs and handoff requirements for your market in writing."
+  },
+  "/compare/belkins-alternatives/": {
+    "id": "buyer-belkins-scope",
+    "name": "Belkins alternatives",
+    "placement": "After buying example",
+    "heading": "Get a monthly alternative",
+    "copy": "Ask for a written campaign price with your buyer criteria and follow-up responsibilities."
+  },
+  "/resources/professional-services-lead-generation-companies/": {
+    "id": "buyer-consult-scope",
+    "name": "Professional services",
+    "placement": "After buying example",
+    "heading": "Price a partner-led campaign",
+    "copy": "Tell us the practice area, ideal client and project you want to win. We’ll quote prospect research and live outreach separately where needed."
+  },
+  "/resources/trade-show-lead-follow-up-companies/": {
+    "id": "buyer-events-scope",
+    "name": "Trade show follow-up",
+    "placement": "After buying example",
+    "heading": "Request a written event proposal",
+    "copy": "Add the show dates and list size under “What do you sell?” on the next page. The monthly estimate there applies to ongoing work. We price a single event separately."
   }
 }
