@@ -49,7 +49,7 @@ pageScripts: ["/assets/js/video-library.js"]
           <p>{{ c.summary | escape }}</p>
           {% if c.practice %}
           <div class="vl-practice-links">
-            <a class="vl-full" href="{{ c.watch }}">Open call script</a>
+            <a class="vl-full" href="{{ c.script }}">Open call script</a>
             <details>
               <summary>Read transcript</summary>
               {% for cue in c.cues %}<p><strong>{{ cue.who | escape }}</strong> {{ cue.text | escape }}</p>{% endfor %}

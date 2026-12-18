@@ -56,7 +56,7 @@ const all=catalog.map((c,i)=>{
   return {...c,asset,src,poster,watch,canonical,cues,full,schema,video,bars,uploadDate,
     shortTime:clock(Math.round(c.seconds)),vertical:c.width<c.height,theme:['ink','slate','peach'][i%3]};
 });
-// The script page is the watch destination. Reuse its video metadata, captions and transcript.
+const lessons = require('./practiceWatch.json');
 const practiceCopy = {
   'CT-R110':['Getting on a general contractor’s bid list','An electrical subcontractor finds out which project photos to send and when the estimator reviews new crews.'],
   'CT-R101':['B2B appointment setting with a parts manager','A late pump seal held up a repair. Hear how a supplier turns that delay into a ten-minute meeting.'],
@@ -75,11 +75,22 @@ const practice=Object.entries(require('./salesRolePlays.json')).map(([id,lesson]
   const page=new URL(data['@id']);
   const seconds=Number(data.duration.slice(2,-1));
   if(page.origin!==site.url || page.hash!=='#sales-role-play' || !(seconds>0))throw Error('Invalid practice video '+id);
-  const video={...data,thumbnailUrl:[data.thumbnailUrl]};
+  const [slug,title,description,moment,heading,why,action,service,serviceName,next]=lessons[id];
+  const watch='/videos/'+slug+'/';
+  const canonical=site.url+watch;
+  const video={...data,'@id':canonical+'#video',name:title,description,url:canonical,thumbnailUrl:[data.thumbnailUrl],
+    creator:ref(site.organizationId),mainEntityOfPage:ref(canonical+'#webpage')};
+  delete video['@context'];
+  delete video.isPartOf;
+  const schema={'@context':'https://schema.org','@graph':[
+    {'@type':'WebPage','@id':canonical+'#webpage',name:title,url:canonical,description,
+      inLanguage:'en-CA',isPartOf:ref(site.websiteId),mainEntity:ref(video['@id']),relatedLink:page.origin+page.pathname},
+    video,breadcrumb([...roots,[title,canonical]])]};
+  const cues=lesson.cues.map(c=>({...c,time:clock(c.start)}));
   return {key:'practice-'+id.toLowerCase(),practice:true,category:'Cold Calling Practice',
-    card,summary,answer:summary,title:data.name,description:data.description,
-    src:lesson.src+'.mp4',poster:lesson.src+'.jpg',caption:lesson.src+'.vtt',cues:lesson.cues,
-    watch:page.pathname+page.hash,canonical:page.origin+page.pathname,
+    card,summary,answer:summary,title,description,heading,why,action,service,serviceName,id,next,schema,
+    src:lesson.src+'.mp4',poster:lesson.src+'.jpg',caption:lesson.src+'.vtt',cues,moment:cues[moment],
+    watch,canonical,script:page.pathname,
     seconds,shortTime:clock(Math.round(seconds)),uploadDate:data.uploadDate,video,full:data.transcript};
 });
 const cards=[...all.filter(c=>c.chapters),...practice,...all.slice(1).filter(c=>!c.chapters),all[0]];
@@ -89,5 +100,5 @@ const schema={'@context':'https://schema.org','@graph':[
   {'@type':'ItemList','@id':url+'#clips',name:'CallTeam video library',numberOfItems:cards.length,
    itemListElement:cards.map((c,i)=>({'@type':'ListItem',position:i+1,name:c.title,url:c.canonical}))},
   breadcrumb(roots)]};
-module.exports={all:[...all,...practice],cards,schema,featured:all[0],categories:[...new Set(['Cold Calling Practice',...cards.map(x=>x.category)])],
+module.exports={practicePages:practice.map(c=>({...c,upNext:practice.find(x=>x.id===c.next)})),all:[...all,...practice],cards,schema,featured:all[0],categories:[...new Set(['Cold Calling Practice',...cards.map(x=>x.category)])],
   newClips:all.filter(c=>!existing.has(c.slug)).map(c=>({...c,upNext:all.find(x=>x.slug===c.next)}))};

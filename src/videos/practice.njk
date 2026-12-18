@@ -1,0 +1,80 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: videoLibrary.practicePages
+  size: 1
+  alias: clip
+  addAllPagesToCollections: true
+permalink: "{{ clip.watch }}"
+date: "2026-12-17"
+modified: "2026-12-17"
+contentLanguage: "en-CA"
+ogType: video.other
+pageStyles: ["/assets/css/video-library.css"]
+pageScripts: ["/assets/js/video-library.js", "/assets/js/calling-lessons.js"]
+eleventyComputed:
+  title: "{{ clip.title }} | CallTeam"
+  description: "{{ clip.description }}"
+  socialImage: "{{ site.url }}{{ clip.poster }}"
+  socialImageAlt: "{{ clip.title }}"
+  socialImageWidth: 1280
+  socialImageHeight: 720
+---
+{% from "components/video-library.njk" import call, cover %}
+{% from "components/calling-lesson.njk" import copy %}
+<script type="application/ld+json">{{ clip.schema | json | safe }}</script>
+<main class="vl vl-watch vl-series" id="main-content" data-key="{{ clip.key }}">
+  <div class="vl-wrap">
+    <nav class="vl-crumb" aria-label="Breadcrumb"><a href="/videos/">Video library</a><span aria-hidden="true"> / </span><a href="/videos/#cold-calling-practice">Cold Calling Practice</a></nav>
+    <div class="vl-playing">
+      <figure class="vl-player" id="watch">
+        <div class="ct-inline-media">
+          <video id="lesson-video" controls playsinline preload="metadata" poster="{{ clip.poster }}" aria-label="{{ clip.title | escape }}" width="1280" height="720">
+            <source src="{{ clip.src }}" type="video/mp4">
+            <track src="{{ clip.caption }}" kind="captions" srclang="en" label="English">
+            <a href="{{ clip.src }}">Watch the MP4</a>
+          </video>
+          <button type="button" data-inline-start class="ct-inline-start" aria-label="Play {{ clip.title | escape }}" hidden><span aria-hidden="true"></span></button>
+        </div>
+        <figcaption>{{ clip.shortTime }} · English captions · Simulated voices</figcaption>
+      </figure>
+      <div class="vl-intro">
+        <div class="vl-kicker">Practice call</div>
+        <h1>{{ clip.title | escape }}</h1>
+        <p>{{ clip.summary | escape }}</p>
+        <div class="vl-actions"><a href="#transcript">Read transcript</a><a href="{{ clip.script }}">Get the full call script</a></div>
+      </div>
+    </div>
+  </div>
+  <section class="vl-study" aria-labelledby="transcript">
+    <div class="vl-wrap vl-study-grid">
+      <div>
+        <h2 id="transcript">Video transcript</h2>
+        <p class="vl-instruction">Select a time to replay that line.</p>
+        <div id="vl-lines">
+          {% for cue in clip.cues %}<div class="vl-line"><a href="?t={{ cue.start }}#watch" data-seek="{{ cue.start }}" aria-label="Play from {{ cue.time }}">{{ cue.time }}</a><p><strong>{{ cue.who | escape }}</strong> {{ cue.text | escape }}</p></div>{% endfor %}
+        </div>
+        <div class="vl-copy">{{ copy("vl-lines","Copy transcript") }}</div>
+      </div>
+      <aside>
+        <div class="vl-note">
+          <div class="vl-kicker">CallTeam field notes</div>
+          <h2>{{ clip.heading | escape }}</h2>
+          <p>{{ clip.why | escape }}</p>
+          <p>{{ clip.action | escape }}</p>
+          <a data-chapter="{{ clip.moment.start }}" href="?t={{ clip.moment.start }}#watch">Replay the key exchange at {{ clip.moment.time }}</a>
+        </div>
+        <div class="vl-kicker">Watch next</div>
+        <a class="vl-launch" href="{{ clip.upNext.watch }}" aria-label="Watch {{ clip.upNext.title | escape }}">{{ cover(clip.upNext) }}</a>
+        <a class="vl-return" href="{{ clip.upNext.watch }}">{{ clip.upNext.title | escape }}</a>
+      </aside>
+    </div>
+  </section>
+  <section class="vl-outro">
+    <div class="vl-wrap vl-between"><div><div class="vl-kicker">About CallTeam</div>
+      <p>CallTeam is a Calgary-based B2B lead generation agency serving Canada and the U.S. Our callers research prospects, make live calls and follow up by phone or voicemail. When a buyer agrees to meet, your team gets the reason for the meeting and the next step in your CRM.</p>
+      <a href="/services/{{ clip.service }}/">{{ clip.serviceName | escape }}</a></div>
+      {{ call("Discuss your campaign","video-next") }}
+    </div>
+  </section>
+</main>

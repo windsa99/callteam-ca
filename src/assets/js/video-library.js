@@ -26,9 +26,9 @@
     const lines = [...root.querySelectorAll('[data-seek]')];
     const offset = Number(new URLSearchParams(location.search).get('t'));
     if (Number.isFinite(offset) && offset > 0) {
-      watch.addEventListener('loadedmetadata', () => {
-        if (offset < watch.duration) watch.currentTime = offset;
-      }, {once:true});
+      const seek = () => { if (offset < watch.duration) watch.currentTime = offset; };
+      if (watch.readyState >= 1) seek();
+      else watch.addEventListener('loadedmetadata', seek, {once:true});
       watch.preload = 'metadata';
     }
     for (const link of [...lines,...root.querySelectorAll('[data-chapter]')]) link.addEventListener('click', event => {
@@ -120,7 +120,7 @@
       dialog.querySelector('h2').textContent=details.textContent;
       dialog.querySelector('p').textContent=clip.summary;
       dialog.querySelector('.vl-open').setAttribute('href',details.getAttribute('href'));
-      dialog.querySelector('.vl-open').textContent=clip.topic===practiceTopic?'Open script and transcript':'Open video and transcript';
+      dialog.querySelector('.vl-open').textContent='Open video and transcript';
       player.poster=clip.poster;
       player.src=clip.src;
       const captions=document.createElement('track');
