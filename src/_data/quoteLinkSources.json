@@ -1,4 +1,16 @@
 {
+  "/case-studies/manufacturing-cybersecurity-appointment-setting/": {
+    "name": "Manufacturing cybersecurity case study",
+    "links": [{"id":"case-cyber-manufacturing","placement":"Case study closing","within":"#case-enquiry"}]
+  },
+  "/case-studies/fintech-payment-platform-appointment-setting/": {
+    "name": "FinTech payments case study",
+    "links": [{"id":"case-fintech-payments","placement":"Case study closing","within":"#case-enquiry"}]
+  },
+  "/case-studies/saas-demo-appointment-setting/": {
+    "name": "Location intelligence SaaS case study",
+    "links": [{"id":"case-saas-demos","placement":"Case study closing","within":"#case-enquiry"}]
+  },
   "/services/b2b-cold-calling/": {
     "name": "B2B cold calling services",
     "links": [{"id":"cold-calling-scope","placement":"Calling campaign pricing","within":"#calling-cost"}]

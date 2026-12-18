@@ -1,0 +1,154 @@
+---
+layout: layouts/base.njk
+ogType: article
+socialImageWidth: 1200
+socialImageHeight: 630
+pageStyles: ["/assets/css/confidential-study.css"]
+---
+{% from "components/inline-video.njk" import videoPlayer %}
+{% set campaignHeading = head + " " + highlight %}
+{% set campaignData = "/assets/downloads/2027-b2b-cold-calling-report.csv" %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+  {"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ seoTitle | json | safe }},
+   "description":{{ description | json | safe }},"inLanguage":"en","isPartOf":{"@id":"{{ site.websiteId }}"},
+   "mainEntity":{"@id":"{{ canonicalUrl }}#article"},"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"}},
+  {"@type":"Article","@id":"{{ canonicalUrl }}#article","mainEntityOfPage":{"@id":"{{ canonicalUrl }}#webpage"},"url":"{{ canonicalUrl }}",
+   "headline":{{ campaignHeading | json | safe }},"description":{{ description | json | safe }},"articleSection":"Case studies",
+   "author":{"@type":"Organization","@id":"{{ site.organizationId }}","name":"CallTeam","url":"{{ site.url }}/about/"},
+   "publisher":{"@id":"{{ site.organizationId }}"},"datePublished":"{{ originalPublication }}","dateModified":"{{ modified }}",
+   "image":{"@type":"ImageObject","url":"{{ socialImage }}","width":1200,"height":630},
+   "about":[{"@type":"Thing","name":{{ category | json | safe }}},{"@type":"Thing","name":{{ topic | json | safe }}}],
+   {% if key != "cyber" %}"citation":["{{ site.url }}{{ sourceUrl }}","{{ site.url }}{{ campaignData }}"],{% endif %}
+   "inLanguage":"en"},
+  {"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},
+    {"@type":"ListItem","position":2,"name":"Case studies","item":"{{ site.url }}/case-studies/"},
+    {"@type":"ListItem","position":3,"name":{{ topic | json | safe }},"item":"{{ canonicalUrl }}"}]},
+  {"@type":"FAQPage","@id":"{{ canonicalUrl }}#faq","mainEntity":[{% for pair in faq %}
+    {"@type":"Question","name":{{ pair[0] | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ pair[1] | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+]}
+</script>
+<main class="study" id="study-{{ key }}">
+  <div class="sc-wrap">
+    <nav class="sc-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/case-studies/">Case studies</a><span>/</span><span aria-current="page">{{ topic }}</span></nav>
+    <section aria-labelledby="case-title" class="sc-hero">
+      <div>
+        <p class="sc-label">{{ category }} · Case study</p>
+        <h1 id="case-title">{{ head }} <span>{{ highlight }}</span></h1>
+        <p class="sc-intro">{{ intro }}</p>
+        <div class="sc-actions"><a class="sc-btn" href="#campaign-results">View campaign results <span aria-hidden="true">↓</span></a><a href="/services/{{ service }}/">{{ serviceText }} →</a></div>
+        {% if key != "cyber" %}
+        <p class="sc-note"><a href="{{ sourceUrl }}">According to CallTeam Research</a>, {{ evidence | replace("According to CallTeam Research, ","") }}{% if key == "fintech" %} <a href="{{ campaignData }}">View the data (CSV)</a>{% endif %}</p>
+        {% else %}
+        <p class="sc-note"><a href="#case-study-coverage">Beespoke cites this campaign</a> in its cybersecurity guide.</p>
+        {% endif %}
+      </div>
+      <aside class="sc-panel" id="campaign-snapshot" aria-label="Campaign results at a glance">
+        <div class="sc-panel-top"><span>Campaign results</span><span>{{ period }}</span></div>
+        <div class="sc-client">
+          <svg aria-hidden="true" width="44" height="44" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+          {% if key == "cyber" %}<path d="M4 34V7h6l2 14 10-7v7l13-7v20Z M10 28h3m5 0h3m5 0h3"/>
+          {% elif key == "fintech" %}<rect x="3" y="9" width="34" height="23" rx="4"/><path d="M3 16h34M9 25h7M28 25h3"/>
+          {% else %}<path d="m3 11 11-4 12 5 11-4v23l-11 4-12-5-11 4Z M14 7v23 M26 12v23"/><circle cx="20" cy="21" r="2.4"/>{% endif %}</svg>
+          <div><strong>{{ sector }}</strong></div>
+        </div>
+        <div class="sc-main-stat"><strong>{{ primary }}</strong><span>{{ unit }}</span></div>
+        <dl>{% for pair in metrics %}<div><dt>{{ pair[1] }}</dt><dd>{{ pair[0] }}</dd></div>{% endfor %}</dl>
+        <p>{{ foot }}</p>
+      </aside>
+    </section>
+  </div>
+  <section id="calling-approach" class="sc-band sc-pale"><div class="sc-wrap sc-two">
+    <div><p class="sc-label">Inside the campaign</p><h2>{{ storyTitle }}</h2><p>{{ challenge }}</p><p>{{ focus }}</p></div>
+    <aside class="sc-question" aria-label="Example sales question">
+      <p class="sc-label">{{ qLabel }}</p><blockquote>“{{ question }}”</blockquote><p>{{ follow }}</p>
+      <a href="{{ script }}">{{ scriptLabel }} →</a>
+    </aside>
+  </div></section>
+  <section id="qualification" class="sc-band"><div class="sc-wrap">
+    <p class="sc-label">From the call to the meeting</p>
+    <h2>{{ qualTitle }}</h2>
+    <div class="sc-steps">{% for item in steps %}<div><span aria-hidden="true">0{{ loop.index }}</span><h3>{{ item[0] }}</h3><p>{{ item[1] }}</p></div>{% endfor %}</div>
+    {% if key == "cyber" or key == "saas" %}
+    {% set practice = key == "cyber" %}
+    {% set clip = "callteam-cybersecurity-cold-call-demo" if practice else "callteam-process-demo" %}
+    {% set clipPage = "/videos/cybersecurity-cold-call/" if practice else "/videos/callteam-process-demo/" %}
+    {% set videoLabel = "Cybersecurity practice call" if practice else "How CallTeam works" %}
+    <div class="sc-two sc-demo" id="{{ 'cybersecurity-demo' if practice else 'how-callteam-works' }}">
+      <div>
+        {% if practice %}
+        <p class="sc-label">Practice call · 34 seconds</p>
+        <h3 id="demo-heading">“Our managed IT provider handles security.”</h3>
+        <p>Listen to what the caller asks next. The IT leader explains that the provider checked their tools, but the team has yet to test its incident response plan.</p>
+        {% else %}
+        <p class="sc-label">Process video · 78 seconds</p>
+        <h3 id="demo-heading">How CallTeam works</h3>
+        <p>See how a caller checks account fit and records the reason for a meeting. This walkthrough uses a distributor to show what the seller receives before the call.</p>
+        {% endif %}
+        <div class="sc-actions"><a href="{{ clipPage }}#transcript">Read the transcript</a><a href="{{ clipPage }}">Open video page →</a></div>
+      </div>
+      <figure class="ct-process-inline" aria-labelledby="demo-heading">
+        {{ videoPlayer(clip,1920,1080,videoLabel,{poster:true,captions:true,placement:"case-" + key}) }}
+      </figure>
+    </div>
+    {% endif %}
+  </div></section>
+  <section id="campaign-results" class="sc-band sc-pale">
+    <div class="sc-wrap">
+      <p class="sc-label">Campaign breakdown</p>
+      <h2>{{ tableTitle }}</h2>
+      <table><caption class="sr-only">{{ topic }} campaign outcomes</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col">Result</th><th scope="col">What it means</th></tr></thead>
+        <tbody>{% for row in rows %}<tr><th scope="row">{{ row[0] }}</th><td>{{ row[1] }}</td><td>{{ row[2] }}</td></tr>{% endfor %}</tbody>
+      </table>
+      <div class="sc-source"><p>{{ source }}</p>
+      {% if key == "cyber" %}<p id="case-study-coverage"><a href="{{ sourceUrl }}" target="_blank" rel="noopener">{{ sourceText }} ↗</a> {{ sourceContext }}</p>
+      {% else %}<p><a href="{{ sourceUrl }}">{{ sourceText }}</a> · <a href="{{ campaignData }}">Download campaign data (CSV)</a></p>{% endif %}</div>
+    </div>
+  </section>
+  <section class="sc-band" id="next-steps"><div class="sc-wrap">
+    <h2>Explore related campaigns</h2>
+    <div class="sc-related">
+      <a id="{{ serviceAnchor }}" href="/services/{{ service }}/"><small>Service</small><strong>{{ servicePrompt }}</strong><span>{{ serviceText }} →</span></a>
+      <a href="/case-studies/{{ related }}/"><small>Case study · {{ relatedLabel }}</small><strong>{{ relatedStat }}</strong><span>{{ relatedText }} →</span></a>
+    </div>
+    <div id="{{ toolId }}" class="sc-resources">{% for link in more %}<a href="{{ link[0] }}">{{ link[1] }}</a>{% endfor %}</div>
+  </div></section>
+  <section id="faq" class="sc-band sc-pale"><div class="sc-wrap sc-two">
+    <div><p class="sc-label">Campaign FAQ</p><h2>Questions about {{ category | lower if key == "cyber" else category }}</h2></div>
+    <div class="sc-faq">{% for pair in faq %}<details><summary>{{ pair[0] }}</summary><p>{{ pair[1] }}</p></details>{% endfor %}</div>
+  </div></section>
+  {% if key == "saas" %}
+  {% set ref = bellwetherTestimonial %}
+  <section class="sc-band" id="bellwether-review" aria-labelledby="other-client-title">
+    <div class="sc-wrap sc-two">
+      <div>
+        <p class="sc-label">Client review · {{ ref.company }}</p>
+        <h2 id="other-client-title">What other clients say about CallTeam</h2>
+        <a href="{{ ref.permalink }}" class="sc-review-logo"><img src="/assets/images/experience/bellwether.jpg" loading="lazy" decoding="async" alt="Read the Bellwether Technologies review" width="192" height="68"></a>
+      </div>
+      <figure class="sc-review">
+        <blockquote cite="{{ ref.permalink }}">“{{ ref.opening }}”</blockquote>
+        <figcaption><strong>{{ ref.name }}</strong>, {{ ref.title }}, {{ ref.company }}</figcaption>
+        <a href="{{ ref.permalink }}">Read Ferd’s full review and the Bellwether case study →</a>
+      </figure>
+    </div>
+  </section>
+  {% endif %}
+  <section id="case-about-company" class="sc-band"><div class="sc-wrap sc-two">
+    <div><p class="sc-label">Campaign team</p><h2>About CallTeam</h2>
+      <p>CallTeam is a B2B lead generation agency helping companies in Canada and the U.S. reach buyers through live cold calling, follow-up and appointment setting. {{ about }}</p>
+      <p class="sc-dates">By <a href="/about/">CallTeam</a> · Published <time datetime="{{ originalPublication }}">{{ originalPublication | readableDate }}</time> · Updated <time datetime="{{ modified }}">{{ modified | readableDate }}</time></p>
+    </div>
+    <div class="sc-service"><h3>What our callers handle</h3>
+      {% if key == "cyber" %}<p>We research manufacturers or use your list, leave personal voicemails or approved voicemail drops and document the risk behind each booking. Your dashboard tracks calls and meetings. Each week we review buyer feedback and next steps with you.</p>
+      {% elif key == "fintech" %}<p>We can build a merchant list or work from yours. Live callers handle follow-up, personal voicemails and approved voicemail drops. Your dashboard shows calls and bookings. In weekly reviews we agree which merchant segments to pursue next.</p>
+      {% else %}<p>Bring your account list or have us research it. Callers follow up with personal voicemails or approved voicemail drops. You can see calls and booked demos in your dashboard. We review the feedback together each week and refine the next calls.</p>{% endif %}
+      <nav aria-label="CallTeam services"><a href="/services/b2b-appointment-setting/">Appointment setting</a><a href="/services/outsourced-sdr/">Outsourced SDR</a>{% if key != "fintech" %}<a href="/ai-lead-generation-services/">AI lead generation</a>{% endif %}{% if key != "cyber" %}<a href="/services/ai-gtm/">AI GTM services</a>{% endif %}</nav>
+    </div>
+  </div></section>
+  <section id="case-enquiry" class="sc-band sc-close"><div class="sc-wrap"><h2>{{ cta }}</h2><p>{{ ctasub }}</p>
+    <div class="sc-actions"><a class="sc-btn" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="closing">{{ book }} ↗</a><a href="/b2b-appointment-setting-quote/#quote-builder">Get a written quote →</a></div>
+  </div></section>
+</main>
