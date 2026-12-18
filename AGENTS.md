@@ -84,3 +84,9 @@ For every commercial refresh, buying guide and sales playbook covered by the rel
 ## Script library releases
 
 For every new or upgraded cold calling script, follow [the script upgrade standard](docs/script-upgrades.md). Register the page, preserve the original URL and date, and select evidence, practice material and a tool that fit the buyer. Check visible copy and Markdown, the featured AI directory, mobile and desktop behaviour, copy controls and booking attribution twice. Run npm run build and npm run test:script-upgrades. Never replace an old fingerprint to avoid review.
+
+## Client evidence on commercial pages
+
+On new and refreshed major commercial pages, show recognizable client logos, a measured campaign outcome and an attributed customer quotation with a working source link within the first two screens wherever practical. Put client evidence ahead of awards, technology partners and long explanations. Keep the quick answer, opening research and primary booking action easy to reach. Link each named result to its individual case study. Use approved words and distinguish bookings, attendance, clients and jobs. Keep anonymous research separate from named results.
+
+Before publishing, check desktop and mobile twice. Measure the first client logo, result, quote and source from the page top against two viewport heights. Verify image loading, text wrapping, source links and booking attribution. Record any exception and the reason. Apply this standard as pages come up for work.

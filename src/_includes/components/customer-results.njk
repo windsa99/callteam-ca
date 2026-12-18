@@ -1,0 +1,59 @@
+{% set named = collections.namedCaseStudies | groupby("fileSlug") %}
+{% set csn = named["csn-collision-repair-client-acquisition"][0] %}
+{% set canadian = page.url == "/b2b-lead-generation-canada/" %}
+{% set results = [
+  {study:csn, id:"csn-canada", cold:"csn-cold", name:"CSN Collision", number:"2 new clients", detail:"4 repair jobs in total", quote:csn.data.clientReview.quote, person:csn.data.clientReview.name, role:"CSN Fort Saskatchewan", review:csn.url + "#client-testimonial"},
+  {study:named["bellwether-technologies-outbound-client-acquisition"][0], id:"bellwether-campaign-result", cold:"bellwether-cold", number:"27+ new clients", detail:"in 12 months", quote:bellwetherTestimonial.outcome, person:bellwetherTestimonial.name, role:bellwetherTestimonial.title, review:bellwetherTestimonial.permalink},
+  {study:named["maxwell-realty-canada-appointment-setting"][0], id:"maxwell-campaign-result", cold:"maxwell-cold", number:"36 booked appointments", detail:"in six months", quote:maxwellTestimonial.outcome, person:maxwellTestimonial.name, review:maxwellTestimonial.permalink},
+  {study:named["anytime-fitness-membership-reactivation"][0], id:"anytime-canada-result", number:"27 membership sign-ups", detail:"in six months", copy:"Our callers reached former members of a Calgary club to discuss coming back. Owner Rob F. also used CallTeam to book meetings with employers.", person:"Rob F.", review:anytimeFeedback.permalink},
+  {study:named["mainstreet-research-lead-generation"][0], id:"mainstreet-canada", number:"4+ research deals", detail:"in 90 days", quote:named["mainstreet-research-lead-generation"][0].data.clientReview.quote, person:named["mainstreet-research-lead-generation"][0].data.clientReview.name, review:named["mainstreet-research-lead-generation"][0].url + "#client-testimonial"},
+  {study:named["homelife-realty-lead-reactivation"][0], id:"homelife-canada", number:"36 webinar registrations", detail:"18 follow-up appointments", copy:"Over six months, our callers reconnected with older residential and commercial real estate leads and booked appointments with interested prospects."},
+  {study:named["maxsold-partnership-outreach"][0], id:"maxsold-canada", logo:"/assets/images/experience/maxsold-home.png", number:"17+ auctioneer sign-ups", detail:"in six months", copy:"CallTeam recruited auctioneers for MaxSold. A separate campaign brought in 5+ referral partnerships with estate law firms and trust companies."}
+] %}
+{% macro brand(row) %}
+  {% if row.id == "csn-canada" %}
+    <a class="ct-client-logo" href="{{ row.study.data.client.url }}" target="_blank" rel="noopener"><img src="{{ row.study.data.client.logo }}" alt="Visit CSN Fort Saskatchewan" width="136" height="54"></a>
+  {% else %}
+    <a class="ct-client-logo" href="{{ row.study.url }}" aria-label="Read the {{ row.study.data.client.name }} case study"><img src="{{ row.logo or row.study.data.client.logo }}" alt="{{ row.study.data.client.name }}" width="136" height="54" decoding="async"></a>
+  {% endif %}
+{% endmacro %}
+{% if not canadian %}
+<section class="ct-clients mp-wrap" id="calling-clients">
+  <h2>Companies we’ve worked with</h2>
+  <div>{% for row in results %}{{ brand(row) }}{% endfor %}</div>
+</section>
+<section id="calling-proof" class="mp-section">
+  <div class="mp-wrap">
+    <h2>B2B Cold Calling Results From Real Client Campaigns</h2>
+{% endif %}
+<div class="ct-results">
+  {% for row in results %}
+  {% if canadian or row.cold %}
+  {% set company = row.name or row.study.data.client.name %}
+  <article class="ct-result" id="{{ row.id if canadian else row.cold }}">
+    <div class="ct-result-summary">
+      {{ brand(row) }}
+      <h3>{{ company }}</h3>
+      <p><strong>{{ row.number }}</strong> <span>{{ row.detail }}</span></p>
+    </div>
+    <div class="ct-result-story">
+      {% if row.quote %}
+        <blockquote>“{% if loop.first and canadian %}{{ csn.data.clientReview.outcome }} {% endif %}{{ row.quote }}”</blockquote>
+        <p class="ct-by">{% if loop.first %}<a href="{{ row.review }}">{{ row.person }}</a>{% else %}<strong>{{ row.person }}</strong>{% endif %} · {{ row.role or company }}</p>
+      {% else %}
+        <p>{{ row.copy }}</p>
+      {% endif %}
+      <div class="ct-sources">
+        <a href="{{ row.study.url }}" aria-label="Read the {{ company }} case study">Case study →</a>
+        {% if loop.first %}<a href="{{ row.study.data.reviewSource }}" target="_blank" rel="noopener">Perry’s review on Clutch ↗</a>
+        {% elif row.review %}<a href="{{ row.review }}">{{ row.person }}’s review</a>{% endif %}
+      </div>
+    </div>
+  </article>
+  {% endif %}
+  {% endfor %}
+</div>
+{% if not canadian %}
+  </div>
+</section>
+{% endif %}

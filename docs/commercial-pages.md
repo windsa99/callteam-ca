@@ -41,3 +41,9 @@ A custom layout can identify sections with `data-ct-section` on hero, answer, pr
 Run `npm run build`. After the existing site and AI tests, `npm run check:commercial` reads the built output without modifying it. A BLOCK message gives the route and correction and stops publication. Duplicate titles and research findings also block. REVIEW flags potential issues such as repeated answers, rate discrepancies and selected research figures needing context. Investigate them before release. No automated check establishes factual accuracy, editorial quality or search placement.
 
 Run `npm run test:commercial` against the completed build to test deliberately broken copies in memory. If a check fails, fix the source and rebuild. Keep the previous successful release serving until the replacement passes.
+
+## Client evidence on commercial pages
+
+On new and refreshed major commercial pages, show recognizable client logos, a measured campaign outcome and an attributed customer quotation with a working source link within the first two screens wherever practical. Put client evidence ahead of awards, technology partners and long explanations. Keep the quick answer, opening research and primary booking action easy to reach. Link each named result to its individual case study. Use approved words and distinguish bookings, attendance, clients and jobs. Keep anonymous research separate from named results.
+
+Before publishing, check desktop and mobile twice. Measure the first client logo, result, quote and source from the page top against two viewport heights. Verify image loading, text wrapping, source links and booking attribution. Record any exception and the reason. Apply this standard as pages come up for work.

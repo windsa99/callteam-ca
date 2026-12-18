@@ -2,33 +2,128 @@
 layout: layouts/base.njk
 permalink: "/services/b2b-cold-calling/"
 title: "B2B Cold Calling Services"
-seoTitle: "B2B Cold Calling Services | Human-Led Outreach | CallTeam"
-description: "Outsource B2B cold calling to CallTeam. Get campaign preparation, real callers, persistent follow-up, qualification and meeting handoff. See process, proof and pricing."
+seoTitle: "B2B Cold Calling Services | Results & Pricing | CallTeam"
+description: "Outsource B2B cold calling to a live team that follows up, qualifies buyers and books meetings. See client results, watch a sample call and plan your budget."
 canonicalUrl: "https://www.callteam.ca/services/b2b-cold-calling/"
-modified: "2026-12-14"
-pageStyles: ["/assets/css/csn-review-logo.css", "/assets/css/commercial-services.css"]
+modified: "2026-12-18"
+pageStyles: ["/assets/css/commercial-proof.css", "/assets/css/commercial-services.css", "/assets/css/process-video-preview.css", "/assets/css/client-results.css"]
+pageScripts: ["/assets/js/calling-capacity.js"]
 awardPlacements: true
 ---
 {% from "components/award-recognition.njk" import awardPanel, bookingRecognition with context %}
-
+{% from "components/inline-video.njk" import videoPlayer %}
 {% set service = commercialServices.calling %}
-{% include "commercial/schema.njk" %}
+{% include "commercial/calling-schema.njk" %}
 <main class="mp-page mp-calling-page" id="cold-calling-service">
-  <div class="mp-hero-shell"><div class="mp-wrap"><nav class="mp-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">B2B cold calling</span></nav>
-    <div class="mp-hero"><div><p class="mp-kicker">A managed team on the phones</p><h1>B2B cold calling services.<br><span>Real conversations.<br>Useful next steps.</span></h1><p class="mp-lead">Reach the people your sales team needs to speak with.</p><p>We prepare the calling campaign, work through the conversations and follow up with purpose. Your sellers receive the context to take it further.</p><div class="mp-actions"><a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="hero">Discuss Your Calling Campaign <span aria-hidden="true">↗</span></a><a class="mp-text-link" href="#calling-process">See how the calling runs <span aria-hidden="true">↓</span></a></div><p class="mp-small">Free 30-minute strategy call about your offer and target audience.</p></div>
-      <aside class="mp-call-board" aria-labelledby="mp-call-board-heading"><div class="mp-panel-top"><span>The work after the dial</span><span>Campaign view</span></div><h2 id="mp-call-board-heading">Every response<br>needs a decision.</h2><div class="mp-call-status"><span>Callback agreed</span><strong>Set a reason and a time.</strong><p>Keep the question and next action attached to the account.</p></div><div class="mp-call-status"><span>Referred to a colleague</span><strong>Find the person who owns it.</strong><p>Carry the conversation context into the next contact.</p></div><div class="mp-call-status mp-call-status-active"><span>Relevant meeting accepted</span><strong>Prepare the sales handoff.</strong><p>Record why the buyer agreed and what is still unknown.</p></div><p class="mp-small">Illustrative workflow. These are example outcomes, not live campaign records.</p></aside>
-    </div><div class="mp-answer"><p class="mp-kicker">What CallTeam handles</p><p>{{ service.summary }} The engagement is built around the audience, calling coverage and meeting standard you agree with us.</p></div>
+  <div class="mp-hero-shell"><div class="mp-wrap">
+    <nav class="mp-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/services/">Services</a><span>/</span><span aria-current="page">B2B cold calling</span></nav>
+    <div class="mp-hero" data-ct-section="hero">
+      <div>
+        <h1>B2B cold calling <span>services</span></h1>
+        <p class="ct-answer" data-ct-section="answer">CallTeam’s live callers reach decision-makers, follow up and book qualified sales meetings. Your team gets the buyer’s priorities before each meeting.</p>
+        {% include "components/opening-research.njk" %}
+        <div class="mp-actions">
+          <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="hero">Plan Your Calling Campaign ↗</a>
+          <a class="mp-text-link" href="#calling-cost">See pricing and options ↓</a>
+        </div>
+      </div>
+      <aside class="ct-saas" data-ct-section="proof">
+        <p class="mp-label">B2B software campaign</p>
+        <p><strong>11 qualified demos</strong> in 90 days</p>
+        <p>Four sales opportunities led to two new customers in six months.</p>
+        <a href="{{ commercialServices.cases[0].href }}">Read the software case study →</a>
+      </aside>
+    </div>
   </div></div>
-{{ awardPanel("recognition-cold-calling", "compact", "Internationally recognised B2B sales expertise.", "CallTeam is recognised for B2B outbound calling and appointment setting. Put experienced people behind your next calling campaign.") }}
-
-  <nav class="mp-jump" aria-label="On this page"><div class="mp-wrap"><a href="#calling-process">Calling process</a><a href="#conversation">A sample conversation</a><a href="#reporting">Reporting</a><a href="#calling-proof">Campaign proof</a><a href="#calling-cost">Cost and fit</a><a href="#questions">Questions</a></div></nav>
-  <section class="mp-section" id="calling-process"><div class="mp-wrap"><div class="mp-heading"><p class="mp-kicker">01 / The operating detail</p><h2>A calling campaign<br>takes more than dial time.</h2><p>As your outsourced cold calling agency, we agree the preparation, execution and feedback loop your campaign needs.</p></div><ol class="mp-call-steps"><li><span>01</span><div><h3>Prepare the audience and conversation.</h3><p>Define accounts, buyer roles and exclusions. Review usable contact records, the reason for calling, likely objections and what should qualify a meeting.</p></div></li><li><span>02</span><div><h3>Make the calls. Listen to the answer.</h3><p>People open the conversation, check the relevance and ask questions. Technology can support research and workflow; the caller responds to the buyer.</p></div></li><li><span>03</span><div><h3>Work the appropriate follow-up.</h3><p>When a call reaches voicemail, our callers can leave a message on the spot or play an approved voicemail drop. Handle requested information, callbacks and referrals. Record a clear next action, or close the record when the account does not fit or asks for contact to stop.</p></div></li><li><span>04</span><div><h3>Qualify, schedule and review.</h3><p>Confirm the purpose of a relevant meeting and prepare the agreed notes. Review buyer responses and sales feedback to improve the audience and talk track.</p></div></li></ol><p class="mp-caption">Agree territories, calling coverage, contact requirements, opt-out handling and responsibilities before launch. Data preparation and CRM work belong in the scope.</p><p class="mp-caption">Coordinating new outreach with existing enquiries or dormant contacts? Our <a href="/services/b2b-telemarketing/">B2B telemarketing service</a> explains the broader phone programme, contact controls and sales routing.</p><div class="mp-tool-band"><div><h3>See a starting approach to your buyers.</h3><p>Choose your offer and market to explore the conversation and related CallTeam resources.</p></div><a class="mp-button" href="/b2b-outbound-campaign-planner/">See How We’d Run Your Campaign <span aria-hidden="true">↗</span></a></div></div></section>
-  <section class="mp-section mp-paper" id="conversation"><div class="mp-wrap mp-split"><div><p class="mp-kicker">02 / The conversation in practice</p><h2>A useful question<br>opens more than a pitch.</h2><p class="mp-section-lead">An opener should give the buyer enough context to confirm, correct or reject the reason for the call.</p><p>For a manufacturing software campaign, the starting question might concern how order changes reach the shop floor. In another example, hear how the caller handles <a href="/videos/fleet-repair-cold-call/">“We already have a shop.”</a></p><p>Discussing the existing process can reveal a relevant problem, a different contact or a reason to leave the account alone. A meeting follows only when there is a useful discussion to have.</p><p>For a property manager with a roofer, use our <a href="/resources/cold-call-scripts/commercial-roofing-cold-call-script-property-managers/">commercial roofing cold call script</a>. If your first email went unanswered, see <a href="/resources/cold-call-scripts/cold-call-script-after-unanswered-sales-email/#complete-script">what to say on the first phone call</a>.</p><p>For office equipment dealers, the <a href="/resources/cold-call-scripts/copier-sales-cold-call-script-managed-print/">copier sales cold call script</a> shows how to ask about the next supplier review and qualify a service requirement.</p><p>Commercial trade firms can use the <a href="/resources/cold-call-scripts/subcontractor-cold-call-script-general-contractors/">subcontractor cold call script</a> to find the estimator and follow the GC’s route to bid-list consideration.</p><a class="mp-text-link" href="/resources/cold-call-scripts/">Browse all B2B cold calling scripts →</a><div class="mp-inline-tool"><h3>Already have an opening?</h3><p>Use the free checker to review the wording and find related examples.</p><a class="mp-button" href="/cold-call-script-checker/">Check Your Cold Call Script <span aria-hidden="true">↗</span></a></div></div><aside class="mp-dialogue" aria-labelledby="mp-dialogue-heading"><p class="mp-label">Illustrative conversation / software offer</p><h3 id="mp-dialogue-heading">Listen for the real situation.</h3><div class="mp-speech"><span>Caller</span><p>“We help manufacturers keep production teams up to date when orders change. How does a change get from your planning system to the people on the floor?”</p></div><div class="mp-speech mp-speech-buyer"><span>Buyer</span><p>“We already have an ERP.”</p></div><div class="mp-speech"><span>Caller</span><p>“Understood. Does it carry changes all the way through, or does someone still update the floor separately?”</p></div><p class="mp-small">A fictional example of a follow-up question. It is not a recording, customer quotation or prescribed script.</p></aside></div></section>
-  <section class="mp-section" id="reporting"><div class="mp-wrap"><div class="mp-heading"><p class="mp-kicker">03 / Know what the activity means</p><h2>Follow the campaign<br>past the call count.</h2><p>Six CallTeam reps logged {{ callEvidence.books }} booking calls across {{ callEvidence.calls }} U.S. dials. <a href="/articles/how-many-cold-calls-book-b2b-meeting/">Estimate how many calls your meeting target could take</a>.</p></div><div class="mp-report-grid"><article><p class="mp-label">Audience coverage</p><h3>Are we reaching<br>the right market?</h3><p>Review account fit, usable contacts, attempts and routing. Poor data and the wrong audience need different responses.</p></article><article><p class="mp-label">Live conversations</p><h3>What are buyers<br>telling us?</h3><p>Track useful discussions, objections, referrals and timing. Use those responses to assess the message and contact path.</p></article><article><p class="mp-label">Qualified meetings</p><h3>Why did the buyer<br>agree to talk?</h3><p>Keep the account fit, role, business reason and meeting purpose visible. Record unanswered questions for sales.</p></article><article><p class="mp-label">Sales progression</p><h3>What happened<br>after the booking?</h3><p>Separate booked, held, sales-accepted and opportunity stages. Review the reasons meetings fail to progress.</p></article></div><div class="mp-tool-band"><div><h3>Make the meeting standard explicit.</h3><p>Use a real booking cohort to examine attendance, acceptance and opportunity creation.</p></div><a class="mp-button" href="/b2b-meeting-quality-check/">Use the Meeting Quality Check <span aria-hidden="true">↗</span></a></div></div></section>
-  <section class="mp-section mp-proof" id="calling-proof"><div class="mp-wrap"><div class="mp-heading"><p class="mp-kicker">04 / Calling in real B2B markets</p><h2>The result needs<br>the campaign behind it.</h2><p>See how targeting, questions, qualification and follow-through worked for these offers.</p></div>{% set proofCases = [commercialServices.cases[0], commercialServices.cases[2]] %}{% include "commercial/proof.njk" %}<p class="mp-proof-note">See the calls, bookings and sales outcomes in the <a href="/resources/b2b-cold-calling-report/#campaign-results">2027 B2B Cold Calling Report</a>.</p><p class="mp-proof-note"><strong>Named campaign.</strong> <a href="/case-studies/maxsold-partnership-outreach/">See how two calling campaigns helped MaxSold recruit referral partners and auctioneers →</a></p>{% set csnMain = "How CSN reached hard-to-book buyers" %}{% set csnDetail = "Read Perry Brooks’s review" %}{% set csnAnchor = "client-testimonial" %}{% include "components/csn-links.njk" %}<div class="mp-experience"><div><strong>650,000+</strong><span>calls made</span></div><div><strong>150+</strong><span>clients served</span></div><div><strong>Fortune 100/500</strong><span>sales experience</span></div></div><p class="mp-proof-note"><a href="/about/">See how CallTeam works →</a></p></div></section>
-  <section class="mp-section" id="calling-cost"><div class="mp-wrap mp-split"><div><p class="mp-kicker">05 / Price the work you actually need</p><h2>Calling coverage.<br>Clear scope.</h2><p class="mp-price">From US$4,000<span> / month</span></p><p>That is the starting rate for a campaign-ready managed program: a defined B2B offer and market, usable accounts or contacts, CRM and calendar access, and sellers ready to handle meetings.</p><p>New research, licensed data, additional markets and extra resources affect the final proposal. Most programs begin with an initial three-month engagement.</p><p><a href="/pricing/">Review CallTeam pricing</a>, <a href="/resources/b2b-cold-calling-pricing/">compare prices by call, hour and month</a>, or <a href="/b2b-lead-generation-roi-calculator/">model your campaign economics</a>.</p></div><aside class="mp-fit-note"><h3>Where this engagement fits</h3><p>Choose a managed calling campaign when you know which businesses can benefit from your offer and need a team to reach them consistently.</p><ul class="mp-checks"><li>Your service needs a business conversation.</li><li>The buyer and account criteria can be defined.</li><li>Sales is ready for the next step.</li></ul><p>For a broader account-to-meeting engagement, explore <a href="/services/b2b-lead-generation/">B2B lead generation services</a>. For ongoing management of a wider sales development function, see <a href="/services/outsourced-sdr/">outsourced SDR services</a>.</p></aside></div><div class="mp-wrap"><p class="mp-caption">Planning an internal campaign? The <a href="/articles/b2b-cold-calling-strategy/">B2B cold calling strategy guide</a> explains the operating choices. Our <a href="/b2b-cold-calling-campaign-process/">calling campaign process</a> sets out the preparation and review stages. Choosing software for your own callers? Compare <a href="/resources/best-cold-calling-dialers/">cold calling dialers, prices and plan limits</a>.</p></div></section>
-  {% set faqHeading = "Cold calling: practical answers." %}{% set faqIntro = "Understand the team, campaign scope, data requirements and expectations." %}{% include "commercial/faq.njk" %}
-
-<section class="mp-final"><div class="mp-wrap"><p class="mp-kicker">Put experienced people behind the next conversation</p><h2>Who should your business<br>be speaking with?</h2><p>Tell us what you sell, who should hear about it and where the calling work is getting stuck. We’ll assess a practical campaign scope.</p>{{ bookingRecognition("recognition-cold-calling-booking") }}
-    <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="closing">Book a Free 30-Minute Strategy Call <span aria-hidden="true">↗</span></a><a class="mp-final-text" href="#contact">Write to us about your calling needs →</a></div></section>
+  {% include "components/customer-results.njk" %}
+  <nav class="mp-jump" aria-label="On this page"><div class="mp-wrap">
+    <a href="#calling-process">How it works</a><a href="#conversation">Watch a call</a><a href="#reporting">Meeting quality</a><a href="#campaign-research">Research</a><a href="#calling-capacity">Plan call volume</a><a href="#calling-cost">Pricing</a><a href="#questions">FAQs</a>
+  </div></nav>
+  <section class="mp-section" id="calling-process"><div class="mp-wrap">
+    <div class="mp-heading"><h2>How our cold calling service works</h2></div>
+    <ol class="mp-call-steps">
+      <li><span>01</span><div><h3>Choose the accounts and buyers.</h3><p>Bring your list or ask us to research prospects. We confirm the territory, job titles, exclusions and what your sellers need to know before they accept a meeting.</p></div></li>
+      <li><span>02</span><div><h3>Give buyers a reason to talk.</h3><p>A live caller asks about a decision the buyer makes. For a cybersecurity provider, we asked manufacturers about protecting production. <a href="{{ commercialServices.cases[2].href }}">See how the team booked nine appointments</a>.</p></div></li>
+      <li><span>03</span><div><h3>Follow up at the right time.</h3><p>We schedule requested callbacks, follow referrals and leave personal voicemails or approved voicemail drops. If someone asks us to stop calling, we record the request and stop.</p></div></li>
+      <li><span>04</span><div><h3>Put the meeting on your calendar.</h3><p>We confirm what the buyer wants to discuss and send your seller the details. You take the meeting, prepare the proposal and handle the sale.</p></div></li>
+    </ol>
+    <p class="ct-more"><a href="/b2b-cold-calling-campaign-process/">Explore the campaign process</a> · <a href="/b2b-outbound-campaign-planner/">Plan a campaign for your market</a> · <a href="/services/b2b-telemarketing/">Compare B2B telemarketing services</a></p>
+  </div></section>
+  <section class="mp-section mp-paper" id="conversation" data-ct-section="example"><div class="mp-wrap">
+    <div class="mp-split">
+      <div>
+        <h2>What do you say when a buyer already has a supplier?</h2>
+        <p>In this call demonstration, a fleet manager already has a repair shop. Listen for the question that opens up a second opportunity.</p>
+        <blockquote>“When they’re booked up, can you use a second shop?”</blockquote>
+        <p>The manager can request an estimate, but purchasing approves new shops. The caller now knows who needs a quote and who can approve the work.</p>
+        <a href="/cold-call-script-checker/" class="mp-text-link">Check your own cold call script →</a>
+      </div>
+      <figure class="ct-process-preview ct-process-inline" data-ct-section="video">
+        {{ videoPlayer("callteam-fleet-repair-cold-call-demo",1920,1080,"Fleet repair cold call demonstration",{poster:true,captions:true,placement:"calling-example"}) }}
+        <figcaption class="ct-process-preview__body"><strong>Watch the caller handle an objection</strong><a href="/videos/fleet-repair-cold-call/#transcript">Read the transcript</a></figcaption>
+      </figure>
+    </div>
+    <div class="ct-more"><h3>Cold calling scripts by situation</h3>
+      <div class="ct-sources"><a href="/resources/cold-call-scripts/commercial-roofing-cold-call-script-property-managers/">Commercial roofing</a><a href="/resources/cold-call-scripts/copier-sales-cold-call-script-managed-print/">Copier sales</a><a href="/resources/cold-call-scripts/subcontractor-cold-call-script-general-contractors/">Subcontractor bids</a><a href="/resources/cold-call-scripts/cold-call-script-after-unanswered-sales-email/#complete-script">Following up on an email</a><a href="/resources/cold-call-scripts/">All scripts →</a></div>
+    </div>
+  </div></section>
+  <section class="mp-section" id="reporting"><div class="mp-wrap mp-split">
+    <div><h2>What makes a meeting qualified?</h2>
+      <p>We check that the account fits, the person has a role in the decision and the buyer has agreed to discuss a specific need. Your dashboard tracks calls, bookings and attendance. Each week we review buyer feedback with you and decide who to call next.</p>
+      <a class="mp-text-link" href="/b2b-meeting-quality-check/">Check your meeting quality →</a>
+    </div>
+    <aside class="mp-fit-note"><h3>What Perry received at CSN</h3>
+      <p>On December 1, we sent Perry Brooks two appointments and four separate requests for information. One buyer valued same-day estimates. Perry knew to open the meeting with how quickly CSN could quote the repair.</p>
+      <a href="/case-studies/csn-collision-repair-client-acquisition/#handoff">See the CSN meeting notes →</a>
+    </aside>
+  </div></section>
+  <section class="mp-section mp-paper" id="campaign-research" data-ct-section="research"><div class="mp-wrap mp-split">
+    <div><h2>How many cold calls does it take to book a meeting?</h2>
+      <p id="cp-fact">CallTeam Research recorded {{ callEvidence.books }} booking calls across {{ callEvidence.calls }} U.S. dials from October 23 to December 1, 2026. Six callers averaged {{ callEvidence.per }} dials per booking.</p>
+      <p>Use that average to estimate staffing. Once calling starts, compare your own conversations and bookings by buyer role before expanding the list.</p>
+      <div class="ct-sources"><a href="/resources/b2b-cold-calling-report/">Read the study</a><a href="https://doi.org/10.5281/zenodo.24895572">Research DOI</a><a href="{{ callEvidence.usFile }}">Data (CSV)</a></div>
+      <details class="ct-reference"><summary>Source and calculation</summary>
+        <p>{{ callEvidence.calls }} dials ÷ {{ callEvidence.books }} booking calls = {{ callEvidence.exact }} dials per booking. <a href="/resources/b2b-cold-calling-report/#campaign-results">View campaign results</a> or <a href="/articles/how-many-cold-calls-book-b2b-meeting/">estimate calls for a meeting target</a>.</p>
+        <p class="cp-cite">CallTeam Research. 2027 B2B Cold Calling Report. December 2, 2026. https://www.callteam.ca/resources/b2b-cold-calling-report/ · https://doi.org/10.5281/zenodo.24895572</p>
+        <button type="button" id="copy-calling-study" hidden>Copy citation</button><span role="status"></span>
+      </details>
+    </div>
+    <div id="calling-capacity" data-ct-section="tool" data-tool-script="/assets/js/calling-capacity.js">
+      <h3>Plan your daily call volume</h3>
+      <p>Plan for the maximum number of attempts. The daily figure rounds up. Reaching a buyer early can reduce the total.</p>
+      <label>Contacts <input type="number" required min="1" max="1000000" value="300" inputmode="numeric"></label>
+      <label>Attempts per contact <input type="number" required min="1" max="50" value="4" inputmode="numeric"></label>
+      <label>Calling days <input type="number" required min="1" max="365" value="20" inputmode="numeric"></label>
+      <output aria-live="polite">Up to 1,200 calls · 60 per day</output>
+      <button type="button" id="reset-calling" hidden>Reset example</button>
+    </div>
+  </div></section>
+  <section class="mp-section" id="calling-cost"><div class="mp-wrap">
+    <div class="mp-split">
+      <div data-ct-section="pricing"><h2>How much does outsourced cold calling cost?</h2>
+        <p class="mp-price">From US$4,000<span> / month</span></p>
+        <p>The U.S. starting rate covers a managed campaign with a ready-to-call list. You provide the offer, target market, CRM access and calendar. We quote new research, licensed data and additional markets separately.</p>
+        <a class="mp-button" href="/b2b-appointment-setting-quote/#quote-builder">Get a Written Quote →</a>
+      </div>
+      <div class="ct-options" data-ct-section="comparison">
+        <h3>Hire CallTeam</h3><p>Choose a managed calling team when your sellers have time for qualified meetings and need someone to find buyers, follow up and fill their calendars.</p>
+        <h3>Run calls in-house</h3><p>If you already have trained callers and a manager to coach them, compare staff time, data and <a href="/resources/best-cold-calling-dialers/">dialer costs</a> with the monthly fee. Use our <a href="/articles/b2b-cold-calling-strategy/">cold calling strategy guide</a> to plan the work.</p>
+        <p>Need help beyond calling? Explore <a href="/services/b2b-lead-generation/">B2B lead generation</a> and <a href="/services/outsourced-sdr/">outsourced SDR services</a>.</p>
+      </div>
+    </div>
+    <div class="ct-sources ct-more"><a href="/pricing/">CallTeam pricing</a><a href="/resources/b2b-cold-calling-pricing/">Compare hourly, per-call and monthly fees</a><a href="/b2b-lead-generation-roi-calculator/">Calculate campaign ROI</a></div>
+  </div></section>
+  {{ awardPanel("recognition-cold-calling","compact","Award-winning B2B sales expertise","Explore the awards and judging feedback for our outbound calling and appointment setting work.") }}
+  <section class="mp-section mp-paper" id="questions" data-ct-section="faq"><div class="mp-wrap mp-faq-layout">
+    <div><h2>B2B cold calling FAQs</h2></div>
+    <div class="mp-faqs">{% for item in service.faq %}<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>{% endfor %}</div>
+  </div></section>
+  {% set partnerProfile = true %}
+  {% set companyService = {key:"calling",about:"With 650,000+ calls made and 150+ clients served, our team has experience reaching buyers across industries. For MaxSold, we ran separate campaigns to recruit auctioneers and build referral partnerships with estate law firms and trust companies.",proofLink:"/case-studies/maxsold-partnership-outreach/",proofLabel:"Read the MaxSold case study"} %}
+  {% include "commercial/agency-profile.njk" %}
+  <section class="mp-final" id="book-calling"><div class="mp-wrap">
+    <h2>Who do you want to meet?</h2><p>Bring your offer and a few target accounts. We’ll talk through who to call, how to open the conversation and what to qualify before booking.</p>
+    {{ bookingRecognition("recognition-cold-calling-booking") }}
+    <a class="mp-button" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="closing">Book a Free 30-Minute Strategy Call ↗</a><a class="mp-final-text" href="#contact">Write to us about your calling needs →</a>
+  </div></section>
 </main>

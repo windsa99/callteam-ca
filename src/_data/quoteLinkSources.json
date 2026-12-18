@@ -1,4 +1,8 @@
 {
+  "/services/b2b-cold-calling/": {
+    "name": "B2B cold calling services",
+    "links": [{"id":"cold-calling-scope","placement":"Calling campaign pricing","within":"#calling-cost"}]
+  },
   "/case-studies/csn-collision-repair-client-acquisition/": {
     "name": "CSN collision repair case study",
     "links": [{"id":"csn-repair-quote","placement":"Case study closing","within":".cta-band"}]

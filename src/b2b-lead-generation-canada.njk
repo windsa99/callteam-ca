@@ -6,16 +6,14 @@ seoTitle: "B2B Lead Generation Services in Canada | Pricing & Budget Planner"
 description: "Explore B2B lead generation and appointment setting in Canada. Estimate your 90-day budget in CAD and see what CallTeam booked for Canadian clients."
 canonicalUrl: "https://www.callteam.ca/b2b-lead-generation-canada/"
 contentLanguage: "en-CA"
-modified: "2026-12-16"
-pageStyles: ["/assets/css/csn-review-logo.css", "/assets/css/commercial-proof.css", "/assets/css/commercial-services.css", "/assets/css/market-services.css", "/assets/css/process-video-preview.css", "/assets/css/canada-lead-generation.css", "/assets/css/written-quote.css"]
-pageScripts: ["/assets/js/canadian-campaign-budget.js", "/assets/js/written-quote.js"]
+modified: "2026-12-18"
+pageStyles: ["/assets/css/commercial-proof.css", "/assets/css/commercial-services.css", "/assets/css/market-services.css", "/assets/css/process-video-preview.css", "/assets/css/canada-lead-generation.css", "/assets/css/written-quote.css", "/assets/css/client-results.css"]
+pageScripts: ["/assets/js/canadian-campaign-budget.js", "/assets/js/canada-sections.js", "/assets/js/written-quote.js"]
 awardPlacements: true
 ---
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set service = marketServices.canada %}
 {% set nomination = canadianChoiceAward2027 %}
-{% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
-{% set mainstreet = cases["mainstreet-research-lead-generation"][0] %}
 {% include "commercial/market-schema.njk" %}
 <main class="mp-page mp-market-page" id="canada-lead-generation">
   <div class="mp-hero-shell">
@@ -30,7 +28,7 @@ awardPlacements: true
           <h1>B2B lead generation <span>services in Canada</span></h1>
           <div class="canada-quick-answer" data-ct-section="answer">
             <strong>Quick answer</strong>
-            <p>CallTeam is a Canadian B2B lead generation agency based in Calgary, Alberta. Our team makes live cold calls, follows up, qualifies buyers and books sales meetings. We can call your prospects or build a list for your market.</p>
+            <p>CallTeam is a Calgary-based B2B lead generation agency. We call, qualify and book meetings across Canada using your list or one we build.</p>
           </div>
           {% include "components/opening-research.njk" %}
           <div class="mp-actions">
@@ -51,8 +49,9 @@ awardPlacements: true
 
   <div class="mp-wrap canada-layout">
     <nav class="canada-rail" aria-label="On this page">
+      <button type="button" class="ct-rail-toggle" aria-expanded="false" aria-controls="canada-sections" hidden>On this page</button>
       <p>On this page</p>
-      <ul>
+      <ul id="canada-sections">
         <li><a href="#canada-proof">Campaign results</a></li>
         <li><a href="#canadian-budget-planner">Pricing and budget planner</a></li>
         <li><a href="#canadian-targeting">Services</a></li>
@@ -68,52 +67,13 @@ awardPlacements: true
           <div class="mp-heading">
             <h2>Canadian campaign results</h2>
           </div>
-          <div class="mp-proof-grid canada-proof-grid">
-            <article class="mp-case canada-result-feature" data-ct-section="research">
-              <p class="mp-label">Canadian fleet repair</p>
-              <h3>30 meetings booked, 14 confirmed held</h3>
-              <p id="cp-fact">CallTeam Research recorded {{ callEvidence.outbound }} outbound bookings from {{ callEvidence.tries }} attempts for one Alberta fleet repair campaign in November 2026.</p>
-              <p>Inbound responses brought the total to {{ callEvidence.abTotal }}. Check the attendance date before comparing bookings with meetings held.</p>
-              <a href="/resources/canadian-b2b-cold-calling-report/">Canadian cold calling report</a> · <a href="https://doi.org/10.5281/zenodo.24771557">Research DOI</a> · <a href="{{ callEvidence.abFile }}">Data (CSV)</a>
-            </article>
-            <article class="mp-case" id="bellwether-campaign-result">
-              <p class="mp-label">Bellwether Technologies</p>
-              <h3>27+ new clients in 12 months</h3>
-              <p>{{ bellwetherTestimonial.name }} says Bellwether brought CallTeam back for national campaigns and seasonal work.</p>
-              <a href="{{ bellwetherTestimonial.permalink }}">{{ bellwetherTestimonial.label }}</a>
-            </article>
-            <article class="mp-case" id="maxwell-campaign-result">
-              <p class="mp-label">MaxWell Realty Canada</p>
-              <h3>36 appointments booked in six months</h3>
-              <p>{{ maxwellTestimonial.name }} says his team closed deals from those appointments within the first 30 days.</p>
-              <a href="{{ maxwellTestimonial.permalink }}">{{ maxwellTestimonial.label }}</a>
-            </article>
-            <article class="mp-case" id="anytime-canada-result">
-              <p class="mp-label">Anytime Fitness in Calgary</p>
-              <h3>27 membership sign-ups in six months</h3>
-              <p>Former members rejoined after calls from our team. Club owner Rob F. also used CallTeam for meetings with employers.</p>
-              <a href="{{ anytimeFeedback.permalink }}">{{ anytimeFeedback.label }}</a>
-            </article>
-            <article class="mp-case">
-              <p class="mp-label">Mainstreet Research</p>
-              <h3>4+ new research deals in 90 days</h3>
-              <p>We called organizations that commission research. Calls focused on the questions buyers wanted answered.</p>
-              <a href="{{ mainstreet.url }}#client-testimonial">Read {{ mainstreet.data.clientReview.name }}’s review</a>
-            </article>
-            <article class="mp-case">
-              <p class="mp-label">MaxSold</p>
-              <h3>17+ auctioneer sign-ups in six months</h3>
-              <p>A separate campaign developed 5+ referral partnerships with estate law firms and trust companies.</p>
-              <a href="/case-studies/maxsold-partnership-outreach/">See both MaxSold campaigns</a>
-            </article>
-            <article class="mp-case">
-              <p class="mp-label">HomeLife Realty</p>
-              <h3>36 webinar registrations and 18 follow-up appointments</h3>
-              <p>We called older residential and commercial leads over six months.</p>
-              <a href="/case-studies/homelife-realty-lead-reactivation/">See the HomeLife follow-up campaign</a>
-            </article>
-          </div>
-          <aside id="csn-canada" aria-label="CSN client review">{% include "components/csn-review-logo.njk" %}<a class="csn-review-link" href="/case-studies/csn-collision-repair-client-acquisition/#client-testimonial">Read Perry Brooks’s review of the CSN collision repair campaign →</a></aside>
+          {% include "components/customer-results.njk" %}
+          <aside id="canada-research" data-ct-section="research">
+            <h3>Canadian cold calling research</h3>
+            <p id="cp-fact">In November 2026, CallTeam Research tracked {{ callEvidence.outbound }} outbound bookings from {{ callEvidence.tries }} attempts in a separate, unnamed Alberta fleet repair campaign.</p>
+            <p>Including inbound responses, the campaign produced {{ callEvidence.abTotal }} bookings. We confirmed that {{ callEvidence.abHeld }} meetings had taken place by the reporting date. Check attendance before estimating your cost per meeting.</p>
+            <div class="ct-sources"><a href="/resources/canadian-b2b-cold-calling-report/">Canadian cold calling report</a><a href="https://doi.org/10.5281/zenodo.24771557">Research DOI</a><a href="{{ callEvidence.abFile }}">Data (CSV)</a></div>
+          </aside>
           <div class="canada-award">
             <img src="{{ nomination.image }}" width="{{ nomination.imageWidth }}" height="{{ nomination.imageHeight }}" alt="" loading="lazy" decoding="async">
             <div>
