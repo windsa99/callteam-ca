@@ -58,7 +58,7 @@ add('/resources/nooks-alternatives/',us,
   e.after+' of '+e.books+' U.S. booking calls followed a missed attempt.',
   'Check whether a rep can see the earlier attempt when the prospect calls back.');
 add('/case-studies/financial-services-appointment-setting/',solo,
-  'a separate U.S. study tracked '+e.solo+' dials through to '+e.qualified+' qualified opportunities. Use the checklist to prepare each handoff.');
+  'a separate U.S. study tracked '+e.solo+' dials through to '+e.qualified+' qualified opportunities.');
 add('/resources/instantly-vs-smartlead/',solo,
   'one phone campaign recorded '+e.flags+' bookings and '+e.held+' meetings held.',
   'When your team calls an interested email prospect, track whether the meeting happens.');

@@ -19,7 +19,7 @@ pageStyles: ["/assets/css/confidential-study.css"]
    "publisher":{"@id":"{{ site.organizationId }}"},"datePublished":"{{ originalPublication }}","dateModified":"{{ modified }}",
    "image":{"@type":"ImageObject","url":"{{ socialImage }}","width":1200,"height":630},
    "about":[{"@type":"Thing","name":{{ category | json | safe }}},{% if handling %}{"@type":"Service","name":{{ serviceText | json | safe }},"url":"{{ site.url }}/services/{{ service }}/","provider":{"@id":"{{ site.organizationId }}"}}{% else %}{"@type":"Thing","name":{{ topic | json | safe }}}{% endif %}],
-   {% if key != "cyber" and key != "lending" %}"citation":["{{ site.url }}{{ sourceUrl }}","{{ site.url }}{{ campaignData }}"],{% endif %}
+   {% if key == "analyst" %}"citation":["{{ site.url }}{{ sourceUrl }}","https://doi.org/10.5281/zenodo.25132839"],{% elif key != "cyber" and key != "lending" and key != "workforce" %}"citation":["{{ site.url }}{{ sourceUrl }}","{{ site.url }}{{ campaignData }}"],{% endif %}
    "inLanguage":"en"},
   {"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[
     {"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},
@@ -31,14 +31,18 @@ pageStyles: ["/assets/css/confidential-study.css"]
 </script>
 <main class="study" id="study-{{ key }}">
   <div class="sc-wrap">
-    <nav class="sc-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/case-studies/">Case studies</a><span>/</span><span aria-current="page">{{ topic }}</span></nav>
+    <nav{% if octoberStudy %} id="main"{% endif %} class="sc-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/case-studies/">Case studies</a><span>/</span><span aria-current="page">{{ topic }}</span></nav>
     <section aria-labelledby="case-title" class="sc-hero">
       <div>
-        <p class="sc-label">{{ category }} · Case study</p>
+        <p{% if octoberStudy %} id="page-title"{% endif %} class="sc-label">{{ category }} · Case study</p>
         <h1 id="case-title">{{ head }} <span>{{ highlight }}</span></h1>
         <p class="sc-intro">{{ intro }}</p>
         <div class="sc-actions"><a class="sc-btn" href="#campaign-results">View campaign results <span aria-hidden="true">↓</span></a><a href="/services/{{ service }}/">{{ serviceText }} →</a></div>
-        {% if key == "lending" %}
+        {% if key == "analyst" %}
+        {% set opening = openingResearch[page.url] %}<p class="sc-note" data-ct-opening><a href="{{ opening.report }}">According to CallTeam Research</a>, {{ opening.finding }}</p>
+        {% elif key == "workforce" %}
+        <p class="sc-note"><a href="#approach">See the question about shift coverage →</a></p>
+        {% elif key == "lending" %}
         <p class="sc-note">2 customers from 8 meetings · 25% conversion</p>
         {% elif key != "cyber" %}
         <p class="sc-note"><a href="{{ sourceUrl }}">According to CallTeam Research</a>, {{ evidence | replace("According to CallTeam Research, ","") }}{% if key == "fintech" %} <a href="{{ campaignData }}">View the data (CSV)</a>{% endif %}</p>
@@ -54,6 +58,9 @@ pageStyles: ["/assets/css/confidential-study.css"]
           {% elif key == "fintech" %}<rect x="3" y="9" width="34" height="23" rx="4"/><path d="M3 16h34M9 25h7M28 25h3"/>
           {% elif key == "lending" %}<path d="M5 14 20 5l15 9H5Zm3 5v11m8-11v11m8-11v11m8-11v11M5 34h30"/>
           {% elif key == "expert" %}<rect x="4" y="12" width="32" height="22" rx="3"/><path d="M14 12V7h12v5M4 21c9 3 23 3 32 0M20 21v6"/>
+          {% elif key == "analyst" %}<rect x="6" y="4" width="28" height="32" rx="3"/><path d="M12 11h16M12 28h16M13 23v-4m7 4V13m7 10v-7"/>
+          {% elif key == "recovery" %}<path d="M6 18a14 14 0 1 1 2 10M5 9v10h10M20 11v10l7 4"/>
+          {% elif key == "workforce" %}<rect x="3" y="6" width="34" height="28" rx="4"/><circle cx="14" cy="16" r="4"/><path d="M8 28a6 6 0 0 1 12 0m2-9 3 3 7-7"/>
           {% else %}<path d="m3 11 11-4 12 5 11-4v23l-11 4-12-5-11 4Z M14 7v23 M26 12v23"/><circle cx="20" cy="21" r="2.4"/>{% endif %}</svg>
           <div><strong>{{ sector }}</strong></div>
         </div>
@@ -63,18 +70,33 @@ pageStyles: ["/assets/css/confidential-study.css"]
       </aside>
     </section>
   </div>
-  <section id="calling-approach" class="sc-band sc-pale"><div class="sc-wrap sc-two">
-    <div><p class="sc-label">Inside the campaign</p><h2>{{ storyTitle }}</h2><p>{{ challenge }}</p><p>{{ focus }}</p></div>
-    <aside class="sc-question" aria-label="Example sales question">
-      <p class="sc-label">{{ qLabel }}</p><blockquote>“{{ question }}”</blockquote><p>{{ follow }}</p>
+{% if octoberStudy %}
+    <nav class="sc-wrap sc-resources" style="margin:0 auto 24px" aria-label="Case study sections"><a href="#company">Client</a><a href="#approach">Opening question</a><a href="#campaign-result">Results</a><a href="#apply">Tools</a><a href="#questions">FAQs</a></nav>
+    {% endif %}  <section id="calling-approach" class="sc-band sc-pale"><div class="sc-wrap sc-two">
+    <div><p{% if octoberStudy %} id="company"{% endif %} class="sc-label">Inside the campaign</p><h2{% if octoberStudy %} id="company-heading"{% endif %}>{{ storyTitle }}</h2><p>{{ challenge }}</p><p{% if octoberStudy %} id="problem-heading"{% endif %}>{{ focus }}</p></div>
+    <aside{% if octoberStudy %} id="approach"{% endif %} class="sc-question" aria-label="Example sales question">
+      <p{% if octoberStudy %} id="message-heading"{% endif %} class="sc-label">{{ qLabel }}</p><blockquote>“{{ question }}”</blockquote><p>{{ follow }}</p>
       <a href="{{ script }}">{{ scriptLabel }} →</a>
     </aside>
   </div></section>
   <section id="qualification" class="sc-band"><div class="sc-wrap">
-    <p class="sc-label">From the call to the meeting</p>
-    <h2>{{ qualTitle }}</h2>
+    <p{% if key == "analyst" %} id="decision-tool"{% endif %} class="sc-label">From the call to the meeting</p>
+    <h2{% if key == "analyst" %} id="bd-tool-title"{% endif %}>{{ qualTitle }}</h2>
     <div class="sc-steps">{% for item in steps %}<div><span aria-hidden="true">0{{ loop.index }}</span><h3>{{ item[0] }}</h3><p>{{ item[1] }}</p></div>{% endfor %}</div>
-    {% if key == "expert" %}
+    {% if key == "analyst" %}
+    <div class="sc-two sc-demo" id="sales-handoff">
+      <div>
+        <p class="sc-label">Sales handoff · 31 seconds</p>
+        <h3 id="demo-heading">What would you send the analyst?</h3>
+        <p>Suppose the deal team will finish its own model but needs comparable companies by Thursday. Give the seller the deadline and the name of the reviewer. Ask which screening criteria still need approval.</p>
+        <p>The video demonstrates the same handoff using an invoice approval example.</p>
+        <div class="sc-actions"><a href="/videos/sales-meeting-handoff/">Read the transcript →</a></div>
+      </div>
+      <figure class="ct-process-inline" aria-labelledby="demo-heading">
+        {{ videoPlayer("callteam-sales-meeting-handoff",1080,1920,"What to record before a sales meeting",{poster:true,captions:true,placement:"case-analyst"}) }}
+      </figure>
+    </div>
+    {% elif key == "expert" %}
     <div class="sc-two sc-demo" id="sales-handoff">
       <div>
         <p class="sc-label">Handoff example · 31 seconds</p>
@@ -112,28 +134,35 @@ pageStyles: ["/assets/css/confidential-study.css"]
   </div></section>
   <section id="campaign-results" class="sc-band sc-pale">
     <div class="sc-wrap">
-      <p class="sc-label">Campaign breakdown</p>
-      <h2>{{ tableTitle }}</h2>
+      <p{% if octoberStudy %} id="campaign-result"{% endif %} class="sc-label">Campaign breakdown</p>
+      <h2{% if octoberStudy %} id="result-heading"{% endif %}>{{ tableTitle }}</h2>
       <table><caption class="sr-only">{{ topic }} campaign outcomes</caption>
         <thead><tr><th scope="col">Measure</th><th scope="col">Result</th><th scope="col">What it means</th></tr></thead>
         <tbody>{% for row in rows %}<tr><th scope="row">{{ row[0] }}</th><td>{{ row[1] }}</td><td>{{ row[2] }}</td></tr>{% endfor %}</tbody>
       </table>
       <div class="sc-source"><p>{{ source }}</p>
-      {% if key == "cyber" %}<p id="case-study-coverage"><a href="{{ sourceUrl }}" target="_blank" rel="noopener">{{ sourceText }} ↗</a> {{ sourceContext }}</p>
+      {% if key == "analyst" %}
+        <div id="callteam-research" class="sc-research">
+          <h3 id="bd-research-title">How to track the next step</h3>
+          <p>CallTeam Research tracked a separate U.S. campaign through December 12, 2026. Of 10 bookings, eight meetings took place and four became qualified opportunities. To measure the same stages for analyst support, record who attended and whether the buyer requested a scope of work.</p>
+          <div class="sc-resources"><a href="{{ sourceUrl }}">{{ sourceText }}</a><a href="https://doi.org/10.5281/zenodo.25132839">Dataset DOI</a><a href="https://zenodo.org/records/25132839/files/callteam-dial-to-client-funnel-v1.0.0.csv?download=1">CSV data</a></div>
+        </div>
+      {% elif key == "workforce" %}<p><a href="/services/hr-tech-lead-generation/">Explore HR technology campaigns →</a></p>
+      {% elif key == "cyber" %}<p id="case-study-coverage"><a href="{{ sourceUrl }}" target="_blank" rel="noopener">{{ sourceText }} ↗</a> {{ sourceContext }}</p>
       {% elif key == "lending" %}<p><a href="/services/credit-union-appointment-setting/">Review the credit union campaign summary →</a></p>
       {% else %}<p><a href="{{ sourceUrl }}">{{ sourceText }}</a> · <a href="{{ campaignData }}">Download campaign data (CSV)</a></p>{% endif %}</div>
     </div>
   </section>
   <section class="sc-band" id="next-steps"><div class="sc-wrap">
-    <h2>Explore related campaigns</h2>
-    <div class="sc-related">
+    <h2{% if octoberStudy %} id="apply-heading"{% endif %}>Explore related campaigns</h2>
+    <div{% if octoberStudy %} id="resource-heading"{% endif %} class="sc-related">
       <a id="{{ serviceAnchor }}" href="/services/{{ service }}/"><small>Service</small><strong>{{ servicePrompt }}</strong><span>{{ serviceText }} →</span></a>
       <a href="/case-studies/{{ related }}/"><small>Case study · {{ relatedLabel }}</small><strong>{{ relatedStat }}</strong><span>{{ relatedText }} →</span></a>
     </div>
-    <div id="{{ toolId }}" class="sc-resources">{% for link in more %}<a href="{{ link[0] }}">{{ link[1] }}</a>{% endfor %}</div>
+    {% if octoberStudy %}<div id="apply">{% endif %}<div id="{{ toolId }}" class="sc-resources">{% for link in more %}<a href="{{ link[0] }}">{{ link[1] }}</a>{% endfor %}</div>{% if octoberStudy %}</div>{% endif %}
   </div></section>
   <section id="faq" class="sc-band sc-pale"><div class="sc-wrap sc-two">
-    <div><p class="sc-label">Campaign FAQ</p><h2>Questions about {{ category | lower if key == "cyber" or key == "expert" or key == "lending" else category }}</h2></div>
+    <div><p{% if octoberStudy %} id="questions"{% endif %} class="sc-label">Campaign FAQ</p><h2{% if octoberStudy %} id="faq-heading"{% endif %}>{% if faqTitle %}{{ faqTitle }}{% else %}Questions about {{ category | lower if key == "cyber" or key == "expert" or key == "lending" else category }}{% endif %}</h2></div>
     <div class="sc-faq">{% for pair in faq %}<details><summary>{{ pair[0] }}</summary><p>{{ pair[1] }}</p></details>{% endfor %}</div>
   </div></section>
   {% if key == "expert" %}
@@ -171,9 +200,9 @@ pageStyles: ["/assets/css/confidential-study.css"]
   </section>
   {% endif %}
   <section id="case-about-company" class="sc-band"><div class="sc-wrap sc-two">
-    <div><p class="sc-label">Campaign team</p><h2>About CallTeam</h2>
+    <div><p{% if key == "analyst" %} id="about-callteam"{% endif %} class="sc-label">Campaign team</p><h2>About CallTeam</h2>
       <p>{% if handling %}{{ about }}{% else %}CallTeam is a B2B lead generation agency helping companies in Canada and the U.S. reach buyers through live cold calling, follow-up and appointment setting. {{ about }}{% endif %}</p>
-      <p class="sc-dates">By <a href="/about/">CallTeam</a> · Published <time datetime="{{ originalPublication }}">{{ originalPublication | readableDate }}</time> · Updated <time datetime="{{ modified }}">{{ modified | readableDate }}</time></p>
+      {% if key == "analyst" %}<p><a href="/authors/harj-singh/">Harj Singh</a> brings 20 years of experience in banking, SaaS, outbound sales and sales training.</p>{% endif %}<p class="sc-dates">By <a href="/about/">CallTeam</a> · Published <time datetime="{{ originalPublication }}">{{ originalPublication | readableDate }}</time> · Updated <time datetime="{{ modified }}">{{ modified | readableDate }}</time></p>
     </div>
     <div class="sc-service"><h3>{% if handling %}How we work with you{% else %}What our callers handle{% endif %}</h3>
       {% if handling %}<p>{{ handling }}</p>
@@ -183,7 +212,7 @@ pageStyles: ["/assets/css/confidential-study.css"]
       <nav aria-label="CallTeam services"><a href="/services/b2b-appointment-setting/">Appointment setting</a><a href="/services/outsourced-sdr/">Outsourced SDR</a>{% if key != "fintech" %}<a href="/ai-lead-generation-services/">AI lead generation</a>{% endif %}{% if key != "cyber" %}<a href="/services/ai-gtm/">AI GTM services</a>{% endif %}</nav>
     </div>
   </div></section>
-  <section id="case-enquiry" class="sc-band sc-close"><div class="sc-wrap"><h2>{{ cta }}</h2><p>{{ ctasub }}</p>
+  <section id="case-enquiry" class="sc-band sc-close"><div class="sc-wrap"><h2{% if octoberStudy %} id="closing-heading"{% endif %}>{{ cta }}</h2><p>{{ ctasub }}</p>
     <div class="sc-actions"><a class="sc-btn" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="closing">{{ book }} ↗</a><a href="/b2b-appointment-setting-quote/#quote-builder">Get a written quote →</a></div>
   </div></section>
 </main>

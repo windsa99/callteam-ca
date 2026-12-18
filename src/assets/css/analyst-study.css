@@ -1,0 +1,12 @@
+/* The handoff clip is vertical. Keep the original aspect ratio at every width. */
+#study-analyst #sales-handoff {grid-template-columns:minmax(0, 1.45fr) minmax(240px, .85fr); gap:clamp(22px, 5vw, 74px)}
+#study-analyst #sales-handoff h3 {max-width:25ch}
+#study-analyst #sales-handoff p {max-width:54ch}
+#study-analyst #sales-handoff figure {width:min(100%, 242px); margin:auto}
+#study-analyst #sales-handoff video {aspect-ratio:9/16; width:100%; height:auto}
+#study-analyst #sales-handoff .ct-inline-start:not([hidden]) {display:flex; justify-content:center; align-items:center}
+#study-analyst .sc-research {margin-top:24px;padding:24px;background:white;border-left:3px solid var(--orange)}
+@media(max-width:780px) {
+ #study-analyst #sales-handoff {grid-template-columns:minmax(0,1fr)}
+ #study-analyst #sales-handoff figure {width:min(100%, 228px)}
+}

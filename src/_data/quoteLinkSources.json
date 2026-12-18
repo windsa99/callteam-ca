@@ -1,4 +1,16 @@
 {
+  "/case-studies/financial-services-appointment-setting/": {
+    "name": "Financial services case study",
+    "links": [{"id":"case-analyst","placement":"Case study closing","within":"#case-enquiry"}]
+  },
+  "/case-studies/it-disaster-recovery-appointment-setting/": {
+    "name": "IT disaster recovery case study",
+    "links": [{"id":"case-recovery","placement":"Case study closing","within":"#case-enquiry"}]
+  },
+  "/case-studies/hr-software-lead-generation/": {
+    "name": "HR software case study",
+    "links": [{"id":"case-workforce","placement":"Case study closing","within":"#case-enquiry"}]
+  },
   "/case-studies/credit-union-income-verification-appointment-setting/": {
     "name": "Credit union lending case study",
     "links": [{"id":"case-credit-income","placement":"Case study closing","within":"#case-enquiry"}]

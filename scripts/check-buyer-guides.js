@@ -57,20 +57,21 @@ function check({route,key,html,md,record}) {
     Object.hasOwn(n.attribs,'hidden') || attr(n,'aria-hidden')==='true')) dom.removeElement(n);
   const main=tag(doc,'main')[0] || byClass(doc,'article-page');
   const links=el=>tag(el,'a').filter(a=>attr(a,'href') && text(a));
-  const answer=text(byClass(main,'bd-answer','quick-answer'));
-  const proof=byClass(main,'bd-proof','buying-guide-proof');
-  const research=byClass(main,'bd-research');
-  const studyLinks=links(byClass(research,'bd-sources')).map(a=>new URL(attr(a,'href'),origin).href);
+  const finance=key==='finance';
+  const answer=text(finance?byClass(main,'sc-intro'):byClass(main,'bd-answer','quick-answer'));
+  const proof=finance?byClass(main,'sc-panel'):byClass(main,'bd-proof','buying-guide-proof');
+  const research=finance?byClass(main,'sc-research'):byClass(main,'bd-research');
+  const studyLinks=links(finance?research:byClass(research,'bd-sources')).map(a=>new URL(attr(a,'href'),origin).href);
   const study=studyLinks.find(u=>u.startsWith(origin+'/resources/'));
   const doi=studyLinks.find(u=>u.startsWith('https://doi.org/10.'));
-  const sample=text(tag(research,'p')[1]);
-  const about=byClass(main,'bd-bio','article-about');
+  const sample=text(tag(research,'p')[finance?0:1]);
+  const about=finance?nodes(main,n=>attr(n,'id')==='case-about-company')[0]:byClass(main,'bd-bio','article-about');
   const tool=nodes(main,n=>attr(n,'data-buyer-tool')===(key==='crm2027'?'crm':key))[0];
   need(title && title.length<=65 && description.length>=90 && description.length<=165 &&
     tag(main,'h1').length===1 && text(tag(main,'h1')[0]),'01 headline and metadata');
   need(answer.split(' ').length>=8 && answer.split(' ').length<=80,'02 concise opening answer');
-  const hero=byClass(main,'article-hero','bd-start');
-  need(nodes(hero,n=>n===proof).length && links(proof).length && /\d|\bnine\b/i.test(text(proof)),'03 linked evidence near the opening');
+  const hero=finance?byClass(main,'sc-hero'):byClass(main,'article-hero','bd-start');
+  need(nodes(hero,n=>n===proof).length && (finance?links(hero).some(a=>attr(a,'href')==='#campaign-results'):links(proof).length) && /\d|\bnine\b/i.test(text(proof)),'03 linked evidence near the opening');
   need(openingOK({route:'/'+route+'/',main,hero,report:study,markdown:md}),
     '04 Research opening — use the linked CallTeam Research finding in the hero and matching Markdown.');
   need(text(research).includes('CallTeam Research') && /20\d\d/.test(text(research)) &&
@@ -89,7 +90,7 @@ function check({route,key,html,md,record}) {
     need(links(main).some(n=>attr(n,'href').endsWith('/CallTeam-Cloud-Migration-Discovery.csv')) &&
       tag(byClass(main,'bd-sample'),'dt').length>=3,'05–06 technical worksheet and completed example');
   } else if(key==='finance') {
-    const panel=nodes(main,n=>attr(n,'id')==='campaign-result')[0];
+    const panel=nodes(main,n=>attr(n,'id')==='campaign-results')[0];
     need(text(panel).includes('18') && text(panel).includes('90') && /attendance/i.test(text(panel)),
       '05 booked count, period and attendance disclosure');
     need(links(main).some(n=>attr(n,'href')==='/services/financial-services-appointment-setting/'),
@@ -98,9 +99,14 @@ function check({route,key,html,md,record}) {
     need(/\$\s*\d|quote|pricing/i.test(text(main)),'05 price or quote basis');
     need(tag(main,'table').some(t=>tag(t,'tr').length>=3),'06 comparison table');
   }
-  need(tag(tool,'input').length+tag(tool,'select').length>=1 && tag(tool,'output').length &&
+  if(finance){
+    need(!tool && !tag(main,'input').length && !script('buyer-next') && !/handoff checklist/i.test(text(main)) &&
+      text(byClass(proof,'sc-main-stat')).includes('18') && /90 days/i.test(text(proof)) &&
+      tag(nodes(main,n=>attr(n,'id')==='campaign-results')[0],'tr').length>=4 && links(main).some(a=>attr(a,'href')==='/b2b-meeting-quality-check/') &&
+      links(main).some(a=>attr(a,'href').includes('?via=case-analyst#quote-builder')), '07 evidence panel, results table, meeting quality link and tracked quote without checklist');
+  } else need(tag(tool,'input').length+tag(tool,'select').length>=1 && tag(tool,'output').length &&
     tag(tool,'button').some(n=>Object.hasOwn(n.attribs,'data-bd-reset')) && script(['crm2027','waterfall','coldemail'].includes(key)?'guide-2027':['tele','sched','center'].includes(key)?'benchmark-guide':playbooks.has(key)?'sales-practice':['crm','role','orum','cloud','saas'].includes(key) ? 'buyer-decision' : 'buyer-next'),'07 working tool markup, controller and reset');
-  need(text(tag(byClass(main,'bd-example'),'blockquote')[0]).length>20,'08 practical example');
+  need(text(tag(byClass(main,finance?'sc-question':'bd-example'),'blockquote')[0]).length>20,'08 practical example');
   need(tag(main,'video').some(v=>tag(v,'track').some(n=>attr(n,'kind')==='captions') && tag(v,'source').length) &&
     links(main).some(a=>/transcript/i.test(text(a)) && attr(a,'href').startsWith('/videos/')),'09 captioned video and transcript');
   const faq=graph.find(n=>n['@type']==='FAQPage')?.mainEntity;
@@ -119,7 +125,7 @@ function check({route,key,html,md,record}) {
     const link=bookingUrl(attr(a,'href'),canonical,{entryPath:'/'+route+'/',source:'qa',medium:'test'},placement);
     return new URL(link).searchParams.get('utm_content')?.includes('|page='+pageLabel('/'+route+'/')+'|button=');
   }),'13 tracked booking');
-  need(tag(doc,'link').some(n=>attr(n,'href')==='/assets/css/buyer-decision.css'),'shared guide styling');
+  need(tag(doc,'link').some(n=>attr(n,'href')===(finance?'/assets/css/confidential-study.css':'/assets/css/buyer-decision.css')),'shared guide styling');
   const seen=new Set();
   for (const p of tag(main,'p')) {
     const copy=text(p).toLowerCase();
