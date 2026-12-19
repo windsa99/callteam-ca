@@ -112,4 +112,6 @@ add('/partners/outsourced-cold-calling-for-agencies/',us,"six callers logged 24,
 add('/partners/appointment-setting-referral-program/',us,"six callers logged 1,023 conversations with U.S. prospects.","Ask who will take meetings before you make the introduction.");
 add('/90-day-revenue-engine/',solo,
   'one U.S. campaign recorded '+e.flags+' bookings, '+e.held+' meetings held and '+e.qualified+' qualified opportunities by December 12, 2026.');
+add('/services/',us,
+  ''+e.after+' of '+e.books+' U.S. booking calls in a 2026 study came after a call went unanswered. Ask how often a provider follows up.');
 module.exports = facts;

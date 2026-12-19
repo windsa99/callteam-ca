@@ -82,7 +82,17 @@ function run(site) {
   assert.equal(classify('/b2b-lead-generation-halifax/','',''),'new');
   assert.equal(classify('/enterprise/','{"@type":"Service"}',''),'new');
   assert.equal(classify('/custom/','<main data-commercial-page>',''),'required');
-  for (const p of ['/','/articles/sales-training/','/services/','/b2b-lead-generation-roi-calculator/',
+  // The main directory now follows the same release checks as its managed services.
+  assert.equal(classify('/services/','',''),'required');
+  assert.equal(classify('/services/','','',config),'');
+  const hub=site.read('/services/index.html');
+  const offers=Array.from(hub.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g))
+    .flatMap(m=>JSON.parse(m[1])['@graph']||[]).find(n=>n['@type']==='OfferCatalog');
+  const links=Array.from(hub.matchAll(/data-directory="[^"]+" href="([^"]+)"/g),m=>m[1]);
+  assert(links.length && new Set(links).size===links.length);
+  assert.deepEqual(offers.itemListElement.map(n=>new URL(n.itemOffered.url).pathname).sort(),links.sort());
+  for (const route of site.routes) if (/^\/services\/[^/]+\/$/.test(route)) assert(links.includes(route),route);
+  for (const p of ['/','/articles/sales-training/','/b2b-lead-generation-roi-calculator/',
     '/resources/b2b-lead-generation-pricing-report/','/videos/intro/']) assert.equal(classify(p,'',''),'',p);
   const newRoute='/services/missing-page-test/';
   const added=audit({...site,routes:[newRoute],read:f=>f.startsWith(newRoute)?'<main>Incomplete</main>':site.read(f)});

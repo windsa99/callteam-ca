@@ -1,392 +1,146 @@
 ---
 layout: layouts/base.njk
-pageStyles:
-  - "/assets/css/contextual-tools.css"
-  - "/assets/css/client-logos.css"
 permalink: "/services/"
-title: "B2B Sales and Lead Generation Services"
-seoTitle: "B2B Sales & Lead Generation Services | CallTeam"
-description: "Explore CallTeam's B2B outbound calling, AI lead generation, appointment setting, sales training, and revenue system services."
+title: "B2B Lead Generation and Appointment Setting Services"
+seoTitle: "B2B Lead Generation & Appointment Setting Services | CallTeam"
+description: "Compare B2B lead generation, appointment setting, cold calling and outsourced SDR services. See client results, U.S. and Canadian pricing, and find your best fit."
 canonicalUrl: "https://www.callteam.ca/services/"
 modified: "2026-12-18"
-socialTitle: "B2B Sales & Lead Generation Services | CallTeam"
-socialDescription: "Choose the CallTeam service that matches where your pipeline is breaking: targeting, calling, qualification, team execution, or the full revenue system."
-faqSchema: |
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.callteam.ca/services/#webpage",
-        "url": "https://www.callteam.ca/services/",
-        "name": "B2B Sales & Lead Generation Services | CallTeam",
-        "description": "Explore CallTeam's B2B outbound calling, AI lead generation, appointment setting, sales training, and revenue system services.",
-        "isPartOf": { "@id": "https://www.callteam.ca/#website" },
-        "about": { "@id": "https://www.callteam.ca/services/#catalog" }
-      },
-      {
-        "@type": "OfferCatalog",
-        "@id": "https://www.callteam.ca/services/#catalog",
-        "name": "CallTeam B2B Sales Services",
-        "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "B2B Outbound Calling", "url": "https://www.callteam.ca/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "B2B Telemarketing Services", "url": "https://www.callteam.ca/services/b2b-telemarketing/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "B2B Lead Generation for U.S. Companies", "url": "https://www.callteam.ca/b2b-lead-generation-usa/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "B2B Lead Generation in Canada", "url": "https://www.callteam.ca/b2b-lead-generation-canada/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Lead Generation", "url": "https://www.callteam.ca/ai-lead-generation-services/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CallTeam AI GTM", "alternateName": "AI GTM Services", "url": "https://www.callteam.ca/services/ai-gtm/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "B2B Appointment Setting", "url": "https://www.callteam.ca/services/b2b-appointment-setting/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fleet Lead Generation for Auto Repair and Collision Shops", "url": "https://www.callteam.ca/services/fleet-lead-generation/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "HR Tech Lead Generation and Appointment Setting", "url": "https://www.callteam.ca/services/hr-tech-lead-generation/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Human-Led B2B Appointment Setting", "url": "https://www.callteam.ca/human-led-appointment-setting/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "B2B Lead Reactivation Services", "url": "https://www.callteam.ca/services/lead-reactivation/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Outsourced SDR Services", "url": "https://www.callteam.ca/services/outsourced-sdr/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "US Market Entry Sales Services", "url": "https://www.callteam.ca/services/us-market-entry-sales/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Canadian Market Entry Sales Services", "url": "https://www.callteam.ca/services/canada-market-entry-sales/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SDR Training Services", "url": "https://www.callteam.ca/services/sdr-training/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sales Execution Lab", "url": "https://www.callteam.ca/sales-execution-lab/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "90-Day Revenue Engine", "url": "https://www.callteam.ca/90-day-revenue-engine/" } }
-        ]
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.callteam.ca/" },
-          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.callteam.ca/services/" }
-        ]
-      }
-    ]
-  }
 awardPlacements: true
+socialImage: "https://www.callteam.ca/assets/images/services-overview.png"
+socialImageWidth: 1200
+socialImageHeight: 630
+socialImageAlt: "CallTeam B2B lead generation and appointment setting services. Compare services, client results and pricing."
+pageStyles: ["/assets/css/commercial-proof.css","/assets/css/client-logos.css","/assets/css/process-video-preview.css","/assets/css/services-overview.css"]
+pageScripts: ["/assets/js/services-overview.js"]
+service:
+  name: "B2B lead generation and appointment setting services"
+  serviceType: "B2B lead generation, cold calling, appointment setting and outsourced sales development"
+  summary: "CallTeam helps companies in Canada and the U.S. find business buyers, qualify interest and schedule sales meetings."
+  faq:
+    - q: "How is lead generation different from appointment setting?"
+      a: "Lead generation starts with identifying accounts and finding interested buyers. Appointment setting goes a step further. A caller checks the buyer against your criteria, agrees on a time and tells your rep why the buyer wants to meet."
+    - q: "Can you work with the leads already in our CRM?"
+      a: "Yes. We separate open deals, old enquiries and contacts to exclude. Start with one group, such as people who asked for a quote last quarter, so you can see which conversations are worth reopening."
+    - q: "What counts as a qualified appointment?"
+      a: "You approve the criteria before calling begins. For example, a commercial contractor might require a facilities manager with a property in its service area and a maintenance contract coming up for renewal. A calendar invitation alone cannot establish that fit."
+    - q: "Who makes the calls? Where does AI fit?"
+      a: "People make the calls and handle questions. AI can help researchers organise account information and flag buying signals. A caller checks what is actually happening with the buyer."
+    - q: "Can you call prospects in Canada and the United States?"
+      a: "Yes. We plan English-language calls around the territory and local time zone. For a cross-border campaign, we agree on the first market, list requirements and billing currency in the quote."
+    - q: "How do we know what happened after a booking?"
+      a: "Your dashboard shows calls and bookings. Your sales team reports attendance, opportunities and signed business. We review those outcomes together each week and decide which accounts need another call."
+    - q: "What if our reps already book enough meetings?"
+      a: "Review a few recent handoffs first. If reps miss key questions, call coaching may help. If interested buyers go quiet because nobody owns the next step, start with a review of your sales process."
 ---
-{% from "components/award-recognition.njk" import awardPanel, bookingRecognition with context %}
-
-
-<style>
-/* Keep the final service card the same width as its desktop neighbours. */
-.services-hub-page .services-card-grid > .services-card:last-child {
-  grid-column: span 2;
-}
-
-@media (max-width: 900px) {
-  .services-hub-page .services-card-grid > .services-card:last-child {
-    grid-column: auto;
-  }
-}
-</style>
-
-<main class="services-hub-page">
-  <nav class="breadcrumb-trail" aria-label="Breadcrumb">
-    <div class="container"><a href="/">Home</a> / <span>Services</span></div>
-  </nav>
-
-  <section class="hero services-hero">
-    <div>
-      <div class="services-eyebrow">CallTeam B2B sales services</div>
-      <h1>Start where your pipeline is <span class="highlight">actually breaking.</span></h1>
-      <p class="services-hero-lead">CallTeam connects B2B targeting, human outbound calling, qualification, appointment setting, sales execution, and revenue operations.</p>
-      <p>Choose a focused service or rebuild the full system. Either way, the goal is the same: more qualified sales conversations and a clearer path from market to revenue.</p>
-      <div class="services-cta-row">
-        <a href="#service-paths" class="btn-primary">Find the Right Service</a>
-        <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-secondary" target="_blank" rel="noopener">Book a Strategy Call</a>
-      </div>
-      <p class="services-hero-pricing"><a href="/pricing/">Managed B2B outbound programs start at US$4,000 per month. See pricing and everything included.</a></p>
-    </div>
-
-    <div class="services-routing-console" role="img" aria-label="CallTeam service architecture connecting market intelligence, human sales execution, and revenue systems to qualified pipeline">
-      <div class="services-console-head"><span><i></i> CallTeam Revenue System</span><strong>11 live service paths</strong></div>
-      <div class="services-console-layer">
-        <small>INTELLIGENCE</small>
-        <strong>Target the right market</strong>
-        <span>ICP · Data · Account research · Buying signals</span>
-      </div>
-      <div class="services-console-connector">↓</div>
-      <div class="services-console-layer active">
-        <small>EXECUTION</small>
-        <strong>Create the conversation</strong>
-        <span>Human calling · Follow-up · Qualification · Meetings</span>
-      </div>
-      <div class="services-console-connector">↓</div>
-      <div class="services-console-layer">
-        <small>SYSTEM</small>
-        <strong>Make revenue repeatable</strong>
-        <span>Skills · CRM · Process · Management rhythm</span>
-      </div>
-      <div class="services-console-output"><span>OUTPUT</span><strong>Qualified pipeline your team can work</strong></div>
-    </div>
-  </section>
-
-
-{{ awardPanel("recognition-services", "strip", "Award-winning B2B sales expertise.", "Managed outbound calling, lead generation and appointment setting, recognised by International Elite 100 and Global 100.") }}
-<section class="services-proof-strip" aria-label="CallTeam in numbers">
-    <div class="container-wide">
-      <div><strong>650,000+</strong><span>calls made</span></div>
-      <div><strong>150+</strong><span>clients served</span></div>
-      <div><strong>US + global</strong><span>market coverage</span></div>
-    </div>
-  </section>
-
-  <section class="experience-brands-section experience-brands-section--services" aria-labelledby="services-experience-brands-heading">
-    <div class="container-wide experience-brands-inner">
-      <div class="experience-brands-copy">
-        <h2 id="services-experience-brands-heading">Companies we’ve worked with</h2>
-      </div>
-      <div>
-        {% include "components/client-logos.njk" %}
-      </div>
-    </div>
-  </section>
-
-  <section id="service-paths" class="services-paths-section">
-    <div class="container-wide">
-      <div class="section-label">Eleven ways to engage CallTeam</div>
-      <h2>One connected sales system. Eleven clear entry points.</h2>
-      <p class="services-section-intro">Choose the service that matches the work your team needs help with, from reaching new buyers to improving follow-up and sales performance.</p>
-      <div class="services-card-grid">
-        <article class="services-card" id="service-lead-generation">
-          <span>Managed outbound campaign</span>
-          <h3>B2B Lead Generation Services</h3>
-          <p>Connect account research, human outreach, qualification and sales handoff in one defined campaign.</p>
-          <ul><li>Agreed scope</li><li>Buyer conversations</li><li>Sales context</li></ul>
-          <a href="/services/b2b-lead-generation/">Explore B2B Lead Generation →</a>
-          <a href="/b2b-lead-generation-usa/">View U.S. campaigns and pricing →</a>
-        </article>
-        <article class="services-card featured">
-          <span>Done-for-you execution</span>
-          <h3>B2B Outbound Calling</h3>
-          <p>Build or refine the list, call decision-makers, follow up, qualify the opportunity, and hand the right conversations to sales.</p>
-          <ul><li>Prospect and CRM lists</li><li>Human-led calling</li><li>Campaign learning</li></ul>
-          <a href="/services/b2b-cold-calling/">Explore B2B Cold Calling →</a>
-        </article>
-        <article class="services-card">
-          <span>Intelligence + execution</span>
-          <h3>AI Lead Generation</h3>
-          <p>Use AI-assisted research, enrichment, prioritization, and available signals to prepare better accounts for human outreach.</p>
-          <ul><li>Account research</li><li>Data enrichment</li><li>Lead priorities</li></ul>
-          <a href="/ai-lead-generation-services/">Explore AI Lead Generation →</a>
-        </article>
-        <article class="services-card agtm-card">
-          <span>Signal led go to market</span>
-          <h3>CallTeam AI GTM</h3>
-          <p>Connect market strategy, account intelligence, useful buying signals, human outreach, qualification, workflow, and continuous learning.</p>
-          <ul><li>Signal investigation</li><li>Account priorities</li><li>GTM activation</li></ul>
-          <a href="/services/ai-gtm/">Explore CallTeam AI GTM →</a>
-        </article>
-        <article class="services-card appointment-card" id="csn-service">
-          <span>Qualified meeting outcomes</span>
-          <h3>B2B Appointment Setting</h3>
-          <p>Protect the sales calendar with an agreed qualification standard, persistent follow-up, useful context, and a clear next step.</p>
-          <ul><li>Meeting criteria</li><li>Confirmation workflow</li><li>Qualified handoff</li></ul>
-          <a href="/services/b2b-appointment-setting/">Explore Appointment Setting →</a>
-          <a href="/case-studies/csn-collision-repair-client-acquisition/">How CSN reached commercial vehicle decision-makers</a>
-        </article>
-        <article class="services-card reactivation-card">
-          <span>Existing pipeline recovery</span>
-          <h3>B2B Lead Reactivation</h3>
-          <p>Recover old CRM leads, dormant opportunities, inbound inquiries, and event contacts through human calling, structured follow up, qualification, and booking.</p>
-          <ul><li>Lead pool audit</li><li>Human follow up</li><li>Clear dispositions</li></ul>
-          <a href="/services/lead-reactivation/">Explore Lead Reactivation →</a>
-        </article>
-        <article class="services-card sdr-card">
-          <span>Managed sales development</span>
-          <h3>Outsourced SDR Services</h3>
-          <p>Add a managed front of pipeline function for account research, calling, follow up, qualification, meetings, and market feedback.</p>
-          <ul><li>Team extension</li><li>Daily execution</li><li>Qualified handoff</li></ul>
-          <a href="/services/outsourced-sdr/">Explore Outsourced SDR Services →</a>
-        </article>
-        <article class="services-card market-card">
-          <span>International expansion</span>
-          <h3>US Market Entry Sales</h3>
-          <p>Help your company enter the US through targeted accounts, real buyer conversations, qualified meetings, and useful market evidence.</p>
-          <ul><li>US segment testing</li><li>Buyer conversations</li><li>Entry evidence</li></ul>
-          <a href="/services/us-market-entry-sales/">Explore US Market Entry Sales →</a>
-        </article>
-        <article class="services-card market-card">
-          <span>Expansion into Canada</span>
-          <h3>Canadian Market Entry Sales</h3>
-          <p>Choose a province, meet Canadian buyers and test demand before hiring a local sales rep.</p>
-          <a href="/services/canada-market-entry-sales/">Plan your Canadian market entry</a>
-        </article>
-        <article class="services-card training-card">
-          <span>Front line capability</span>
-          <h3>SDR Training Services</h3>
-          <p>Train SDRs and BDRs through real call review, cold call coaching, scripts, objection handling, qualification, practice, and reinforcement.</p>
-          <ul><li>Call diagnosis</li><li>Live practice</li><li>Manager standards</li></ul>
-          <a href="/services/sdr-training/">Explore SDR Training →</a>
-        </article>
-        <article class="services-card">
-          <span>Team performance</span>
-          <h3>Sales Execution Lab</h3>
-          <p>Strengthen the live behaviour behind calls, discovery, objections, qualification, follow-up, and deal movement.</p>
-          <ul><li>Call coaching</li><li>Role practice</li><li>Manager reinforcement</li></ul>
-          <a href="/sales-execution-lab/">Explore Sales Execution Lab →</a>
-        </article>
-        <article class="services-card">
-          <span>Full-system transformation</span>
-          <h3>90-Day Revenue Engine</h3>
-          <p>Rebuild the ICP, prospecting motion, CRM workflow, sales process, reporting, and weekly management system.</p>
-          <ul><li>Pipeline architecture</li><li>Operating cadence</li><li>Revenue visibility</li></ul>
-          <a href="/90-day-revenue-engine/">Explore the Revenue Engine →</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-<!-- Cybersecurity service link: cta-services-cybersecurity -->
-<section aria-label="Industry focus"><div class="container-wide"><aside class="context-tool-cta" id="cta-services-cybersecurity" aria-label="Cybersecurity lead generation service"><p><strong>For cybersecurity companies.</strong> Put a managed calling team behind your security offer, with relevant buyers, qualification and a prepared sales handoff.</p><div class="context-tool-actions"><a class="btn-primary" href="/services/cybersecurity-lead-generation/">Explore Cybersecurity Lead Generation</a></div></aside></div></section>
-<!-- /Cybersecurity service link: cta-services-cybersecurity -->
-<!-- Event follow-up link: cta-services-event-follow-up -->
-<section aria-label="Event campaign support">
-  <div class="container-wide">
-    <aside class="context-tool-cta" id="cta-services-webinar-calling" aria-label="Webinar calling service">
-      <p><strong>Running a webinar?</strong> Put a calling team behind invitations, registration confirmations and follow-up with attendees and no-shows.</p>
-      <div class="context-tool-actions"><a class="btn-primary" href="/services/webinar-lead-follow-up/">Explore Webinar Calling</a></div>
-    </aside>
-    <aside class="context-tool-cta" id="cta-services-event-follow-up" aria-label="Trade show lead follow-up service">
-      <p><strong>Back from a trade show?</strong> Give recent event contacts a team to follow up, qualify interest and book the right sales conversations.</p>
-      <div class="context-tool-actions"><a class="btn-primary" href="/services/trade-show-lead-follow-up/">Explore Trade Show Lead Follow-Up</a></div>
-    </aside>
-  </div>
+{% from "components/award-recognition.njk" import awardPanel with context %}
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set book = 'https://calendly.com/hello-callteam/new-meeting' %}
+{% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
+{% set csn = cases["csn-collision-repair-client-acquisition"][0] %}
+{% set review = 'https://clutch.co/profile/callteam#review-515756' %}
+{% set hubReport = '/resources/b2b-cold-calling-report/' %}
+{% set doi = 'https://doi.org/10.5281/zenodo.24895572' %}
+{% set dir = hub.services %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"dateModified":"{{ modified }}","author":{"@id":"{{ authors.harjSingh.id }}"},"citation":["{{ site.url }}{{ hubReport }}","{{ doi }}","{{ review }}"],"inLanguage":"en","isPartOf":{"@id":"{{ site.websiteId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"mainEntity":{"@id":"{{ canonicalUrl }}#service"},"mentions":[{"@id":"{{ site.url }}{{ csn.url }}#article"}{% for c in hub.proof %},{"@id":"{{ site.url }}{{ c.url }}#article"}{% endfor %}],"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"}},
+{"@type":"Service","@id":"{{ canonicalUrl }}#service","name":{{ service.name | json | safe }},"serviceType":{{ service.serviceType | json | safe }},"description":{{ service.summary | json | safe }},"url":"{{ canonicalUrl }}","provider":{"@id":"{{ site.organizationId }}"},"areaServed":["Canada","United States"],"hasOfferCatalog":{"@id":"{{ canonicalUrl }}#catalog"}},
+{"@type":"OfferCatalog","@id":"{{ canonicalUrl }}#catalog","name":"CallTeam services","numberOfItems":{{ hub.all | length }},"itemListElement":[{% for s in hub.all %}{"@type":"Offer","url":"{{ site.url }}{{ s.url }}","itemOffered":{"@type":"Service","name":{{ s.name | json | safe }},"url":"{{ site.url }}{{ s.url }}","provider":{"@id":"{{ site.organizationId }}"}}}{% if not loop.last %},{% endif %}{% endfor %}]},
+{"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Services","item":"{{ canonicalUrl }}"}]},
+{"@type":"FAQPage","@id":"{{ canonicalUrl }}#faq","mainEntity":[{% for item in service.faq %}{"@type":"Question","name":{{ item.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+]}</script>
+<main id="service-hub" data-commercial-page>
+<div class="sh-wrap"><nav class="sh-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / Services</nav>
+<section class="sh-top sh-split" data-ct-section="hero" data-part="1">
+ <div>
+  <p class="sh-tag">Sales services for Canada and the U.S.</p>
+  <h1>B2B lead generation and <span>appointment setting services</span></h1>
+  <p class="sh-intro" data-ct-section="answer">CallTeam researches accounts, calls decision-makers and books qualified meetings for your sales team. Bring your own list or have us build one. Before each meeting, your rep knows what the buyer needs and why they agreed to talk.</p>
+  <div class="sh-links"><a class="sh-btn" href="#service-paths">Find my service ↓</a><a href="{{ book }}" data-booking-placement="hero" target="_blank" rel="noopener">Book a free call ↗</a></div>
+  <p class="sh-price"><a href="#services-pricing">Managed calling</a> from US$4,000 or C$4,500 a month with a ready list.</p>
+  {% include "components/opening-research.njk" %}
+ </div>
+ <aside data-ct-section="proof" class="sh-proof" id="csn-service" aria-label="CSN Fort Saskatchewan client results">
+  <div class="sh-mark"><a class="csn-location" href="{{ csn.data.client.url }}" target="_blank" rel="noopener"><img src="{{ csn.data.client.logo }}" width="136" height="54" alt="Visit CSN Fort Saskatchewan"></a><span>Client results<br>Collision repair</span></div>
+  <div class="sh-counts"><div><strong>2</strong>new clients</div><div><strong>4</strong>repair jobs</div></div>
+  <blockquote cite="{{ review }}">“{{ csn.data.clientReview.quote }}”</blockquote>
+  <p><b>{{ csn.data.clientReview.name }}</b><br>{{ csn.data.client.locationLabel }} · Alberta</p>
+  <div class="sh-links"><a href="{{ review }}" target="_blank" rel="noopener">Verified Clutch review ↗</a><a href="{{ csn.url }}">CSN case study →</a></div>
+ </aside>
+</section></div>
+<section data-part="2" class="sh-logos" aria-labelledby="services-experience-brands-heading">
+ <div class="sh-wrap"><h2 id="services-experience-brands-heading">Companies we’ve worked with</h2>{% include "components/client-logos.njk" %}</div>
 </section>
-<!-- /Event follow-up link: cta-services-event-follow-up -->
-  <section class="services-paths-section" aria-labelledby="audience-services-title">
-    <div class="container-wide"><p class="section-label">Find your business situation</p><h2 id="audience-services-title">Outbound support for the way you sell.</h2>
-      <div class="services-card-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
-        <article class="services-card" style="grid-column:auto;min-height:260px"><span class="services-tag">Small B2B companies</span><h3>B2B Lead Generation for Small Businesses</h3><p>Put research, calling and follow-up behind your founder or small sales team, with clear responsibilities and campaign scope.</p><a href="/services/small-business-b2b-lead-generation/">Explore Small Business Lead Generation →</a></article>
-
-<!-- EG3:eg3-services-fintech -->
-<article class="services-card" style="grid-column:auto;min-height:260px"><span class="services-tag">Industry campaign</span><h3>SaaS Appointment Setting</h3><p>Research, human calling and demo qualification for software teams, with a prepared sales handoff.</p><a href="/services/saas-appointment-setting/">Explore SaaS Appointment Setting →</a></article>
-<article class="services-card" style="grid-column:auto;min-height:260px"><span class="services-tag">Technical project work</span><h3>Software Development and IT Consulting</h3><p>Find buyers for custom builds, integrations and modernisation. Give your technical lead a scoping call with a project owner.</p><a href="/services/lead-generation-for-software-development-companies/">Explore lead generation for software development firms →</a></article>
-<article class="services-card" style="grid-column:auto;min-height:260px"><span class="services-tag">HR software vendors</span><h3>HR Tech Lead Generation</h3><p>Connect an HR software use case to its buyers through account research, human calling and demo qualification.</p><a href="/services/hr-tech-lead-generation/">Explore HR Tech Appointment Setting →</a></article>
-<article class="services-card" style="grid-column:auto;min-height:260px"><span class="services-tag">Delivery and responsibility</span><h3>Human-Led Appointment Setting</h3><p>See who makes the calls, how people qualify the next step and what your receiving seller gets.</p><a href="/human-led-appointment-setting/">See the Human-Led Delivery Model →</a></article>
-<article class="services-card" style="grid-column:auto;min-height:260px"><span class="services-tag">Industry campaign</span><h3>MSP Lead Generation</h3><p>Reach suitable managed IT prospects with service-fit qualification and current-provider context.</p><a href="/services/msp-lead-generation/">Explore MSP Lead Generation →</a></article>
-<article class="services-card" style="grid-column:auto;min-height:260px"><span class="services-tag">Managed phone programme</span><h3>B2B Telemarketing Services</h3><p>Coordinate new outreach, lead follow-up and reactivation with clear contact controls and sales routing.</p><a href="/services/b2b-telemarketing/">Explore B2B Telemarketing →</a></article>
-<article class="services-card" style="grid-column:auto;min-height:260px"><span class="services-tag">Canadian and cross-border campaigns</span><h3>B2B Lead Generation in Canada</h3><p>Define territory, time-zone coverage, language requirements and the handoff for Canadian or Canada-to-US outreach.</p><a href="/b2b-lead-generation-canada/">Explore Lead Generation in Canada →</a></article>
-<article class="services-card" id="eg3-services-fintech" style="grid-column:auto;min-height:260px"><span class="services-tag">Financial technology</span><h3>Fintech Lead Generation</h3><p>Put research, human calling and qualification behind a payments or lending technology offer.</p><a href="/services/fintech-lead-generation/">Explore Fintech Lead Generation →</a></article>
-<!-- /EG3:eg3-services-fintech -->
-        <article class="services-card" style="grid-column:auto;min-height:260px"><span class="services-tag">Professional services firms</span><h3>Professional Services Lead Generation</h3><p>Create qualified conversations around the projects, ongoing engagements and specialist services your firm wants to win.</p><a href="/services/professional-services-lead-generation/">Explore Professional Services Lead Generation →</a></article>
-        <article class="services-card" style="grid-column:auto;min-height:260px">
-          <span class="services-tag">Partnerships teams</span><h3>B2B Partner Recruitment</h3>
-          <p>Find and call potential referral partners, platform participants and businesses that could join your channel.</p>
-          <a href="/services/partner-recruitment-outreach/">Explore Partner Recruitment & Outreach →</a>
-        </article>
-        <article class="services-card" style="grid-column:auto;min-height:260px">
-          <span class="services-tag">Commercial trades and services</span><h3>Commercial Contractor Lead Generation</h3>
-          <p>Reach property and facilities buyers, check service fit and qualify the next step for your estimator.</p>
-          <a href="/services/commercial-contractor-lead-generation/">Explore Contractor Lead Generation →</a>
-        </article>
-        <article class="services-card" style="grid-column:auto;min-height:260px">
-          <span class="services-tag">Freight and logistics</span><h3>Lead Generation for Freight Brokers &amp; 3PLs</h3>
-          <p>Reach shippers with work that fits your lanes, capacity or fulfillment service.</p>
-          <a href="/services/freight-broker-lead-generation/">Explore Freight Broker Lead Generation</a>
-        </article>
-        <article class="services-card" style="grid-column:auto;min-height:260px">
-          <span class="services-tag">Commercial fleet accounts</span><h3>Fleet Lead Generation for Repair Shops</h3>
-          <p>Reach the people who approve repairs for vehicles in your service area.</p>
-          <a href="/services/fleet-lead-generation/">Explore fleet lead generation</a>
-        </article>
-        <article class="services-card" style="grid-column:auto;min-height:260px">
-          <span class="services-tag">Staffing and recruiting</span><h3>Lead Generation for Staffing Agencies</h3>
-          <p>Call employer accounts, check the roles they need help filling and book the agreed next conversation.</p>
-          <a href="/services/staffing-agency-lead-generation/">Explore Staffing Agency Lead Generation</a>
-        </article>
-        <article class="services-card" style="grid-column:auto;min-height:260px">
-          <span class="services-tag">Corporate and group travel</span><h3>Hotel Lead Generation</h3>
-          <p>Reach the people who arrange crew stays, staff travel and group bookings for the nights you need to fill.</p>
-          <a href="/services/hotel-lead-generation/">Explore hotel appointment setting</a>
-        </article>
-      </div>
-    </div>
-  </section>
-  <section class="services-diagnostic-section">
-    <div class="container-wide">
-      <div class="section-label">Route by the problem</div>
-      <h2>You do not need every service. You need the right starting point.</h2>
-      <p class="services-section-intro"><a href="/resources/cold-calling-vs-appointment-setting-vs-outsourced-sdr/">Compare cold calling, appointment setting and outsourced SDR</a> to decide what your team needs the provider to own.</p>
-      <div class="services-diagnostic-grid">
-        <article><span>01</span><h3>“We need someone to do the outreach.”</h3><p>Start with <a href="/">Outbound Calling</a>.</p></article>
-        <article><span>02</span><h3>“Our targeting and research are weak.”</h3><p>Start with <a href="/ai-lead-generation-services/">AI Lead Generation</a>.</p></article>
-        <article><span>03</span><h3>“We have signals and data but no connected action.”</h3><p>Start with <a href="/services/ai-gtm/">CallTeam AI GTM</a>.</p></article>
-        <article><span>04</span><h3>“We need better meetings, not more calendar noise.”</h3><p>Start with <a href="/services/b2b-appointment-setting/">B2B Appointment Setting</a>.</p></article>
-        <article><span>05</span><h3>“We have old leads nobody is working.”</h3><p>Start with <a href="/services/lead-reactivation/">Lead Reactivation Services</a>.</p></article>
-        <article><span>06</span><h3>“We need the whole front of sales managed.”</h3><p>Start with <a href="/services/outsourced-sdr/">Outsourced SDR Services</a>.</p></article>
-        <article><span>07</span><h3>“We want to enter and sell into the US.”</h3><p>Start with <a href="/services/us-market-entry-sales/">US Market Entry Sales</a>.</p></article>
-        <article><span>08</span><h3>“Our SDRs lose control when buyers answer.”</h3><p>Start with <a href="/services/sdr-training/">SDR Training Services</a>.</p></article>
-        <article><span>09</span><h3>“Our team has leads but struggles to convert.”</h3><p>Start with the <a href="/sales-execution-lab/">Sales Execution Lab</a>.</p></article>
-        <article><span>10</span><h3>“The entire revenue process is fragmented.”</h3><p>Start with the <a href="/90-day-revenue-engine/">90-Day Revenue Engine</a>.</p></article>
-      </div>
-      <!-- Contextual tools CTA: cta-services-tools -->
-      <aside class="context-tool-cta" id="cta-services-tools" aria-label="Preview and estimate an outbound campaign" data-context-tool-cta="cta-services-tools">
-        <p>Considering managed outbound? Preview how CallTeam would approach your buyers, then estimate the campaign economics using your own assumptions.</p>
-        <div class="context-tool-actions">
-          <a class="btn-primary" href="/b2b-outbound-campaign-planner/">See How We’d Run Your Campaign</a>
-          <a class="btn-secondary" style="color: var(--black);" href="/b2b-lead-generation-roi-calculator/">Calculate Your Campaign ROI</a>
-        </div>
-      </aside>
-      <!-- /Contextual tools CTA: cta-services-tools -->
-    </div>
-  </section>
-
-  <section class="services-system-section">
-    <div class="container-wide">
-      <div class="section-label">The CallTeam architecture</div>
-      <h2>Every service strengthens one layer of the same revenue path.</h2>
-      <p class="services-section-intro">A weak list cannot be repaired by more calls. Weak calls cannot be repaired by more software. A full calendar cannot repair poor qualification. We work at the layer causing the problem and connect it to the next commercial outcome.</p>
-      <div class="services-system-map">
-        <div class="services-system-inputs"><span>Offer</span><span>Market</span><span>Buyer</span><span>Proof</span></div>
-        <div class="services-system-flow">
-          <article><small>01</small><strong>Identify</strong><p>ICP, accounts, roles, data, signals</p></article>
-          <b>→</b>
-          <article><small>02</small><strong>Engage</strong><p>Calls, follow-up, live conversation</p></article>
-          <b>→</b>
-          <article class="active"><small>03</small><strong>Qualify</strong><p>Fit, need, timing, next step</p></article>
-          <b>→</b>
-          <article><small>04</small><strong>Advance</strong><p>Handoff, discovery, pipeline movement</p></article>
-        </div>
-        <div class="services-system-feedback"><span>↻</span><strong>Market feedback improves targeting, language, qualification, and the next campaign decision.</strong></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="services-market-section">
-    <div class="container">
-      <div class="section-label">United States, North America, and global growth</div>
-      <h2>Built for companies selling into the US or entering it.</h2>
-      <p>CallTeam supports B2B companies that want qualified sales conversations in the United States, across North America, and in other English-speaking markets. That includes established US companies and international teams building a credible route into the US market.</p>
-      <p>Market entry is more than buying a database. The target segments, buyer language, call approach, objections, proof, qualification, and follow-up all need to work in the market you want to win.</p>
-      <div class="services-market-line">The goal is not “more North American leads.” The goal is a sales motion that can earn attention and produce evidence in the market.</div>
-    </div>
-  </section>
-
-  <section class="services-fit-section">
-    <div class="container-wide">
-      <div class="section-label">What makes the work effective</div>
-      <h2>CallTeam works best when there is something real to build around.</h2>
-      <div class="services-fit-grid">
-        <article><strong>A defined B2B offer</strong><p>A clear problem, audience, business value, and honest reason for a buyer to care.</p></article>
-        <article><strong>A reachable market</strong><p>Companies and decision-makers that can be identified, contacted, and realistically buy.</p></article>
-        <article><strong>A qualification standard</strong><p>Shared rules for what makes a lead, meeting, or opportunity worth moving forward.</p></article>
-        <article><strong>A team ready to follow through</strong><p>Fast approvals, useful proof, meeting attendance, and ownership after the handoff.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="services-resources-section">
-    <div class="container-wide">
-      <div class="section-label">Build the right buying context</div>
-      <h2>Understand the category before you choose the service.</h2>
-      <div class="services-resource-grid">
-        <a href="/articles/b2b-lead-generation-services/"><span>Buyer guide</span><strong>B2B lead generation services: what a real provider should do</strong><small>Compare scope, execution, qualification, and accountability.</small></a>
-        <a href="/articles/outbound-lead-generation/"><span>Operating guide</span><strong>How outbound lead generation works</strong><small>Lists, calling, follow-up, qualification, and handoff.</small></a>
-        <a href="/articles/lead-generation-tools-vs-done-for-you-services/"><span>Comparison</span><strong>Tools versus done-for-you services</strong><small>Decide whether you need software, people, or both.</small></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-band services-final-cta">
-    <div class="section-label">Not sure where to start?</div>
-    <h2>Tell us where the pipeline is breaking. We will route you to the <span class="highlight">right service.</span></h2>
-    <p>No inflated package. No disconnected tool. Just the most useful next move for your market, team, and revenue system.</p>
-    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book a Free B2B Strategy Call</a>
-  </section>
+<section data-part="3" class="sh-band sh-wash" id="service-paths" data-ct-section="tool" data-tool-script="/assets/js/services-overview.js">
+ <div class="sh-wrap">
+  <p class="sh-tag">Service finder</p><h2>What do you need help with?</h2>
+  <div class="sh-finder">
+   <div class="sh-inputs">
+    <label>My priority<select id="sh-goal">{% for m in hub.matches %}<option value="{{ m.key }}" data-name="{{ dir[m.key].name }}" data-href="{{ dir[m.key].url }}" data-brief="{{ m.brief }}"{% if m.client %} data-result="{{ m.client.name }} · {{ m.client.count }} {{ m.client.result }}" data-proof="{{ m.client.url }}"{% endif %}>{{ m.goal }}</option>{% endfor %}</select></label>
+    <label id="sh-contacts">Prospect list<select id="sh-list"><option value="unsure">Check my list first</option><option value="ready">My list is ready to call</option><option value="new">I need a new list</option></select></label>
+    <label>Buyer location<select id="sh-market"><option value="both">Canada and the U.S.</option><option value="ca">Canada</option><option value="us">United States</option></select></label>
+    <button type="button" id="sh-reset" data-reset>Reset choices</button>
+   </div>
+   <div class="sh-output"><div aria-live="polite" aria-atomic="true">
+    <span class="sh-overline">Recommended service</span>
+    <h3 id="sh-title">{{ dir.lead.name }}</h3><p id="sh-brief">{{ hub.matches[0].brief }}</p><p id="sh-rate">Managed calling starts at US$4,000/month in the U.S. or C$4,500/month in Canada. We check your list first and quote any new data separately.</p><a id="sh-evidence" href="{{ hub.proof[0].url }}">Related campaign · Bellwether Technologies · 27+ new clients in 12 months →</a>
+   </div>
+   <div class="sh-links"><a id="sh-open" class="sh-btn" href="{{ dir.lead.url }}">Explore service →</a><a id="sh-quote" href="/b2b-appointment-setting-quote/#quote-builder" rel="noopener" target="_blank">Get a written quote ↗</a><a id="sh-scope" href="{{ book }}" data-booking-placement="finder" target="_blank" rel="noopener" hidden>Discuss scope ↗</a></div>
+   </div>
+  </div>
+  <p class="sh-skip"><a href="#compare-services">Compare five managed services ↓</a> <a href="#catalog">Browse all services by industry ↓</a></p>
+ </div>
+</section>
+<section data-part="4" class="sh-band" id="compare-services" data-ct-section="comparison"><div class="sh-wrap">
+ <p class="sh-tag">Compare services</p><h2>Which sales tasks should you outsource?</h2>
+ <div class="sh-table"><div class="sh-head"><span>Service</span><span>Best when</span><span>CallTeam handles</span><span>Your team handles</span></div>
+ {% for row in hub.compare %}<article{% if row.key == 'lead' %} id="service-lead-generation"{% endif %}><h3><a href="{{ dir[row.key].url }}">{{ dir[row.key].name }} →</a></h3><p>{{ row.need }}</p><p><b>CallTeam</b>{{ row.ours }}</p><p><b>Your team</b>{{ row.yours }}</p></article>{% endfor %}</div>
+ <p class="sh-foot">Deciding how much to delegate? <a href="/resources/cold-calling-vs-appointment-setting-vs-outsourced-sdr/">Compare calling, appointment setting and outsourced SDRs</a>.</p>
+</div></section>
+<section data-part="5" class="sh-band sh-dark" id="services-results"><div class="sh-wrap">
+ <p class="sh-tag">Client results</p><h2>What happened after the calls?</h2>
+ <div class="sh-clients">{% for c in hub.proof %}<article><img src="/assets/images/experience/{{ c.img }}" alt="{{ c.name }}" loading="lazy"><strong>{{ c.count }}</strong><p>{{ c.result }}</p><a href="{{ c.url }}">{{ c.name }} case study →</a></article>{% endfor %}</div>
+</div></section>
+<section data-part="6" class="sh-band" id="services-process" data-ct-section="example"><div class="sh-wrap sh-split">
+ <div><p class="sh-tag">How we work with you</p><h2>What does your rep receive?</h2>
+ <p>First, we agree on the buyer, territory and reason to meet. Our callers ask about timing, leave a personal voicemail or an approved voicemail drop when appropriate, and follow up.</p>
+ <div class="sh-example"><h3>Sample meeting brief</h3><p>A facilities manager oversees three buildings. The cleaning contract expires in September. The manager wants to compare evening coverage before the next budget meeting.</p>
+ <p><b>How your rep can open the call</b></p><blockquote>“Which building has the biggest gap in evening coverage?”</blockquote></div>
+ <p>After the call, your rep records the walkthrough date and who will approve the quote.</p></div>
+ <div data-ct-section="video">{{ processVideoPreview("Watch the calling process in 78 seconds","See how a target account becomes a meeting on your calendar.","services-overview") }}</div>
+</div></section>
+<section data-part="7" class="sh-band sh-wash" id="services-research" data-ct-section="research"><div class="sh-wrap sh-split">
+ <div><p class="sh-tag">CallTeam Research</p><h2>How many calls did it take to book a meeting?</h2>
+ <p id="cp-fact">CallTeam Research analysed {{ callEvidence.calls }} U.S. dials by six reps from October 23 to December 1, 2026. They marked {{ callEvidence.books }} calls as booked, averaging {{ callEvidence.per }} dials per booking record.</p>
+ <p>When comparing proposals, ask each provider for three separate counts. How many meetings were booked, how many took place and how many became opportunities? This study measured booking activity only.</p>
+ <div class="sh-links"><a href="{{ hubReport }}">Read the full study →</a><a href="{{ callEvidence.usFile }}" download>Download data (CSV)</a></div></div>
+ <div class="sh-data"><div><strong>{{ callEvidence.calls }}</strong> outbound dials</div><div><strong>{{ callEvidence.conversations }}</strong> conversations</div><div><strong>{{ callEvidence.books }}</strong> calls marked booked</div>
+ <details><summary>Cite this study</summary><p class="cp-cite">CallTeam Research. U.S. B2B cold calling report. October 23 to December 1, 2026. {{ site.url }}{{ hubReport }} · {{ doi }}</p><a href="{{ doi }}">Research DOI ↗</a> <button type="button" id="sh-copy" hidden>Copy citation</button><span role="status"></span></details></div>
+</div></section>
+<section data-part="8" class="sh-band" id="catalog"><div class="sh-wrap">
+ <p class="sh-tag">Service directory</p><h2 id="audience-services-title">Browse services by industry and business need</h2>
+ <div class="sh-directory">{% for group in hub.groups %}<details><summary>{{ group.label }}</summary><ul>{% for item in group.items %}<li{% if item.anchor %} id="{{ item.anchor }}"{% endif %}><a data-directory="{{ item.key }}" href="{{ item.url }}">{{ item.name }}</a></li>{% endfor %}</ul></details>{% endfor %}</div>
+</div></section>
+<section data-part="9" class="sh-band sh-dark" id="services-pricing" data-ct-section="pricing"><div class="sh-wrap sh-split">
+ <div><p class="sh-tag">Monthly pricing</p><h2>What does managed calling cost?</h2><p>Starting rates include campaign planning, scripts, live calls, follow-up, qualification, booking and weekly reporting. You supply a list ready to call. We quote new contact research and verification separately.</p>
+ <div class="sh-links"><a class="sh-btn" href="/b2b-appointment-setting-quote/#quote-builder" target="_blank" rel="noopener">Get a written quote ↗</a><a href="/pricing/">See what’s included →</a></div></div>
+ <div class="sh-rates"><p><span>United States</span><strong>US$4,000</strong> / month</p><p><span>Canada</span><strong>C$4,500</strong> / month</p><small>Most managed campaigns start with three months. We price training, consulting and event projects separately.</small></div>
+</div></section>
+<section data-part="10" class="sh-band" id="cta-services-tools"><div class="sh-wrap">
+ <p class="sh-tag">Free planning tools</p><h2>Plan a campaign before you book</h2>
+ <div class="sh-pair"><article><h3>Who should you call first?</h3><p>Choose a market and offer. Preview the buying roles, opening questions and follow-up plan.</p><a href="/b2b-outbound-campaign-planner/">Preview my campaign →</a></article>
+ <article><h3>How many wins cover the cost?</h3><p>Use your deal value, margin and close rate to estimate how many sales you need to break even.</p><a href="/b2b-lead-generation-roi-calculator/">Calculate campaign ROI →</a></article></div>
+</div></section>
+<div data-part="11">{{ awardPanel("recognition-services", "strip", "Recognition for outbound sales work", "Explore the awards and judging criteria for CallTeam’s calling and appointment setting services.") }}</div>
+<section data-part="12" class="sh-band" id="faq" data-ct-section="faq"><div class="sh-wrap sh-split">
+ <div><p class="sh-tag">Buyer questions</p><h2>Before you hire a lead generation agency</h2><div class="sh-guides"><a href="/articles/b2b-lead-generation-services/">How to evaluate a provider</a><a href="/articles/outbound-lead-generation/">How outbound lead generation works</a><a href="/articles/lead-generation-tools-vs-done-for-you-services/">Software or managed services?</a></div></div>
+ <div>{% for f in service.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</div>
+</div></section>
+<div data-part="13">
+ {% set partnerProfile = true %}
+ {% set companyService = {key:"services",about:"Our callers adapt the questions to your business. A property manager might need to compare bids before a contract expires. A software buyer might need a demo that covers a specific integration.",proofLink:"/case-studies/",proofLabel:"Explore client campaigns"} %}
+ {% include "commercial/agency-profile.njk" %}
+ <section class="sh-band sh-dark"><div class="sh-wrap sh-end"><div><h2>Who do you want to meet?</h2><p>Bring your target market and one example of a good customer. We’ll discuss who to call first and what to ask.</p></div><a class="sh-btn" href="{{ book }}" data-booking-placement="closing" target="_blank" rel="noopener">Book a free strategy call ↗</a></div></section>
+</div>
 </main>

@@ -1,4 +1,11 @@
 {
+  "/services/": {
+    "name": "CallTeam services",
+    "links": [
+      {"id":"services-match","placement":"Service finder","within":"#service-paths"},
+      {"id":"services-rates","placement":"Managed pricing","within":"#services-pricing"}
+    ]
+  },
   "/case-studies/mainstreet-research-lead-generation/": {
     "name": "Mainstreet Research case study",
     "links": [{"id":"case-mainstreet","placement":"Case study closing","within":".cta-band"}]

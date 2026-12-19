@@ -1,5 +1,6 @@
 {
   "required": [
+    "/services/",
     "/90-day-revenue-engine/",
     "/partners/",
     "/partners/sales-capacity-planner/",
