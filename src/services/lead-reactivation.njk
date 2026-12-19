@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 pageScripts: ["/assets/js/service-review.js", "/assets/js/lead-reactivation-calculator.js"]
 pageStyles:
+  - /assets/css/buyer-evidence.css
   - /assets/css/contextual-tools.css
   - /assets/css/section-jump-menu.css
   - /assets/css/commercial-proof.css
@@ -13,7 +14,7 @@ seoTitle: "B2B Lead Reactivation Services | CallTeam"
 description: "Reopen conversations with old B2B leads. See CallTeam campaign results and estimate qualified meetings and costs with our free lead reactivation calculator."
 canonicalUrl: "https://www.callteam.ca/services/lead-reactivation/"
 contentLanguage: "en-CA"
-modified: "2026-12-17"
+modified: "2026-12-19"
 socialTitle: "B2B Lead Reactivation Services | CallTeam"
 socialDescription: "Put your old CRM leads back to work with live calls, follow-up and qualified meetings from CallTeam."
 reactivationJumpLinks:
@@ -32,7 +33,7 @@ faqSchema: |
         "@type": "WebPage",
         "author": {"@type": "Person", "@id": "https://www.callteam.ca/authors/harj-singh/#person", "name": "Harj Singh", "url": "https://www.callteam.ca/authors/harj-singh/"},
         "citation": ["https://www.callteam.ca/resources/b2b-cold-calling-report/", "https://doi.org/10.5281/zenodo.24895572"],
-        "dateModified": "2026-12-17",
+        "dateModified": "2026-12-19",
 
         "@id": "https://www.callteam.ca/services/lead-reactivation/#webpage",
         "url": "https://www.callteam.ca/services/lead-reactivation/",
@@ -1293,7 +1294,7 @@ faqSchema: |
       <h1>B2B lead reactivation <span class="highlight">services</span></h1>
       <div class="reactivation-quick-answer">
         <p class="reactivation-eyebrow">Quick answer</p>
-        <p class="reactivation-hero-lead">Yes, we can work from the old leads in your CRM. CallTeam checks which contacts still fit, makes live calls and follows up. We book qualified meetings and record what happened with each lead we reach.</p>
+        <p class="reactivation-hero-lead">CallTeam calls past enquiries, stalled deals and former customers to find out what changed. Your sales team gets qualified meetings, dated callbacks and a record of who to leave off the next list.</p>
       </div>
       <div class="reactivation-cta-row">
         <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="hero">Book a Free 30-Minute Strategy Call</a>
@@ -1306,13 +1307,14 @@ faqSchema: |
     <aside class="reactivation-results" id="reactivation-case-studies" aria-labelledby="reactivation-results-title">
       <h2 id="reactivation-results-title">Results from existing lead lists</h2>
       <article id="anytime-reactivation-result">
-        <h3>Anytime Fitness in Calgary</h3>
+        <img class="ce-logo" src="/assets/images/experience/anytime-fitness.png" alt="Anytime Fitness"><h3>Anytime Fitness in Calgary</h3>
         <p>Calls to former members led to <strong>27 membership sign-ups</strong> in six months.</p>
-        <a href="{{ anytimeFeedback.permalink }}">{{ anytimeFeedback.label }}</a>
+        <p class="ce-summary">Club owner Rob F. said the callers quickly learned how his gym worked and helped bring former members back.</p>
+        <a href="{{ anytimeFeedback.permalink }}">Read Rob F.’s feedback and case study →</a>
       </article>
       <article>
-        <h3>HomeLife Realty</h3>
-        <p>Calls to past leads produced <strong>18 follow-up appointments</strong> and 36 webinar registrations in six months.</p>
+        <img class="ce-logo" src="/assets/images/experience/homelife.jpg" alt="HomeLife Realty"><h3>HomeLife Realty</h3>
+        <p>Over six months, past real estate leads generated <strong>18 booked appointments</strong> and 36 webinar registrations.</p>
         <a href="/case-studies/homelife-realty-lead-reactivation/">Read the HomeLife case study</a>
         <a href="/services/real-estate-lead-reactivation/">See real estate lead reactivation services</a>
       </article>
@@ -1661,7 +1663,7 @@ faqSchema: |
     </div>
   </div>
 
-  {% set companyService = rev %}{% include "commercial/agency-profile.njk" %}
+  {% set partnerProfile = true %}{% set companyService = rev %}{% include "commercial/agency-profile.njk" %}
   <section class="cta-band reactivation-final-cta">
     <div class="section-label">Recover the pipeline you already earned</div>
     <h2>Stop letting useful leads disappear after the <span class="highlight">first missed follow up.</span></h2>

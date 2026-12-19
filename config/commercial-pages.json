@@ -1,5 +1,7 @@
 {
   "required": [
+    "/services/b2b-lead-generation/",
+    "/pricing/",
     "/services/",
     "/90-day-revenue-engine/",
     "/partners/",

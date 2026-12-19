@@ -1,7 +1,8 @@
 ---
 layout: layouts/base.njk
-pageScripts: ["/assets/js/service-review.js", "/assets/js/written-quote.js"]
+pageScripts: ["/assets/js/service-review.js"]
 pageStyles:
+  - /assets/css/buyer-evidence.css
   - /assets/css/quote-action.css
   - /assets/css/contextual-tools.css
   - /assets/css/outsourced-sdr-page.css
@@ -19,7 +20,7 @@ title: "Outsourced SDR & BDR Services"
 seoTitle: "Outsourced SDR Services: Pricing, Scope and Results | CallTeam"
 description: "See what an outsourced SDR team handles, what your sellers own and what reaches your CRM. Managed B2B calling starts at US$4,000/month with a campaign-ready list."
 canonicalUrl: "https://www.callteam.ca/services/outsourced-sdr/"
-modified: "2026-12-14"
+modified: "2026-12-19"
 contentLanguage: "en-CA"
 socialTitle: "Outsourced SDR Services: Pricing, Scope and Results | CallTeam"
 socialDescription: "Your outsourced SDR and BDR team. See the process, real campaign results, scope, and tools to plan your next move."
@@ -44,7 +45,7 @@ faqSchema: |
         "@type": "WebPage",
         "author": {"@type": "Person", "@id": "https://www.callteam.ca/authors/harj-singh/#person", "name": "Harj Singh", "url": "https://www.callteam.ca/authors/harj-singh/"},
         "citation": ["https://www.callteam.ca/resources/b2b-cold-calling-report/", "https://doi.org/10.5281/zenodo.24895572"],
-        "dateModified": "2026-12-14",
+        "dateModified": "2026-12-19",
 
         "@id": "https://www.callteam.ca/services/outsourced-sdr/#webpage",
         "url": "https://www.callteam.ca/services/outsourced-sdr/",
@@ -277,7 +278,7 @@ awardPlacements: true
     <div>
       <div class="sdr-eyebrow">Managed B2B sales development</div>
       <h1>Outsourced SDR services <span class="highlight">for B2B sales teams.</span></h1>
-      <p class="sdr-hero-lead">We research accounts or work from your list, make the calls, handle callbacks and qualify buyers. Your sales team gets the appointment and CRM notes, then owns discovery, proposals and closing.</p>
+      <p class="sdr-hero-lead">CallTeam handles prospect research, cold calls, callbacks and qualification. Your sellers get a meeting brief in your CRM and take over from discovery through closing.</p>
       <p>Managed calling starts at <a href="/pricing/">US$4,000 a month</a> with a ready list.</p>
       <div class="sdr-cta-row">
         <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="hire-hero">Book a Free Strategy Call</a>
@@ -287,11 +288,15 @@ awardPlacements: true
       {% include "components/opening-research.njk" %}
       <div class="sdr-hero-note"><span aria-hidden="true"></span>Canada · United States · International B2B markets</div>
     </div>
-    <aside class="cp wave-card">
-      <div class="cp-label">Location intelligence software</div><strong class="wave-number">11</strong>
-      <h2>qualified demos in 90 days</h2><p>The campaign led to four opportunities. Two buyers became customers within six months.</p>
-      <a href="/case-studies/saas-demo-appointment-setting/">Read the campaign case study →</a>
-      <p class="wave-note">CallTeam managed the outreach. The software company ran the demos and closed the sales.</p>
+    <aside class="cp wave-card" id="sdr-client-proof" aria-label="Two separate client campaigns">
+      <img class="ce-logo" src="/assets/images/experience/bellwether.jpg" alt="Bellwether Technologies">
+      <h2>27+ new clients in 12 months</h2>
+      <blockquote class="ce-words" cite="{{ bellwetherTestimonial.permalink }}">“{{ bellwetherTestimonial.opening }}”</blockquote>
+      <p class="ce-who">{{ bellwetherTestimonial.name }}, {{ bellwetherTestimonial.title }}<br>Bellwether Technologies</p>
+      <a href="{{ bellwetherTestimonial.permalink }}">Read Ferd Longo’s review and case study →</a>
+      <div class="ce-other"><div class="cp-label">Separate SaaS campaign</div>
+      <p>CallTeam booked <strong>11 qualified demos in 90 days</strong> for a location intelligence platform. The software team ran the demos.</p>
+      <a href="#sdr-results">See how many became customers ↓</a></div>
     </aside>
   </section>
   {% set rev = serviceReviews.hire %}
@@ -316,12 +321,12 @@ awardPlacements: true
     <div class="container-wide">
       <div class="section-label">Real results from past CallTeam campaigns</div>
       <h2>What two outsourced SDR campaigns produced</h2>
-      <p class="sdr-section-intro">Each campaign starts with a specific offer and buyer. Here is what that work produced in two different markets.</p>
+      <p class="sdr-section-intro">Compare what the software and manufacturing sales teams reported after the first meetings.</p>
       <div class="sdr-evidence-grid">
         <article class="sdr-evidence-card">
           <span class="sdr-card-kicker">SaaS · Location intelligence</span>
-          <h3>11 qualified demos<br><span>in a 90-day campaign</span></h3>
-          <p>Focused targeting and calling connected a complex real estate data platform to buyers with a relevant use case.</p>
+          <h3>From software demo<br><span>to signed customer</span></h3>
+          <p>The team focused on how property buyers would use location data before offering a demo.</p>
           <div class="sdr-evidence-outcome"><strong>4 sales opportunities</strong><span>2 customers signed within six months</span></div>
           <a href="/case-studies/saas-demo-appointment-setting/">Read the SaaS campaign →</a>
         </article>
@@ -342,7 +347,7 @@ awardPlacements: true
     <div class="container-wide">
       <div class="section-label">The service, explained</div>
       <h2>What are outsourced SDR and BDR services?</h2>
-      <p class="sdr-section-intro"><strong>Outsourced SDR and BDR services give your company a managed team for finding, reaching, and qualifying potential buyers.</strong> As your SDR agency, CallTeam manages the agreed prospecting work before the sales meeting. Your team owns discovery, proposals, negotiation, and closing.</p>
+      <p class="sdr-section-intro">The job titles overlap. Decide whether you need help qualifying existing enquiries, opening new accounts or both.</p>
       <div class="sdr-definition-grid">
         <article><span class="sdr-card-kicker">SDR · Sales development representative</span><h3>Develop and qualify sales conversations.</h3><p>SDR work can cover outbound prospects or incoming leads: research, outreach, response handling, follow-up, qualification, and scheduling.</p></article>
         <article><span class="sdr-card-kicker">BDR · Business development representative</span><h3>Open conversations with new accounts.</h3><p>BDR work often focuses on new-business outbound: choose suitable companies, find the right people, introduce the offer, and build interest.</p></article>
@@ -529,7 +534,7 @@ awardPlacements: true
 
     </div>
   </div>
-{% set companyService = rev %}{% include "commercial/agency-profile.njk" %}
+{% set partnerProfile = true %}{% set companyService = rev %}{% include "commercial/agency-profile.njk" %}
   <section class="cta-band sdr-final-cta">
     <div class="section-label">Build your next campaign with CallTeam</div>
     <h2>Give your salespeople more time to <span class="highlight">sell.</span></h2>

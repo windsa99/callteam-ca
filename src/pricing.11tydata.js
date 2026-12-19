@@ -61,7 +61,7 @@ const schema = (data) => ({
   '@context':'https://schema.org','@graph':[
     evidence,
     {'@type':'WebPage',...id('webpage'),url,name:data.seoTitle,description:data.description,
-      isPartOf:{'@id':site.websiteId},publisher:org,mentions:[{'@id':evidence['@id']}],about:id('service'),mainEntity:id('service'),
+      author:{'@id':data.authors.harjSingh.id},isPartOf:{'@id':site.websiteId},publisher:org,mentions:[{'@id':evidence['@id']}],about:id('service'),mainEntity:id('service'),
       breadcrumb:id('breadcrumb'),hasPart:id('faq'),video:{'@id':video.video['@id']},
       citation:[caseBook.canada,caseBook.usa].flatMap(s=>[site.url+s.path,s.doi]),
       inLanguage:'en-CA',dateModified:data.modified},

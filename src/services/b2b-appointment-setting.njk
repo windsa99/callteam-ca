@@ -7,8 +7,9 @@ seoTitle: "B2B Appointment Setting Services in Canada | CallTeam"
 description: "CallTeam books qualified B2B sales meetings for Canadian businesses. Use your prospect list or one we build. See client results, pricing and what sales receives."
 canonicalUrl: "https://www.callteam.ca/services/b2b-appointment-setting/"
 contentLanguage: "en-CA"
-modified: "2026-12-15"
+modified: "2026-12-19"
 pageStyles:
+  - /assets/css/buyer-evidence.css
   - "/assets/css/csn-review-logo.css"
   - "/assets/css/commercial-services.css"
   - "/assets/css/appointment-setting-pillar.css"
@@ -123,7 +124,7 @@ appointmentFaqs:
           <h1>B2B appointment setting <span>services in Canada</span></h1>
           <div class="appointment-answer">
             <p class="mp-label">Quick answer</p>
-            <p>CallTeam is a Calgary-based company that books qualified B2B sales meetings for Canadian businesses. We can call your existing prospect list or build one, confirm why the buyer wants to meet and pass the details to your sales team.</p>
+            <p>CallTeam books qualified meetings for Canadian sales teams. We call your list or build one, confirm who makes the decision and tell your rep why the buyer agreed to meet.</p>
           </div>
           <div class="mp-actions">
             <a class="mp-button" href="{{ bookingUrl }}" target="_blank" rel="noopener" data-booking-placement="hero">Book a Free 30-Minute Strategy Call</a>
@@ -136,18 +137,20 @@ appointmentFaqs:
         <aside class="appointment-proof" id="appointment-proof" aria-labelledby="appointment-proof-title">
           <h2 id="appointment-proof-title">Canadian campaign results</h2>
           <div class="appointment-proof-result" id="maxwell-realty-case-study">
-            <h3>MaxWell Realty Canada</h3>
-            <p><strong>36 appointments booked</strong> in six months for the real estate brokerages.</p>
-            <a href="{{ maxwellTestimonial.permalink }}">{{ maxwellTestimonial.label }}</a>
+            <img class="ce-logo" src="/assets/images/experience/maxwell.png" alt="MaxWell Realty Canada"><h3>MaxWell Realty Canada</h3>
+            <p><strong>36 appointments booked</strong> in six months for the brokerages.</p>
+            <blockquote class="ce-words" cite="{{ maxwellTestimonial.permalink }}">“{{ maxwellTestimonial.lead }}”</blockquote>
+            <p class="ce-who">{{ maxwellTestimonial.name }}, {{ maxwellTestimonial.company }}</p>
+            <a href="{{ maxwellTestimonial.permalink }}">Read Robert Fyfe’s full review →</a>
           </div>
           <div class="appointment-proof-result" id="anytime-employer-meetings">
-            <h3>Anytime Fitness in Calgary</h3>
+            <img class="ce-logo" src="/assets/images/experience/anytime-fitness.png" alt="Anytime Fitness"><h3>Anytime Fitness in Calgary</h3>
             <p>We booked meetings with employers so club owner Rob F. could discuss group memberships directly.</p>
             <a href="{{ anytimeFeedback.permalink }}">{{ anytimeFeedback.label }}</a>
           </div>
           <div class="appointment-proof-result">
-            <h3>Canadian fleet repair</h3>
-            <p><strong>30 meetings booked</strong> in November 2026. The campaign tracker confirmed 14 had taken place by month-end.</p>
+            <h3>Alberta fleet repair</h3>
+            <p>In November 2026, <strong>26 outbound bookings</strong> and four inbound bookings came from the same campaign.</p>
             <a href="/resources/canadian-b2b-cold-calling-report/#meetings">See the booked and held meeting figures</a>
           </div>
         </aside>

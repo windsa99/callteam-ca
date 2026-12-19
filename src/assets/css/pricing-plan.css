@@ -333,3 +333,23 @@
  #pp .pp-markets div+div{padding-left:0;border:0}
  #pp .pp-markets dd{margin:0}
 }
+#pp .pp-hero .pp-first{font:400 clamp(16px,1.3vw,19px)/1.55 Inter,sans-serif;color:var(--black);margin:20px 0 12px}
+#pp .pp-copy .ct-research-note{font-size:15px;margin:18px 0 0;border-left:3px solid var(--orange);padding-left:13px;color:#111}
+#pp .ct-research-note a{color:#111;font-weight:600;text-decoration:underline var(--orange) 2px;text-underline-offset:3px}
+#pp .pp-answer h3{font-size:17px;letter-spacing:0}
+#pp #csn-pricing{grid-column:1/-1;background:white;margin-top:26px}
+#pp .pp-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:16px}
+#pp .pp-fields label{display:flex;flex-direction:column;justify-content:end;font-size:14px;font-weight:600}
+#pp .pp-fields :is(input,select,button){font:500 16px Inter,sans-serif;color:#111;background:white;width:100%;border:1px solid #999;border-radius:6px;padding:10px;margin-top:5px;height:44px}
+#pp .pp-fields button{background:#141619;color:white;align-self:end;cursor:pointer}
+#pp .pp-cost output{display:block;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+#pp .pp-cost table{margin-top:15px}
+#pp .pp-cost :is(td,th){overflow-wrap:anywhere}
+#pp .pp-math blockquote{border-left:3px solid var(--orange);padding-left:15px;margin:20px 0;font:700 21px/1.35 Archivo,sans-serif}
+#pp .pp-reports .pp-sources{flex-wrap:wrap}
+@media(max-width:800px){
+ #pp .pp-hero .pp-intro{display:flex;flex-direction:column;align-items:stretch;gap:20px}
+ #pp #csn-pricing{margin-top:0}
+ #pp .pp-track{margin-top:0}
+}
+#pp .pp-fields{padding:20px 20px 0} #pp #pc-status{padding:0 20px}#pp .pp-cost .pp-fields button{font-size:14px}#pp .pp-cost [hidden]{display:none!important}

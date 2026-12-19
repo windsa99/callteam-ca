@@ -1,6 +1,7 @@
 ---
 layout: layouts/base.njk
-pageStyles: ["/assets/css/pricing-plan.css", "/assets/css/csn-client-evidence.css"]
+pageScripts: ["/assets/js/pricing-example.js"]
+pageStyles: ["/assets/css/commercial-proof.css", "/assets/css/pricing-plan.css", "/assets/css/csn-client-evidence.css"]
 permalink: "/pricing/"
 title: "B2B Outbound Calling and Appointment Setting Pricing"
 seoTitle: "B2B Appointment Setting Pricing | US$4,000 & C$4,500/mo"
@@ -9,7 +10,7 @@ canonicalUrl: "https://www.callteam.ca/pricing/"
 socialTitle: "CallTeam B2B Outbound Calling Pricing"
 socialDescription: "Compare monthly B2B cold calling and appointment setting rates in Canada and the U.S. See what’s included, what costs extra and how to budget for three months."
 date: 2026-08-15
-modified: "2026-12-18"
+modified: "2026-12-19"
 contentLanguage: "en-CA"
 awardPlacements: true
 ---
@@ -20,28 +21,27 @@ awardPlacements: true
 {% macro arrow(out=false) %}<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{% if out %}M5 19 19 5M6 5h13v13{% else %}M3 12h17m-7-7 7 7-7 7{% endif %}"/></svg>{% endmacro %}
 {% macro quote(url) %}<a class="btn-primary pp-quote" href="{{ url }}">Get My Written Quote {{ arrow() }}</a>{% endmacro %}
 {% macro call(url,placement) %}<a class="pp-book" href="{{ url }}" target="_blank" rel="noopener" data-booking-placement="{{ placement }}">Book a Free Call {{ arrow(true) }}</a>{% endmacro %}
-<main id="pp" class="pricing-page">
-  <div class="pp-hero">
+<main data-commercial-page id="pp" class="pricing-page">
+  <div class="pp-hero" data-ct-section="hero">
     <nav class="pp-wrap pp-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><b aria-current="page">Pricing</b></nav>
     <div class="pp-wrap pp-intro">
       <div class="pp-copy">
         <h1>B2B Appointment Setting <span>Pricing</span></h1>
-        <h2>Managed cold calling and appointment setting in Canada and the U.S.</h2>
-        <p>Get experienced callers, campaign strategy, scripts, follow-up, lead qualification, appointment booking and weekly reporting in one managed service.</p>
-        <p>With a list ready to call, plans start from {{ campaignRates.ca }} per month in Canada and from {{ plan.fee }} per month in the U.S. We quote new lists separately. Preview your campaign scope without entering an email.</p>
+        <p class="pp-first" data-ct-section="answer">With a ready list, managed calling starts from {{ plan.fee }} per month in the U.S. or {{ campaignRates.ca }} per month in Canada. The fee covers planning, live calls, follow-up, qualification and booking.</p>
         <div class="pp-actions">{{ quote(plan.quote) }}{{ call(plan.book,"pricing-intro") }}</div>
+        {% include "components/opening-research.njk" %}
         <aside id="cta-pricing-tools" data-context-tool-cta="cta-pricing-tools" class="pp-shortcuts" aria-label="Pricing tools">
           <a class="pp-link" href="{{ plan.roi }}">Calculate Your ROI {{ arrow() }}</a>
           <a class="pp-link" href="#included">See what’s included <span aria-hidden="true">↓</span></a>
         </aside>
       </div>
-      <aside class="pp-price" aria-labelledby="pp-price-title">
+      <aside data-ct-section="pricing" class="pp-price" aria-labelledby="pp-price-title">
         <h2 class="pp-tag" id="pp-price-title">Monthly starting rates</h2>
         <dl class="pp-markets">
           <div><dt>Canada</dt><dd>{{ campaignRates.ca }}</dd></div>
           <div><dt>United States</dt><dd>{{ plan.fee }}</dd></div>
         </dl>
-        <fieldset class="pp-options">
+        <fieldset data-ct-section="comparison" class="pp-options">
           <legend>Do you have a prospect list?</legend>
           <input type="radio" name="prospects" id="pp-have" value="ready" aria-controls="pp-ready" checked>
           <label for="pp-have">I have a list</label>
@@ -49,16 +49,30 @@ awardPlacements: true
           <label for="pp-need">I need a list</label>
           <div class="pp-answer" aria-live="polite" aria-atomic="true">
             <div id="pp-ready">
-              <strong>Use your existing contacts</strong>
+              <h3>Use your existing contacts</h3>
               <p>Bring a list ready to call and a clear target market. Your team provides CRM and calendar access. We quote new contact data separately.</p>
             </div>
             <div id="pp-source">
-              <strong>Monthly fee plus list costs</strong>
+              <h3>Monthly fee plus list costs</h3>
               <p>We find companies, identify buyers and verify contact details. Your written quote separates the calling fee from research, data licensing and validation.</p>
             </div>
           </div>
         </fieldset>
         <p class="pp-term"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M8 15h3"/></svg>{{ plan.caption }}</p>
+      </aside>
+      <aside class="pp-clutch" data-ct-section="proof" id="csn-pricing" aria-label="CSN Fort Saskatchewan client review">
+        <div class="csn-byline">
+          <a class="csn-location" href="{{ csn.client.url }}" target="_blank" rel="noopener"><img src="{{ csn.client.logo }}" alt="Visit CSN Fort Saskatchewan" loading="eager" decoding="async" width="136" height="54"></a>
+          <p class="pp-attrib"><strong>{{ csn.clientReview.name }}</strong><br>{{ csn.clientReview.title }}<br>{{ csn.client.locationLabel }}</p>
+        </div>
+        <div class="csn-feedback">
+          <blockquote cite="{{ plan.perryReview }}">“{{ csn.clientReview.quote }}”</blockquote>
+          <p>The campaign brought CSN Fort Saskatchewan <strong>2 new clients and 4 repair jobs in total</strong>.</p>
+          <div class="csn-evidence-links">
+            <a class="pp-link" id="clutch-review-proof" href="{{ plan.perryReview }}" target="_blank" rel="noopener">Read Perry’s review on Clutch {{ arrow(true) }}</a>
+            <a class="pp-link" href="{{ csn.permalink }}">Read the CSN case study {{ arrow() }}</a>
+          </div>
+        </div>
       </aside>
       <dl class="pp-track" aria-label="CallTeam in numbers">
         <div><dt>Calls made</dt><dd>650,000+</dd></div>
@@ -88,23 +102,10 @@ awardPlacements: true
         </article>
         {% endfor %}
       </div>
-      <aside class="pp-clutch" id="csn-pricing" aria-label="CSN Fort Saskatchewan client review">
-        <div class="csn-byline">
-          <a class="csn-location" href="{{ csn.client.url }}" target="_blank" rel="noopener"><img src="{{ csn.client.logo }}" alt="Visit CSN Fort Saskatchewan" loading="lazy" decoding="async" width="136" height="54"></a>
-          <p class="pp-attrib"><strong>{{ csn.clientReview.name }}</strong><br>{{ csn.clientReview.title }}<br>{{ csn.client.locationLabel }}</p>
-        </div>
-        <div class="csn-feedback">
-          <blockquote cite="{{ plan.perryReview }}">“{{ csn.clientReview.outcome }}”</blockquote>
-          <p>For each meeting, CallTeam sent Perry the buyer’s contact details, the meeting time and the reason for the call.</p>
-          <div class="csn-evidence-links">
-            <a class="pp-link" id="clutch-review-proof" href="{{ plan.perryReview }}" target="_blank" rel="noopener">Read Perry’s review on Clutch {{ arrow(true) }}</a>
-            <a class="pp-link" href="{{ csn.permalink }}">Read the CSN case study {{ arrow() }}</a>
-          </div>
-        </div>
-      </aside>
+
     </div>
   </section>
-  <section class="pp-block pp-tint" id="included" aria-labelledby="pp-scope">
+  <section class="pp-block pp-tint" id="included" data-ct-section="video" aria-labelledby="pp-scope">
     <div class="pp-wrap">
       <div class="pp-head">
         <div><div class="pp-tag">What’s included</div><h2 id="pp-scope">What your monthly fee covers</h2></div>
@@ -130,25 +131,33 @@ awardPlacements: true
       </div>
     </div>
   </section>
-  <section class="pp-block" id="meeting-cost-example" aria-labelledby="meeting-cost-heading">
+  <section class="pp-block" id="meeting-cost-example" data-ct-section="example" aria-labelledby="meeting-cost-heading">
     <div class="pp-wrap pp-duo pp-math">
       <div>
         <div class="pp-tag">Illustrative example</div>
         <h2 id="meeting-cost-heading">What does each meeting cost?</h2>
-        <p>In this U.S. example, {{ plan.fee }} pays for the campaign. You book 20 meetings, 16 take place and 10 meet your qualification criteria.</p>
-        <p>To estimate break-even, divide your total campaign cost by the gross profit from one new customer. At US$2,000 in gross profit per customer, two wins cover this example’s monthly fee.</p>
+        <p>A booking, an attended meeting and a qualified conversation can have very different costs. Use figures from the same month and include list fees in your spend.</p>
+        <blockquote>“Of the meetings we paid for last month, how many put us in front of a buyer with a project?”</blockquote>
+        <p>Ask sales to check the CRM notes before counting a meeting as qualified. At US$2,000 in gross profit per customer, two wins cover a US$4,000 monthly fee.</p>
         <aside id="cta-pricing-meeting-cost" class="pp-actions" aria-label="Estimate your return">
           <a class="btn-primary" href="{{ plan.roi }}">Calculate Your ROI {{ arrow() }}</a>
           <a class="pp-link" href="/b2b-meeting-quality-check/">Check meeting quality {{ arrow() }}</a>
         </aside>
       </div>
-      <div class="pp-cost">
+      <div class="pp-cost" data-ct-section="tool" data-tool-script="/assets/js/pricing-example.js">
+        <div class="pp-fields">
+          <label>Currency<select id="pc-market"><option value="US$">USD</option><option value="C$">CAD</option></select></label>
+          <label>Monthly spend<input type="number" id="pc-spend" value="{{ plan.price }}" min="0" max="100000000" step="0.01"></label>
+          {% for row in plan.stages %}<label>{{ row.label }}<input type="number" class="pc-count" value="{{ row.count }}" min="0" max="1000000" step="1"></label>{% endfor %}
+          <button type="button" id="pc-reset">Reset example</button>
+        </div>
+        <output aria-live="polite" id="pc-status"></output>
         <table>
-          <caption>U.S. example monthly spend <strong>{{ plan.fee }}</strong></caption>
+          <caption>Monthly spend <strong id="pc-total">{{ plan.fee }}</strong></caption>
           <thead><tr><th scope="col">Stage</th><th scope="col">Count</th><th scope="col">Cost per meeting</th></tr></thead>
           <tbody>{% for stage in plan.stages %}<tr><th scope="row">{{ stage.label }}</th><td>{{ stage.count }}</td><td>{{ stage.cost }}</td></tr>{% endfor %}</tbody>
         </table>
-        <p>Divide the monthly spend by each count. Include any list costs or extras. These figures show the cost per outcome. We bill monthly.</p>
+        <p>Start with the example or enter your own figures. Changing the currency label does not convert your spend.</p>
       </div>
     </div>
   </section>
@@ -157,12 +166,13 @@ awardPlacements: true
       <div class="pp-head"><div><div class="pp-tag">CallTeam research</div><h2 id="pp-research">From calls to customers</h2></div>
         <a class="pp-link" href="/research/">Explore our research {{ arrow() }}</a></div>
       <div class="pp-duo pp-reports">
-        <article>
+        <article data-ct-section="research">
           <div class="pp-market">Alberta, Canada <span>November 2026</span></div>
           <h3>Fleet repair campaign</h3>
           <dl><div><dt>Calls</dt><dd>1,013</dd></div><div><dt>Bookings</dt><dd>30</dd></div><div><dt>Meetings held</dt><dd>14</dd></div></dl>
-          <p>Outbound calls produced 26 bookings. Inbound responses brought the total to 30. By November 30, the team had confirmed 14 meetings took place.</p>
-          <div class="pp-sources"><a class="pp-link" href="{{ plan.canada.path }}">Read the Canadian report {{ arrow() }}</a><a class="pp-link" href="{{ plan.canada.doi }}">Cite the data {{ arrow(true) }}</a></div>
+          <p id="cp-fact">CallTeam Research traced 26 bookings to outbound calls and four to inbound responses in November 2026.</p>
+          <p>Allow time for future appointments before you calculate final attendance costs.</p>
+          <div class="pp-sources"><a class="pp-link" href="{{ plan.canada.path }}">Read the Canadian report {{ arrow() }}</a><a class="pp-link" href="{{ plan.canada.doi }}">Dataset DOI {{ arrow(true) }}</a><a class="pp-link" download href="{{ callEvidence.abFile }}">Download CSV ↓</a></div>
         </article>
         <article>
           <div class="pp-market">United States <span>October to December 2026</span></div>
@@ -222,8 +232,6 @@ awardPlacements: true
     <div class="pp-wrap pp-duo pp-faq">
       <div class="pp-faq-heading"><div class="pp-tag">Pricing FAQ</div><h2 id="pp-faq-title">Before you book</h2></div>
       <div class="pp-context">
-        <p>CallTeam is a Calgary-based B2B lead generation agency serving companies in Canada and the U.S. We work best with teams that have a clear offer, a defined buyer and a salesperson ready to take meetings.</p>
-        <a class="pp-link" href="/about/">About CallTeam {{ arrow() }}</a>
         <a class="pp-link" href="/services/b2b-appointment-setting/">Appointment setting services {{ arrow() }}</a>
         <a class="pp-link" href="/services/outsourced-sdr/">Outsourced SDR services {{ arrow() }}</a>
         <a class="pp-link" href="/articles/outbound-appointment-setting/">Outbound appointment setting guide {{ arrow() }}</a>
@@ -233,6 +241,8 @@ awardPlacements: true
       {% endfor %}</div>
     </div>
   </section>
+  {% set companyService = {key:"pricing",about:"We review your target companies, data quality and CRM requirements before quoting. Your proposal separates recurring fees from new data and one-time setup work.", proofLink:"/case-studies/",proofLabel:"Explore client results"} %}
+  {% set partnerProfile = true %}{% include "commercial/agency-profile.njk" %}
   <section class="pp-block pp-close" id="recognition-pricing-booking" aria-labelledby="pp-final">
     <div class="pp-wrap pp-head">
       <div><h2 id="pp-final">What would your campaign cost?</h2>

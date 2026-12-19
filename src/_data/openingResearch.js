@@ -11,6 +11,10 @@ function add(path, report, finding, takeaway) {
   if (facts[path] || !finding.match(/\d/) || !report) throw Error('Check opening research for '+path);
   facts[path] = {report,finding,takeaway};
 }
+add('/services/b2b-lead-generation/',us,
+  'six reps logged '+e.conversations+' conversations from '+e.calls+' U.S. dials. Plan for repeat calls when sizing your list.');
+add('/pricing/',canada,
+  'one Alberta campaign recorded '+e.abTotal+' bookings and '+e.abHeld+' confirmed meetings held by November 30, 2026. Ask which count a provider uses to calculate cost per meeting.');
 add('/services/b2b-cold-calling/',us,
   e.after+' of '+e.books+' U.S. booking calls came after an earlier call went unanswered.');
 add('/b2b-lead-generation-canada/',canada,

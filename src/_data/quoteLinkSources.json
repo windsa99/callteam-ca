@@ -183,7 +183,13 @@
     "name": "B2B lead generation service",
     "links": [
       {
+        "id": "lead-gen-opening",
+        "placement": "Lead generation opening",
+        "within": "#lead-start"
+      },
+      {
         "id": "lead-gen-service",
+        "within": "#investment",
         "placement": "Campaign investment"
       }
     ]
