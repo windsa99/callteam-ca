@@ -176,7 +176,7 @@ awardPlacements: true
     </div>
 
     <aside class="home-hero-system home-featured-case" aria-labelledby="home-featured-client">
-      <h2 id="home-featured-client">{{ bellwether.data.client.name }}</h2>
+      <h2 id="home-featured-client" class="home-featured-wordmark"><img src="/assets/images/experience/bellwether.jpg" width="1238" height="295" alt="{{ bellwether.data.client.name | escape }}" decoding="async" style="display:block;box-sizing:border-box;width:232px;max-width:100%;height:auto;padding:8px 12px;background:#fff;border-radius:6px"></h2>
       <div class="home-featured-result">
         <p class="home-featured-metric"><strong>{{ bellwether.data.caseResults[0].value }}</strong> new clients</p>
         <p class="home-featured-detail">In {{ bellwether.data.caseResults[1].value }} of outbound calling for its telephone town hall, texting and polling services.</p>
