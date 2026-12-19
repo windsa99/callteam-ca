@@ -110,4 +110,6 @@ add('/partners/sales-capacity-planner/',us,"six reps averaged about 124 U.S. dia
 add('/partners/white-label-sales-report/',us,"a U.S. study recorded 3,523 dialler connects and 1,023 conversations.","Keep contact attempts and actual conversations separate in a client review.");
 add('/partners/outsourced-cold-calling-for-agencies/',us,"six callers logged 24,901 U.S. dials and 201 calls marked booked.","Agree on what counts as a qualified meeting before launch.");
 add('/partners/appointment-setting-referral-program/',us,"six callers logged 1,023 conversations with U.S. prospects.","Ask who will take meetings before you make the introduction.");
+add('/90-day-revenue-engine/',solo,
+  'one U.S. campaign recorded '+e.flags+' bookings, '+e.held+' meetings held and '+e.qualified+' qualified opportunities by December 12, 2026.');
 module.exports = facts;

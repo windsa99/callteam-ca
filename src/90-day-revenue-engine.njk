@@ -1,480 +1,169 @@
 ---
 layout: layouts/base.njk
 permalink: "/90-day-revenue-engine/"
-title: "90-Day Revenue Engine"
-seoTitle: "90-Day Revenue Engine | B2B Sales System Consulting"
-description: "Fix your B2B sales system in 90 days. Rebuild the sales process, CRM workflow, pipeline stages, reporting, ownership, and weekly revenue rhythm."
+title: "90-Day Revenue Engine | B2B Revenue Consulting"
+seoTitle: "B2B Revenue Consulting | 90-Day Revenue Engine | CallTeam"
+description: "Connect B2B lead generation to sales follow-up. CallTeam builds your CRM process in 90 days. Try the free pipeline diagnostic and download a weekly scorecard."
 canonicalUrl: "https://www.callteam.ca/90-day-revenue-engine/"
-modified: "2026-08-14"
-socialTitle: "90-Day Revenue Engine | B2B Sales System Consulting"
-socialDescription: "A focused 90-day buildout that turns a messy B2B sales operation into one practical system your team can run."
+modified: "2026-12-18"
+socialImage: "https://www.callteam.ca/assets/images/revenue-engine-90.png"
+socialImageWidth: 1200
+socialImageHeight: 630
+socialImageAlt: "CallTeam 90-Day Revenue Engine. Map the pipeline, set up the CRM and hand the process to your team."
+pageStyles: ["/assets/css/commercial-proof.css","/assets/css/process-video-preview.css","/assets/css/revenue-engine.css"]
+pageScripts: ["/assets/js/revenue-engine.js"]
+service:
+  name: "90-Day Revenue Engine"
+  serviceType: "B2B revenue consulting and sales process implementation"
+  summary: "CallTeam helps B2B companies design and implement lead qualification, CRM workflows, sales handoffs and pipeline reviews over 90 days."
+  faq:
+    - q: "What is a B2B revenue engine?"
+      a: "It is the process a company uses to find buyers, qualify interest, assign follow-up and track deals through to a decision. Our B2B sales system consulting starts by tracing the last few deals your team won, lost or left open."
+    - q: "How does a revenue consultant work with our team?"
+      a: "We interview sales leaders and reps, review recent opportunities together and test new rules on active deals. Your team approves changes. By the final month, your manager leads the review and we help correct anything the team struggles to use."
+    - q: "Can you generate leads and book appointments for us?"
+      a: "Yes. CallTeam offers managed B2B lead generation, live cold calling and appointment setting as separate services. The consulting engagement defines the market, the qualification rules and the handoff. Ask us to scope calling separately if you need execution too."
+    - q: "What if we already use a CRM?"
+      a: "We start with the system your team uses. We review lead routing, pipeline stages, required fields, reports and overdue tasks. Any configuration, data cleanup or integration work is agreed in the proposal."
+    - q: "How does this compare with RevOps or a fractional sales leader?"
+      a: "Revenue operations can cover marketing, sales and customer success across many systems. A fractional sales leader can manage a team on an ongoing basis. This engagement focuses on installing a sales process that your manager can run after day 90."
+    - q: "Is this an onboarding plan for a new SDR?"
+      a: "This plan covers the whole sales team. If the pipeline rules already work and one seller needs help with prospecting, discovery or objections, individual sales coaching may be a better fit."
+    - q: "How much time do we need to commit?"
+      a: "Name a decision-maker and a CRM contact. Give them time to review sample records, make decisions and join weekly pipeline reviews. We agree on who attends and the time needed during scoping."
+    - q: "What results should we expect after 90 days?"
+      a: "Expect the agreed playbook, CRM rules, management scorecard and a team that has practised using them. Compare overdue leads, held meetings, qualified opportunities and wins with your starting figures. Revenue varies with your market, offer and sales cycle."
+    - q: "Do we need ongoing support after the 90 days?"
+      a: "You receive the agreed documentation, an internal owner for each step and priorities for the next quarter. You can run the process internally or discuss additional support separately."
 ---
-
+{% from "components/inline-video.njk" import videoPlayer %}
+{% set book = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set caseUrl = "/case-studies/maxwell-realty-canada-appointment-setting/" %}
+{% set study = "/resources/cold-call-to-signed-client-study/" %}
+{% set doi = "https://doi.org/10.5281/zenodo.25132839" %}
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://www.callteam.ca/#website",
-      "url": "https://www.callteam.ca/",
-      "name": "CallTeam"
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.callteam.ca/#organization",
-      "name": "CallTeam",
-      "url": "https://www.callteam.ca/",
-      "email": "hello@callteam.ca"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://www.callteam.ca/90-day-revenue-engine/#webpage",
-      "url": "https://www.callteam.ca/90-day-revenue-engine/",
-      "name": "90-Day Revenue Engine | B2B Sales System Consulting",
-      "description": "Fix your B2B sales system in 90 days. Rebuild the sales process, CRM workflow, pipeline stages, reporting, ownership, and weekly revenue rhythm.",
-      "isPartOf": { "@id": "https://www.callteam.ca/#website" },
-      "about": { "@id": "https://www.callteam.ca/90-day-revenue-engine/#service" }
-    },
-    {
-      "@type": "Service",
-      "@id": "https://www.callteam.ca/90-day-revenue-engine/#service",
-      "name": "90-Day Revenue Engine",
-      "url": "https://www.callteam.ca/90-day-revenue-engine/",
-      "serviceType": "B2B sales system consulting, sales process consulting, sales operations consulting, pipeline management consulting, CRM workflow design, and fractional sales leadership",
-      "provider": { "@id": "https://www.callteam.ca/#organization" },
-      "areaServed": "Worldwide",
-      "description": "A productized 90-day B2B sales system buildout that diagnoses pipeline problems and installs clearer targeting, pipeline stages, qualification, ownership, CRM workflow, reporting, forecasting, playbooks, and a weekly management rhythm."
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.callteam.ca/" },
-        { "@type": "ListItem", "position": 2, "name": "90-Day Revenue Engine", "item": "https://www.callteam.ca/90-day-revenue-engine/" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "What is a B2B sales system?", "acceptedAnswer": { "@type": "Answer", "text": "A B2B sales system is the connected set of decisions, rules, tools, roles, and management habits a company uses to turn a target market into qualified pipeline and closed business. It includes the ICP, sales process, pipeline stages, qualification, ownership, CRM workflow, follow-up rules, reporting, and weekly review rhythm." } },
-        { "@type": "Question", "name": "What is the 90-Day Revenue Engine?", "acceptedAnswer": { "@type": "Answer", "text": "The 90-Day Revenue Engine is CallTeam's productized B2B sales system consulting engagement. It diagnoses where the sales operation is breaking, rebuilds the process, installs the operating rules, and leaves the company with a practical system it can run after the engagement." } },
-        { "@type": "Question", "name": "What problems does a sales system consultant fix?", "acceptedAnswer": { "@type": "Answer", "text": "A sales system consultant can fix unclear targeting, inconsistent qualification, meaningless pipeline stages, poor lead ownership, weak handoffs, unreliable CRM data, follow-up gaps, weak reporting, inaccurate forecasting, and a lack of management rhythm. The exact work depends on where the current system is failing." } },
-        { "@type": "Question", "name": "Who is the 90-Day Revenue Engine for?", "acceptedAnswer": { "@type": "Answer", "text": "It is built for B2B founders, CEOs, owners, sales leaders, and teams with a real offer but an inconsistent or poorly controlled sales operation. It is especially useful when activity is happening but leadership cannot clearly see what is moving, what is stuck, who owns the next step, or why pipeline is weak." } },
-        { "@type": "Question", "name": "How do we know if the problem is leads, people, or the sales system?", "acceptedAnswer": { "@type": "Answer", "text": "If the team has no viable target accounts, the lead problem comes first. If the process is clear but sellers cannot execute calls, discovery, objections, or follow-up, the people problem comes first. If targeting, stages, ownership, CRM records, follow-up, reporting, and management are all inconsistent, the sales system needs to be rebuilt." } },
-        { "@type": "Question", "name": "Can the Revenue Engine help us move beyond founder-led sales?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The engagement can help turn the founder's unwritten knowledge into a defined company process, including target-market decisions, qualification standards, pipeline stages, handoffs, follow-up rules, playbooks, reporting, and weekly inspection. The founder may remain involved, but the system becomes easier for other people to understand and run." } },
-        { "@type": "Question", "name": "Is the Revenue Engine only for startups or SaaS companies?", "acceptedAnswer": { "@type": "Answer", "text": "No. It can support B2B technology, professional services, manufacturing, logistics, cybersecurity, IT services, agencies, and other companies with a defined offer and a sales process that needs more structure. Fit depends more on the sales problem than the industry label." } },
-        { "@type": "Question", "name": "Why does the engagement last 90 days?", "acceptedAnswer": { "@type": "Answer", "text": "Ninety days creates enough time to inspect the current operation, make the important decisions, install the new workflow, run it with real opportunities, correct what does not work, and transfer a documented system. It is a focused quarter, not an open-ended consulting arrangement." } },
-        { "@type": "Question", "name": "Is this the same as a 30-60-90-day sales plan?", "acceptedAnswer": { "@type": "Answer", "text": "No. A 30-60-90-day sales plan usually describes how one new seller will learn and perform in a role. The 90-Day Revenue Engine is a company-level sales system buildout covering process, pipeline, ownership, CRM workflow, reporting, playbooks, and management rhythm." } },
-        { "@type": "Question", "name": "What happens in the first 30 days?", "acceptedAnswer": { "@type": "Answer", "text": "The first 30 days focus on diagnosis and design. CallTeam reviews the offer, ICP, process, pipeline, CRM, roles, handoffs, reporting, and current operating habits, then builds a prioritized leak map and a practical sales operating blueprint." } },
-        { "@type": "Question", "name": "What does CallTeam actually build?", "acceptedAnswer": { "@type": "Answer", "text": "Core deliverables can include a revenue-system diagnostic, pipeline leak map, ICP decisions, sales-process architecture, stage definitions, qualification criteria, ownership and handoff rules, follow-up standards, reporting scorecard, weekly review cadence, operating playbook, and next-quarter plan." } },
-        { "@type": "Question", "name": "Is this strategy only, or does CallTeam help implement the changes?", "acceptedAnswer": { "@type": "Answer", "text": "It is designed as a hands-on buildout, not a strategy deck. CallTeam helps define, document, install, test, and refine the agreed system. The exact implementation scope, including CRM configuration or dashboard work, is set before the engagement begins." } },
-        { "@type": "Question", "name": "Can CallTeam work with our existing CRM?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Revenue Engine can work around an existing CRM and help clarify fields, stages, required evidence, ownership, next-step rules, reporting, and inspection habits. A complete migration or complex enterprise implementation is a separate scope decision." } },
-        { "@type": "Question", "name": "Can the Revenue Engine fix our pipeline stages?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Pipeline stages can be redesigned around observable buyer progress instead of seller hope. Each stage should have a clear meaning, entry rule, exit rule, owner, required evidence, and next step so leadership can trust what the pipeline shows." } },
-        { "@type": "Question", "name": "Can it improve lead routing, follow-up, and sales handoffs?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The work can define where a lead goes, who owns it, how quickly action is required, what follow-up must happen, what information moves with it, when ownership changes, and how missed or stalled opportunities return to the right queue." } },
-        { "@type": "Question", "name": "Can the Revenue Engine improve reporting and forecasting?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It can install a smaller set of useful measures, clarify data requirements, improve stage confidence, and create a consistent review process. It cannot make an uncertain forecast certain, but it can make the assumptions, evidence, risks, and gaps far more visible." } },
-        { "@type": "Question", "name": "What is a weekly revenue operating rhythm?", "acceptedAnswer": { "@type": "Answer", "text": "A weekly revenue operating rhythm is a repeatable management cadence for reviewing pipeline movement, next steps, stage evidence, follow-up gaps, conversion patterns, forecast risk, and owner commitments. It turns CRM data into decisions and accountability instead of another dashboard nobody uses." } },
-        { "@type": "Question", "name": "What will our team own after day 90?", "acceptedAnswer": { "@type": "Answer", "text": "The company should own a documented and working sales operating system: clear target-market decisions, pipeline definitions, qualification rules, ownership, CRM standards, scorecards, review routines, playbooks, and a prioritized plan for the next quarter." } },
-        { "@type": "Question", "name": "How is sales system consulting different from Revenue Operations consulting?", "acceptedAnswer": { "@type": "Answer", "text": "Sales system consulting focuses on how the sales operation works. Revenue Operations can cover a wider company system across marketing, sales, customer success, finance, technology, and data. The Revenue Engine stays centered on the B2B sales process while connecting with other functions where handoffs affect it." } },
-        { "@type": "Question", "name": "How is the Revenue Engine different from hiring a CRM consultant?", "acceptedAnswer": { "@type": "Answer", "text": "A CRM consultant may configure software, fields, automations, and dashboards. The Revenue Engine first defines the sales decisions and operating process the CRM should support. Software should reflect the sales system, not become a substitute for one." } },
-        { "@type": "Question", "name": "How is the Revenue Engine different from fractional sales leadership?", "acceptedAnswer": { "@type": "Answer", "text": "Fractional sales leadership often provides ongoing executive management, coaching, hiring support, forecasting, and team leadership. The Revenue Engine is a fixed 90-day system buildout. It can include leadership discipline, but its main outcome is a company-owned operating model rather than an indefinite executive role." } },
-        { "@type": "Question", "name": "Is this better than hiring another SDR or sales manager?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on the problem. If the system is sound and the team simply needs capacity, hiring may be right. If the ICP is unclear, stages are unreliable, ownership is loose, CRM data is weak, and follow-up is inconsistent, adding people can add cost without fixing the underlying operation." } },
-        { "@type": "Question", "name": "How is the Revenue Engine different from CallTeam's other services?", "acceptedAnswer": { "@type": "Answer", "text": "Outbound Calling executes calling and follow-up. AI Lead Generation improves targeting, research, and prioritization. Sales Execution Lab improves how people sell. The 90-Day Revenue Engine rebuilds the wider sales system that connects ICP, process, pipeline, CRM, ownership, reporting, playbooks, and management." } },
-        { "@type": "Question", "name": "How is progress measured?", "acceptedAnswer": { "@type": "Answer", "text": "Progress is measured through agreed implementation and operating indicators. These can include stage adoption, required-data completion, follow-up compliance, clear next-step coverage, pipeline aging, stage conversion, handoff quality, forecast confidence, and completion of the operating playbook. Revenue remains a business outcome influenced by factors beyond one consulting engagement." } },
-        { "@type": "Question", "name": "Does CallTeam guarantee pipeline or revenue?", "acceptedAnswer": { "@type": "Answer", "text": "No honest sales consultant can control buyer demand, product-market fit, pricing, competition, economic conditions, client adoption, or every seller decision. CallTeam commits to the agreed diagnostic, buildout, implementation support, operating discipline, and measurement defined in the engagement." } },
-        { "@type": "Question", "name": "How much time does the client team need to provide?", "acceptedAnswer": { "@type": "Answer", "text": "The client needs to provide access to the right leaders, systems, process information, and operating evidence, then participate in key decisions and adoption. The exact time depends on company size and scope, but the engagement requires an internal owner who can make decisions and keep the team moving." } },
-        { "@type": "Question", "name": "How is pricing determined?", "acceptedAnswer": { "@type": "Answer", "text": "Pricing depends on the size of the sales operation, number of roles and markets, current system complexity, CRM and reporting scope, implementation depth, leadership support required, and the condition of the existing process. The diagnostic call is used to define the right scope before a proposal is made." } },
-        { "@type": "Question", "name": "What happens after the 90-day engagement?", "acceptedAnswer": { "@type": "Answer", "text": "The company receives the agreed operating system, documentation, scorecards, management cadence, and next-quarter priorities. Some clients continue with a separate support arrangement or another CallTeam service, while others operate the system internally." } },
-        { "@type": "Question", "name": "When is the Revenue Engine not the right fit?", "acceptedAnswer": { "@type": "Answer", "text": "It may not be the right fit when the offer has not been validated, leadership will not participate, nobody can own implementation, the company only wants a CRM technician, or the immediate problem is simply a lack of calling capacity or a narrow seller skill gap." } },
-        { "@type": "Question", "name": "How do we start?", "acceptedAnswer": { "@type": "Answer", "text": "Start with a Revenue System Diagnostic call. CallTeam will review the company, offer, buyers, sales team, pipeline, CRM, current process, visible breakdowns, and next-quarter priorities to determine whether a 90-day buildout is the right move." } }
-      ]
-    }
-  ]
-}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"dateModified":"{{ modified }}","author":{"@id":"{{ authors.harjSingh.id }}"},"citation":["https://www.callteam.ca/resources/cold-call-to-signed-client-study/","https://doi.org/10.5281/zenodo.25132839"],"inLanguage":"en","isPartOf":{"@id":"{{ site.websiteId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"mainEntity":{"@id":"{{ canonicalUrl }}#service"},"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"}},{"@type":"Service","@id":"{{ canonicalUrl }}#service","name":{{ service.name | json | safe }},"serviceType":{{ service.serviceType | json | safe }},"description":{{ service.summary | json | safe }},"url":"{{ canonicalUrl }}","provider":{"@id":"{{ site.organizationId }}"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Canada"},{"@type":"Place","name":"Worldwide"}]},{"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Services","item":"{{ site.url }}/services/"},{"@type":"ListItem","position":3,"name":{{ service.name | json | safe }},"item":"{{ canonicalUrl }}"}]},{"@type":"FAQPage","@id":"{{ canonicalUrl }}#faq","mainEntity":[{% for item in service.faq %}{"@type":"Question","name":{{ item.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}]}
 </script>
 
-<main class="revenue-engine-page">
-  <nav class="breadcrumb-trail" aria-label="Breadcrumb">
-    <div class="container"><a href="/">Home</a> / <span>90-Day Revenue Engine</span></div>
-  </nav>
-
-  <section class="hero revenue-hero">
-    <div>
-      <div class="eyebrow">90-day B2B sales system buildout</div>
-      <h1>Fix your B2B sales system in <span class="highlight">90 days.</span></h1>
-      <p>If the ICP is unclear, the CRM is messy, follow-up is inconsistent, pipeline stages mean nothing and nobody owns the weekly sales rhythm, more activity will not fix it.</p>
-      <p>The 90-Day Revenue Engine diagnoses where the sales operation is breaking, rebuilds the process and installs one practical system your team can actually run.</p>
-      <div class="revenue-cta-row">
-        <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-primary" target="_blank" rel="noopener">Book a Revenue System Diagnostic →</a>
-        <a href="#revenue-operating-system" class="btn-secondary">See what gets rebuilt</a>
+<main id="re90" data-commercial-page>
+  <div class="re-wrap">
+    <nav class="re-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/services/">Services</a> / 90-Day Revenue Engine</nav>
+    <section class="re-top" data-ct-section="hero">
+      <div id="b2b-sales-system-consulting">
+        <p class="re-tag">B2B revenue consulting</p>
+        <h1>Build your B2B sales system <span>in 90 days</span></h1>
+        <p class="re-intro" data-ct-section="answer">CallTeam’s 90-Day Revenue Engine connects B2B lead generation to sales follow-up. We define what qualifies a buyer, set up your CRM and train your team to run a weekly pipeline review.</p>
+        <div class="re-actions"><a class="re-btn" data-booking-placement="hero" href="{{ book }}" target="_blank" rel="noopener">Book a diagnostic call ↗</a><a href="#sales-system-diagnostic">Check my pipeline ↓</a></div>
+        {% include "components/opening-research.njk" %}
       </div>
-      <div class="revenue-value-strip" aria-label="Revenue Engine outcomes">
-        <span>One target market</span><span>One sales process</span><span>One pipeline truth</span><span>One weekly rhythm</span>
+      <aside class="re-proof" data-ct-section="proof" aria-label="CallTeam appointment setting client">
+        <div><a href="{{ caseUrl }}"><img src="/assets/images/experience/maxwell.png" width="126" height="57" alt="MaxWell Realty Canada case study"></a><span>Appointment setting<br>client results</span></div>
+        <p><strong>36</strong> appointments booked<br>in six months</p>
+        <blockquote cite="{{ maxwellTestimonial.permalink }}">“{{ maxwellTestimonial.outcome }}”</blockquote>
+        <p><b>{{ maxwellTestimonial.name }}</b><br>{{ maxwellTestimonial.company }}</p>
+        <a href="{{ maxwellTestimonial.permalink }}">Read Robert’s review and case study →</a>
+      </aside>
+    </section>
+  </div>
+  <section class="re-band re-cloud" id="90-day-sales-plan"><div class="re-wrap">
+    <p class="re-tag">Your 30, 60 and 90-day plan</p>
+    <h2 id="sales-consulting-deliverables">What your team takes away</h2>
+    <div class="re-grid" id="revenue-operating-system">
+      <article id="sales-process-design"><div class="re-marker">Day 30</div><h3>A map of where leads stall</h3><p>We spend the first 15 days tracing deals with your reps. Then we agree on target accounts, what qualifies a lead and who takes the next step.</p><b>Lead map and qualification rules</b></article>
+      <article id="crm-pipeline-consulting"><div class="re-marker">Day 60</div><h3>A working CRM process</h3><p>We put the agreed stages, routing and follow-up rules into practice. Reps test them on open accounts and flag gaps before rollout.</p><b>CRM workflow and sales playbook</b></article>
+      <article id="pipeline-management-consulting"><div class="re-marker">Day 90</div><h3>A review your manager runs</h3><p>From days 61 to 75, we inspect real deals together. In the final 15 days your manager takes over, using a scorecard and next-quarter priorities.</p><b>Weekly scorecard and handoff plan</b></article>
+    </div>
+    <p class="re-route">Need someone to find and call buyers now? <a href="/services/b2b-lead-generation/">Explore managed B2B lead generation →</a></p>
+  </div></section>
+  <section class="re-band" id="sales-system-diagnostic" data-ct-section="tool" data-tool-script="/assets/js/revenue-engine.js"><div class="re-wrap">
+    <p class="re-tag">Free revenue engine diagnostic</p>
+    <h2>Where do your leads stop moving?</h2>
+    <p class="re-deck">Start with one group of leads from the same period. Count each lead once at every stage it reached. Use a group that has had time to progress.</p>
+    <div class="re-diagnose">
+      <div class="re-inputs">
+        <div class="re-line"><h3>Your pipeline</h3><span id="re-mode">Example numbers</span></div>
+        {% for f in [["New leads",100],["Two-way conversations",60],["Meetings booked",30],["Meetings held",24],["Qualified opportunities",9]] %}
+        <label class="re-row"><span>{{ f[0] }}</span><input type="number" inputmode="numeric" min="0" max="1000000" step="1" value="{{ f[1] }}" aria-describedby="re-error"><span aria-hidden="true"><i></i></span></label>
+        {% endfor %}
+        <p role="alert" id="re-error"></p>
+        <div class="re-actions"><button type="button" data-reset>Clear numbers</button><button type="button" id="re-example">Restore example</button></div>
       </div>
-    </div>
-
-    <div class="revenue-hero-console" aria-label="90-Day Revenue Engine overview">
-      <div class="revenue-console-head"><span>Revenue system status</span><strong>Rebuild mode</strong></div>
-      <div class="revenue-console-score"><span>90</span><small>days to diagnose, install, run and transfer</small></div>
-      <div class="revenue-console-lines">
-        <div><span>ICP and offer</span><strong>Focus</strong></div>
-        <div><span>Pipeline stages</span><strong>Define</strong></div>
-        <div><span>CRM and ownership</span><strong>Control</strong></div>
-        <div><span>Reporting rhythm</span><strong>Run</strong></div>
-      </div>
-      <div class="revenue-console-output">Output: a sales operating system your company owns</div>
-    </div>
-  </section>
-
-  <section class="revenue-authority-strip" aria-label="CallTeam in numbers">
-    <div class="container-wide">
-      <div><strong>650,000+</strong><span>calls made</span></div>
-      <div><strong>150+</strong><span>clients served</span></div>
-      <div><strong>Fortune 100/500</strong><span>sales environments</span></div>
-    </div>
-    <p><a href="/case-studies/">See client campaign results</a></p>
-  </section>
-
-  <section class="revenue-definition" id="b2b-sales-system-consulting">
-    <div class="container">
-      <div class="section-label">The simple answer</div>
-      <h2>What is B2B sales system consulting?</h2>
-      <p><strong>B2B sales system consulting fixes how a company turns a target market into qualified pipeline and manages that pipeline from first action to next step.</strong></p>
-      <p>It connects the decisions most teams keep scattered: who to pursue, what counts as qualified, how pipeline stages work, who owns every handoff, what the CRM must record, which numbers matter and what leadership reviews each week.</p>
-      <div class="revenue-truth-line">The Revenue Engine does not replace every sales activity. It makes those activities work as one system.</div>
-    </div>
-  </section>
-
-  <section class="problem revenue-problem">
-    <div class="container">
-      <div class="section-label">The buyer problem</div>
-      <h2>The whole pipeline is a mess.</h2>
-      <p>Leads enter from different places. Stages mean different things to different people. Follow-up depends on memory. Opportunities sit without a next step. Reports count activity but do not explain movement. The forecast is part evidence and part hope.</p>
-      <p>Adding another tool, list or seller can make the noise louder. It does not automatically create control.</p>
-      <div class="punch">The 90-Day Revenue Engine fixes the system behind the activity.</div>
-    </div>
-  </section>
-
-  <section class="revenue-routing-intro" id="choose-the-right-service">
-    <div class="container-wide">
-      <div class="section-label">Four different problems</div>
-      <h2>Choose the service that matches what is actually broken.</h2>
-      <div class="revenue-routing-grid">
-        <article><span>Need the work done</span><h3>Outbound Calling</h3><p>We make the calls, follow up, qualify and book appropriate conversations.</p><a href="/">Explore outbound calling →</a></article>
-        <article><span>Need better targets</span><h3>AI Lead Generation</h3><p>We improve prospect research, buyer context, prioritization and lead intelligence.</p><a href="/ai-lead-generation-services/">Explore AI lead generation →</a></article>
-        <article><span>Need better sellers</span><h3>Sales Execution Lab</h3><p>We improve how SDRs, AEs, founders and managers perform in real sales situations.</p><a href="/sales-execution-lab/">Explore sales coaching →</a></article>
-        <article class="featured"><span>Need the whole system fixed</span><h3>90-Day Revenue Engine</h3><p>We rebuild the process, pipeline, CRM rules, ownership, reporting and management rhythm.</p><a href="#revenue-operating-system">See the operating system →</a></article>
+      <div class="re-out">
+        <span>First stage to review</span>
+        <output id="re-result" aria-live="polite"><strong>Meetings held → qualified opportunities</strong><b>9 of 24 advanced · 37.5%</b><span>Review the qualification notes. Did the buyer confirm a need and agree to a next step?</span></output>
+        <button type="button" id="re-download" hidden>Download my scorecard (CSV) ↓</button>
+        <p>The lowest stage conversion comes first. Ties go to the earlier stage. A low rate can also mean your team is screening carefully.</p>
       </div>
     </div>
-  </section>
-
-  <section class="revenue-system-section" id="revenue-operating-system">
-    <div class="container-wide">
-      <div class="section-label">The core system</div>
-      <h2>The CallTeam Revenue Operating System.</h2>
-      <p class="revenue-section-lead">A practical operating model that shows what sales is trying to do, how work moves, what the CRM records and how leadership keeps the system honest.</p>
-
-      <div class="revenue-control-panel">
-        <div class="revenue-panel-header">
-          <div><span class="revenue-status-dot"></span><strong>Revenue operating system</strong></div>
-          <small>Human-built operating model, not proprietary software</small>
-        </div>
-        <div class="revenue-input-rail"><span>Revenue target</span><span>Offer</span><span>ICP</span><span>Current pipeline</span><span>Team and tools</span></div>
-        <div class="revenue-module-grid">
-          <article><span>01</span><strong>Market and offer focus</strong><small>Who to pursue, why they may care and where effort belongs.</small></article>
-          <article><span>02</span><strong>Pipeline architecture</strong><small>Stages, qualification, evidence and rules for movement.</small></article>
-          <article><span>03</span><strong>Workflow and ownership</strong><small>Routing, follow-up, handoffs, next steps and accountability.</small></article>
-          <article><span>04</span><strong>CRM and data truth</strong><small>Required fields, clean records, pipeline hygiene and visibility.</small></article>
-          <article><span>05</span><strong>Reporting and forecast</strong><small>Useful measures, conversion patterns, risks and assumptions.</small></article>
-          <article><span>06</span><strong>Management cadence</strong><small>Weekly review, decisions, commitments and operating correction.</small></article>
-        </div>
-        <div class="revenue-output-rail">
-          <div><small>Team output</small><strong>Clear rules and ownership</strong></div>
-          <div><small>Leadership output</small><strong>A more honest view of pipeline</strong></div>
-          <div><small>Company output</small><strong>One system the business owns</strong></div>
-        </div>
-        <div class="revenue-feedback-loop"><span>↶</span> Real pipeline evidence resets priorities, process and management decisions.</div>
-      </div>
-
-      <p class="revenue-system-note">The Revenue Engine defines how targeting, prospecting, sales conversations, qualification, CRM updates, follow-up, reporting and leadership decisions connect. The work is installed around your company, offer, team and market.</p>
+    <noscript>The figures above show a sample pipeline. Enable JavaScript to enter your own counts.</noscript>
+    <p class="re-note">Use totals only. The calculator runs in your browser. <a href="{{ book }}" data-booking-placement="pipeline-check" target="_blank" rel="noopener">Discuss your results with CallTeam ↗</a></p>
+  </div></section>
+  <section class="re-band re-cloud" id="sales-follow-up-process" data-ct-section="example"><div class="re-wrap re-split">
+    <div id="sales-system-use-cases">
+      <p class="re-tag">Sample CRM handoff</p>
+      <h2>What happens after a buyer says yes?</h2>
+      <p>A rep leaves a note that says “Interested. Follow up.” The next seller has to start over. Here’s the same lead with a useful handoff.</p>
+      <dl class="re-record">
+        <div><dt>Buyer</dt><dd>Controller responsible for three locations</dd></div>
+        <div><dt>Problem</dt><dd>Invoice approvals keep getting stuck.</dd></div>
+        <div><dt>Still open</dt><dd>Budget and final approver</dd></div>
+        <div><dt>Next step</dt><dd>Account executive and controller review one delayed invoice on Tuesday at 10 a.m.</dd></div>
+      </dl>
+      <p><b>How the seller opens the meeting</b></p>
+      <blockquote>“You mentioned chasing approvals across three locations. Can we walk through one that got stuck?”</blockquote>
+      <a href="/assets/downloads/callteam-pipeline-review.csv" download>Download a blank weekly review template (CSV) ↓</a>
     </div>
-  </section>
-
-  <section id="sales-system-diagnostic">
-    <div class="container">
-      <div class="section-label">Start with the truth</div>
-      <h2>Diagnose the system before prescribing the fix.</h2>
-      <p>A weak pipeline can have several causes at once. The market may be too broad. The offer may be hard to explain. Good leads may be sitting untouched. Sellers may be advancing deals without evidence. The CRM may hide the gaps. Leadership may be reviewing totals without reviewing decisions.</p>
-      <p>The first phase maps the current state across direction, process, people, data and management. It identifies which failures are creating the most commercial drag and which changes must happen first.</p>
-      <div class="revenue-diagnostic-grid">
-        <article><span>Direction</span><strong>Are we pursuing the right market with a clear offer?</strong></article>
-        <article><span>Process</span><strong>Can everyone explain how a lead becomes a real opportunity?</strong></article>
-        <article><span>Ownership</span><strong>Does every handoff and next step have one accountable owner?</strong></article>
-        <article><span>Data</span><strong>Does the CRM show evidence or repeat seller opinions?</strong></article>
-        <article><span>Management</span><strong>Do weekly reviews create decisions and commitments?</strong></article>
-      </div>
+    <figure class="ct-process-inline" data-ct-section="video">
+      {{ videoPlayer("callteam-sales-meeting-handoff",1080,1920,"How to brief a seller before a meeting",{poster:true,captions:true,placement:"revenue-handoff"}) }}
+      <figcaption>31 seconds · <a href="/videos/sales-meeting-handoff/#transcript">Read the transcript</a></figcaption>
+    </figure>
+  </div></section>
+  <section class="re-band" id="sales-system-measurement" data-ct-section="research"><div class="re-wrap re-split">
+    <div><p class="re-tag">CallTeam Research</p><h2>What did ten bookings turn into?</h2>
+      <p id="cp-fact">CallTeam Research followed one U.S. caller across {{ callEvidence.solo }} dials from October 26 to December 9, 2026. By December 12, the campaign had one signed client.</p>
+      <p>Keep the booking date, meeting outcome and proposal status on the same record. A manager can then see whether the next conversation belongs with the caller or the seller.</p>
+      <div class="re-actions"><a href="{{ study }}">Full study</a><a href="/assets/downloads/callteam-pipeline-study-counts.csv" download>Download the five counts (CSV) ↓</a></div>
+      <details class="re-cite"><summary>Cite this research</summary><div class="re-actions"><a href="{{ doi }}">Research DOI</a><a href="https://zenodo.org/records/25132839/files/callteam-dial-to-client-funnel-v1.0.0.csv?download=1">Archived dataset (Zenodo)</a></div><p class="cp-cite">CallTeam Research. U.S. cold call to signed client study. December 2026. {{ site.url }}{{ study }} · {{ doi }}</p><button type="button" id="re-copy">Copy citation</button><span role="status"></span></details>
     </div>
-  </section>
-
-  <section class="revenue-layer-section" id="sales-process-design">
-    <div class="container-wide">
-      <div class="section-label">What gets rebuilt</div>
-      <h2>Six operating layers. One sales system.</h2>
-      <div class="revenue-layer-grid">
-        <article><span>01</span><h3>ICP and offer clarity</h3><p>Define the companies, buyers, problems and commercial situations that deserve attention. Make exclusions as clear as targets so the team stops treating every account as equal.</p></article>
-        <article><span>02</span><h3>Pipeline stages and qualification</h3><p>Replace vague labels with observable buyer progress. Define the evidence required to enter, advance, hold or close every stage.</p></article>
-        <article><span>03</span><h3>Lead routing and handoffs</h3><p>Set ownership, response windows, information requirements and transfer rules so work does not disappear between marketing, SDRs, AEs, founders and managers.</p></article>
-        <article><span>04</span><h3>CRM workflow and pipeline truth</h3><p>Decide what must be recorded, where it belongs and how clean data supports decisions. The CRM becomes the system of record instead of a storage bin.</p></article>
-        <article><span>05</span><h3>Reporting and forecasting</h3><p>Measure movement, conversion, aging, coverage, next-step quality and risk. Make the assumptions behind the forecast visible enough to challenge.</p></article>
-        <article><span>06</span><h3>Weekly sales management</h3><p>Install a repeatable rhythm for reviewing evidence, fixing bottlenecks, setting priorities and holding owners to specific commitments.</p></article>
-      </div>
+    <div class="re-study"><h3>One outbound campaign</h3>
+      {% for row in dialToClientStudy.funnel %}<div><span>{{ row.stage }}</span><b>{{ row.count }}</b></div>{% endfor %}
+      <p>These are outbound campaign results. Your consulting scorecard starts with your own numbers.</p>
     </div>
-  </section>
-
-  <section class="revenue-crm-section" id="crm-pipeline-consulting">
-    <div class="container">
-      <div class="section-label">CRM and pipeline consulting</div>
-      <h2>Your CRM should tell the truth about the sale.</h2>
-      <p>A CRM cannot rescue a sales process nobody has defined. It can only store and automate whatever rules the company gives it. Bad rules create clean-looking dashboards filled with unreliable information.</p>
-      <p>The Revenue Engine starts with the sales decision, then defines what the CRM should support: stages, fields, required evidence, next steps, ownership, aging, close reasons, reports and inspection.</p>
-      <div class="revenue-before-after">
-        <div><span>Before</span><strong>Stages based on seller feeling</strong><strong>Missing next steps</strong><strong>Old deals left open</strong><strong>Reports nobody trusts</strong></div>
-        <div><span>After</span><strong>Stages based on buyer evidence</strong><strong>Clear owner and next action</strong><strong>Consistent aging and close rules</strong><strong>Reports built for decisions</strong></div>
-      </div>
-      <p class="revenue-scope-note">CallTeam can work with the CRM you already use. Complex migrations, enterprise administration and large custom integrations are scoped separately.</p>
+  </div></section>
+  <section class="re-band re-cloud" id="choose-the-right-service" data-ct-section="comparison"><div class="re-wrap">
+    <p class="re-tag">Compare services</p>
+    <h2 id="sales-consulting-comparison">Do you need more leads or a better process?</h2>
+    <div class="re-grid">
+      <article id="founder-led-sales-system"><h3>Deals depend on the founder</h3><p>Choose the 90-Day Revenue Engine if buyers stall between reps, follow-up gets missed or the founder still has to chase every deal.</p><a href="#revenue-operating-system">See the 90-day plan →</a></article>
+      <article><h3>Your team needs meetings</h3><p>Choose managed lead generation if you know your buyer and have someone ready to take qualified meetings. We can research prospects, make live calls and follow up.</p><a href="/services/b2b-appointment-setting/">B2B appointment setting →</a></article>
+      <article><h3>Reps need practice</h3><p>Choose coaching if the process works but sellers struggle to open calls, qualify buyers or agree on next steps.</p><a href="/sales-execution-lab/">Sales Execution Lab →</a></article>
     </div>
-  </section>
-
-  <section id="pipeline-management-consulting">
-    <div class="container-wide">
-      <div class="section-label">Pipeline management consulting</div>
-      <h2>Stop managing totals. Start managing movement.</h2>
-      <div class="revenue-management-grid">
-        <article><strong>Stage evidence</strong><p>What has the buyer actually done or confirmed?</p></article>
-        <article><strong>Next-step quality</strong><p>Is there a dated, owned action that moves the decision?</p></article>
-        <article><strong>Pipeline aging</strong><p>Which opportunities are slowing, stalling or becoming fiction?</p></article>
-        <article><strong>Conversion</strong><p>Where does the process lose the most qualified opportunities?</p></article>
-        <article><strong>Coverage and risk</strong><p>Is there enough real pipeline, and what assumptions threaten it?</p></article>
-        <article><strong>Owner commitment</strong><p>Who will do what before the next review?</p></article>
-      </div>
-      <div class="revenue-management-line">A useful pipeline review changes actions. A weak one only changes the date on the forecast.</div>
+    <p class="re-route">Need a better prospect list? <a href="/ai-lead-generation-services/">See AI lead generation and prospect research →</a></p>
+  </div></section>
+  <section class="re-band" id="client-responsibilities"><div class="re-wrap re-split">
+    <div id="revenue-engine-fit"><p class="re-tag">How we work with you</p><h2>Bring one deal that went quiet.</h2>
+      <p>On the diagnostic call, we trace what happened after the first conversation. Who owned the follow-up? What did the buyer agree to? Which step was missed?</p>
+      <p>Your sales lead sets priorities. Your CRM owner helps test changes. We use the weekly meeting to resolve overdue actions and decide what stays in the forecast. If the only gap is list quality, start with a <a href="/b2b-lead-generation-audit/">lead generation audit</a>.</p>
     </div>
+    <aside class="re-cost" data-ct-section="pricing"><h3>How much does the project cost?</h3>
+      <p>We prepare a custom quote after the diagnostic. Team size, markets, CRM complexity and the amount of hands-on implementation determine the fee.</p>
+      <p>We agree on deliverables before work begins. CRM integrations, data cleanup and ongoing calling require a specific scope.</p>
+      <a class="re-btn" href="{{ book }}" data-booking-placement="scope" target="_blank" rel="noopener">Discuss scope and pricing ↗</a>
+    </aside>
+  </div></section>
+  <section class="re-band re-cloud" id="faq" data-ct-section="faq"><div class="re-wrap re-questions">
+    <div><p class="re-tag">Buyer questions</p><h2>Before you commit to 90 days</h2></div>
+    <div>{% for item in service.faq %}<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>{% endfor %}</div>
+  </div></section>
+  <section class="re-wrap re-guides" id="sales-system-resources"><h3>Sales planning resources</h3>
+    <a href="/articles/what-is-b2b-lead-generation/">B2B lead generation</a><a href="/articles/outbound-lead-generation/">Outbound prospecting</a><a href="/articles/lead-generation-tools-vs-done-for-you-services/">Tools or managed services</a><a href="/articles/b2b-lead-generation-services/">Choosing a provider</a><a href="/case-studies/">Client results</a>
   </section>
-
-  <section class="revenue-followup-section" id="sales-follow-up-process">
-    <div class="container">
-      <div class="section-label">Follow-up and ownership</div>
-      <h2>Every real opportunity needs a next step and an owner.</h2>
-      <p>Follow-up problems rarely come from a total absence of effort. They come from loose rules. Nobody knows how quickly to act, which channel to use, when to escalate, how many attempts make sense, what must be recorded or when a stalled opportunity should leave the active pipeline.</p>
-      <p>The Revenue Engine can define response windows, contact standards, next-step requirements, ownership changes, handoff notes, reactivation rules and clean close reasons. The goal is not more tasks. The goal is fewer valuable opportunities dying between people and systems.</p>
-    </div>
-  </section>
-
-  <section class="revenue-timeline-section" id="90-day-sales-plan">
-    <div class="container-wide">
-      <div class="section-label">The installation plan</div>
-      <h2>What happens during the 90 days?</h2>
-      <div class="revenue-timeline">
-        <article><span>Days 1–15</span><h3>Diagnose</h3><p>Current-state audit, leadership interviews, operating evidence, pipeline leak map and priority decisions.</p><strong>Output: the truth about what is breaking</strong></article>
-        <article><span>Days 16–30</span><h3>Rebuild</h3><p>ICP decisions, pipeline definitions, ownership rules and the complete sales operating blueprint.</p><strong>Output: the design for the new system</strong></article>
-        <article><span>Days 31–60</span><h3>Install</h3><p>CRM workflow, qualification, follow-up rules, handoffs, playbooks, scorecards and reporting.</p><strong>Output: the system in working form</strong></article>
-        <article><span>Days 61–75</span><h3>Run</h3><p>Weekly reviews, adoption checks, real-pipeline inspection and corrections based on operating evidence.</p><strong>Output: tested habits and cleaner data</strong></article>
-        <article><span>Days 76–90</span><h3>Transfer</h3><p>Final documentation, management cadence, internal ownership and prioritized next-quarter plan.</p><strong>Output: a company-owned operating model</strong></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="revenue-deliverables-section" id="sales-consulting-deliverables">
-    <div class="container-wide">
-      <div class="section-label">Defined deliverables</div>
-      <h2>What your company can own after 90 days.</h2>
-      <div class="revenue-deliverables-grid">
-        <article><span>01</span><h3>Revenue-system diagnostic</h3><p>A clear current-state assessment and prioritized pipeline leak map.</p></article>
-        <article><span>02</span><h3>ICP decisions</h3><p>Target, exclusion and market-focus rules the team can use.</p></article>
-        <article><span>03</span><h3>Sales-process architecture</h3><p>A defined path from new account or lead to qualified opportunity.</p></article>
-        <article><span>04</span><h3>Pipeline-stage definitions</h3><p>Entry, exit, evidence, ownership and next-step rules.</p></article>
-        <article><span>05</span><h3>Qualification standard</h3><p>A practical definition of fit and what deserves sales time.</p></article>
-        <article><span>06</span><h3>Ownership and handoff map</h3><p>Clear accountability across roles, stages and transfers.</p></article>
-        <article><span>07</span><h3>Follow-up operating rules</h3><p>Response, next-step, reactivation and clean-close standards.</p></article>
-        <article><span>08</span><h3>Management scorecard</h3><p>A smaller set of measures leadership can act on.</p></article>
-        <article><span>09</span><h3>Weekly pipeline rhythm</h3><p>A repeatable agenda for evidence, decisions and commitments.</p></article>
-        <article><span>10</span><h3>Sales operating playbook</h3><p>The important decisions, rules and routines in one place.</p></article>
-        <article><span>11</span><h3>Day-90 handoff</h3><p>Clear internal ownership and a practical transfer plan.</p></article>
-        <article><span>12</span><h3>Next-quarter priorities</h3><p>The highest-value improvements after the first buildout.</p></article>
-      </div>
-      <div class="revenue-scope-box">
-        <h3>Scope-dependent implementation</h3>
-        <p>CRM restructuring, dashboards, tool recommendations, routing changes, messaging support, forecasting process, manager cadence, hiring scorecards and outbound workflow design can be included when the diagnostic shows they are necessary. The final scope is agreed before work begins.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="sales-system-measurement">
-    <div class="container">
-      <div class="section-label">Measurement</div>
-      <h2>Measure whether the system is becoming usable and honest.</h2>
-      <p>Revenue matters, but a 90-day system build should not hide behind a single lagging number. Progress can be measured through the operating changes that make revenue easier to manage.</p>
-      <div class="revenue-measure-grid">
-        <div><span>Adoption</span><strong>Are people using the agreed stages, fields and review process?</strong></div>
-        <div><span>Control</span><strong>Do active opportunities have evidence, ownership and a next step?</strong></div>
-        <div><span>Visibility</span><strong>Can leadership see movement, aging, conversion and risk?</strong></div>
-        <div><span>Discipline</span><strong>Are follow-up, handoffs and close rules happening consistently?</strong></div>
-      </div>
-      <p class="revenue-metric-note">The exact scorecard is matched to the company, sales cycle, roles and current maturity. The goal is decision-quality information, not a wall of vanity metrics.</p>
-    </div>
-  </section>
-
-  <section class="revenue-founder-section" id="founder-led-sales-system">
-    <div class="container-wide">
-      <div class="section-label">Founder-led sales transition</div>
-      <h2>Turn what the founder knows into a system the company can run.</h2>
-      <div class="revenue-founder-grid">
-        <div><h3>What is trapped in the founder's head</h3><ul><li>Which accounts are worth pursuing</li><li>How the offer should be explained</li><li>What a serious buyer sounds like</li><li>Which objections matter</li><li>When an opportunity is real</li></ul></div>
-        <div><h3>What the company needs to own</h3><ul><li>Clear ICP and exclusion rules</li><li>A repeatable sales process</li><li>Qualification and stage evidence</li><li>Documented handoffs and follow-up</li><li>A weekly management rhythm</li></ul></div>
-      </div>
-      <p class="revenue-founder-note">The goal is not to remove the founder from every sale. It is to stop the entire sales operation from depending on one person's memory and instinct.</p>
-    </div>
-  </section>
-
-  <section id="sales-system-use-cases">
-    <div class="container-wide">
-      <div class="section-label">Common situations</div>
-      <h2>When companies bring in the Revenue Engine.</h2>
-      <div class="revenue-use-grid">
-        <article><span>01</span><h3>Pipeline is weak and leadership cannot isolate the cause.</h3></article>
-        <article><span>02</span><h3>The CRM is full of activity but the forecast is unreliable.</h3></article>
-        <article><span>03</span><h3>The founder still carries too much of the sales process.</h3></article>
-        <article><span>04</span><h3>SDRs, AEs and managers use different qualification rules.</h3></article>
-        <article><span>05</span><h3>Leads and opportunities get lost during handoffs.</h3></article>
-        <article><span>06</span><h3>A new sales leader needs a practical operating baseline.</h3></article>
-        <article><span>07</span><h3>The company is preparing to hire sellers into an unclear system.</h3></article>
-        <article><span>08</span><h3>Growth has exposed processes that no longer scale.</h3></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="revenue-comparison-section" id="sales-consulting-comparison">
-    <div class="container-wide">
-      <div class="section-label">Compare the options</div>
-      <h2>Sales system consulting, RevOps, CRM consulting or fractional leadership?</h2>
-      <div class="revenue-table-wrap">
-        <table class="revenue-comparison-table">
-          <thead><tr><th>Option</th><th>Primary job</th><th>Best when</th><th>Important boundary</th></tr></thead>
-          <tbody>
-            <tr class="featured"><td><strong>90-Day Revenue Engine</strong></td><td>Rebuild and install the B2B sales operating system</td><td>Process, pipeline, ownership, CRM truth and management are breaking together</td><td>Fixed 90-day buildout, not indefinite executive leadership</td></tr>
-            <tr><td><strong>Revenue Operations consulting</strong></td><td>Align revenue data, tools and process across multiple functions</td><td>Marketing, sales, customer success and finance require wider operating alignment</td><td>Can be broader and more technical than the Revenue Engine</td></tr>
-            <tr><td><strong>CRM consultant</strong></td><td>Configure or implement CRM software</td><td>The process is already clear and the main need is technical configuration</td><td>Software setup does not define the commercial process</td></tr>
-            <tr><td><strong>Fractional sales leader</strong></td><td>Provide ongoing part-time sales leadership</td><td>The company needs recurring executive management, hiring and team leadership</td><td>Usually longer-term and role-based rather than a fixed system build</td></tr>
-            <tr><td><strong>Sales coach</strong></td><td>Improve seller and manager behavior</td><td>The system is sound but people need stronger execution</td><td>Coaching alone does not rebuild pipeline architecture or CRM workflow</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <section class="revenue-experience-section" id="experience">
-    <div class="container">
-      <div class="section-label">The experience behind the system</div>
-      <h2>Built from real sales execution, not theory alone.</h2>
-      <p>CallTeam draws on sales, coaching and leadership experience in Fortune 100 and Fortune 500 environments.</p>
-      <p>That matters because sales systems fail where targeting, buyer conversations, seller behavior, CRM discipline, management pressure and follow-up collide. The work must make sense on a process map and survive contact with the real team.</p>
-      <div class="revenue-experience-quote">A system is only useful if people can run it, leaders can inspect it and the company can keep it after the consultant leaves.</div>
-    </div>
-  </section>
-
-  <section id="client-responsibilities">
-    <div class="container-wide">
-      <div class="section-label">What CallTeam needs from the client</div>
-      <h2>The build moves faster when decisions have an owner.</h2>
-      <div class="revenue-client-grid">
-        <article><strong>One accountable leader</strong><p>A person who can make or secure decisions across the sales operation.</p></article>
-        <article><strong>Access to the evidence</strong><p>CRM records, reports, process documents, examples and the people doing the work.</p></article>
-        <article><strong>Fast decisions</strong><p>Clear answers on ICP, stages, ownership, data and operating priorities.</p></article>
-        <article><strong>Willingness to adopt</strong><p>A commitment to run the agreed process long enough to learn from it.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="revenue-fit-section" id="revenue-engine-fit">
-    <div class="container">
-      <div class="section-label">Fit check</div>
-      <h2>When the 90-Day Revenue Engine is not the right answer.</h2>
-      <p>It is not the right fit if the offer has not been validated, leadership will not participate, nobody can own implementation, the only need is a technical CRM migration, or the business wants guaranteed revenue without changing how the team operates.</p>
-      <p>If the problem is narrower, choose the narrower solution. Use <a href="/">done-for-you outbound calling</a> when you need calling capacity, <a href="/ai-lead-generation-services/">AI lead generation services</a> when targeting and research need work, or <a href="/sales-execution-lab/">B2B sales training and coaching</a> when your people need better execution.</p>
-    </div>
-  </section>
-
-  <section class="revenue-resources-section" id="sales-system-resources">
-    <div class="container-wide">
-      <div class="section-label">Related B2B sales resources</div>
-      <h2>Understand the parts before rebuilding the whole.</h2>
-      <div class="revenue-resource-grid">
-        <a href="/articles/what-is-b2b-lead-generation/"><span>Guide</span><strong>What is B2B lead generation?</strong><small>Understand how companies identify and create new sales opportunities.</small></a>
-        <a href="/articles/outbound-lead-generation/"><span>Guide</span><strong>How outbound lead generation works</strong><small>See where outbound activity fits inside a wider sales system.</small></a>
-        <a href="/articles/lead-generation-tools-vs-done-for-you-services/"><span>Comparison</span><strong>Tools versus done-for-you services</strong><small>Choose between software, execution support and a managed service.</small></a>
-        <a href="/articles/b2b-lead-generation-services/"><span>Buyer guide</span><strong>How to evaluate B2B lead generation services</strong><small>Learn what providers do and what buyers should inspect.</small></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="revenue-faq-section" id="faq">
-    <div class="container-wide">
-      <div class="section-label">B2B sales system Q&amp;A</div>
-      <h2>Questions buyers ask about sales systems, RevOps, CRM and the 90-day build.</h2>
-      <p class="revenue-section-lead">These are direct answers to the practical questions founders and sales leaders ask before rebuilding the system.</p>
-
-      <div class="revenue-faq-group">
-        <h3>Definition and fit</h3>
-        <div class="revenue-faq-list">
-          <details><summary>What is a B2B sales system?</summary><p>A B2B sales system is the connected set of decisions, rules, tools, roles, and management habits a company uses to turn a target market into qualified pipeline and closed business. It includes the ICP, sales process, pipeline stages, qualification, ownership, CRM workflow, follow-up rules, reporting, and weekly review rhythm.</p></details>
-          <details><summary>What is the 90-Day Revenue Engine?</summary><p>The 90-Day Revenue Engine is CallTeam's productized B2B sales system consulting engagement. It diagnoses where the sales operation is breaking, rebuilds the process, installs the operating rules, and leaves the company with a practical system it can run after the engagement.</p></details>
-          <details><summary>What problems does a sales system consultant fix?</summary><p>A sales system consultant can fix unclear targeting, inconsistent qualification, meaningless pipeline stages, poor lead ownership, weak handoffs, unreliable CRM data, follow-up gaps, weak reporting, inaccurate forecasting, and a lack of management rhythm. The exact work depends on where the current system is failing.</p></details>
-          <details><summary>Who is the 90-Day Revenue Engine for?</summary><p>It is built for B2B founders, CEOs, owners, sales leaders, and teams with a real offer but an inconsistent or poorly controlled sales operation. It is especially useful when activity is happening but leadership cannot clearly see what is moving, what is stuck, who owns the next step, or why pipeline is weak.</p></details>
-          <details><summary>How do we know if the problem is leads, people, or the sales system?</summary><p>If the team has no viable target accounts, the lead problem comes first. If the process is clear but sellers cannot execute calls, discovery, objections, or follow-up, the people problem comes first. If targeting, stages, ownership, CRM records, follow-up, reporting, and management are all inconsistent, the sales system needs to be rebuilt.</p></details>
-          <details><summary>Can the Revenue Engine help us move beyond founder-led sales?</summary><p>Yes. The engagement can help turn the founder's unwritten knowledge into a defined company process, including target-market decisions, qualification standards, pipeline stages, handoffs, follow-up rules, playbooks, reporting, and weekly inspection. The founder may remain involved, but the system becomes easier for other people to understand and run.</p></details>
-          <details><summary>Is the Revenue Engine only for startups or SaaS companies?</summary><p>No. It can support B2B technology, professional services, manufacturing, logistics, cybersecurity, IT services, agencies, and other companies with a defined offer and a sales process that needs more structure. Fit depends more on the sales problem than the industry label.</p></details>
-        </div>
-      </div>
-
-      <div class="revenue-faq-group">
-        <h3>Process and deliverables</h3>
-        <div class="revenue-faq-list">
-          <details><summary>Why does the engagement last 90 days?</summary><p>Ninety days creates enough time to inspect the current operation, make the important decisions, install the new workflow, run it with real opportunities, correct what does not work, and transfer a documented system. It is a focused quarter, not an open-ended consulting arrangement.</p></details>
-          <details><summary>Is this the same as a 30-60-90-day sales plan?</summary><p>No. A 30-60-90-day sales plan usually describes how one new seller will learn and perform in a role. The 90-Day Revenue Engine is a company-level sales system buildout covering process, pipeline, ownership, CRM workflow, reporting, playbooks, and management rhythm.</p></details>
-          <details><summary>What happens in the first 30 days?</summary><p>The first 30 days focus on diagnosis and design. CallTeam reviews the offer, ICP, process, pipeline, CRM, roles, handoffs, reporting, and current operating habits, then builds a prioritized leak map and a practical sales operating blueprint.</p></details>
-          <details><summary>What does CallTeam actually build?</summary><p>Core deliverables can include a revenue-system diagnostic, pipeline leak map, ICP decisions, sales-process architecture, stage definitions, qualification criteria, ownership and handoff rules, follow-up standards, reporting scorecard, weekly review cadence, operating playbook, and next-quarter plan.</p></details>
-          <details><summary>Is this strategy only, or does CallTeam help implement the changes?</summary><p>It is designed as a hands-on buildout, not a strategy deck. CallTeam helps define, document, install, test, and refine the agreed system. The exact implementation scope, including CRM configuration or dashboard work, is set before the engagement begins.</p></details>
-          <details><summary>Can CallTeam work with our existing CRM?</summary><p>Yes. The Revenue Engine can work around an existing CRM and help clarify fields, stages, required evidence, ownership, next-step rules, reporting, and inspection habits. A complete migration or complex enterprise implementation is a separate scope decision.</p></details>
-          <details><summary>Can the Revenue Engine fix our pipeline stages?</summary><p>Yes. Pipeline stages can be redesigned around observable buyer progress instead of seller hope. Each stage should have a clear meaning, entry rule, exit rule, owner, required evidence, and next step so leadership can trust what the pipeline shows.</p></details>
-          <details><summary>Can it improve lead routing, follow-up, and sales handoffs?</summary><p>Yes. The work can define where a lead goes, who owns it, how quickly action is required, what follow-up must happen, what information moves with it, when ownership changes, and how missed or stalled opportunities return to the right queue.</p></details>
-          <details><summary>Can the Revenue Engine improve reporting and forecasting?</summary><p>Yes. It can install a smaller set of useful measures, clarify data requirements, improve stage confidence, and create a consistent review process. It cannot make an uncertain forecast certain, but it can make the assumptions, evidence, risks, and gaps far more visible.</p></details>
-          <details><summary>What is a weekly revenue operating rhythm?</summary><p>A weekly revenue operating rhythm is a repeatable management cadence for reviewing pipeline movement, next steps, stage evidence, follow-up gaps, conversion patterns, forecast risk, and owner commitments. It turns CRM data into decisions and accountability instead of another dashboard nobody uses.</p></details>
-          <details><summary>What will our team own after day 90?</summary><p>The company should own a documented and working sales operating system: clear target-market decisions, pipeline definitions, qualification rules, ownership, CRM standards, scorecards, review routines, playbooks, and a prioritized plan for the next quarter.</p></details>
-        </div>
-      </div>
-
-      <div class="revenue-faq-group">
-        <h3>Comparisons, buying and results</h3>
-        <div class="revenue-faq-list">
-          <details><summary>How is sales system consulting different from Revenue Operations consulting?</summary><p>Sales system consulting focuses on how the sales operation works. Revenue Operations can cover a wider company system across marketing, sales, customer success, finance, technology, and data. The Revenue Engine stays centered on the B2B sales process while connecting with other functions where handoffs affect it.</p></details>
-          <details><summary>How is the Revenue Engine different from hiring a CRM consultant?</summary><p>A CRM consultant may configure software, fields, automations, and dashboards. The Revenue Engine first defines the sales decisions and operating process the CRM should support. Software should reflect the sales system, not become a substitute for one.</p></details>
-          <details><summary>How is the Revenue Engine different from fractional sales leadership?</summary><p>Fractional sales leadership often provides ongoing executive management, coaching, hiring support, forecasting, and team leadership. The Revenue Engine is a fixed 90-day system buildout. It can include leadership discipline, but its main outcome is a company-owned operating model rather than an indefinite executive role.</p></details>
-          <details><summary>Is this better than hiring another SDR or sales manager?</summary><p>It depends on the problem. If the system is sound and the team simply needs capacity, hiring may be right. If the ICP is unclear, stages are unreliable, ownership is loose, CRM data is weak, and follow-up is inconsistent, adding people can add cost without fixing the underlying operation.</p></details>
-          <details><summary>How is the Revenue Engine different from CallTeam's other services?</summary><p>Outbound Calling executes calling and follow-up. AI Lead Generation improves targeting, research, and prioritization. Sales Execution Lab improves how people sell. The 90-Day Revenue Engine rebuilds the wider sales system that connects ICP, process, pipeline, CRM, ownership, reporting, playbooks, and management.</p></details>
-          <details><summary>How is progress measured?</summary><p>Progress is measured through agreed implementation and operating indicators. These can include stage adoption, required-data completion, follow-up compliance, clear next-step coverage, pipeline aging, stage conversion, handoff quality, forecast confidence, and completion of the operating playbook. Revenue remains a business outcome influenced by factors beyond one consulting engagement.</p></details>
-          <details><summary>Does CallTeam guarantee pipeline or revenue?</summary><p>No honest sales consultant can control buyer demand, product-market fit, pricing, competition, economic conditions, client adoption, or every seller decision. CallTeam commits to the agreed diagnostic, buildout, implementation support, operating discipline, and measurement defined in the engagement.</p></details>
-          <details><summary>How much time does the client team need to provide?</summary><p>The client needs to provide access to the right leaders, systems, process information, and operating evidence, then participate in key decisions and adoption. The exact time depends on company size and scope, but the engagement requires an internal owner who can make decisions and keep the team moving.</p></details>
-          <details><summary>How is pricing determined?</summary><p>Pricing depends on the size of the sales operation, number of roles and markets, current system complexity, CRM and reporting scope, implementation depth, leadership support required, and the condition of the existing process. The diagnostic call is used to define the right scope before a proposal is made.</p></details>
-          <details><summary>What happens after the 90-day engagement?</summary><p>The company receives the agreed operating system, documentation, scorecards, management cadence, and next-quarter priorities. Some clients continue with a separate support arrangement or another CallTeam service, while others operate the system internally.</p></details>
-          <details><summary>When is the Revenue Engine not the right fit?</summary><p>It may not be the right fit when the offer has not been validated, leadership will not participate, nobody can own implementation, the company only wants a CRM technician, or the immediate problem is simply a lack of calling capacity or a narrow seller skill gap.</p></details>
-          <details><summary>How do we start?</summary><p>Start with a Revenue System Diagnostic call. CallTeam will review the company, offer, buyers, sales team, pipeline, CRM, current process, visible breakdowns, and next-quarter priorities to determine whether a 90-day buildout is the right move.</p></details>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-band revenue-final-cta">
-    <h2>Fix the sales system before another quarter disappears.</h2>
-    <p>Bring the messy pipeline, unclear stages, CRM problems, follow-up gaps and management pressure. We will help you determine whether the 90-Day Revenue Engine is the right fix.</p>
-    <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book a Revenue System Diagnostic</a>
-  </section>
+  <div id="experience">
+  {% set partnerProfile = true %}
+  {% set companyService = {key:"engine",about:"Our 90-Day Revenue Engine brings that experience into your CRM and weekly sales meetings. We design qualification rules, test how reps pass opportunities to sales and give managers a way to review every next step.",proofLink:"/case-studies/professional-services-appointment-setting/",proofLabel:"See how six meetings became three opportunities and one client"} %}
+  {% include "commercial/agency-profile.njk" %}
+  </div>
+  <section class="re-band re-close"><div class="re-wrap"><h2>Where did your last five leads end up?</h2><p>Bring your pipeline counts. We’ll help you decide what to fix first.</p>
+    <a class="re-btn" href="{{ book }}" target="_blank" rel="noopener" data-booking-placement="closing">Book a revenue system diagnostic ↗</a>
+  </div></section>
 </main>

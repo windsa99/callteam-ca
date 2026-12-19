@@ -1,5 +1,6 @@
 {
   "required": [
+    "/90-day-revenue-engine/",
     "/partners/",
     "/partners/sales-capacity-planner/",
     "/partners/white-label-sales-report/",
@@ -58,7 +59,6 @@
     "/services/staffing-agency-lead-generation/": "ff59e35e4ab033dd",
     "/services/trade-show-lead-follow-up/": "6aeea76f76ff2c46",
     "/services/webinar-lead-follow-up/": "406f18b7f394e7a8",
-    "/90-day-revenue-engine/": "5b0a1e45b61a317b",
     "/human-led-appointment-setting/": "ef0d19b7d584097e"
   }
 }
