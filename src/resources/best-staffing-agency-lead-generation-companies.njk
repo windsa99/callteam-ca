@@ -10,8 +10,8 @@ date: "2026-11-29"
 modified: "2026-12-15"
 contentLanguage: "en-CA"
 ogType: "article"
-pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/agency-shortlist.css"]
-pageScripts: ["/assets/js/simple-buying-guide.js"]
+pageStyles: ["/assets/css/lead-providers.css", "/assets/css/simple-buying-guide.css", "/assets/css/process-video-preview.css", "/assets/css/agency-shortlist.css", "/assets/css/written-quote.css"]
+pageScripts: ["/assets/js/simple-buying-guide.js", "/assets/js/written-quote.js"]
 ---
 {% from "components/inline-video.njk" import videoPlayer %}
 
@@ -86,6 +86,7 @@ pageScripts: ["/assets/js/simple-buying-guide.js"]
     </div>
     <p class="shortlist-note">Six attended meetings at Vivin’s published rate would cost US$600–$3,000. Check whether your quote covers the roles and buyers you need. <a href="https://vivinsales.ca/pay-per-appointment/staffing-agencies/">See Vivin’s staffing terms</a>.</p>
     <p>Run your own numbers in the <a href="/b2b-lead-generation-roi-calculator/">lead generation ROI calculator</a>. See how providers handle missed meetings in the <a href="/resources/best-pay-per-appointment-companies/">pay-per-appointment comparison</a>.</p>
+    {% include "components/written-quote.njk" %}
   </div>
 </section>
 

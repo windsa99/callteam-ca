@@ -51,3 +51,9 @@ main .ctw-panel + .ctw-service {display:inline-block;margin-top:20px}
 }
 @media print {main .ctw-panel[data-quote-panel] {display:none}}
 main .ctw-panel[data-quote-panel="canada-budget"] {margin-bottom:20px}
+main .ctw-panel .ctw-choices {gap:10px}
+main .ctw-panel .ctw-choices a.ctw-alt {
+  border:1px solid #aaa;border-radius:7px;padding:11px 16px;
+  font-weight:600;text-decoration:none
+}
+main .ctw-panel .ctw-choices a.ctw-alt:hover {border-color:var(--orange)}

@@ -11,6 +11,9 @@ socialDescription: "See how CallTeam works your event list, follows up on buyer 
 authorKey: "harjSingh"
 pageStyles:
   - "/assets/css/event-follow-up.css"
+  - "/assets/css/written-quote.css"
+pageScripts:
+  - "/assets/js/written-quote.js"
 date: "2026-10-19"
 modified: "2026-11-06"
 ---
@@ -42,7 +45,9 @@ modified: "2026-11-06"
 
   <nav class="ef-nav" aria-label="On this page"><div class="ef-wrap"><a href="#ef-priorities">Contact priorities</a><a href="#ef-checklist">Free template</a><a href="#ef-two-weeks">Two-week example</a><a href="#ef-handoff">Call &amp; handoff</a><a href="#ef-outcomes">Reporting</a><a href="#ef-pre-show">Pre-show meetings</a><a href="#ef-scope">Campaign scope</a><a href="#ef-faq">Questions</a></div></nav>
 
-  <section id="ef-priorities" class="ef-section"><div class="ef-wrap"><div class="ef-heading"><div><p class="ef-eyebrow">01 / Start with the person’s intent</p><h2>Follow up on what<br>actually happened.</h2></div><p>A demo request, a useful booth conversation and a badge scan each give the caller a different starting point.</p></div><div class="ef-situation-grid">{% for item in event.situations %}<article><p class="ef-label">{{ item.label }}</p><h3>{{ item.title }}</h3><p>{{ item.note }}</p><div class="ef-situation-action"><strong>The calling approach</strong><p>{{ item.action }}</p></div><p class="ef-next"><span>Possible next step</span>{{ item.next }}</p></article>{% endfor %}</div><div class="ef-rule"><strong>Keep the event context attached.</strong><p>The original notes stay with the record, so your buyer’s question survives the move from the booth to the sales meeting.</p></div></div></section>
+  <section id="ef-priorities" class="ef-section"><div class="ef-wrap"><div class="ef-heading"><div><p class="ef-eyebrow">01 / Start with the person’s intent</p><h2>Follow up on what<br>actually happened.</h2></div><p>A demo request, a useful booth conversation and a badge scan each give the caller a different starting point.</p></div><div class="ef-situation-grid">{% for item in event.situations %}<article><p class="ef-label">{{ item.label }}</p><h3>{{ item.title }}</h3><p>{{ item.note }}</p><div class="ef-situation-action"><strong>The calling approach</strong><p>{{ item.action }}</p></div><p class="ef-next"><span>Possible next step</span>{{ item.next }}</p></article>{% endfor %}</div><div class="ef-rule"><strong>Keep the event context attached.</strong><p>The original notes stay with the record, so your buyer’s question survives the move from the booth to the sales meeting.</p></div>
+    {% include "components/written-quote.njk" %}
+  </div></section>
 
   <section id="ef-checklist" class="ef-section ef-paper"><div class="ef-wrap ef-checklist-layout"><div><p class="ef-eyebrow">02 / Your event list, ready to work</p><h2>Give us the context<br>you already collected.</h2><p class="ef-body-lead">Start with your CRM export or spreadsheet. We review the fields, account ownership and missing details before outreach begins.</p><p>The free intake template gives your team one place to capture event notes, requests, ownership and follow-up tasks. Use it for your next show or to prepare a list you already have.</p><a class="ef-button" href="/assets/downloads/trade-show-follow-up-intake-template.csv" download="CallTeam-Event-Follow-Up-Template.csv" data-event-template>Download the Event Follow-Up Template <span aria-hidden="true">↓</span></a><p class="ef-caption">CSV for Excel or Google Sheets. Free, with no email gate. Fill it in within your own systems.</p></div><ol class="ef-checklist">{% for item in event.checklist %}<li><span>0{{ loop.index }}</span><div><h3>{{ item.title }}</h3><p>{{ item.text }}</p></div></li>{% endfor %}</ol></div></section>
 

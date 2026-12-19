@@ -97,7 +97,8 @@
         <p>{{ service.planner }}</p>
         <a class="mp-text-link" href="/b2b-outbound-campaign-planner/">Preview your outbound campaign</a>
       </aside>
-    </div>
+    </div>{% if quotePlacements[page.url].paired %}
+    <div class="mp-wrap">{% include "components/written-quote.njk" %}</div>{% endif %}
   </section>
 
   {% set faqHeading = "Questions before you hire CallTeam" %}

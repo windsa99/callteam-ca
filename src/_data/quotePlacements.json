@@ -40,8 +40,9 @@
     "id": "sdr-companies",
     "name": "Outsourced SDR Companies",
     "placement": "Staffing costs",
-    "heading": "What would it cost to outsource your calls?",
-    "copy": "See who handles prospect research, calling and CRM updates, with the monthly fee and any extra costs in writing."
+    "heading": "What would CallTeam charge for your outbound calls?",
+    "copy": "Tell us who you want to reach and whether you have a prospect list. Compare the monthly calling fee, research costs and follow-up with the other quotes on your shortlist.",
+    "paired": true
   },
   "/resources/best-msp-lead-generation-companies/": {
     "id": "msp-companies",
@@ -247,5 +248,41 @@
     "placement": "After buying example",
     "heading": "Request a written event proposal",
     "copy": "Add the show dates and list size under “What do you sell?” on the next page. The monthly estimate there applies to ongoing work. We price a single event separately."
+  },
+  "/services/staffing-agency-lead-generation/": {
+    "id": "staffing-employers",
+    "name": "Staffing agency lead generation",
+    "placement": "Campaign pricing",
+    "heading": "Need more companies looking to hire?",
+    "copy": "Tell us which industries you recruit for and where you need new clients. We will show you which employers we would call, who we would ask for and what it would cost.",
+    "paired": true,
+    "booking": "staffing-employers-quote"
+  },
+  "/resources/best-staffing-agency-lead-generation-companies/": {
+    "id": "staffing-comparison",
+    "name": "Staffing agency provider comparison",
+    "placement": "Cost per meeting comparison",
+    "heading": "Comparing quotes for your staffing agency?",
+    "copy": "Tell us which roles you fill and where you recruit. Get a written breakdown of employer research, calling and the hiring needs we check before booking a meeting.",
+    "paired": true,
+    "booking": "staffing-guide-quote"
+  },
+  "/services/professional-services-lead-generation/": {
+    "id": "professional-client-calls",
+    "name": "Professional services lead generation",
+    "placement": "Pricing and campaign readiness",
+    "heading": "Which companies would you like to work with?",
+    "copy": "Tell us what your firm offers and which clients you want to reach. We will outline who we would call, how we would qualify each enquiry and what it would cost.",
+    "paired": true,
+    "booking": "pro-services-quote"
+  },
+  "/services/trade-show-lead-follow-up/": {
+    "id": "trade-show-contacts",
+    "name": "Trade show lead follow-up service",
+    "placement": "Event contact priorities",
+    "heading": "Who is calling your trade show leads?",
+    "copy": "Tell us how many contacts you collected and when you want them called. Get a written quote for follow-up calls, lead qualification and appointment setting.",
+    "paired": true,
+    "booking": "trade-show-quote"
   }
 }

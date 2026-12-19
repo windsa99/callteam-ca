@@ -22,6 +22,20 @@
   const market = document.getElementById('quote-market');
   const buyer = document.getElementById('quote-buyer');
   const list = document.getElementById('quote-list');
+  // Tailor examples to the verified placement. Keep the same form fields and attribution.
+  const staffing = ['e.g. HR managers at logistics companies', 'Include the roles you fill, the industries you recruit for and the territory you cover.'];
+  const prompts = new Map([
+    ['staffing-employers', staffing],
+    ['staffing-comparison', staffing],
+    ['professional-client-calls', ['e.g. CFOs at growing manufacturers', 'Tell us your practice area, ideal client and the type of project you want to win.']],
+    ['sdr-companies', ['e.g. IT directors at regional banks', 'Include your sales territory, expected call volume and what qualifies a meeting.']],
+    ['trade-show-contacts', ['e.g. Booth visitors who requested a demo', 'Include the show name, number of contacts and when you want us to call them.']]
+  ]);
+  const prompt = prompts.get(origin?.id);
+  if (prompt) {
+    buyer.placeholder = prompt[0];
+    document.getElementById('quote-message-help').textContent = prompt[1];
+  }
   const scopeFields = [market, buyer, list];
   const previewButton = document.getElementById('quote-preview-button');
   const defaultScope = document.getElementById('quote-scope-default');
@@ -44,6 +58,9 @@
     scopePrice.textContent = list.value === 'Ready to use' && singleCoreMarket
       ? `Starts at ${startingFee} per month for a campaign-ready team. Your written quote confirms the final scope and billing currency.`
       : 'We’ll price your list work and market coverage in the written quote and confirm the billing currency.';
+    if (origin?.id === 'trade-show-contacts') {
+      scopePrice.textContent = 'We quote a single event separately based on your list size and follow-up window. Include both in your request below.';
+    }
     defaultScope.hidden = true;
     scope.hidden = false;
   }
