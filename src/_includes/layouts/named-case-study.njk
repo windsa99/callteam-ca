@@ -94,7 +94,7 @@ pageStyles:
         <div><strong>{{ result.value }}</strong><span>{{ result.label }}</span></div>
         {% endfor %}
       </div>
-      <p class="named-case-measurement">{{ measurementNote }}{% if reviewLink %} <a href="{{ reviewLink }}">Read the client review ↓</a>{% endif %}{% if reviewSource %} <a href="{{ reviewSource }}" target="_blank" rel="noopener">Perry’s verified review on Clutch ↗</a>{% endif %}</p>
+      <p class="named-case-measurement">{{ measurementNote }}{% if reviewLink %} <a href="{{ reviewLink }}">Read the client review ↓</a>{% elif reviewSource %} <a href="{{ reviewSource }}" target="_blank" rel="noopener">Perry’s verified review on Clutch ↗</a>{% endif %}</p>
     </aside>
   </section>
 

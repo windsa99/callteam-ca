@@ -78,7 +78,7 @@
     <aside><h3>From {{ campaignRates.us }} or {{ campaignRates.ca }} a month</h3>
       <p>Most campaigns start with three months. With a ready list, that’s <strong>{{ campaignRates.usTerm }} in the US or {{ campaignRates.caTerm }} in Canada</strong> before tax. You provide CRM and calendar access. We quote new data, extra markets, additional calling capacity and custom CRM work separately.</p>
       <a href="/pricing/">See the full package and fees ↗</a>
-      <h3>From a client campaign</h3><p>{{ g.offer.proof }}</p><a href="{{ g.proof[1] }}">{{ g.offer.study }} ↗</a>
+      <h3>From a client campaign</h3><p>{{ g.offer.proof }}</p><a href="{{ maxwellTestimonial.permalink if decisionKey == 'center' else g.proof[1] }}">{{ g.offer.study }} ↗</a>
     </aside>
   </section>
   <section class="bd-width bm-section bm-end" id="questions">

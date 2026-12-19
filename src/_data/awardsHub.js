@@ -29,7 +29,7 @@ const cases=[
  ['SaaS','11','qualified demos in 90 days','Four demos became sales opportunities. Two customers signed within six months.','saas-demo-appointment-setting','Read the SaaS case study'],
  ['Manufacturing cybersecurity','9','qualified appointments in 90 days','Three meetings with manufacturing buyers progressed to sales opportunities.','manufacturing-cybersecurity-appointment-setting','Read the cybersecurity case study'],
  ['HR software','9','product demos booked in 90 days','The sales team sent two proposals during the first 90 days of outreach for workforce training software.','hr-software-lead-generation','Read the HR software case study']
-].map(([name,value,metric,copy,slug,label])=>({name,value,metric,copy,url:'/case-studies/'+slug+'/',label}));
+].map(([name,value,metric,copy,slug,label])=>({name,value,metric,copy,url:slug==='anytime-fitness-membership-reactivation' ? require('./anytimeFeedback.json').permalink : '/case-studies/'+slug+'/',label}));
 const choiceRef='CallTeam. 2027 Canadian Choice Award Top 3 finalist, Marketing Agencies, Calgary, Alberta. Confirmed December 16, 2026. '+origin+choice.url+' Finalist process: '+choice.sourceUrl;
 const list={'@type':'ItemList','@id':canon+'#wins',name:'Four CallTeam award wins',numberOfItems:entries.length,itemListElement:entries.map((a,i)=>({'@type':'ListItem',position:i+1,name:a.title+' | '+a.programme+' | '+a.edition,url:origin+a.url}))};
 module.exports={entries,faq,cases,choiceRef,list};

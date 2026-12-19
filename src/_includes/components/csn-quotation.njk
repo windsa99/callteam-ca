@@ -1,0 +1,22 @@
+{%- set reviewText = csnEvidence.clientReview.quote -%}
+{%- if fullQuote -%}
+  {%- set reviewText = csnEvidence.clientReview.outcome + " " + reviewText -%}
+{%- endif -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quotation",
+  "@id": "{{ site.url }}{{ page.url }}#perry-brooks-quotation",
+  "isPartOf": {"@id": "{{ site.url }}{{ page.url }}#webpage"},
+  "text": {{ reviewText | json | safe }},
+  "creator": {
+    "@type": "Person",
+    "name": {{ csnEvidence.clientReview.name | json | safe }},
+    "jobTitle": {{ csnEvidence.clientReview.title | json | safe }},
+    "affiliation": {"@type": "Organization", "name": {{ csnEvidence.client.locationLabel | json | safe }}, "url": {{ csnEvidence.client.url | json | safe }}}
+  },
+  "citation": {{ csnEvidence.reviewSource | json | safe }},
+  "about": {"@id": "{{ site.organizationId }}"},
+  "subjectOf": {"@type": "Article", "@id": "{{ site.url }}{{ csnEvidence.permalink }}#article", "url": "{{ site.url }}{{ csnEvidence.permalink }}"}
+}
+</script>

@@ -36,7 +36,8 @@ caseResults:
     label: "Repair jobs in total"
     detail: "Perry reported four jobs across both accounts by December 11."
 reviewFirst: true
-reviewSource: "https://clutch.co/profile/callteam#reviews"
+reviewLink: "#client-testimonial"
+reviewSource: "https://clutch.co/profile/callteam#review-515756"
 clientReview:
   name: "Perry Brooks"
   title: "Business Development Manager"
@@ -80,12 +81,15 @@ writtenQuote: true
 checklistUrl: "/resources/how-collision-shops-win-fleet-accounts/#fleet-checklist"
 ---
 {% from "components/process-video-preview.njk" import processVideoWatch %}
+{% set csnEvidence = {client:client,clientReview:clientReview,reviewSource:reviewSource,permalink:permalink} %}
+{% set fullQuote = true %}
+{% include "components/csn-quotation.njk" %}
 <section id="client-testimonial" class="case-testimonial" aria-labelledby="case-client-review-title">
   <div class="container-wide">
     <div class="csn-review-head">{% include "components/csn-review-logo.njk" %}<h2 id="case-client-review-title">What Perry said</h2></div>
     <figure class="client-quote">
       <blockquote cite="{{ reviewSource }}"><p>“{{ clientReview.outcome }} {{ clientReview.quote }}”</p></blockquote>
-      <figcaption><strong>{{ clientReview.name }}</strong>, {{ clientReview.title }} · <a href="{{ reviewSource }}" target="_blank" rel="noopener">Verified Clutch review, December 11, 2026 ↗</a></figcaption>
+      <figcaption><strong>{{ clientReview.name }}</strong>, {{ clientReview.title }}, {{ client.locationLabel }}<br><a href="{{ reviewSource }}" target="_blank" rel="noopener">Read Perry’s review on Clutch ↗</a></figcaption>
     </figure>
   </div>
 </section>

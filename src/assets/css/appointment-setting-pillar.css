@@ -234,3 +234,11 @@
 #csn-appointment-review{border-left:4px solid var(--orange);padding:6px 0 6px 20px;margin:22px 0}
 #csn-appointment-review :is(p,blockquote){font-size:16px;line-height:1.6;margin:10px 0}
 #csn-appointment-review blockquote{font-weight:600}
+#csn-appointment-review .csn-attribution{font-size:15px;margin:8px 0 12px}
+#csn-appointment-review .csn-review-actions{display:flex;flex-wrap:wrap;gap:8px 24px}
+#csn-appointment-review .csn-review-actions a{color:var(--black);font:600 15px/1.5 Inter,sans-serif;text-decoration:underline var(--orange) 2px;text-underline-offset:4px}
+#csn-appointment-review .csn-review-actions a:is(:hover,:focus-visible){text-decoration-thickness:3px}
+@media(max-width:660px){
+  #csn-appointment-review .csn-review-actions{flex-direction:column;align-items:flex-start;gap:2px}
+  #csn-appointment-review .csn-review-actions a{padding-block:10px}
+}

@@ -189,7 +189,7 @@ for(const [key,g] of Object.entries(guides)){
   }[key];
   g.faqs.push(g.offer.faq);
   g.citation='CallTeam Research. 2027 B2B Cold Calling Report. Six US callers, October 23–December 1, 2026. '+doi;
-  const refs=[site.url+report,site.url+'/pricing/',site.url+g.offer.service[1],doi,site.url+g.proof[1],...new Set(g.rows.flatMap(r=>r[5].map(([,u])=>new URL(u,site.url).href)))];
+  const refs=[site.url+report,site.url+'/pricing/',site.url+g.offer.service[1],doi,site.url+g.proof[1],...(key==='center'?[site.url+require('./maxwellTestimonial.json').permalink]:[]),...new Set(g.rows.flatMap(r=>r[5].map(([,u])=>new URL(u,site.url).href)))];
   const items=g.rows.map((r,i)=>({'@type':'ListItem',position:i+1,name:r[0],url:new URL(r[5][0][1],site.url).href}));
   g.schema={'@context':'https://schema.org','@graph':[
     {'@type':'WebPage','@id':url+'#webpage',url,name:g.title,description:g.description,inLanguage:'en',isPartOf:{'@id':site.websiteId},breadcrumb:{'@id':url+'#breadcrumbs'},mainEntity:{'@id':url+'#guide'}},

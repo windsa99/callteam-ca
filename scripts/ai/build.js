@@ -81,7 +81,7 @@ function generate(dir,{pilot=false,verify=false}={}) {
     }
     if(section.startsWith('Original')) index+='- '+link('Evidence, reporting windows, downloads and permanent identifiers (JSON)',origin+citations)+'\n';
     if(section.startsWith('Client')) {
-      const clutch='https://clutch.co/profile/callteam#reviews';
+      const {perryReview:clutch}=require('../../src/_includes/csn-client-evidence.js');
       assert(pages.get('/case-studies/').links.has(clutch),'Review source changed');
       index+='- '+link('Independent client review on Clutch',clutch)+'\n';
     }

@@ -2,7 +2,7 @@
 {% set csn = named["csn-collision-repair-client-acquisition"][0] %}
 {% set canadian = page.url == "/b2b-lead-generation-canada/" %}
 {% set results = [
-  {study:csn, id:"csn-canada", cold:"csn-cold", name:"CSN Collision", number:"2 new clients", detail:"4 repair jobs in total", quote:csn.data.clientReview.quote, person:csn.data.clientReview.name, role:"CSN Fort Saskatchewan", review:csn.url + "#client-testimonial"},
+  {study:csn, id:"csn-canada", cold:"csn-cold", name:"CSN Collision", number:"2 new clients", detail:"4 repair jobs in total", quote:csn.data.clientReview.quote, person:csn.data.clientReview.name, role:csn.data.clientReview.title + ", " + csn.data.client.locationLabel, review:csn.url + "#client-testimonial"},
   {study:named["bellwether-technologies-outbound-client-acquisition"][0], id:"bellwether-campaign-result", cold:"bellwether-cold", number:"27+ new clients", detail:"in 12 months", quote:bellwetherTestimonial.outcome, person:bellwetherTestimonial.name, role:bellwetherTestimonial.title, review:bellwetherTestimonial.permalink},
   {study:named["maxwell-realty-canada-appointment-setting"][0], id:"maxwell-campaign-result", cold:"maxwell-cold", number:"36 booked appointments", detail:"in six months", quote:maxwellTestimonial.outcome, person:maxwellTestimonial.name, review:maxwellTestimonial.permalink},
   {study:named["anytime-fitness-membership-reactivation"][0], id:"anytime-canada-result", number:"27 membership sign-ups", detail:"in six months", copy:"Our callers reached former members of a Calgary club to discuss coming back. Owner Rob F. also used CallTeam to book meetings with employers.", person:"Rob F.", review:anytimeFeedback.permalink},
@@ -38,14 +38,15 @@
     </div>
     <div class="ct-result-story">
       {% if row.quote %}
-        <blockquote>“{% if loop.first and canadian %}{{ csn.data.clientReview.outcome }} {% endif %}{{ row.quote }}”</blockquote>
+        {% if loop.first %}{% set csnEvidence = csn.data %}{% set fullQuote = canadian %}{% include "components/csn-quotation.njk" %}{% endif %}
+        <blockquote{% if loop.first %} cite="{{ csn.data.reviewSource }}"{% endif %}>“{% if loop.first and canadian %}{{ csn.data.clientReview.outcome }} {% endif %}{{ row.quote }}”</blockquote>
         <p class="ct-by">{% if loop.first %}<a href="{{ row.review }}">{{ row.person }}</a>{% else %}<strong>{{ row.person }}</strong>{% endif %} · {{ row.role or company }}</p>
       {% else %}
         <p>{{ row.copy }}</p>
       {% endif %}
       <div class="ct-sources">
         <a href="{{ row.study.url }}" aria-label="Read the {{ company }} case study">Case study →</a>
-        {% if loop.first %}<a href="{{ row.study.data.reviewSource }}" target="_blank" rel="noopener">Perry’s review on Clutch ↗</a>
+        {% if loop.first %}<a href="{{ row.study.data.reviewSource }}" target="_blank" rel="noopener">Read Perry’s review on Clutch ↗</a>
         {% elif row.review %}<a href="{{ row.review }}">{{ row.person }}’s review</a>{% endif %}
       </div>
     </div>

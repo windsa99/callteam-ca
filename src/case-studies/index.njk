@@ -4,7 +4,7 @@ permalink: "/case-studies/"
 canonicalUrl: "https://www.callteam.ca/case-studies/"
 contentLanguage: "en-CA"
 modified: "2026-12-18"
-pageStyles: ["/assets/css/clutch-review-proof.css", "/assets/css/case-results.css", "/assets/css/written-quote.css"]
+pageStyles: ["/assets/css/case-results.css", "/assets/css/written-quote.css"]
 pageScripts: ["/assets/js/case-results.js", "/assets/js/written-quote.js"]
 ---
 {% from "components/inline-video.njk" import videoPlayer %}
@@ -29,16 +29,19 @@ pageScripts: ["/assets/js/case-results.js", "/assets/js/written-quote.js"]
           <a class="cr-link" href="#campaign-reports">Campaign data</a>
         </div>
       </div>
+      {% set csnEvidence = csn %}
+      {% set fullQuote = true %}
+      {% include "components/csn-quotation.njk" %}
       <figure class="cr-spotlight" id="csn-directory-review">
         <div class="cr-spothead">
           <a class="csn-location" href="{{ csn.client.url }}" target="_blank" rel="noopener"><img src="{{ csn.client.logo }}" alt="Visit CSN Fort Saskatchewan" width="135" height="53" decoding="async"></a>
           <span class="cr-label">Client review</span>
         </div>
         <blockquote cite="{{ csn.reviewSource }}">“{{ csn.clientReview.outcome }} {{ csn.clientReview.quote }}”</blockquote>
-        <figcaption><strong>{{ csn.clientReview.name }}</strong><span>{{ csn.clientReview.title }} · CSN collision repair campaign</span></figcaption>
+        <figcaption><strong>{{ csn.clientReview.name }}</strong><span>{{ csn.clientReview.title }} · {{ csn.client.locationLabel }}</span></figcaption>
         <div class="cr-spotlinks">
           <a class="cr-link" href="{{ csn.permalink }}">Read the CSN case study {{ arrow() }}</a>
-          <a class="cr-link" href="{{ csn.reviewSource }}" target="_blank" rel="noopener">Verified Clutch review {{ arrow(true) }}</a>
+          <a class="cr-link" id="clutch-review-proof" href="{{ csn.reviewSource }}" target="_blank" rel="noopener">Read Perry’s review on Clutch {{ arrow(true) }}</a>
         </div>
       </figure>
     </div>
@@ -48,7 +51,6 @@ pageScripts: ["/assets/js/case-results.js", "/assets/js/written-quote.js"]
     <div class="cr-wrap">
       <div class="cr-head">
         <div><h2 id="client-reviews-title">More client reviews</h2></div>
-        {% include "components/clutch-review-proof.njk" %}
       </div>
       <div class="cr-review-grid">
       {% set reviews = [
