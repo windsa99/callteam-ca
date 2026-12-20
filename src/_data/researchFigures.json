@@ -1,0 +1,92 @@
+[
+  {
+    "id": "figure-same-caller",
+    "file": "same-caller",
+    "title": "Same caller, different accounts",
+    "alt": "25.8 to 136.0 conversations or transfers per 1,000 estimated dials across eligible accounts.",
+    "doi": "https://doi.org/10.5281/zenodo.25435853",
+    "csv": "/assets/downloads/callteam-calling-outcomes.csv",
+    "report": "#cold-calling-results",
+    "interactive": "https://datawrapper.dwcdn.net/pgrOE/1/"
+  },
+  {
+    "id": "figure-call-outcomes",
+    "file": "call-outcomes",
+    "title": "Where 69,648 estimated dials went",
+    "alt": "35,322 voicemail outcomes, 5,045 conversations or transfers and 29,281 other outcomes.",
+    "doi": "https://doi.org/10.5281/zenodo.25435853",
+    "csv": "/assets/downloads/callteam-calling-outcomes.csv",
+    "report": "#voicemail-rate",
+    "interactive": "https://datawrapper.dwcdn.net/kA3Jq/1/"
+  },
+  {
+    "id": "figure-dial-volume",
+    "file": "dial-volume",
+    "title": "Conversation rates by dial volume",
+    "alt": "From the lowest to highest volume band, the rates were 116.7, 98.6, 68.9 and 63.0 conversations or transfers per 1,000 dials.",
+    "doi": "https://doi.org/10.5281/zenodo.25435853",
+    "csv": "/assets/downloads/callteam-calling-outcomes.csv",
+    "report": "#calling-volume",
+    "interactive": "https://datawrapper.dwcdn.net/YUdCL/1/"
+  },
+  {
+    "id": "figure-objections",
+    "file": "objections",
+    "title": "Positive handoffs after objections",
+    "alt": "Callers tagged 58 of 404 positive handoffs as coming after an objection.",
+    "doi": "https://doi.org/10.5281/zenodo.25435853",
+    "csv": "/assets/downloads/callteam-calling-outcomes.csv",
+    "report": "#calling-objections",
+    "interactive": "https://datawrapper.dwcdn.net/qFS0q/1/"
+  },
+  {
+    "id": "figure-cold-call-bookings-after-no-answer",
+    "file": "cold-call-bookings-after-no-answer",
+    "title": "Bookings after an unanswered call",
+    "alt": "Of 201 booking calls, 149 were first attempts, 42 followed no answer and 10 followed another outcome.",
+    "doi": "https://doi.org/10.5281/zenodo.24895572",
+    "csv": "/assets/downloads/2027-cold-calling-benchmark-data.csv",
+    "report": "/resources/b2b-cold-calling-report/#follow-up-chart",
+    "interactive": "https://datawrapper.dwcdn.net/wjofO/1/"
+  },
+  {
+    "id": "figure-cold-call-bookings-to-signed-client",
+    "file": "cold-call-bookings-to-signed-client",
+    "title": "From ten bookings to one signed client",
+    "alt": "One US caller logged 10 bookings. The campaign reported 8 meetings held, 4 quotes and 1 signed client.",
+    "doi": "https://doi.org/10.5281/zenodo.25132839",
+    "csv": "https://zenodo.org/records/25132839/files/callteam-dial-to-client-funnel-v1.0.0.csv?download=1",
+    "report": "/resources/cold-call-to-signed-client-study/",
+    "interactive": "https://datawrapper.dwcdn.net/QFRZP/1/"
+  },
+  {
+    "id": "figure-us-cold-calling-outcomes",
+    "file": "us-cold-calling-outcomes",
+    "title": "Outcomes from 24,901 US dials",
+    "alt": "Six callers recorded 3,523 connects, 1,023 conversations and 201 booking calls.",
+    "doi": "https://doi.org/10.5281/zenodo.24895572",
+    "csv": "/assets/downloads/2027-cold-calling-benchmark-data.csv",
+    "report": "/resources/b2b-cold-calling-report/",
+    "interactive": "https://datawrapper.dwcdn.net/cmn2B/1/"
+  },
+  {
+    "id": "figure-alberta-outbound-calling-results",
+    "file": "alberta-outbound-calling-results",
+    "title": "Results from 1,013 Alberta outbound attempts",
+    "alt": "158 confirmed conversations, 53 interested contacts and 26 calls marked booked in November 2026.",
+    "doi": "https://doi.org/10.5281/zenodo.24771557",
+    "csv": "/assets/downloads/canadian-b2b-cold-calling-report-2027.csv",
+    "report": "/resources/canadian-b2b-cold-calling-report/",
+    "interactive": "https://datawrapper.dwcdn.net/NJGF9/1/"
+  },
+  {
+    "id": "figure-us-cold-call-bookings-by-week",
+    "file": "us-cold-call-bookings-by-week",
+    "title": "US booking calls by week",
+    "alt": "Weekly booking counts were 0, 11, 16, 36, 53, 57 and 28. The first and last weeks were partial.",
+    "doi": "https://doi.org/10.5281/zenodo.24895572",
+    "csv": "/assets/downloads/2027-cold-calling-benchmark-data.csv",
+    "report": "/resources/us-cold-calling-benchmarks/",
+    "interactive": "https://datawrapper.dwcdn.net/AdQg0/1/"
+  }
+]

@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-modified: "2026-12-19"
+modified: "2026-12-20"
 permalink: "/research/"
 canonicalUrl: "https://www.callteam.ca/research/"
 title: "CallTeam Research"
@@ -11,9 +11,11 @@ date: "2026-12-12"
 pageStyles:
   - "/assets/css/outbound-pillars.css"
   - "/assets/css/calling-results.css"
+  - "/assets/css/research-figures.css"
 pageScripts:
   - "/assets/js/calling-results.js"
   - "/assets/js/research-citations.js"
+  - "/assets/js/research-figures.js"
 ---
 {% from "components/outbound-pillar.njk" import breadcrumbs %}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "CallTeam Research", "url": "https://www.callteam.ca/research/", "publisher": {"@type": "Organization", "name": "CallTeam", "url": "https://www.callteam.ca/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "2027 B2B Cold Calling Report", "url": "https://www.callteam.ca/resources/b2b-cold-calling-report/"}, {"@type": "ListItem", "position": 2, "name": "From 2,841 U.S. Cold Dials to One Signed Client", "url": "https://www.callteam.ca/resources/cold-call-to-signed-client-study/"}, {"@type": "ListItem", "position": 3, "name": "2027 Canadian Cold Calling Report", "url": "https://www.callteam.ca/resources/canadian-b2b-cold-calling-report/"}, {"@type": "ListItem", "position": 4, "name": "Alberta fleet calling update", "url": "https://www.callteam.ca/resources/how-to-book-b2b-appointments-canada/"}, {"@type": "ListItem", "position": 5, "name": "2027 B2B Appointment Setting Outcomes Report", "url": "https://www.callteam.ca/resources/2027-b2b-appointment-setting-outcomes-report/"}, {"@type": "ListItem", "position": 6, "name": "2027 B2B Lead Generation Pricing Report", "url": "https://www.callteam.ca/resources/b2b-lead-generation-pricing-report/"}, {"@type": "ListItem", "position": 7, "url": "https://www.callteam.ca/research/#cold-calling-results", "name": "Same caller, very different results. B2B cold calling benchmarks"}]}}</script>
@@ -71,7 +73,7 @@ pageScripts:
   <p><strong>{{ e.follow }}</strong> of booking calls followed an unanswered dial</p>
   <p><strong><time datetime="PT{{ e.mins }}M{{ e.secs }}S">{{ e.median }}</time></strong> median booking call duration (min:sec)</p>
 </div>
-<div class="op-actions"><a href="#studies" class="op-button">Explore the studies</a><a href="#cite">Cite the data</a><a href="#press">Media brief</a></div><a id="rx-jump" href="#cold-calling-results">Why do cold calling results vary by account? ↓</a>
+<div class="op-actions"><a href="#studies" class="op-button">Explore the charts</a><a href="#cite">Cite the data</a><a href="#press">Media brief</a></div><a id="rx-jump" href="#cold-calling-results">Why do cold calling results vary by account? ↓</a>
 </div><aside class="op-panel op-panel--dark rh-benchmarks" aria-labelledby="booking-benchmark">
 <h2 id="booking-benchmark">How many cold calls does it take to book a meeting?</h2>
 <dl>
@@ -80,7 +82,7 @@ pageScripts:
 <div><dt>One U.S. caller <small>2,841 dials ÷ 10 calls marked booked</small></dt><dd>284</dd></div>
 </dl>
 <p class="op-source-note">Dials per booking are rounded for each sample. The Alberta figure excludes inbound responses. These are three separate samples, not an industry benchmark. Bookings are not held meetings.</p>
-<p class="op-source-note"><a href="/assets/downloads/callteam-dials-per-booking.svg" download>Download chart (SVG)</a> · <a href="/assets/downloads/callteam-dials-per-booking.csv" download>Download comparison data (CSV)</a></p>
+<p class="op-source-note"><a href="/assets/downloads/callteam-dials-per-booking.svg" download>Download chart (SVG)</a> · <a href="/assets/downloads/callteam-dials-per-booking.png" download>PNG</a> · <a href="/assets/downloads/callteam-dials-per-booking.csv" download>Download comparison data (CSV)</a></p>
 <p class="op-source-note">Suggested citation: CallTeam Research (2026), “Cold calls per logged booking,” <a href="https://www.callteam.ca/research/#booking-benchmark">three outbound calling samples</a>. See <a href="#cite">study dates, reports and dataset DOIs</a>.</p></aside></div></div></header>
 <section id="research-platforms" aria-labelledby="platform-heading">
   <div class="op-wrap rp-line">
@@ -91,30 +93,101 @@ pageScripts:
       <a href="https://www.kaggle.com/datasets/callteamresearch/us-b2b-cold-calling-benchmarks-24901-dials" title="U.S. calling benchmark on Kaggle">Kaggle</a>
       <a href="https://huggingface.co/CallTeamResearch" title="CallTeam datasets on Hugging Face">Hugging Face</a>
     </div>
-    <details>
-      <summary>9 Datawrapper charts</summary>
-      <ul>
-        <li><a href="https://datawrapper.dwcdn.net/pgrOE/1/">Same caller, different account rates</a></li>
-        <li><a href="https://datawrapper.dwcdn.net/kA3Jq/1/">Outcomes from 69,648 estimated dials</a></li>
-        <li><a href="https://datawrapper.dwcdn.net/YUdCL/1/">Results by recorded dial volume</a></li>
-        <li><a href="https://datawrapper.dwcdn.net/qFS0q/1/">Positive handoffs after objections</a></li>
-        <li><a href="https://datawrapper.dwcdn.net/wjofO/1/">Bookings after an unanswered call</a></li>
-        <li><a href="https://datawrapper.dwcdn.net/QFRZP/1/">Ten bookings to one signed client</a></li>
-        <li><a href="https://datawrapper.dwcdn.net/cmn2B/1/">Outcomes from 24,901 U.S. dials</a></li>
-        <li><a href="https://datawrapper.dwcdn.net/NJGF9/1/">Results from 1,013 Alberta calls</a></li>
-        <li><a href="https://datawrapper.dwcdn.net/AdQg0/1/">U.S. booking calls by week</a></li>
-      </ul>
-    </details>
+    <a class="rf-open" href="#research-charts">All 9 interactive charts ↓</a>
   </div>
 </section>
-<section id="studies" class="op-section"><div class="op-wrap"><div class="op-heading"><h2>Choose a research question</h2><p>Planning your calling week? <a href="/articles/how-many-cold-calls-book-b2b-meeting/">Estimate dials for your meeting target</a> using the six-rep U.S. study.</p></div>
-<div class="op-grid">
-<article><h3>Should you try again after no answer?</h3><p>{{ e.after }} of {{ e.books }} U.S. booking calls followed an unanswered dial to the same prospect and number in the same sequence. The study did not measure the odds of booking on a redial.</p><a href="/resources/b2b-cold-calling-report/">Read the six-rep study</a></article>
-<article><h3>How many bookings reached a quote?</h3><p>One caller logged 10 bookings in 2,841 dials. The campaign reported eight meetings held, four quotes or proposals and one signed client by December 12.</p><a href="/resources/cold-call-to-signed-client-study/">Follow the ten bookings</a></article>
-<article><h3>How many meetings took place?</h3><p>The Alberta campaign logged <strong>{{ ab.booked }} bookings</strong>, including inbound responses. By <time datetime="{{ ab.cutoff }}">{{ ab.cutoff | readableDate }}</time>, the tracker confirmed <strong>{{ ab.held }} meetings had taken place</strong>. Some were scheduled for later.</p><a href="/resources/2027-b2b-appointment-setting-outcomes-report/">Compare reporting dates</a></article>
-</div></div></section>
+{% macro figureTools(key, label, file, doi, link, full=false) %}
+  <div class="rf-actions">
+    <a href="{{ link }}" aria-label="Read the source for {{ label | escape }}">{% if key == "calls-per-booking" %}Samples{% else %}Study{% endif %}</a>
+    <a href="/assets/downloads/{{ file }}.png" download aria-label="Download PNG for {{ label | escape }}">PNG ↓</a>
+    {% if full %}<a href="/assets/downloads/{{ file }}.svg" download aria-label="Download SVG for {{ label | escape }}">SVG ↓</a>{% endif %}
+    <button type="button" hidden data-rf-action="cite" data-rf-source="{{ doi }}" data-rf-label="{{ label | escape }}" data-rf-id="{{ key }}" aria-label="Copy citation for {{ label | escape }}">Copy citation</button>
+    <a href="#{{ key }}" data-rf-action="link" data-rf-id="{{ key }}" aria-label="Link to {{ label | escape }}">Permalink</a>
+  </div>
+{% endmacro %}
+{% macro bar(name, value, percent, tone) %}
+  <div class="rf-line"><span>{{ name }}</span><i aria-hidden="true"><b class="{{ tone }}" style="width:{{ percent }}%"></b></i><strong>{{ value }}</strong></div>
+{% endmacro %}
+{% set rangeChart = researchFigures[0] %}
+{% set followChart = researchFigures[4] %}
+{% set bookedChart = researchFigures[5] %}
+<section id="studies" class="rf-section" aria-labelledby="rf-heading">
+  <div class="op-wrap">
+    <div class="rf-title"><h2 id="rf-heading">Cold calling in four charts</h2></div>
+    <div class="rf-grid">
+      <article class="rf-card" id="calls-per-booking">
+        <h3>How many calls led to a booking?</h3>
+        <div class="rf-plot">
+          {{ bar("Alberta",e.abPer,"13.73","rf-green") }}
+          {{ bar("Six US callers",e.per,"43.66","rf-orange") }}
+          {{ bar("One US caller","284","100","rf-ink") }}
+        </div>
+        <p>Outbound calls per logged booking, rounded for three separate samples. A booking does not confirm attendance.</p>
+        {{ figureTools("calls-per-booking","Cold calls per logged booking","callteam-dials-per-booking",researchFigures[7].doi + " · " + followChart.doi + " · " + bookedChart.doi,"#booking-benchmark") }}
+      </article>
+      <article class="rf-card" id="account-spread">
+        <h3>How much did results vary for one caller?</h3>
+        <div class="rf-plot">
+          {{ bar("Lowest","25.8","18.97","rf-ink") }}
+          {{ bar("Median","58.7","43.16","rf-orange") }}
+          {{ bar("Highest","136.0","100","rf-green") }}
+        </div>
+        <p>Conversations or transfers per 1,000 estimated dials varied <strong>5.3×</strong> across accounts. The comparison covers 56,037 estimated dials.</p>
+        {{ figureTools("account-spread",rangeChart.title,rangeChart.file,rangeChart.doi,rangeChart.report) }}
+      </article>
+      <article class="rf-card" id="booking-to-client">
+        <h3>What happened after ten bookings?</h3>
+        <div class="rf-plot rf-steps">
+          {% for name,count in {"Booked":10,"Attended":8,"Quoted":4,"Signed":1} %}
+            <div class="rf-line"><span>{{ name }}</span><div aria-hidden="true">{% for i in range(0,10) %}<i{% if i < count %} class="rf-fill"{% endif %}></i>{% endfor %}</div><strong>{{ count }}</strong></div>
+          {% endfor %}
+        </div>
+        <p>One US caller logged 10 bookings in 2,841 dials. The campaign reported one signed client by December 12, 2026.</p>
+        {{ figureTools("booking-to-client",bookedChart.title,bookedChart.file,bookedChart.doi,bookedChart.report) }}
+      </article>
+      <article class="rf-card" id="bookings-after-no-answer">
+        <h3>How often did a booking follow an unanswered call?</h3>
+        <div class="rf-plot rf-split"><div><strong>{{ e.follow }}</strong><span>{{ e.after }} of {{ e.books }} US booking calls</span></div>
+          <div class="rf-strip" aria-hidden="true"><i></i></div>
+        </div>
+        <p>These buyers booked after an earlier call to the same number went unanswered. The study did not measure the chance of booking on a retry.</p>
+        {{ figureTools("bookings-after-no-answer",followChart.title,followChart.file,followChart.doi,followChart.report) }}
+      </article>
+    </div>
+    <details id="research-charts" class="rf-gallery">
+      <summary>9 Datawrapper charts <span>Interactive views, images and source data</span></summary>
+      <div class="rf-list">
+        {% for c in researchFigures %}
+        <figure id="{{ c.id }}" class="rf-row">
+          <a class="rf-image" href="/assets/downloads/{{ c.file }}.png" target="_blank" rel="noopener" aria-label="Open full-size chart for {{ c.title | escape }}">
+            <img src="/assets/downloads/{{ c.file }}.png" width="720" height="510" alt="{{ c.alt | escape }}" loading="lazy" decoding="async">
+          </a>
+          <figcaption>
+            <h3>{{ c.title | escape }}</h3>
+            <p>{{ c.alt | escape }}</p>
+            <div class="rf-refs"><a href="{{ c.interactive }}" target="_blank" rel="noopener" aria-label="Interactive chart for {{ c.title | escape }}">Interactive chart ↗</a>
+            <a href="{{ c.csv }}" aria-label="Source data for {{ c.title | escape }}"{% if c.csv[0] == '/' %} download{% endif %}>Data (CSV)</a>
+            <a href="{{ c.doi }}" aria-label="Study DOI for {{ c.title | escape }}">Dataset DOI</a></div>
+            {{ figureTools(c.id,c.title,c.file,c.doi,c.report,true) }}
+          </figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+    </details>
+    <div class="rf-more"><p>Planning your calling week? <a href="/articles/how-many-cold-calls-book-b2b-meeting/">Estimate dials for your meeting target</a> using the six-rep US study.</p>
+    <p>The Alberta campaign logged <strong>{{ ab.booked }} bookings</strong>, including inbound responses. By <time datetime="{{ ab.cutoff }}">{{ ab.cutoff | readableDate }}</time>, the tracker confirmed <strong>{{ ab.held }} meetings had taken place</strong>. Some were scheduled for later. <a href="/resources/2027-b2b-appointment-setting-outcomes-report/">Compare reporting dates</a>.</p></div>
+  </div>
+</section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{% for c in researchFigures %}
+{"@type":"ImageObject","@id":"{{ canonicalUrl }}#image-{{ c.file }}","contentUrl":"{{ site.url }}/assets/downloads/{{ c.file }}.png","url":"{{ canonicalUrl }}#{{ c.id }}","name":{{ c.title | json | safe }},"caption":{{ c.alt | json | safe }},"creditText":"CallTeam Research","creator":{"@type":"Organization","name":"CallTeam Research","url":"{{ canonicalUrl }}"},"isBasedOn":"{{ c.doi }}","encodingFormat":"image/png"}{% if not loop.last %},{% endif %}
+{% endfor %}
+]}
+</script>
+
 {% from "components/inline-video.njk" import videoPlayer %}
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "identifier": "https://doi.org/10.5281/zenodo.25435853", "license":"https://creativecommons.org/licenses/by/4.0/", "sameAs":["https://zenodo.org/records/25435853","https://huggingface.co/datasets/CallTeamResearch/b2b-cold-calling-results-69648-dials","https://www.kaggle.com/datasets/callteamresearch/b2b-cold-calling-69648-estimated-dials"], "temporalCoverage": "2023-10-09/2026-03-25", "version": "1.0", "datePublished": "2026-12-19", "name": "B2B cold calling results by account and dial volume", "@id": "https://www.callteam.ca/research/#calling-data", "url": "https://www.callteam.ca/research/#cold-calling-results", "creator": {"@type": "Organization", "name": "CallTeam Research", "url": "https://www.callteam.ca/research/"}, "description": "Anonymous aggregate tables from a single caller’s historical B2B records. Of 69,648 estimated dials, 56,037 qualified for the comparison of conversation or transfer rates. Separate handoff records describe objection tags.", "measurementTechnique": "Repeated exports merged by matching account, date, person, company, phone and outcome. Inclusive quartiles of account rates for at least 1,000 dials.", "variableMeasured": ["Conversation or transfer records per 1,000 dials", "Voicemail outcomes", "Recorded handoffs after objections"], "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://www.callteam.ca/assets/downloads/callteam-calling-outcomes.csv"}, "isPartOf": {"@type": "CollectionPage", "url": "https://www.callteam.ca/research/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "identifier": "https://doi.org/10.5281/zenodo.25435853", "license":"https://creativecommons.org/licenses/by/4.0/", "sameAs":["https://zenodo.org/records/25435853","https://huggingface.co/datasets/CallTeamResearch/b2b-cold-calling-results-69648-dials","https://www.kaggle.com/datasets/callteamresearch/b2b-cold-calling-69648-estimated-dials"], "temporalCoverage": "2023-10-09/2026-03-25", "version": "1.0", "datePublished": "2026-12-19", "name": "B2B cold calling results by account and dial volume", "@id": "https://www.callteam.ca/research/#calling-data", "url": "https://www.callteam.ca/research/#cold-calling-results", "creator": {"@type": "Organization", "name": "CallTeam Research", "url": "https://www.callteam.ca/research/"}, "description": "Anonymous aggregate tables from a single caller’s historical B2B records. Of 69,648 estimated dials, 56,037 qualified for the comparison of conversation or transfer rates. Separate handoff records describe objection tags.", "measurementTechnique": "Repeated exports merged by matching account, date, person, company, phone and outcome. Inclusive quartiles of account rates for at least 1,000 dials.", "variableMeasured": ["Conversation or transfer records per 1,000 dials", "Voicemail outcomes", "Recorded handoffs after objections"], "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://www.callteam.ca/assets/downloads/callteam-calling-outcomes.csv"}}</script>
 <section class="rx" id="cold-calling-results" aria-labelledby="rx-head">
 <div class="op-wrap">
 <div class="rx-top"><b>B2B cold calling benchmarks</b><span>October 2023 – March 2026</span></div>
@@ -126,7 +199,7 @@ pageScripts:
 <p>The middle half of account rates fell between <strong>47.4 and 87.2</strong>. A rep logging 60 sits close to the median of 58.7. A target of 136 would hold that rep to the highest rate in the study.</p>
 <div class="rx-links"><a href="#check-results" class="op-button">See what to check first ↓</a><a href="/assets/downloads/callteam-b2b-cold-calling-benchmarks.pdf" download>Download report (PDF)</a><a href="#calling-method">How we counted</a></div>
 </div>
-<div><figure id="calling-figure-1"><img src="/assets/downloads/same-caller.svg" alt="Conversation or transfer records per 1,000 estimated dials ranged from 25.8 to 136.0. The lower quartile was 47.4, the median 58.7 and the upper quartile 87.2." width="720" height="510"><figcaption><a href="https://datawrapper.dwcdn.net/pgrOE/1/" target="_blank" rel="noopener" aria-label="Open figure 1 on Datawrapper">Interactive chart ↗</a> &nbsp;·&nbsp; Download <a href="/assets/downloads/same-caller.svg" download="same-caller.svg" aria-label="Figure 1 SVG">SVG</a><a href="/assets/downloads/same-caller.png" download="same-caller.png" aria-label="Figure 1 PNG">PNG</a><a href="/assets/downloads/callteam-calling-outcomes.csv" download="callteam-calling-outcomes.csv">Data (CSV)</a></figcaption></figure>
+<div><figure id="calling-figure-1"><img src="/assets/downloads/same-caller.svg" alt="Conversation or transfer records per 1,000 estimated dials ranged from 25.8 to 136.0. The lower quartile was 47.4, the median 58.7 and the upper quartile 87.2." width="720" height="510"><figcaption><a href="https://datawrapper.dwcdn.net/pgrOE/1/" target="_blank" rel="noopener" aria-label="Open figure 1 on Datawrapper">Interactive chart ↗</a> &nbsp;·&nbsp; Download <a href="/assets/downloads/same-caller.svg" download="same-caller.svg" aria-label="Figure 1 SVG">SVG</a><a href="/assets/downloads/same-caller.png" download="same-caller.png" aria-label="Figure 1 PNG">PNG</a><a href="/assets/downloads/callteam-calling-outcomes.csv" download="callteam-calling-outcomes.csv">Data (CSV)</a><a href="#figure-same-caller">Cite chart</a></figcaption></figure>
 <p class="rx-note">The comparison covers 56,037 of 69,648 estimated dials. We included accounts with at least 1,000 dials from one caller’s historical work for other providers.</p></div>
 </div>
 <div id="check-results" class="rx-check">
@@ -160,13 +233,13 @@ pageScripts:
 <details id="voicemail-rate"><summary>What percentage of B2B cold calls went to voicemail?</summary>
 <div class="rx-duo"><div><p><strong>50.7% of estimated dials reached voicemail</strong> in this historical sample. Repeat attempts count, so a buyer who answered on Friday could also account for two voicemail outcomes earlier in the week.</p>
 <p>Ask your caller to track three things separately. Did the greeting identify the intended buyer? Did the caller leave a message? Did the buyer later respond?</p>
-<p>In a <a href="/resources/b2b-cold-calling-report/#follow-up">separate U.S. study</a>, 42 of 201 booking calls followed an earlier unanswered attempt. That tells us about the history of bookings, not the probability of a callback.</p></div><figure id="calling-figure-2"><img src="/assets/downloads/call-outcomes.svg" alt="35,322 voicemail outcomes, 5,045 conversation or transfer records and 29,281 other outcomes across 69,648 estimated dials." width="720" height="510"><figcaption><a href="https://datawrapper.dwcdn.net/kA3Jq/1/" target="_blank" rel="noopener" aria-label="Open figure 2 on Datawrapper">Interactive chart ↗</a> &nbsp;·&nbsp; Download <a href="/assets/downloads/call-outcomes.svg" download="call-outcomes.svg" aria-label="Figure 2 SVG">SVG</a><a href="/assets/downloads/call-outcomes.png" download="call-outcomes.png" aria-label="Figure 2 PNG">PNG</a><a href="/assets/downloads/callteam-calling-outcomes.csv" download="callteam-calling-outcomes.csv">Data (CSV)</a></figcaption><p class="rx-facts">Of 69,648 estimated dials, 35,322 reached voicemail, 5,045 logged conversations or transfers and 29,281 had other outcomes.</p></figure></div></details>
+<p>In a <a href="/resources/b2b-cold-calling-report/#follow-up">separate U.S. study</a>, 42 of 201 booking calls followed an earlier unanswered attempt. That tells us about the history of bookings, not the probability of a callback.</p></div><figure id="calling-figure-2"><img src="/assets/downloads/call-outcomes.svg" alt="35,322 voicemail outcomes, 5,045 conversation or transfer records and 29,281 other outcomes across 69,648 estimated dials." width="720" height="510"><figcaption><a href="https://datawrapper.dwcdn.net/kA3Jq/1/" target="_blank" rel="noopener" aria-label="Open figure 2 on Datawrapper">Interactive chart ↗</a> &nbsp;·&nbsp; Download <a href="/assets/downloads/call-outcomes.svg" download="call-outcomes.svg" aria-label="Figure 2 SVG">SVG</a><a href="/assets/downloads/call-outcomes.png" download="call-outcomes.png" aria-label="Figure 2 PNG">PNG</a><a href="/assets/downloads/callteam-calling-outcomes.csv" download="callteam-calling-outcomes.csv">Data (CSV)</a><a href="#figure-call-outcomes">Cite chart</a></figcaption><p class="rx-facts">Of 69,648 estimated dials, 35,322 reached voicemail, 5,045 logged conversations or transfers and 29,281 had other outcomes.</p></figure></div></details>
 <details id="calling-volume"><summary>Will asking a rep to make more calls improve results?</summary>
 <div class="rx-duo"><div><p>Accounts with fewer than 500 recorded dials produced 116.7 conversation or transfer records per 1,000 dials. Accounts with at least 1,500 produced 63.0.</p>
 <p>These are different groups of accounts. Larger files may cover more repeat attempts, a different audience or a longer period. The pattern does not establish that extra calls reduced results.</p>
-<p>Before increasing volume, compare the first and next 500 dials on the same list. Separate first attempts from follow-ups and check whether new buyers are still being reached.</p></div><figure id="calling-figure-3"><img src="/assets/downloads/dial-volume.svg" alt="Rates per 1,000 dials by recorded volume were 116.7 under 500, 98.6 for 500 to 999, 68.9 for 1,000 to 1,499 and 63.0 for 1,500 or more." width="720" height="510"><figcaption><a href="https://datawrapper.dwcdn.net/YUdCL/1/" target="_blank" rel="noopener" aria-label="Open figure 3 on Datawrapper">Interactive chart ↗</a> &nbsp;·&nbsp; Download <a href="/assets/downloads/dial-volume.svg" download="dial-volume.svg" aria-label="Figure 3 SVG">SVG</a><a href="/assets/downloads/dial-volume.png" download="dial-volume.png" aria-label="Figure 3 PNG">PNG</a><a href="/assets/downloads/callteam-calling-outcomes.csv" download="callteam-calling-outcomes.csv">Data (CSV)</a></figcaption><p class="rx-facts">Per 1,000 estimated dials by volume band<br>Under 500 &nbsp;·&nbsp; 116.7 &nbsp; / &nbsp; 500–999 &nbsp;·&nbsp; 98.6<br>1,000–1,499 &nbsp;·&nbsp; 68.9 &nbsp; / &nbsp; 1,500+ &nbsp;·&nbsp; 63.0</p></figure></div></details>
+<p>Before increasing volume, compare the first and next 500 dials on the same list. Separate first attempts from follow-ups and check whether new buyers are still being reached.</p></div><figure id="calling-figure-3"><img src="/assets/downloads/dial-volume.svg" alt="Rates per 1,000 dials by recorded volume were 116.7 under 500, 98.6 for 500 to 999, 68.9 for 1,000 to 1,499 and 63.0 for 1,500 or more." width="720" height="510"><figcaption><a href="https://datawrapper.dwcdn.net/YUdCL/1/" target="_blank" rel="noopener" aria-label="Open figure 3 on Datawrapper">Interactive chart ↗</a> &nbsp;·&nbsp; Download <a href="/assets/downloads/dial-volume.svg" download="dial-volume.svg" aria-label="Figure 3 SVG">SVG</a><a href="/assets/downloads/dial-volume.png" download="dial-volume.png" aria-label="Figure 3 PNG">PNG</a><a href="/assets/downloads/callteam-calling-outcomes.csv" download="callteam-calling-outcomes.csv">Data (CSV)</a><a href="#figure-dial-volume">Cite chart</a></figcaption><p class="rx-facts">Per 1,000 estimated dials by volume band<br>Under 500 &nbsp;·&nbsp; 116.7 &nbsp; / &nbsp; 500–999 &nbsp;·&nbsp; 98.6<br>1,000–1,499 &nbsp;·&nbsp; 68.9 &nbsp; / &nbsp; 1,500+ &nbsp;·&nbsp; 63.0</p></figure></div></details>
 <details id="calling-objections"><summary>What happened when buyers raised an objection?</summary>
-<div class="rx-duo"><div><p>In separate campaign sheets, callers marked <strong>58 of 404 positive handoffs</strong> as coming after an objection. We counted a handoff when the caller recorded a positive next step for sales.</p><p>Two groups accounted for 29 of those 58 tags. Excluding both takes the share from 14.4% to 7.9% (29 of 369). Differences in record keeping could explain some of that gap.</p><p>To calculate an objection success rate, you would also need the calls where an objection ended the conversation. The sheets do not give that total.</p></div><figure id="calling-figure-4"><img src="/assets/downloads/objections.svg" alt="Of 404 handoffs, 346 had a standard tag and 58 had an after-objection tag." width="720" height="510"><figcaption><a href="https://datawrapper.dwcdn.net/qFS0q/1/" target="_blank" rel="noopener" aria-label="Open figure 4 on Datawrapper">Interactive chart ↗</a> &nbsp;·&nbsp; Download <a href="/assets/downloads/objections.svg" download="objections.svg" aria-label="Figure 4 SVG">SVG</a><a href="/assets/downloads/objections.png" download="objections.png" aria-label="Figure 4 PNG">PNG</a><a href="/assets/downloads/callteam-calling-outcomes.csv" download="callteam-calling-outcomes.csv">Data (CSV)</a></figcaption><p class="rx-facts">346 standard handoffs and 58 tagged after an objection. Each handoff counts once.</p></figure></div></details>
+<div class="rx-duo"><div><p>In separate campaign sheets, callers marked <strong>58 of 404 positive handoffs</strong> as coming after an objection. We counted a handoff when the caller recorded a positive next step for sales.</p><p>Two groups accounted for 29 of those 58 tags. Excluding both takes the share from 14.4% to 7.9% (29 of 369). Differences in record keeping could explain some of that gap.</p><p>To calculate an objection success rate, you would also need the calls where an objection ended the conversation. The sheets do not give that total.</p></div><figure id="calling-figure-4"><img src="/assets/downloads/objections.svg" alt="Of 404 handoffs, 346 had a standard tag and 58 had an after-objection tag." width="720" height="510"><figcaption><a href="https://datawrapper.dwcdn.net/qFS0q/1/" target="_blank" rel="noopener" aria-label="Open figure 4 on Datawrapper">Interactive chart ↗</a> &nbsp;·&nbsp; Download <a href="/assets/downloads/objections.svg" download="objections.svg" aria-label="Figure 4 SVG">SVG</a><a href="/assets/downloads/objections.png" download="objections.png" aria-label="Figure 4 PNG">PNG</a><a href="/assets/downloads/callteam-calling-outcomes.csv" download="callteam-calling-outcomes.csv">Data (CSV)</a><a href="#figure-objections">Cite chart</a></figcaption><p class="rx-facts">346 standard handoffs and 58 tagged after an objection. Each handoff counts once.</p></figure></div></details>
 </div>
 <div class="rx-duo rx-story" id="calling-example">
 <div><div class="rx-k">Client example &nbsp; / &nbsp; Separate from the study</div>
