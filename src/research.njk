@@ -113,7 +113,7 @@ pageScripts:
 {% set bookedChart = researchFigures[5] %}
 <section id="studies" class="rf-section" aria-labelledby="rf-heading">
   <div class="op-wrap">
-    <div class="rf-title"><h2 id="rf-heading">Cold calling in four charts</h2></div>
+    <div class="rf-title"><h2 id="rf-heading">Cold calling in four charts</h2><a href="#chart-reuse">Chart credits and reuse ↓</a></div>
     <div class="rf-grid">
       <article class="rf-card" id="calls-per-booking">
         <h3>How many calls led to a booking?</h3>
@@ -181,7 +181,7 @@ pageScripts:
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {% for c in researchFigures %}
-{"@type":"ImageObject","@id":"{{ canonicalUrl }}#image-{{ c.file }}","contentUrl":"{{ site.url }}/assets/downloads/{{ c.file }}.png","url":"{{ canonicalUrl }}#{{ c.id }}","name":{{ c.title | json | safe }},"caption":{{ c.alt | json | safe }},"creditText":"CallTeam Research","creator":{"@type":"Organization","name":"CallTeam Research","url":"{{ canonicalUrl }}"},"isBasedOn":"{{ c.doi }}","encodingFormat":"image/png"}{% if not loop.last %},{% endif %}
+{"@type":"ImageObject","@id":"{{ canonicalUrl }}#image-{{ c.file }}","contentUrl":"{{ site.url }}/assets/downloads/{{ c.file }}.png","url":"{{ canonicalUrl }}#{{ c.id }}","name":{{ c.title | json | safe }},"caption":{{ c.alt | json | safe }},"creditText":"CallTeam Research","copyrightNotice":"© 2026 CallTeam Research","license":"{{ canonicalUrl }}#chart-reuse","acquireLicensePage":"{{ canonicalUrl }}#chart-reuse","creator":{"@type":"Organization","name":"CallTeam Research","url":"{{ canonicalUrl }}"},"isBasedOn":"{{ c.doi }}","encodingFormat":"image/png"}{% if not loop.last %},{% endif %}
 {% endfor %}
 ]}
 </script>
@@ -292,7 +292,9 @@ pageScripts:
 <section class="op-section" id="press" aria-labelledby="press-title"><div class="op-wrap op-split">
 <div><h2 id="press-title">For journalists and editors</h2>
 <p>In a sample of {{ e.calls }} calls to U.S. prospects, {{ e.after }} of {{ e.books }} booking calls followed an unanswered attempt to the same person and number in the same sequence.</p>
-<p>That {{ e.follow }} describes the share of bookings with an earlier missed call. To estimate the chance of a booking after a missed call, you would need to count all the missed calls that qualified for follow-up.</p></div>
+<p>That {{ e.follow }} describes the share of bookings with an earlier missed call. To estimate the chance of a booking after a missed call, you would need to count all the missed calls that qualified for follow-up.</p>
+<h3 id="chart-reuse">Chart credits and reuse</h3>
+<p>© 2026 CallTeam Research. Use the chart title, source link and study DOI when citing a figure. Each study licence covers the files listed in its record. For charts or uses outside that licence, <a href="mailto:hello@callteam.ca?subject=Research%20chart%20licensing">request permission</a> with the chart title and where you plan to publish it.</p></div>
 <aside class="op-panel"><h3>Check the numbers</h3><p>Six callers · October 23 to December 1, 2026. The brief includes definitions, the source data and a suggested citation.</p>
 <div class="op-actions"><a class="op-button" href="/assets/downloads/callteam-us-media-brief.txt" download>Download the media brief</a><a href="{{ e.usFile }}" download>Get the data (CSV)</a></div>
 <p>For interviews and data questions, email <a href="mailto:hello@callteam.ca?subject=Research%20enquiry">hello@callteam.ca</a>.</p></aside>
