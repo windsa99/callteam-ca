@@ -117,12 +117,10 @@ pageScripts:
     <div class="rf-grid">
       <article class="rf-card" id="calls-per-booking">
         <h3>How many calls led to a booking?</h3>
-        <div class="rf-plot">
-          {{ bar("Alberta",e.abPer,"13.73","rf-green") }}
-          {{ bar("Six US callers",e.per,"43.66","rf-orange") }}
-          {{ bar("One US caller","284","100","rf-ink") }}
-        </div>
-        <p>Outbound calls per logged booking, rounded for three separate samples. A booking does not confirm attendance.</p>
+        <a class="rf-image" href="/assets/downloads/callteam-dials-per-booking.png" target="_blank" rel="noopener" aria-label="Open the full-size chart of cold calls per logged booking" style="margin:19px 0 15px">
+          <img src="/assets/downloads/callteam-dials-per-booking.png" width="1440" height="896" alt="Cold calls per logged booking across three samples — {{ e.abPer }} for the Alberta campaign, {{ e.per }} for six US callers and 284 for one US caller." loading="lazy" decoding="async">
+        </a>
+        <p>It took {{ e.abPer }} calls per booking in Alberta, {{ e.per }} for six US callers and 284 for one US caller in a separate sample. A booking does not confirm attendance.</p>
         {{ figureTools("calls-per-booking","Cold calls per logged booking","callteam-dials-per-booking",researchFigures[7].doi + " · " + followChart.doi + " · " + bookedChart.doi,"#booking-benchmark") }}
       </article>
       <article class="rf-card" id="account-spread">
