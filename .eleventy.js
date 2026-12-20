@@ -1,6 +1,7 @@
 const outboundLibrary = require("./src/_data/outboundLibrary");
 
 module.exports = function (eleventyConfig) {
+  eleventyConfig.addTransform("insightCovers", require("./scripts/insight-covers"));
   eleventyConfig.addFilter("tagQuoteLinks", require("./scripts/tag-quote-links"));
 
   // Copy the assets folder as-is: CSS, logo, favicon, images

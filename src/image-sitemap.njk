@@ -11,5 +11,12 @@ eleventyExcludeFromCollections: true
     <image:image><image:loc>{{ site.url }}/assets/downloads/{{ c.file }}.png</image:loc></image:image>
     {% endfor %}
     <image:image><image:loc>{{ site.url }}/assets/downloads/callteam-dials-per-booking.png</image:loc></image:image>
+    {% if insightCovers["/research/"] %}<image:image><image:loc>{{ site.url }}{{ insightCovers["/research/"].images[0].path }}</image:loc></image:image>{% endif %}
   </url>
+  {% for path, cover in insightCovers %}{% if path != "/research/" %}
+  <url>
+    <loc>{{ site.url }}{{ path }}</loc>
+    <image:image><image:loc>{{ site.url }}{{ cover.images[0].path }}</image:loc></image:image>
+  </url>
+  {% endif %}{% endfor %}
 </urlset>

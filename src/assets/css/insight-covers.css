@@ -1,0 +1,25 @@
+figure.ct-insight[data-ct-insight] {
+ --ci-ink:#112c2d; --ci-accent:var(--orange,#FF5A1F);
+ box-sizing:border-box; display:grid; grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);
+ align-items:center; gap:clamp(20px,3vw,40px); max-width:1080px; width:calc(100% - 40px);
+ padding:clamp(18px,2vw,28px); margin:clamp(32px,4vw,60px) auto; background:#fffaf3;
+ border:1px solid #e7e2d9; border-radius:18px; text-align:left; color:var(--ci-ink);
+ font:400 16px/1.55 Inter,Arial,sans-serif; min-width:0; grid-column:1/-1;
+}
+figure.ct-insight[data-ct-insight] * {box-sizing:border-box;min-width:0}
+figure.ct-insight[data-ct-insight] .ct-insight-art,figure.ct-insight[data-ct-insight] picture,figure.ct-insight[data-ct-insight] img{display:block;width:100%;height:auto;max-width:100%;margin:0;padding:0;border:0;box-shadow:none;border-radius:10px}
+figure.ct-insight[data-ct-insight] img{aspect-ratio:1440/755;object-fit:contain}
+figure.ct-insight[data-ct-insight] figcaption {display:flex;flex-direction:column;align-items:flex-start;margin:0;padding:0;gap:10px;background:none;border:0;text-align:left;font:inherit;color:inherit}
+figure.ct-insight[data-ct-insight] .ct-insight-tag{display:flex;align-items:center;gap:9px;font:700 12px/1.4 Archivo,Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--ci-ink)}
+figure.ct-insight[data-ct-insight] .ct-insight-tag:before{content:"";display:block;width:23px;height:3px;background:var(--ci-accent)}
+figure.ct-insight[data-ct-insight] strong {font:700 clamp(22px,2vw,28px)/1.12 Archivo,Arial,sans-serif;letter-spacing:-.026em;color:var(--ci-ink);margin:0}
+figure.ct-insight[data-ct-insight] .ct-insight-copy {font:400 16px/1.55 Inter,Arial,sans-serif;color:#374743}
+figure.ct-insight[data-ct-insight] a.ct-insight-go {font:600 15px/1.5 Inter,Arial,sans-serif;color:var(--ci-ink);text-decoration:underline;text-underline-offset:4px;margin:0;display:inline-block;padding:5px 0;background:none;border:0}
+figure.ct-insight[data-ct-insight] .ct-insight-go span{display:inline-block;color:var(--ci-ink);margin-left:3px}
+figure.ct-insight[data-ct-insight] a.ct-insight-go:hover {text-decoration-color:var(--ci-accent);text-decoration-thickness:3px}
+figure.ct-insight[data-ct-insight] a:focus-visible {outline:3px solid var(--ci-ink);outline-offset:4px}
+@media(max-width:740px){
+ figure.ct-insight[data-ct-insight]{max-width:530px;width:calc(100% - 24px);grid-template-columns:100%;gap:18px;padding:14px;border-radius:14px}
+ figure.ct-insight[data-ct-insight] figcaption{padding:2px 4px}
+ figure.ct-insight[data-ct-insight] a.ct-insight-go{display:flex;align-items:center;min-height:44px}
+}

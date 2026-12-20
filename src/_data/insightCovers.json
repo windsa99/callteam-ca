@@ -1,0 +1,947 @@
+{
+  "/lead-generation-proposal-comparison/": {
+    "date": "2026-12-21",
+    "slug": "pay-per-appointment-two-buyers-one-meeting",
+    "title": "Two buyers join one sales call. How many appointments do you pay for?",
+    "alt": "One meeting. Two buyers. A seller meets two people from the same company.",
+    "articleSource": "https://www.callteam.ca/lead-generation-proposal-comparison/",
+    "video": "https://www.callteam.ca/videos/b2b-appointment-setting-quote-walkthrough/",
+    "sourceSha256": "3754200243932560c6e627bb261fa4a6d599c79f839d23f9f400fb910aae7d07",
+    "sourceBytes": 2964165,
+    "images": [
+      {
+        "path": "/assets/insights/pay-per-appointment-two-buyers-one-meeting.webp",
+        "width": 1440,
+        "height": 755,
+        "bytes": 263376,
+        "quality": 79,
+        "sha256": "5908b51f3eb89d0831b09c2006472f3957e97e312a34e1e8e13b3653742c7db1"
+      },
+      {
+        "path": "/assets/insights/pay-per-appointment-two-buyers-one-meeting-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 83894,
+        "quality": 85,
+        "sha256": "e9a57222c123b0432310f89ac36537faf957a63efcb256f1c0d4783604195e4c"
+      }
+    ],
+    "page": "/lead-generation-proposal-comparison/",
+    "before": "#pc-example",
+    "target": "#pc-builder",
+    "category": "Buying appointment setting",
+    "headline": "Who counts on the invoice?",
+    "caption": "Two people from one plant attend the same call. Ask the agency to price that example in writing before you sign.",
+    "label": "Compare the fees"
+  },
+  "/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/": {
+    "date": "2026-12-23",
+    "slug": "hotel-sales-call-crew-rooms-trailer-parking",
+    "title": "The hotel sales call I would make before sending a crew rate",
+    "alt": "Who books the rooms? A hotel representative takes a call as a crew member arrives.",
+    "articleSource": "https://www.callteam.ca/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/",
+    "video": "https://www.callteam.ca/videos/hotel-sales-crew-overflow/",
+    "sourceSha256": "540bc8f33bf15a4d902b768a9574076ffb97c25387d9fc31643b578c71040c80",
+    "sourceBytes": 3166869,
+    "images": [
+      {
+        "path": "/assets/insights/hotel-sales-call-crew-rooms-trailer-parking.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 278490,
+        "quality": 79,
+        "sha256": "bd11b2816baf9adb69c03d93f513549fdf89d69cdc04710ada5b4e8e1a9fcdd2"
+      },
+      {
+        "path": "/assets/insights/hotel-sales-call-crew-rooms-trailer-parking-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 87518,
+        "quality": 85,
+        "sha256": "7263c5740db93f70c5e744f05932a9e05eb0848cd50ac950d257603689d58f0d"
+      }
+    ],
+    "page": "/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/",
+    "before": "#handoff",
+    "target": "#room-nights",
+    "category": "Hotel sales",
+    "headline": "Will both trailers fit?",
+    "caption": "Six rooms for four nights add up to 24 room nights. Confirm where the crew can park both trucks overnight before quoting a rate.",
+    "label": "Calculate room nights"
+  },
+  "/resources/cold-call-audio-examples/": {
+    "date": "2026-12-28",
+    "slug": "january-sales-callback-holiday-handover",
+    "title": "“Call me in January.” Who makes the call if your rep is away?",
+    "alt": "Call me in January. A caller marks a winter callback on a calendar.",
+    "articleSource": "https://www.callteam.ca/resources/cold-call-audio-examples/",
+    "video": "https://www.callteam.ca/videos/call-me-next-week/",
+    "sourceSha256": "1a6404b65db6ba08d503dcc95235ce2f8409e339006367da61278df689a9afed",
+    "sourceBytes": 2861951,
+    "images": [
+      {
+        "path": "/assets/insights/january-sales-callback-holiday-handover.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 283676,
+        "quality": 85,
+        "sha256": "c990fd48c370b4eeefdd31987e8cc98c8866d8a606512a10da9885dd8f0b27c5"
+      },
+      {
+        "path": "/assets/insights/january-sales-callback-holiday-handover-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 75768,
+        "quality": 85,
+        "sha256": "0adcb369a798b45f21799d919bd711858413c54c6af1868b0c3df60f5cf4abc3"
+      }
+    ],
+    "page": "/resources/cold-call-audio-examples/",
+    "before": "#live-demo",
+    "target": "#callback",
+    "category": "Callback practice",
+    "headline": "Covering for a colleague?",
+    "caption": "Write down the date, time zone and the decision the buyer expects to make. Give the next caller enough detail to open without repeating the pitch.",
+    "label": "Hear the callback"
+  },
+  "/resources/cold-call-to-signed-client-study/": {
+    "date": "2027-01-04",
+    "slug": "cold-calls-bookings-signed-client",
+    "title": "2,841 cold calls. Ten meetings booked. How many clients signed?",
+    "alt": "10 meetings. One client. A sales manager reviews a proposal.",
+    "articleSource": "https://www.callteam.ca/resources/cold-call-to-signed-client-study/",
+    "video": "https://www.callteam.ca/videos/b2b-cold-calling-results-2841-dials/",
+    "sourceSha256": "5a1eb7dad0d60ec125314292834baed39218737fad8b9aceaaf1e4ac9992081d",
+    "sourceBytes": 2837218,
+    "images": [
+      {
+        "path": "/assets/insights/cold-calls-bookings-signed-client.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 247544,
+        "quality": 85,
+        "sha256": "ddd54ec3b77dd77eadfec9227f98cfe4c63490824a96258ba585ce75e42a752b"
+      },
+      {
+        "path": "/assets/insights/cold-calls-bookings-signed-client-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 58454,
+        "quality": 85,
+        "sha256": "9b07d213f4e4a76b03e1130ee9c178f78d8a33af6dafe34960eecd20954ca644"
+      }
+    ],
+    "page": "/resources/cold-call-to-signed-client-study/",
+    "before": "#repeat-dials",
+    "target": "#results",
+    "category": "Campaign results",
+    "headline": "What happened to the ten bookings?",
+    "caption": "Eight meetings went ahead. Four buyers received quotes and one signed by December 12, 2026. Keep those stages separate in your forecast.",
+    "label": "Check the results"
+  },
+  "/videos/hotel-sales-crew-overflow/": {
+    "date": "2027-01-06",
+    "slug": "hotel-sales-call-preferred-hotel",
+    "title": "A hotel sales call worth pausing at ten seconds",
+    "alt": "We already have a hotel. A truck and trailer arrive at a hotel entrance.",
+    "articleSource": "https://www.callteam.ca/videos/hotel-sales-crew-overflow/",
+    "video": "https://www.callteam.ca/videos/hotel-sales-crew-overflow/",
+    "sourceSha256": "b333e7bf3bcd43243e0c743d9598b67660c8ff44a5a3ab3c742be92f3664bf4c",
+    "sourceBytes": 2966414,
+    "images": [
+      {
+        "path": "/assets/insights/hotel-sales-call-preferred-hotel.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 283228,
+        "quality": 85,
+        "sha256": "d856e568f53ff79fa581a649d5c41fce11109bb7bfd202664f5b63fe65314990"
+      },
+      {
+        "path": "/assets/insights/hotel-sales-call-preferred-hotel-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 70566,
+        "quality": 85,
+        "sha256": "efbcd9d6290d81043c0a3d53458b5ecd34b54a034224ef679e12d07c4820ccc8"
+      }
+    ],
+    "page": "/videos/hotel-sales-crew-overflow/",
+    "before": ".vl-outro",
+    "target": "#transcript",
+    "category": "Hotel sales",
+    "headline": "When the preferred hotel fills up",
+    "caption": "Ask who finds the extra rooms. A coordinator who spent the last trip driving between hotels may have a reason to try a second property.",
+    "label": "Read the conversation"
+  },
+  "/pricing/": {
+    "date": "2027-01-08",
+    "slug": "appointment-setting-four-week-billing",
+    "title": "Two $4,000 appointment-setting quotes. Why does one cost more?",
+    "alt": "12 invoices or 13? A hand circles a billing date on a desk calendar.",
+    "articleSource": "https://www.callteam.ca/pricing/",
+    "video": "https://www.callteam.ca/videos/b2b-appointment-setting-quote-walkthrough/",
+    "sourceSha256": "812482a86c210a48defdb530d4cfb984fa0c24027ec2a55344cff115fca7ce34",
+    "sourceBytes": 2585826,
+    "images": [
+      {
+        "path": "/assets/insights/appointment-setting-four-week-billing.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 214426,
+        "quality": 85,
+        "sha256": "603e4e23dda0e96c3c30ac49f40b04d8d6034b1779613775bf585a222b728912"
+      },
+      {
+        "path": "/assets/insights/appointment-setting-four-week-billing-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 60134,
+        "quality": 85,
+        "sha256": "fc1e72e2f24c5a79d05fcb720688b8bb5cf40b5a06618e33bdb28111260a0a21"
+      }
+    ],
+    "page": "/pricing/",
+    "before": "#campaign-research",
+    "target": "#meeting-cost-example",
+    "category": "Buying appointment setting",
+    "headline": "How many invoices land in a year?",
+    "caption": "At an illustrative US$4,000 per invoice, twelve monthly bills total US$48,000. Billing every four weeks adds a thirteenth invoice over 52 weeks.",
+    "label": "Work out meeting costs"
+  },
+  "/resources/b2b-cold-calling-report/": {
+    "date": "2027-01-11",
+    "slug": "cold-call-follow-up-after-no-answer",
+    "title": "Should you call back after no answer? What 42 bookings tell us",
+    "alt": "42 bookings after no answer. A sales rep reviews a callback reminder.",
+    "articleSource": "https://www.callteam.ca/resources/b2b-cold-calling-report/",
+    "video": "https://www.callteam.ca/videos/b2b-voicemail-example/",
+    "sourceSha256": "78e0bddc7133afe93eb608ace49a65838295eee66f1b61f1c64e0ad362b67e4d",
+    "sourceBytes": 2840298,
+    "images": [
+      {
+        "path": "/assets/insights/cold-call-follow-up-after-no-answer.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 268058,
+        "quality": 85,
+        "sha256": "c672feb8bd76c1d003aa8c3e81b5250b8b4ac87a607ef436c51d859fcf73c522"
+      },
+      {
+        "path": "/assets/insights/cold-call-follow-up-after-no-answer-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 66954,
+        "quality": 85,
+        "sha256": "59cf7ce32c83f3b7adf2262382074cb40db527aae64752afe10cdc69456f777f"
+      }
+    ],
+    "page": "/resources/b2b-cold-calling-report/",
+    "before": "#call-duration",
+    "target": "#follow-up",
+    "category": "CallTeam Research",
+    "headline": "What the 42 bookings tell us",
+    "caption": "Of 201 booking calls, 42 followed an unanswered attempt in the same sequence. To estimate the odds of success on a retry, you also need to count the retries that went nowhere.",
+    "label": "Review the follow-up data"
+  },
+  "/videos/call-me-next-week/": {
+    "date": "2027-01-13",
+    "slug": "too-busy-cold-call-callback",
+    "title": "The buyer is too busy. Did they actually ask you to call back?",
+    "alt": "Too busy to talk? A warehouse supervisor checks the time during a call.",
+    "articleSource": "https://www.callteam.ca/resources/cold-call-audio-examples/",
+    "video": "https://www.callteam.ca/videos/call-me-next-week/",
+    "sourceSha256": "24fa898e392fea026a113e564c53e797e935447263fdfe2bd6bf8c280f6c609a",
+    "sourceBytes": 2841723,
+    "images": [
+      {
+        "path": "/assets/insights/too-busy-cold-call-callback.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 267000,
+        "quality": 85,
+        "sha256": "8de4f0090f3e9658a461fd630f4a92e08752ade04152e2e08e539c9adefba4c9"
+      },
+      {
+        "path": "/assets/insights/too-busy-cold-call-callback-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 72348,
+        "quality": 85,
+        "sha256": "3f87d6798164246715ddfff7e26a00fa0c6493c064506d9470c92e741e94bbb6"
+      }
+    ],
+    "page": "/videos/call-me-next-week/",
+    "before": ".vl-outro",
+    "target": "#transcript",
+    "category": "Calling practice",
+    "headline": "Is that a callback request?",
+    "caption": "Try two replies. One buyer says the morning is busy. The other asks you to ring on Tuesday about invoice approvals. Which one belongs on your callback list?",
+    "label": "Read the example"
+  },
+  "/resources/how-to-buy-cold-calling-leads/": {
+    "date": "2027-01-15",
+    "slug": "audit-lead-list-before-outsourcing",
+    "title": "Would you hand these 100 names to an outsourced SDR team?",
+    "alt": "100 names. 74 left. A magnifying glass highlights a stack of contact records.",
+    "articleSource": "https://www.callteam.ca/partners/",
+    "video": "https://www.callteam.ca/videos/which-prospect-to-call-first/",
+    "sourceSha256": "30ed1324a4db506862a2174fd89ba5761422fba6ea8973dba61c14634cb914c6",
+    "sourceBytes": 2841492,
+    "images": [
+      {
+        "path": "/assets/insights/audit-lead-list-before-outsourcing.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 262722,
+        "quality": 85,
+        "sha256": "dc70c9dbcb2361f8490747d62f9567a377e456909bac15bef3c0eb667fc55c3e"
+      },
+      {
+        "path": "/assets/insights/audit-lead-list-before-outsourcing-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 62810,
+        "quality": 85,
+        "sha256": "2de8bb072acb4a6b79930fec2463c0e61dc1771a0e472f28a4ef40dc53701104"
+      }
+    ],
+    "page": "/resources/how-to-buy-cold-calling-leads/",
+    "before": "#buying-decision",
+    "target": "#calling-template",
+    "category": "List quality",
+    "headline": "Would you release all 100 names?",
+    "caption": "From 100 sample records, set aside eight duplicates, six unusable or restricted numbers and twelve active deals. That leaves 74 to review.",
+    "label": "Build a sample list"
+  },
+  "/case-studies/csn-collision-repair-client-acquisition/": {
+    "date": "2027-01-18",
+    "slug": "fleet-repair-backup-shop-sales-call",
+    "title": "How a second repair shop gets a first meeting with a fleet buyer",
+    "alt": "The backup repair shop. A mechanic guides a white work van into a service bay.",
+    "articleSource": "https://www.callteam.ca/case-studies/csn-collision-repair-client-acquisition/",
+    "video": "https://www.callteam.ca/videos/fleet-repair-cold-call/",
+    "sourceSha256": "f6e53e11e48ed21bebbbf48f8ab5d6e2eb456bd1bcd3e9c69c90a5e049fec09a",
+    "sourceBytes": 2842968,
+    "images": [
+      {
+        "path": "/assets/insights/fleet-repair-backup-shop-sales-call.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 262588,
+        "quality": 85,
+        "sha256": "d5d4f845193bd881fa711b2c8449dcdd9b02a3f491c7e28e9ebefe8050bca4a8"
+      },
+      {
+        "path": "/assets/insights/fleet-repair-backup-shop-sales-call-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 68684,
+        "quality": 85,
+        "sha256": "25bcf0a1a6e34131369125f22898a3f2f3b5a2e166b9cb0500c2131877c098df"
+      }
+    ],
+    "page": "/case-studies/csn-collision-repair-client-acquisition/",
+    "before": "#faq",
+    "target": "#handoff",
+    "category": "Fleet sales",
+    "headline": "Where does the next van go?",
+    "caption": "When a fleet already has a repair shop, ask what happens when that shop is full. Find out who can approve a second supplier before asking for a meeting.",
+    "label": "See the fleet handoff"
+  },
+  "/articles/how-to-answer-how-did-you-get-my-number-b2b-cold-call/": {
+    "date": "2027-01-20",
+    "slug": "how-did-you-get-my-number-crm",
+    "title": "How did you get my number? The CRM says “Imported”",
+    "alt": "Who gave you my number? A buyer asks a caller where the number came from.",
+    "articleSource": "https://www.callteam.ca/articles/how-to-answer-how-did-you-get-my-number-b2b-cold-call/",
+    "video": "https://www.callteam.ca/videos/how-did-you-get-my-number/",
+    "sourceSha256": "de19139ad440b91a4656220cf155d154b2d258714b3db9e689ae95532a6f647c",
+    "sourceBytes": 2676171,
+    "images": [
+      {
+        "path": "/assets/insights/how-did-you-get-my-number-crm.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 238834,
+        "quality": 85,
+        "sha256": "8d587d2ed26e07e746fcf901866099e0f7ec02f00ae9b486eaefa86bdf7aafbd"
+      },
+      {
+        "path": "/assets/insights/how-did-you-get-my-number-crm-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 59722,
+        "quality": 85,
+        "sha256": "aa3b919be75364afbd42b0346d386fc87322a43a7fb45a4980c4a1cc5b197c46"
+      }
+    ],
+    "page": "/articles/how-to-answer-how-did-you-get-my-number-b2b-cold-call/",
+    "before": "#faq",
+    "target": "#simple-guide",
+    "category": "Caller training",
+    "headline": "Check the source before you dial",
+    "caption": "An imported record tells you how a number entered your system. Look for the original source so you can answer the buyer accurately.",
+    "label": "Practise four replies"
+  },
+  "/partners/sales-capacity-planner/": {
+    "date": "2027-01-22",
+    "slug": "sdr-capacity-500-contacts",
+    "title": "Can one SDR get through 500 contacts in a month?",
+    "alt": "500 contacts. 1,200 calls. A sales manager checks the monthly workload.",
+    "articleSource": "https://www.callteam.ca/partners/sales-capacity-planner/",
+    "video": "https://www.callteam.ca/videos/callteam-process-demo/",
+    "sourceSha256": "c9d2e1115d5060037db7fdc6c9656f1e808ff1643cc869721709f7582f259e68",
+    "sourceBytes": 2718822,
+    "images": [
+      {
+        "path": "/assets/insights/sdr-capacity-500-contacts.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 251022,
+        "quality": 85,
+        "sha256": "6373be5b4952174c9f58f83475c85271f1d0fc179bb02b62137237e74ddce8e3"
+      },
+      {
+        "path": "/assets/insights/sdr-capacity-500-contacts-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 67710,
+        "quality": 85,
+        "sha256": "ea31bb146b6d2c952508991156a0ebdc03bc2c363caa991bda74bc895453c2dc"
+      }
+    ],
+    "page": "/partners/sales-capacity-planner/",
+    "before": "#faq",
+    "target": "#inputs",
+    "category": "Capacity planning",
+    "headline": "How far will 1,200 calls go?",
+    "caption": "Three attempts on each of 500 contacts would take 1,500 calls. Try the plan with 400 contacts, then check how many hours the team needs.",
+    "label": "Try the planner"
+  },
+  "/resources/2027-b2b-appointment-setting-outcomes-report/": {
+    "date": "2027-01-25",
+    "slug": "sales-meeting-attendance-by-date",
+    "title": "35 meetings booked, 14 confirmed held. How many were missed?",
+    "alt": "How many no-shows? An empty chair beside a desk calendar and clock.",
+    "articleSource": "https://www.callteam.ca/resources/2027-b2b-appointment-setting-outcomes-report/",
+    "video": "https://www.callteam.ca/videos/sales-meeting-handoff/",
+    "sourceSha256": "97d93628d8308dcdaa18da1b22bafc9a76b8005f897b9c570f2ad5c6bc361abf",
+    "sourceBytes": 2802434,
+    "images": [
+      {
+        "path": "/assets/insights/sales-meeting-attendance-by-date.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 258932,
+        "quality": 85,
+        "sha256": "6f6e5d696c5e9a2ed9239f208b3274a8ecf96aaa03e11d7e938d8845f8f8ab08"
+      },
+      {
+        "path": "/assets/insights/sales-meeting-attendance-by-date-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 67106,
+        "quality": 85,
+        "sha256": "b28cbbbc0b8ecd30946cd3244661076581308f9c47c4e4690d67b953c256bf8d"
+      }
+    ],
+    "page": "/resources/2027-b2b-appointment-setting-outcomes-report/",
+    "before": "#matching-method",
+    "target": "#stage-definitions",
+    "category": "Meeting attendance",
+    "headline": "A pending meeting still has a date",
+    "caption": "If 14 of 35 bookings have happened by the reporting date, check the other 21 individually. Some may still be on the calendar.",
+    "label": "Check each status"
+  },
+  "/resources/cold-call-scripts/commercial-hvac-maintenance-cold-call-script/": {
+    "date": "2027-01-27",
+    "slug": "hvac-maintenance-bid-list-call",
+    "title": "The HVAC contract ends in June. Who gets on the bid list in March?",
+    "alt": "The June contract. A technician checks rooftop HVAC equipment.",
+    "articleSource": "https://www.callteam.ca/resources/cold-call-scripts/commercial-hvac-maintenance-cold-call-script/",
+    "video": "https://www.callteam.ca/videos/subcontractor-bid-list/",
+    "sourceSha256": "de05ac518b9942a8f027c81a13f3004a4953d4c805f3b73969dc601aa42d5005",
+    "sourceBytes": 2917489,
+    "images": [
+      {
+        "path": "/assets/insights/hvac-maintenance-bid-list-call.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 278988,
+        "quality": 85,
+        "sha256": "de3ea7f4073c33a6ef87e0f2c8037e8ee2bdd4be58409622aece0a9c29de1238"
+      },
+      {
+        "path": "/assets/insights/hvac-maintenance-bid-list-call-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 71440,
+        "quality": 85,
+        "sha256": "8ee674090ca1668e038201dc4b3b6e58f4291e8fa52fa58d89bf9a42c937ea50"
+      }
+    ],
+    "page": "/resources/cold-call-scripts/commercial-hvac-maintenance-cold-call-script/",
+    "before": "#qualification",
+    "target": "#complete-script",
+    "category": "Commercial HVAC",
+    "headline": "Who writes the bid list?",
+    "caption": "A June contract expiry can mean a March decision about who gets to quote. Ask facilities when the invitation list closes.",
+    "label": "Read the HVAC script"
+  },
+  "/resources/trade-show-exhibitor-kit/": {
+    "date": "2027-01-29",
+    "slug": "trade-show-follow-up-first-20-calls",
+    "title": "180 trade show badge scans. Who gets the first 20 calls?",
+    "alt": "180 scans. 20 calls. An exhibitor scans a visitor badge on the show floor.",
+    "articleSource": "https://www.callteam.ca/resources/trade-show-exhibitor-kit/",
+    "video": "https://www.callteam.ca/videos/phone-follow-up-after-no-reply/",
+    "sourceSha256": "47c786a57f3e4d1dec4115310527a553f6598a3cb837701ae195d7b39c14affb",
+    "sourceBytes": 2940544,
+    "images": [
+      {
+        "path": "/assets/insights/trade-show-follow-up-first-20-calls.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 293726,
+        "quality": 85,
+        "sha256": "c365bc3b0ba83c7d458dd87c3374d1cff75f4c9995c92280fc360c028ae0a0d4"
+      },
+      {
+        "path": "/assets/insights/trade-show-follow-up-first-20-calls-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 79394,
+        "quality": 85,
+        "sha256": "a1c401a04695a6f42fd4f314e41f3808831e59264ffde44ea3b4cb0357817f5a"
+      }
+    ],
+    "page": "/resources/trade-show-exhibitor-kit/",
+    "before": "#calendars",
+    "target": "#handoff",
+    "category": "Trade show follow-up",
+    "headline": "Which 20 leads get the first calls?",
+    "caption": "Imagine coming home with 180 scans. Start with people waiting for a price, a sample or a promised call. Record the promise beside each name.",
+    "label": "Use the handoff example"
+  },
+  "/research/": {
+    "date": "2027-02-01",
+    "slug": "same-caller-different-cold-call-results",
+    "title": "Same caller, five times the rate. Would you rewrite the script?",
+    "alt": "Same rep. Five times the rate. A caller compares results from two accounts.",
+    "articleSource": "https://www.callteam.ca/research/",
+    "video": "https://www.callteam.ca/videos/cold-call-opener-example/",
+    "sourceSha256": "97da34f45d216d04cf6ac99e9f88e0d12b06b859a6ac93cf5ba59efcfc33a8ed",
+    "sourceBytes": 2726901,
+    "images": [
+      {
+        "path": "/assets/insights/same-caller-different-cold-call-results.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 242656,
+        "quality": 85,
+        "sha256": "0e026bdbd878c49e615d6eaccfc9d32d114b6d254b308922e41ecfa7b78138d3"
+      },
+      {
+        "path": "/assets/insights/same-caller-different-cold-call-results-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 63304,
+        "quality": 85,
+        "sha256": "c8c53e62adc1b94a7bf1dc3be64607459b489ab29fe01399388bb03ae28b2d92"
+      }
+    ],
+    "page": "/research/",
+    "before": "#cite",
+    "target": "#account-spread",
+    "category": "CallTeam Research",
+    "headline": "Compare the accounts first",
+    "caption": "One caller logged 25.8 conversations or transfers per 1,000 estimated dials on one account and 136 on another. Check the mix of accounts before ranking reps.",
+    "label": "See the account data"
+  },
+  "/resources/cold-call-scripts/it-staffing-cold-call-script-hiring-managers/": {
+    "date": "2027-02-03",
+    "slug": "it-staffing-approved-vendor-list-call",
+    "title": "The IT staffing call where I would leave the résumé unsent",
+    "alt": "Send the résumé? A recruiter pauses during a call with a hiring manager.",
+    "articleSource": "https://www.callteam.ca/resources/cold-call-scripts/it-staffing-cold-call-script-hiring-managers/",
+    "video": "https://www.callteam.ca/videos/it-staffing-approved-agencies/",
+    "sourceSha256": "a6f5e8ca8e518ac7c182bcd9bae028be52655556d23c1722e6762bd4025e994d",
+    "sourceBytes": 2789058,
+    "images": [
+      {
+        "path": "/assets/insights/it-staffing-approved-vendor-list-call.webp",
+        "width": 1440,
+        "height": 754,
+        "bytes": 267966,
+        "quality": 85,
+        "sha256": "35fcf203b18b41fc3ec5217f69e0143fc741a136d7f6bdc631fd83bc47a4493a"
+      },
+      {
+        "path": "/assets/insights/it-staffing-approved-vendor-list-call-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 69334,
+        "quality": 85,
+        "sha256": "aa6e48e64f87096d60d4cd756d25509b4941e513144b40e5fc4ce8166f82e291"
+      }
+    ],
+    "page": "/resources/cold-call-scripts/it-staffing-cold-call-script-hiring-managers/",
+    "before": "#qualification",
+    "target": "#workshop",
+    "category": "IT staffing",
+    "headline": "Can the manager accept a résumé?",
+    "caption": "A weekend changeover needs a contractor. Check whether purchasing allows a specialist outside the approved list before sending candidate details.",
+    "label": "Practise the call"
+  },
+  "/cold-call-script-chrome-extension/": {
+    "date": "2027-02-05",
+    "slug": "cold-call-script-same-job-title",
+    "title": "Two operations managers. Which cold call opener goes to which one?",
+    "alt": "One title. Two calls. A warehouse supervisor and a regional operations director.",
+    "articleSource": "https://www.callteam.ca/cold-call-script-chrome-extension/",
+    "video": "https://www.callteam.ca/videos/prepare-for-a-cold-call/",
+    "sourceSha256": "125a3bf361b5d323bbc9d112871cd0c104e5524138e26c034535219d36747f31",
+    "sourceBytes": 2990195,
+    "images": [
+      {
+        "path": "/assets/insights/cold-call-script-same-job-title.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 291766,
+        "quality": 85,
+        "sha256": "f46c1a92dd976aa49c7a15e054833952ef4fa06cdaaa0692a2e217895c654d79"
+      },
+      {
+        "path": "/assets/insights/cold-call-script-same-job-title-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 71272,
+        "quality": 85,
+        "sha256": "9fcd76ed7ed19bafd9e2b99e3d166faa991cb0ed51e643e4166ab2c22689382e"
+      }
+    ],
+    "page": "/cold-call-script-chrome-extension/",
+    "before": "#features",
+    "target": "#script-example",
+    "category": "Script Picker",
+    "headline": "Two managers, two decisions",
+    "caption": "One manager finds a driver for a late order. The other decides which carriers twelve sites can use. Change the first question to match the decision.",
+    "label": "See the script example"
+  },
+  "/case-studies/homelife-realty-lead-reactivation/": {
+    "date": "2027-02-08",
+    "slug": "webinar-registration-to-appointment-rate",
+    "title": "36 webinar registrations and 18 appointments. Is that a 50% conversion rate?",
+    "alt": "36 sign-ups. 18 bookings. A real estate professional reviews the webinar results.",
+    "articleSource": "https://www.callteam.ca/case-studies/homelife-realty-lead-reactivation/",
+    "video": "https://www.callteam.ca/videos/commercial-property-owner-holding/",
+    "sourceSha256": "aa10a22aaddfe2d5057c7aff3a1ae79873b661b5f86198048a76bb72f30422de",
+    "sourceBytes": 2800479,
+    "images": [
+      {
+        "path": "/assets/insights/webinar-registration-to-appointment-rate.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 268498,
+        "quality": 85,
+        "sha256": "2f521ed3dfadb169fd0cbd859963923852378e632ea3cfc5a99fa82c08d11275"
+      },
+      {
+        "path": "/assets/insights/webinar-registration-to-appointment-rate-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 72674,
+        "quality": 85,
+        "sha256": "ee73f926677901ed80351447a725a577c484066d08d9b837f113281627fed005"
+      }
+    ],
+    "page": "/case-studies/homelife-realty-lead-reactivation/",
+    "before": "#faq",
+    "target": "#campaign-results",
+    "category": "Real estate follow-up",
+    "headline": "Did half the registrants book?",
+    "caption": "HomeLife recorded 36 webinar registrations and 18 booked appointments. Match the two lists before you calculate a webinar conversion rate.",
+    "label": "Review the campaign"
+  },
+  "/case-studies/manufacturing-cybersecurity-appointment-setting/": {
+    "date": "2027-02-10",
+    "slug": "cyber-insurance-renewal-sales-call",
+    "title": "Cyber insurance renewal is coming. Who needs to join the call?",
+    "alt": "IT or finance? Two colleagues check a request against a renewal date.",
+    "articleSource": "https://www.callteam.ca/case-studies/manufacturing-cybersecurity-appointment-setting/",
+    "video": "https://www.callteam.ca/videos/cybersecurity-insurance-renewal/",
+    "sourceSha256": "4422542404122fa3dcba3c4f5977120c6d929e87821b1e0b824fbd72b62a042b",
+    "sourceBytes": 2865784,
+    "images": [
+      {
+        "path": "/assets/insights/cyber-insurance-renewal-sales-call.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 264316,
+        "quality": 85,
+        "sha256": "95debaaf7d0267225042816c9d1cef58ac62f1ca8c468e24ee20b0a825749771"
+      },
+      {
+        "path": "/assets/insights/cyber-insurance-renewal-sales-call-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 68418,
+        "quality": 85,
+        "sha256": "37d95ac349b0acbb60c18dc7b7f40a393d0144f2141ecd64e1efa5a0889bc844"
+      }
+    ],
+    "page": "/case-studies/manufacturing-cybersecurity-appointment-setting/",
+    "before": "#next-steps",
+    "target": "#qualification",
+    "category": "Cybersecurity sales",
+    "headline": "Who has the latest renewal request?",
+    "caption": "In a practice call, finance has the new insurance questions and IT knows what the last review covered. Invite both when they need to compare notes.",
+    "label": "Check meeting criteria"
+  },
+  "/resources/how-to-test-a-b2b-appointment-setting-company/": {
+    "date": "2027-02-12",
+    "slug": "msp-appointment-setter-hiring-test",
+    "title": "Before you hire an MSP appointment setter, give them this account",
+    "alt": "Test the caller. A manager scores a mock call with an appointment setter.",
+    "articleSource": "https://www.callteam.ca/resources/how-to-test-a-b2b-appointment-setting-company/",
+    "video": "https://www.callteam.ca/videos/b2b-appointment-setting-call/",
+    "sourceSha256": "8cc46bf0f6857a83db76fad48637cd3d6978fe2959fded11dcb734849522b11b",
+    "sourceBytes": 2914548,
+    "images": [
+      {
+        "path": "/assets/insights/msp-appointment-setter-hiring-test.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 269932,
+        "quality": 85,
+        "sha256": "4b1457092f89e40bfa172294c82dbf458f905742017ad689bcbdaa331cac3913"
+      },
+      {
+        "path": "/assets/insights/msp-appointment-setter-hiring-test-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 71028,
+        "quality": 85,
+        "sha256": "ff1ea8603ac032400b959bfb804a9565a41e3b4625b482dce38082a44de8e1cb"
+      }
+    ],
+    "page": "/resources/how-to-test-a-b2b-appointment-setting-company/",
+    "before": "#before-you-start",
+    "target": "#test-scorecard",
+    "category": "MSP sales",
+    "headline": "Try the fourth-office test",
+    "caption": "Give both callers the same fictional account. An accounting firm likes its IT provider and opens a fourth office in May. Listen for who asks whether the move is covered.",
+    "label": "Score the call"
+  },
+  "/case-studies/credit-union-income-verification-appointment-setting/": {
+    "date": "2027-02-15",
+    "slug": "credit-union-meetings-signed-open-opportunities",
+    "title": "Eight credit union meetings, two signed customers. What happened to the rest?",
+    "alt": "Two signed. Two open. A credit union team reviews two sets of files.",
+    "articleSource": "https://www.callteam.ca/case-studies/credit-union-income-verification-appointment-setting/",
+    "video": "https://www.callteam.ca/videos/appointment-setting-parts-supplier/",
+    "sourceSha256": "f4cc8f70457422f0d40fd3444d2702f483a49d9b36d91f45922a517c9c222d16",
+    "sourceBytes": 2978291,
+    "images": [
+      {
+        "path": "/assets/insights/credit-union-meetings-signed-open-opportunities.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 263046,
+        "quality": 82,
+        "sha256": "73dfee4ce0e7b808fdefa49e7a8860fe41325d0a86b1aa4921ca097d520e237d"
+      },
+      {
+        "path": "/assets/insights/credit-union-meetings-signed-open-opportunities-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 75132,
+        "quality": 85,
+        "sha256": "875e32e7ee59e8965febf1e2cc1f209b69e73cafc0b6616e163580ab61bd3e85"
+      }
+    ],
+    "page": "/case-studies/credit-union-income-verification-appointment-setting/",
+    "before": "#next-steps",
+    "target": "#campaign-results",
+    "category": "Credit union sales",
+    "headline": "Separate signed work from open deals",
+    "caption": "Eight meetings led to two signed customers and two open opportunities. Check the other four records before assigning a loss reason.",
+    "label": "View the 90-day results"
+  },
+  "/resources/cold-call-scripts/cold-call-script-after-unanswered-sales-email/": {
+    "date": "2027-02-17",
+    "slug": "sales-call-after-unanswered-email-opening",
+    "title": "Your sales email went unanswered. Can you make the call without it?",
+    "alt": "No reply. Now what? A courier rep puts on a headset after checking an inbox.",
+    "articleSource": "https://www.callteam.ca/resources/cold-call-scripts/cold-call-script-after-unanswered-sales-email/",
+    "video": "https://www.callteam.ca/videos/phone-follow-up-after-no-reply/",
+    "sourceSha256": "5d2d08d6249737396cd82a4738122c38d55b9349e7e2ac96b1ef0a86cf0c397b",
+    "sourceBytes": 3055913,
+    "images": [
+      {
+        "path": "/assets/insights/sales-call-after-unanswered-email-opening.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 286076,
+        "quality": 82,
+        "sha256": "d8624451dc68fd66c70faaafc4f129c36cc838ee1276589da7325050c5a2f73e"
+      },
+      {
+        "path": "/assets/insights/sales-call-after-unanswered-email-opening-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 84936,
+        "quality": 85,
+        "sha256": "d743b2e200de1b9421690e6eca87417cbcbf64c52598cce8fa1352ddb3049f18"
+      }
+    ],
+    "page": "/resources/cold-call-scripts/cold-call-script-after-unanswered-sales-email/",
+    "before": "#qualification",
+    "target": "#complete-script",
+    "category": "Follow-up practice",
+    "headline": "Can the call stand on its own?",
+    "caption": "Cover the email and ask how the last urgent order reached its destination. The answer gives the caller a real delivery to discuss.",
+    "label": "Try the phone script"
+  },
+  "/b2b-meeting-quality-check/": {
+    "date": "2027-02-19",
+    "slug": "how-to-count-rescheduled-sales-meetings",
+    "title": "One buyer moved the meeting twice. How many appointments did you book?",
+    "alt": "Booked once. Moved twice. A rep changes the date of a single appointment.",
+    "articleSource": "https://www.callteam.ca/b2b-meeting-quality-check/",
+    "video": "https://www.callteam.ca/videos/sales-meeting-handoff/",
+    "sourceSha256": "1f2e4f6bf9dbfb179526fe7fdafc4cec6b3304511847622b969ceb645dd084f1",
+    "sourceBytes": 2993557,
+    "images": [
+      {
+        "path": "/assets/insights/how-to-count-rescheduled-sales-meetings.webp",
+        "width": 1440,
+        "height": 754,
+        "bytes": 288036,
+        "quality": 82,
+        "sha256": "4b097a84443c1a04239e89d68b73bbc28d8bb0f1f877d2a45c7efa0955f93b00"
+      },
+      {
+        "path": "/assets/insights/how-to-count-rescheduled-sales-meetings-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 83568,
+        "quality": 85,
+        "sha256": "e3ad0931ee11d5ea439a50fd6b0ebea5dc190efc8a5eea4bcfbdc4f64bb07f57"
+      }
+    ],
+    "page": "/b2b-meeting-quality-check/",
+    "before": "#mq-next-checks",
+    "target": "#mq-checker",
+    "category": "Meeting quality",
+    "headline": "One buyer, three calendar entries",
+    "caption": "A Tuesday meeting moves to Thursday and then Friday. The buyer attends on Friday. Count one booking and one meeting held, and keep both date changes in the history.",
+    "label": "Check your show rate"
+  },
+  "/articles/how-many-cold-calls-book-b2b-meeting/": {
+    "date": "2027-02-22",
+    "slug": "cold-calls-per-booking-three-samples",
+    "title": "Should a sales rep budget 39, 124 or 284 calls per booking?",
+    "alt": "39, 124 or 284? An analyst compares three calling reports.",
+    "articleSource": "https://www.callteam.ca/research/",
+    "video": "https://www.callteam.ca/videos/b2b-cold-calling-results-2841-dials/",
+    "sourceSha256": "eacc69cf484e2650c19974cdbb1e06d3350578b7e1626091bd0d6e510a96e860",
+    "sourceBytes": 3216691,
+    "images": [
+      {
+        "path": "/assets/insights/cold-calls-per-booking-three-samples.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 285752,
+        "quality": 79,
+        "sha256": "97730da653204971f548dc401bdb27b99ee18a22705214fb22a0b9843c839576"
+      },
+      {
+        "path": "/assets/insights/cold-calls-per-booking-three-samples-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 86794,
+        "quality": 85,
+        "sha256": "21293d9afed4bf0707950258a36ceac4ae05dbef93529fd719810e8089be8940"
+      }
+    ],
+    "page": "/articles/how-many-cold-calls-book-b2b-meeting/",
+    "before": "#faq",
+    "target": "#article-body",
+    "category": "CallTeam Research",
+    "headline": "How many dials fit in a month?",
+    "caption": "Three separate samples averaged about 39, 124 and 284 attempts per booking. At ten bookings, that means roughly 390, 1,240 or 2,840 dials. Choose the closest buyer and offer for your plan.",
+    "label": "Review the calculation"
+  },
+  "/resources/cold-call-scripts/3pl-fulfillment-cold-call-script/": {
+    "date": "2027-02-24",
+    "slug": "3pl-overflow-sales-call-400-bundles-pickup",
+    "title": "Can a second warehouse get 400 gift bundles on the truck by 4 p.m.?",
+    "alt": "400 bundles by four? A warehouse supervisor checks the time beside the packing line.",
+    "articleSource": "https://www.callteam.ca/resources/cold-call-scripts/3pl-fulfillment-cold-call-script/",
+    "video": "https://www.callteam.ca/videos/3pl-overflow-pickup-window/",
+    "sourceSha256": "27d6c744eeed0dd04f0ae6e6aa3df29c273fcb189ed48aaa8f1bbde276244580",
+    "sourceBytes": 2878041,
+    "images": [
+      {
+        "path": "/assets/insights/3pl-overflow-sales-call-400-bundles-pickup.webp",
+        "width": 1440,
+        "height": 754,
+        "bytes": 264830,
+        "quality": 82,
+        "sha256": "9057c6757aeac6bc0b18bc9538a7e92918d249738867830a6d73d19f30e90ceb"
+      },
+      {
+        "path": "/assets/insights/3pl-overflow-sales-call-400-bundles-pickup-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 79752,
+        "quality": 85,
+        "sha256": "91482ab13994a7553fd471e0843caafe8ee716899d6d304e06f11c2e475519e4"
+      }
+    ],
+    "page": "/resources/cold-call-scripts/3pl-fulfillment-cold-call-script/",
+    "before": "#qualification",
+    "target": "#pickup-window",
+    "category": "Warehouse capacity",
+    "headline": "When does packing have to start?",
+    "caption": "At 80 bundles an hour, 400 bundles need five hours. If loading starts at 3:30 p.m., the first bundle must be on the line by 10:30 a.m.",
+    "label": "Check the pickup window"
+  },
+  "/b2b-appointment-setting-quote/": {
+    "date": "2027-02-26",
+    "slug": "outsourced-cold-calling-pilot-renewal-review",
+    "title": "Would you renew an outsourced calling pilot? Pick three records yourself",
+    "alt": "Renew the pilot? A sales leader examines three records with a caller.",
+    "articleSource": "https://www.callteam.ca/b2b-appointment-setting-quote/",
+    "video": "https://www.callteam.ca/videos/callteam-process-demo/",
+    "sourceSha256": "4edce7eb907fd59cc8fabe15c91b2c5574e824cc49a19fdb7eb3a01aef6dcba1",
+    "sourceBytes": 2963080,
+    "images": [
+      {
+        "path": "/assets/insights/outsourced-cold-calling-pilot-renewal-review.webp",
+        "width": 1440,
+        "height": 753,
+        "bytes": 264376,
+        "quality": 82,
+        "sha256": "98a2200cdf357b9cabf37cd12c032fcf1fac1b31af72fafbb4e25b718b1bd131"
+      },
+      {
+        "path": "/assets/insights/outsourced-cold-calling-pilot-renewal-review-720.webp",
+        "width": 720,
+        "height": 377,
+        "bytes": 74514,
+        "quality": 85,
+        "sha256": "9d3088ee16e679c17f2ef3514ea37eca4b262bfc3d9a4e300958435a06add564"
+      }
+    ],
+    "page": "/b2b-appointment-setting-quote/",
+    "before": ".quote-faq",
+    "target": "#quote-builder",
+    "category": "Pilot review",
+    "headline": "What would earn a renewal?",
+    "caption": "Pick a held meeting, the next callback due and an account the team closed. Check the notes against what the buyer asked for, then compare the full results with the proposed fee.",
+    "label": "Review your scope"
+  }
+}
