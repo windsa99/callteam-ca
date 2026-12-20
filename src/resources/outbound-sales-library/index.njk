@@ -176,7 +176,7 @@ awardPlacements: true
             <p>{{ item.description | escape }}</p>
             <div class="library-card-footer">
               <span>{% if item.modified %}Updated {{ item.modified | readableDate }}{% elif item.objective %}{{ item.objective | escape }}{% else %}{{ item.type }}{% endif %}</span>
-              <a href="{{ item.url }}" aria-label="Open {{ item.title | escape }}">{% if item.type == "Case studies" %}View cases{% else %}Open {{ item.type | lower }}{% endif %} →</a>
+              <a href="{{ item.url }}" aria-label="Open {{ item.title | escape }}">{% if item.directoryAction %}{{ item.directoryAction | escape }}{% elif item.type == "Case studies" %}View cases{% else %}Open {{ item.type | lower }}{% endif %} →</a>
             </div>
           </article>
         {% endfor %}

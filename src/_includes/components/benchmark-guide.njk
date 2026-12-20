@@ -56,7 +56,8 @@
     </div>
   </div></section>
   <section id="checks" class="bd-width bm-section"><p class="bd-tag">03 / Buyer checklist</p><h2>{{ g.decision }}</h2>
-    <div class="bm-three">{% for step in g.steps %}<div><h3>{{ step[0] }}</h3><p>{{ step[1] }}</p></div>{% endfor %}</div>
+    <div class="bm-three">{% for step in g.steps %}<div><h3>{{ step[0] }}</h3><p>{{ step[1] }}</p></div>{% endfor %}</div>{% if decisionKey == 'tele' %}
+    <p class="bm-intro">Need someone to handle proposals and close deals as well? <a href="/resources/telesales-outsourcing-companies/">Compare B2B telesales outsourcing companies</a> to see where each provider takes over.</p>{% endif %}
   </section>
   <section class="bd-research" id="callteam-research"><div class="bd-width bm-split">
     <div><p class="bd-tag">04 / CallTeam Research</p><h2>{{ g.study }}</h2>
