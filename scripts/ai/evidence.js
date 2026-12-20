@@ -74,6 +74,17 @@ function evidence(dir, pages) {
       'The Alberta campaign recorded '+end.booked+' bookings including inbound responses and '+end.held+' confirmed meetings held by '+end.cutoff+'.',
       'This cumulative update includes November. Some appointments were still pending at the cutoff.',
       fleet.doi,[fleet.csvPath,attendance.downloadPath],[end.booked,end.held]);
+  const historicalFile='/assets/downloads/callteam-calling-outcomes.csv';
+  const outcomes=table(historicalFile).filter(r=>r[0]==='2');
+  assert.equal(outcomes.reduce((sum,row)=>sum+Number(row[3]),0),69648);
+  assert(outcomes.every(row=>row[4]==='69648'));
+  add('historical-calling-results','/research/',['2023-10-09','2026-03-25'],
+      'One caller logged 25.8 to 136.0 conversations or transfers per 1,000 estimated dials across eligible accounts. The comparison covers 56,037 of 69,648 estimated dials.',
+      'Includes transfers and repeat attempts. These are historical records, not a booking rate or an industry average.',
+      '10.5281/zenodo.25435853',[historicalFile,'/assets/downloads/callteam-b2b-cold-calling-benchmarks.pdf'],
+      ['56,037','69,648','58.7','35,322','5,045','29,281']);
+  rows[rows.length-1].measures={estimatedDials:69648,comparisonDials:56037,minimumDialsPerAccount:1000,
+    conversationsOrTransfers:5045,voicemailOutcomes:35322,accountRatePerThousand:{min:25.8,q1:47.4,median:58.7,q3:87.2,max:136.0}};
   const sampleDials=Number(client.dialsDisplay.replaceAll(',',''));
   rows[0].measures={dials,connects:count('Connects'),conversations:count('Conversations'),bookingCalls:booked,
     dialsPerBookingCall:perBooking,bookingCallsFollowingNoAnswer:+after[4],percentOfBookingCallsFollowingNoAnswer:parseFloat(pct)};

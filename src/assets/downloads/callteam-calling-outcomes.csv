@@ -1,0 +1,16 @@
+figure,sample,metric,count,denominator,unit,value
+1,account rates from 56037 estimated dials,conversation or transfer minimum,,,per 1000 estimated dials,25.8
+1,account rates from 56037 estimated dials,conversation or transfer p25,,,per 1000 estimated dials,47.4
+1,account rates from 56037 estimated dials,conversation or transfer median,,,per 1000 estimated dials,58.7
+1,account rates from 56037 estimated dials,conversation or transfer p75,,,per 1000 estimated dials,87.2
+1,account rates from 56037 estimated dials,conversation or transfer maximum,,,per 1000 estimated dials,136.0
+2,all reconstructed activity,voicemail reached,35322,69648,percent,50.72
+2,all reconstructed activity,conversation or transfer,5045,69648,percent,7.24
+2,all reconstructed activity,other attempt outcomes,29281,69648,percent,42.04
+3,under 500 estimated dials per account,pooled conversations or transfers,481,4121,per 1000 estimated dials,116.7
+3,500 to 999 estimated dials per account,pooled conversations or transfers,936,9490,per 1000 estimated dials,98.6
+3,1000 to 1499 estimated dials per account,pooled conversations or transfers,1139,16525,per 1000 estimated dials,68.9
+3,1500 and above estimated dials per account,pooled conversations or transfers,2489,39512,per 1000 estimated dials,63.0
+4,separate campaign sheets,standard,346,404,percent,85.6
+4,separate campaign sheets,after objection,58,404,percent,14.4
+4,separate campaign sheets,after objection excluding highest-tag pair,29,369,percent,7.9

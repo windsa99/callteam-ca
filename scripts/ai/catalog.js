@@ -7,7 +7,7 @@ module.exports = [
     ['/awards/', 'Award records, Calgary finalist status and client results']
   ]],
   ['Original research and data', [
-    ['/research/', 'Study directory, datasets and citation instructions'],
+    ['/research/', 'B2B cold calling benchmarks, account variation and citation guide'],
     ['/resources/b2b-cold-calling-report/', 'U.S. cold calling study and methods'],
     ['/resources/cold-call-to-signed-client-study/', 'From a dial to a signed client'],
     ['/resources/canadian-b2b-cold-calling-report/', 'Canadian campaign and booking definitions'],
