@@ -36,6 +36,7 @@ module.exports = [
     ['/services/lead-reactivation/', 'Lead reactivation']
   ]],
   ['Provider selection guides', [
+    ['/resources/telesales-outsourcing-companies/', '5 B2B telesales outsourcing companies compared for 2027'],
     ['/compare/callbox-alternatives/', '4 Callbox Alternatives for B2B Lead Generation'],
     ['/compare/belkins-alternatives/', '4 Belkins Alternatives for Appointment Setting'],
     ['/resources/professional-services-lead-generation-companies/', '4 Professional Services Lead Generation Companies'],
@@ -79,4 +80,3 @@ module.exports = [
     ['/videos/', 'B2B sales videos, cold calling practice, scripts and transcripts']
   ]]
 ];
-

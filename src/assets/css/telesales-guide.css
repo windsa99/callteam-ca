@@ -1,0 +1,259 @@
+.ts-guide{--tint:#f5f4f2;--rule:#dadad6;--green:#086342;background:white}
+.ts-guide section{padding:0}
+.ts-guide [id], #contact{scroll-margin-top:90px}
+.ts-guide .btn{font-family:Inter,Arial,sans-serif}
+.ts-guide :is(h1,h2,h3){color:inherit}
+.ts-guide .picker label{position:relative;display:flex}
+.ts-guide .picker input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}
+.ts-guide .picker input:focus-visible + span{outline:3px solid #1485d2;outline-offset:3px}
+.ts-guide .picker label span{display:block;width:100%;cursor:pointer;font-weight:650}
+.ts-guide .ask h3{font-size:22px}
+.ts-guide .demo .ct-inline-media{width:min(260px,100%);margin-inline:auto}
+.ts-guide .matrix th{hyphens:auto}
+.ts-guide * {box-sizing:border-box}
+.ts-guide {margin:0;color:var(--black);font:400 16px/1.56 Inter,Arial,sans-serif}
+.ts-guide h1, .ts-guide h2, .ts-guide h3, .ts-guide figure, .ts-guide figcaption, .ts-guide blockquote, .ts-guide p, .ts-guide dl, .ts-guide dd {margin:0}
+.ts-guide h1, .ts-guide h2, .ts-guide h3, .ts-guide figure>figcaption {font-family:Archivo,Arial,sans-serif;font-weight:900;letter-spacing:-.04em;line-height:1.065;text-wrap:balance}
+.ts-guide h1 {font-size:clamp(42px,4.25vw,62px);letter-spacing:-.05em;line-height:1.01;text-wrap:initial;max-width:19.6ch}
+.ts-guide em {font-style:normal;color:var(--orange);white-space:nowrap}
+.ts-guide h2 {font-size:clamp(32px,3.5vw,46px);max-width:32ch}
+.ts-guide h3, .ts-guide figure>figcaption {font-size:clamp(23px,2.1vw,30px)}
+.ts-guide p {margin-top:16px;max-width:76ch}
+.ts-guide .lead {font-size:clamp(17px,1.32vw,19px);line-height:1.52}
+.ts-guide .fine, .ts-guide .by, .ts-guide .refs, .ts-guide .footnote {font-size:14px;line-height:1.55}
+.ts-guide a, .ts-guide button:not(.ct-inline-start) {color:inherit;font-weight:650;text-underline-offset:4px;text-decoration-color:#90908b}
+.ts-guide a:hover, .ts-guide button:hover {text-decoration-color:var(--orange);text-decoration-thickness:2px}
+.ts-guide button:not(.ct-inline-start) {font:inherit;font-weight:650;cursor:pointer;text-decoration:underline;text-underline-offset:4px;background:transparent;border:0;padding:0}
+.ts-guide :focus-visible {outline:3px solid #1485d2;outline-offset:4px}
+.ts-guide .wrap {width:min(1180px,90%);margin:auto}
+.ts-guide .actions, .ts-guide .refs, .ts-guide .jump, .ts-guide .crumb, .ts-guide .footnote {display:flex;align-items:center;gap:20px}
+.ts-guide .btn {display:inline-flex;align-items:center;gap:12px;justify-content:center;min-height:48px;border-radius:4px;padding:13px 21px;font-size:15px;font-weight:750;line-height:1.25;text-decoration:none}
+.ts-guide .primary {background:var(--orange);color:#111}
+.ts-guide .btn:hover {background:#111;color:white}
+.ts-guide .btn span {font-size:18px}
+.ts-guide .crumb {gap:10px;padding-top:21px;flex-wrap:wrap;font-size:13px}
+.ts-guide .crumb a {font-weight:500}
+.ts-guide .ts-hero, .ts-guide .two, .ts-guide .pricing, .ts-guide .demo {display:grid;align-items:center;grid-template-columns:1.14fr 1fr;gap:clamp(32px,4vw,66px)}
+.ts-guide .ts-hero {padding:36px 0 28px;row-gap:34px}
+.ts-guide .ts-hero>* {min-width:0}
+.ts-guide .label {display:flex;gap:10px;align-items:center;font-size:12px;font-weight:750;letter-spacing:.11em;text-transform:uppercase;margin-bottom:16px;line-height:1.35}
+.ts-guide .label:before {content:'';width:24px;height:3px;background:var(--orange)}
+.ts-guide .intro .lead {margin:20px 0 24px;max-width:56ch}
+.ts-guide .actions, .ts-guide .refs {flex-wrap:wrap;gap:14px 22px}
+.ts-guide .by {margin-top:18px;font-size:13px;color:#444}
+.ts-guide .plain {font-size:15px}
+.ts-guide .ts-heroChart, .ts-guide .ts-contact {color:white;background:#131313;padding:clamp(26px,2.6vw,38px);border-radius:12px}
+.ts-guide .ts-heroChart figcaption {font-size:clamp(28px,2.45vw,36px);line-height:1.04}
+.ts-guide .record {display:flex;align-items:center;gap:10px;font-size:13px;color:#eee;margin:12px 0 24px}
+.ts-guide .record span:before {content:"·";padding-right:10px}
+.ts-guide .bar {display:grid;grid-template-columns:76px auto 28px;align-items:center;gap:10px;font-size:14px;font-weight:600;margin:10px 0}
+.ts-guide .bar strong {text-align:right;font:800 20px Archivo,sans-serif}
+.ts-guide .blocks {display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.ts-guide .blocks i {height:21px;background:#393939;border-radius:3px}
+.ts-guide .blocks i.filled {background:var(--orange)}
+.ts-guide .ts-heroChart p {font-size:14px;line-height:1.55;margin-top:22px;padding-top:18px;border-top:1px solid #414141}
+.ts-guide .chartNext {display:inline-block;font-size:13px;margin-top:12px}
+.ts-guide .proof {grid-column:1/-1;padding:24px 30px;display:grid;align-items:center;grid-template-columns:125px minmax(270px,0.8fr) 1.45fr;gap:30px;background:var(--tint);border-radius:8px}
+.ts-guide .proof img {width:100%;height:auto}
+.ts-guide .proof b {display:block;font-size:14px;margin-bottom:3px}
+.ts-guide .proof a {font-size:15px}
+.ts-guide .proof blockquote {border-left:1px solid #ccc;padding-left:30px;font-weight:550;font-size:17px;line-height:1.42}
+.ts-guide cite {display:block;font-style:normal;margin-top:6px;font-weight:400}
+.ts-guide cite, .ts-guide cite a, .ts-guide .proof cite a {font-size:13px}
+.ts-guide .jump {border-block:1px solid var(--rule);gap:10px 27px;flex-wrap:wrap;padding:16px 0;font-size:14px}
+.ts-guide .jump a:last-child {margin-left:auto}
+.ts-guide .block {padding-block:clamp(48px,5.6vw,82px)}
+.ts-guide table {border-collapse:collapse;width:100%;text-align:left;margin:28px 0 0;line-height:1.46;font-size:15px}
+.ts-guide th, .ts-guide td {padding:19px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+.ts-guide thead {background:#161616;color:#fff;font-size:14px}
+.ts-guide thead th {vertical-align:middle;padding-block:15px}
+.ts-guide .companies th:first-child {width:15%}
+.ts-guide .companies th:nth-child(2) {width:27%}
+.ts-guide .companies th:nth-child(3) {width:32%}
+.ts-guide .companies tbody th {font-family:Archivo,Arial,sans-serif;letter-spacing:-.02em;font-size:19px;font-weight:850}
+.ts-guide .companies small {font:400 13px/1.45 Inter,sans-serif;display:block;letter-spacing:normal;margin-top:5px}
+.ts-guide .companies th small a {display:block;margin-top:6px}
+.ts-guide .green {--ink:#075636;background:#e3f5eb}
+.ts-guide .rose {--ink:#912438;background:#fff0f0}
+.ts-guide .amber {--ink:#75500a;background:#fff6dc}
+.ts-guide .fee b {font-size:11px;text-transform:uppercase;letter-spacing:.055em;display:block;color:var(--ink)}
+.ts-guide .fee {font-size:14px}
+.ts-guide .fee strong {display:block;font:850 21px/1.25 Archivo,sans-serif;letter-spacing:-.025em;margin:4px 0}
+.ts-guide .pricing {margin-top:34px;grid-template-columns:1.4fr 1fr}
+.ts-guide .ask {border-left:4px solid var(--orange);padding:6px 0 6px 26px}
+.ts-guide .ask p {margin:6px 0 16px}
+.ts-guide .ask strong {font-size:18px}
+.ts-guide .tint, .ts-guide .plot {background:var(--tint)}
+.ts-guide .picker {display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.ts-guide .picker label span {font-size:15px;border:1px solid #b5b5b0;background:white;text-decoration:none;padding:13px 18px;border-radius:5px}
+.ts-guide .picker label span:hover {border-color:#111}
+.ts-guide .picker input:checked + span {background:#111;color:white;border-color:#111}
+.ts-guide .picker input:checked + span:before {content:'✓';margin-right:9px;color:var(--orange)}
+.ts-guide #choice {background:white;border-left:4px solid var(--orange);padding:24px;margin-top:16px}
+.ts-guide #choice p {margin:8px 0 12px}
+.ts-guide .matrix {table-layout:fixed;background:white}
+.ts-guide .matrix caption {text-align:left;font-size:14px;padding-bottom:14px}
+.ts-guide .matrix td, .ts-guide .matrix th {padding:13px 16px;vertical-align:middle}
+.ts-guide .matrix td, .ts-guide .matrix th:not(:first-child) {text-align:center}
+.ts-guide .matrix th:first-child {width:35%}
+.ts-guide .matrix tbody th {font-weight:600}
+.ts-guide .matrix td span {display:inline-block;min-width:80px;font-weight:650;font-size:14px;padding:4px 10px;border-radius:4px}
+.ts-guide .You {background:#efefed}
+.ts-guide .Agree {background:#fff1cd;color:#684900}
+.ts-guide .Agency {background:#e3f5eb;color:var(--green)}
+.ts-guide .footnote {justify-content:space-between;margin-top:16px;flex-wrap:wrap}
+.ts-guide .footnote p {margin:0}
+.ts-guide .two {grid-template-columns:1fr 1fr;gap:6%}
+.ts-guide .refs {margin:20px 0 16px}
+.ts-guide .refs button {font-weight:650}
+.ts-guide .plot {padding:clamp(26px,3vw,44px);border-radius:10px}
+.ts-guide .plot p {margin-top:8px;font-size:14px}
+.ts-guide .plot p:last-child {margin-top:24px}
+.ts-guide .stat {display:flex;align-items:center;justify-content:space-between;font-weight:600;margin-top:24px}
+.ts-guide .stat strong {font:900 26px Archivo,sans-serif}
+.ts-guide .track {background:#dcdcd9;height:12px;border-radius:3px;margin:7px 0 3px}
+.ts-guide .track i {display:block;height:100%;background:var(--orange);border-radius:inherit}
+.ts-guide .dark {background:#131313;color:white}
+.ts-guide .demo {grid-template-columns:1.4fr 1fr}
+.ts-guide .demo figure {justify-self:center;text-align:center}
+.ts-guide .demo figcaption {font:500 13px/1.6 Inter,sans-serif;letter-spacing:0;margin-top:12px}
+.ts-guide .demo video {border:1px solid #555;display:block;margin:auto;width:min(260px,100%);height:auto;border-radius:10px}
+.ts-guide dl {display:grid;grid-template-columns:125px 1fr;margin:23px 0}
+.ts-guide dd, .ts-guide dt {border-top:1px solid #484848;padding-block:10px}
+.ts-guide dt {font-weight:700}
+.ts-guide .demo blockquote {color:var(--orange);font:800 clamp(23px,2vw,29px)/1.24 Archivo,sans-serif;letter-spacing:-.02em;max-width:36ch;margin-top:8px}
+.ts-guide #questions {align-items:start;grid-template-columns:.74fr 1.26fr}
+.ts-guide details {border-top:1px solid var(--rule)}
+.ts-guide details:last-child {border-bottom:1px solid var(--rule)}
+.ts-guide summary {cursor:pointer;display:flex;list-style:none;justify-content:space-between;gap:15px;padding:18px 0;font-size:17px;font-weight:700;line-height:1.4}
+.ts-guide summary::-webkit-details-marker {display:none}
+.ts-guide summary:after {content:'+';font-size:21px;line-height:1}
+.ts-guide details[open] summary:after {content:'−'}
+.ts-guide details p {margin:0 0 20px;overflow-wrap:anywhere}
+.ts-guide .ts-contact .actions {margin-top:26px}
+.ts-guide .ts-contact .btn:last-child {background:none;color:#fff;border:1px solid #888}
+.ts-guide .ts-contact .btn:hover {color:#111;background:white}
+
+@media(max-width:1210px){.ts-guide .proof {gap:20px;grid-template-columns:110px minmax(230px,.95fr) 1.4fr}
+.ts-guide .companies td, .ts-guide .companies th {padding:14px}
+
+}
+@media(max-width:900px){.ts-guide .ts-hero, .ts-guide .two, .ts-guide #questions, .ts-guide .pricing {grid-template-columns:1fr;gap:26px}
+.ts-guide h1 {font-size:clamp(40px,6.8vw,56px);max-width:22ch}
+.ts-guide .intro .lead {max-width:65ch}
+.ts-guide .proof {grid-template-columns:105px 1fr}
+.ts-guide .proof blockquote {grid-column:1/-1;border:none;padding:0}
+.ts-guide .jump a:last-child {margin:0}
+.ts-guide .ts-heroChart figcaption br {display:none}
+.ts-guide .ts-heroChart figcaption br:after {content:" "}
+.ts-guide .companies, .ts-guide .companies tbody, .ts-guide .companies tr, .ts-guide .companies td, .ts-guide .companies th {display:block;width:100%!important}
+.ts-guide .companies thead {position:absolute;clip-path:inset(50%);width:1px;overflow:hidden}
+.ts-guide .companies tr {border:1px solid var(--rule);border-radius:8px;overflow:hidden;margin-top:16px}
+.ts-guide .companies tbody th {font-size:22px;display:flex;align-items:center;justify-content:space-between;padding:16px 18px}
+.ts-guide .companies th small a {display:inline-block;margin:0 0 0 8px}
+.ts-guide .companies td {border:none;padding:6px 18px 14px;font-size:16px}
+.ts-guide .companies td[data-label]:before {content:attr(data-label);display:block;font-weight:700;margin:6px 0 3px;font-size:13px}
+.ts-guide .companies td.fee {padding:15px 18px}
+.ts-guide .demo {gap:22px}
+.ts-guide .matrix td, .ts-guide .matrix th {padding:12px 8px}
+
+}
+@media(max-width:670px){.ts-guide .wrap {width:90%}
+.ts-guide .ts-hero {padding:24px 0 20px;gap:20px}
+.ts-guide .crumb {font-size:11px;gap:5px;padding-top:18px}
+.ts-guide h1 {font-size:clamp(34px,9.75vw,48px);letter-spacing:-.043em}
+.ts-guide .label {font-size:11px;margin-bottom:13px}
+.ts-guide .intro .lead {margin:16px 0 18px}
+.ts-guide .lead {font-size:16px}
+.ts-guide .btn {font-size:14px;padding:11px 14px;min-height:44px;gap:7px}
+.ts-guide .actions {gap:12px 14px}
+.ts-guide .plain {font-size:13px}
+.ts-guide .by {font-size:12px;margin-top:14px}
+.ts-guide .proof {grid-template-columns:73px 1fr;gap:13px;padding:17px}
+.ts-guide .proof a, .ts-guide .proof b {font-size:14px}
+.ts-guide .proof blockquote {font-size:16px}
+.ts-guide cite, .ts-guide .proof cite a {font-size:12px}
+.ts-guide .ts-heroChart {padding:22px}
+.ts-guide .ts-heroChart figcaption {font-size:25px}
+.ts-guide .record {margin:9px 0 18px}
+.ts-guide .bar {grid-template-columns:65px auto 22px;gap:7px;font-size:13px;margin:7px 0}
+.ts-guide .blocks {gap:3px}
+.ts-guide .blocks i {height:17px}
+.ts-guide .ts-heroChart p {margin-top:16px;padding-top:13px}
+.ts-guide .chartNext {margin-top:9px}
+.ts-guide .jump {display:grid;grid-template-columns:1fr 1fr;font-size:13px;gap:12px}
+.ts-guide .demo {grid-template-columns:1fr;gap:30px}
+.ts-guide .demo video {width:226px}
+.ts-guide dl {grid-template-columns:98px 1fr;font-size:15px}
+.ts-guide .picker {display:grid;gap:7px}
+.ts-guide .picker label span {text-align:left;font-size:14px}
+.ts-guide .matrix {font-size:13px}
+.ts-guide .matrix th:first-child {width:32%}
+.ts-guide .matrix th, .ts-guide .matrix td {padding:13px 3px}
+.ts-guide .matrix thead th {font-size:11px;overflow-wrap:anywhere;hyphens:auto}
+.ts-guide .matrix td span {font-size:12px;min-width:0;padding:4px 5px}
+.ts-guide #choice, .ts-guide .plot, .ts-guide .ts-contact {padding:21px}
+.ts-guide .ts-contact .btn {width:100%}
+.ts-guide .refs {gap:15px}
+.ts-guide .proof img {max-width:100%}
+
+}
+@media(max-width:370px){.ts-guide .matrix td span {font-size:11px;padding:4px 2px}
+.ts-guide .matrix thead th {font-size:10px}
+.ts-guide .bar {gap:4px}
+.ts-guide .ts-heroChart {padding:17px}
+.ts-guide .crumb {font-size:10px}
+.ts-guide .proof {grid-template-columns:1fr}
+.ts-guide .proof img {width:84px}
+.ts-guide .intro .actions {flex-direction:column;align-items:flex-start}
+}.ts-guide .matrix td.activeCol {background:#fff4ee}
+.ts-guide .matrix th.activeCol {box-shadow:inset 0 -4px var(--orange)}
+.ts-guide h1 {text-wrap:balance}
+.ts-guide .ts-heroChart figcaption {max-width:18ch}
+
+@media(max-width:370px){.ts-guide .proof {grid-template-columns:67px 1fr;padding:13px;gap:12px}
+.ts-guide .ts-hero {gap:15px}
+.ts-guide .intro .actions {flex-direction:row;gap:10px}
+.ts-guide .intro .btn {font-size:12px;padding-inline:9px}
+.ts-guide .plain {font-size:12px}
+.ts-guide .by {font-size:11px}
+.ts-guide .ts-heroChart p {font-size:13px}
+.ts-guide .ts-heroChart figcaption {font-size:23px}
+.ts-guide .label {margin-bottom:10px}
+.ts-guide .proof a, .ts-guide .proof b {font-size:13px}
+.ts-guide .proof blockquote {font-size:14px}
+}
+@media(max-width:900px){.ts-guide .proof {grid-row:2}
+.ts-guide .intro {grid-row:1}
+.ts-guide .companies thead {width:100%;overflow:visible;clip-path:inset(50%);position:absolute;max-width:88vw}
+.ts-guide .companies thead th {padding:0;white-space:nowrap}
+.ts-guide #choice a {font-size:14px}
+
+}
+@media(max-width:670px){.ts-guide h1 {font-size:clamp(30px,8.7vw,46px);text-wrap:initial}
+.ts-guide .crumb {padding-top:15px}
+.ts-guide .ts-hero {padding-top:20px}
+.ts-guide .by {font-size:12px}
+
+}
+@media(max-width:370px){.ts-guide .intro .actions {gap:9px}
+.ts-guide .intro .btn {gap:5px}
+.ts-guide .intro .lead {font-size:15px}
+.ts-guide .by {font-size:11px}
+.ts-guide .intro .plain {font-size:12px}
+.ts-guide #choice {padding:16px}
+.ts-guide .intro .btn {padding-inline:8px}
+
+}
+
+.ts-guide .ts-heroChart .ct-research-note{color:#fff;font:400 14px/1.55 Inter,Arial,sans-serif;max-width:none;padding:18px 0 0;margin:22px 0 0;background:none;border:0;border-top:1px solid #414141}
+.ts-guide .ts-heroChart .ct-research-note a{color:#fff;font-weight:600}
+.ts-guide .ts-heroChart .ct-research-note a:hover{text-decoration-color:var(--orange)}
+.ts-guide .ts-heroChart figcaption{max-width:18ch}
+.ts-guide .ts-contact .btn:last-child:hover{color:#111;background:white}
+.ts-guide .companies tbody th{overflow-wrap:anywhere}
+.ts-guide h1{word-spacing:normal}
+.ts-guide #feedback{overflow-wrap:anywhere}
+.ts-guide #choice a{display:inline-block}
+@media(max-width:670px){.ts-guide .matrix thead th{font-size:11px;overflow-wrap:anywhere;hyphens:auto}.ts-guide .demo .ct-inline-media{width:226px}}
+@media(max-width:370px){.ts-guide .matrix thead th{font-size:10px}}

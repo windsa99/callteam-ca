@@ -118,4 +118,6 @@ add('/90-day-revenue-engine/',solo,
   'one U.S. campaign recorded '+e.flags+' bookings, '+e.held+' meetings held and '+e.qualified+' qualified opportunities by December 12, 2026.');
 add('/services/',us,
   ''+e.after+' of '+e.books+' U.S. booking calls in a 2026 study came after a call went unanswered. Ask how often a provider follows up.');
+add('/resources/telesales-outsourcing-companies/',solo,
+  '1 of the 4 buyers who received a quote signed by December 12, 2026. Who follows up on the other three quotes?');
 module.exports = facts;
