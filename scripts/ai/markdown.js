@@ -32,6 +32,8 @@ function readPage(html, url, modified) {
     if(n.type==='text') return safe(n.data.replace(/\s+/g,' '));
     if(!n.name) return '';
     const t=n.name, a=n.attribs, classes=(a.class||'').split(/\s+/);
+    // The optional cover points back to existing page content. Keep it out of text exports.
+    if(t==='figure' && classes.includes('ct-insight') && a['data-ct-insight'])return '';
     if(ignored.has(t)||a['data-clarity-mask']==='true'||'hidden' in a||a['aria-hidden']==='true'||'data-nosnippet' in a||a['role']==='dialog'||a['role']==='navigation'||classes.some(x=>omit.test(x))||a.id==='contact'||t==='h1'||t==='img'||t==='footer') return '';
     const block=s=>s.trim()?'\n\n'+s.trim()+'\n\n':'';
     if(t==='br')return ' ';
