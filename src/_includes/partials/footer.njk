@@ -65,7 +65,7 @@
     <div class="footer-contact">
       <strong>Start a conversation</strong>
       <div><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
-      <a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">Book a free strategy call →</a>
+      <a href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">Book a free strategy call{% if not plainServiceLinks %} →{% endif %}</a>
     </div>
   </div>
   <div class="footer-bottom">

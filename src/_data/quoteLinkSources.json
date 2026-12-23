@@ -494,5 +494,65 @@
         "placement": "Client campaign scope"
       }
     ]
+  },
+  "/services/trade-mission-b2b-matchmaking/": {
+    "name": "Trade mission B2B matchmaking services",
+    "links": [
+      {
+        "id": "brief-trade-hero",
+        "within": "#trade-hero",
+        "placement": "Opening"
+      },
+      {
+        "id": "brief-trade-report",
+        "within": "#trade-report",
+        "placement": "After sample report"
+      },
+      {
+        "id": "brief-trade-close",
+        "within": "#trade-close",
+        "placement": "Closing invitation"
+      }
+    ]
+  },
+  "/services/cloud-migration-lead-generation/": {
+    "name": "Cloud migration lead generation",
+    "links": [
+      {
+        "id": "brief-cloud-hero",
+        "within": "#cloud-hero",
+        "placement": "Opening"
+      },
+      {
+        "id": "brief-cloud-report",
+        "within": "#cloud-report",
+        "placement": "After sample report"
+      },
+      {
+        "id": "brief-cloud-close",
+        "within": "#cloud-close",
+        "placement": "Closing invitation"
+      }
+    ]
+  },
+  "/services/partner-marketing-lead-follow-up/": {
+    "name": "Partner marketing lead follow-up",
+    "links": [
+      {
+        "id": "brief-partner-hero",
+        "within": "#partner-hero",
+        "placement": "Opening"
+      },
+      {
+        "id": "brief-partner-report",
+        "within": "#partner-report",
+        "placement": "After sample report"
+      },
+      {
+        "id": "brief-partner-close",
+        "within": "#partner-close",
+        "placement": "Closing invitation"
+      }
+    ]
   }
 }
