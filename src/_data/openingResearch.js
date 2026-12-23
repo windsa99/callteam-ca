@@ -120,4 +120,10 @@ add('/services/',us,
   ''+e.after+' of '+e.books+' U.S. booking calls in a 2026 study came after a call went unanswered. Ask how often a provider follows up.');
 add('/resources/telesales-outsourcing-companies/',solo,
   '1 of the 4 buyers who received a quote signed by December 12, 2026. Who follows up on the other three quotes?');
+add('/services/b2b-calling-projects/',us,
+  "42 of 201 U.S. booking calls followed an unanswered attempt between October 23 and December 1, 2026. Leave room for callbacks.");
+add('/services/b2b-telephone-research/',us,
+  "six callers logged 3,523 connects and 1,023 conversations in a U.S. sales study from October 23 to December 1, 2026. We count completed interviews separately.");
+add('/services/accounting-firm-lead-generation/',solo,
+  "one U.S. campaign recorded 10 bookings and 8 meetings held by December 12, 2026. Track attendance alongside bookings.");
 module.exports = facts;

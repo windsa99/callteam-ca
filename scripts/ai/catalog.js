@@ -31,6 +31,9 @@ module.exports = [
     ['/services/', 'Services by business need and industry'],
     ['/90-day-revenue-engine/', 'B2B revenue consulting, sales process design and pipeline diagnostic'],
     ['/services/b2b-cold-calling/', 'Human-led cold calling'],
+    ['/services/b2b-calling-projects/', 'One-time B2B cold calling'],
+    ['/services/b2b-telephone-research/', 'B2B phone surveys and interviews'],
+    ['/services/accounting-firm-lead-generation/', 'Lead generation for accounting firms'],
     ['/services/b2b-appointment-setting/', 'Appointment setting and qualification'],
     ['/services/outsourced-sdr/', 'Outsourced sales development'],
     ['/services/lead-reactivation/', 'Lead reactivation']

@@ -1,3 +1,7 @@
+# New pages from 22 December 2026
+
+No calculators of any kind on future CallTeam pages, including calculator links in navigation, forms that compute a result, cost estimators, sliders or scorecards. This supersedes earlier instructions to add calculator CTAs. Use directly sourced client proof or a labelled visual example buyers can understand immediately. Leave the section out when there is no useful evidence. Verify rendered desktop, mobile and Markdown output. Preserve historic pages unless a refresh is requested.
+
 # CallTeam brand consistency
 
 User-confirmed standard, 12 November 2026: use Archivo for headings and Inter for body copy, from the shared site font import. Use the existing `--orange: #FF5A1F` token for orange headlines, smaller headings, labels, text accents and buttons. Do not introduce rust, brown-orange or other replacement shades such as #A7350D or #8E3211 in new page styles. Scope corrections to the pages authorized for the current task; do not recolor unrelated published pages. Verify the computed fonts and accent colours before publishing. Keep existing shared header, footer, layout and button conventions. A new standalone landing/watch page does not need an added Harj Singh byline unless requested.
@@ -77,7 +81,7 @@ When a future article describes CallTeam's managed outbound service, explain the
 
 ## Commercial service releases
 
-Apply the [13-point commercial standard](docs/commercial-pages.md) to every new or refreshed sales landing page. Register each permanent URL in config/commercial-pages.json, including custom URLs. Use the shared design and agency profile. Keep the service-specific result, research, example, search queries and buyer tool accurate. Verify the real review date. Run npm run build and npm run test:commercial, then check the rendered mobile and desktop layouts and booking attribution. Resolve BLOCK and review REVIEW messages before release. Never reset the legacy hashes to pass a build.
+Apply the [13-point commercial standard](docs/commercial-pages.md) to every new or refreshed sales landing page. Register each permanent URL in config/commercial-pages.json, including custom URLs. Use the shared design and agency profile. Keep the service-specific result, research, example, search queries and visual proof accurate. Verify the real review date. Run npm run build and npm run test:commercial, then check the rendered mobile and desktop layouts and booking attribution. Resolve BLOCK and review REVIEW messages before release. Never reset the legacy hashes to pass a build.
 
 For every commercial refresh, buying guide and sales playbook covered by the release checks, include one relevant linked “According to CallTeam Research” finding in the hero. Follow the opening research instructions in docs/commercial-pages.md. Retain client proof, avoid repeating the opening in the study section, and test the rendered links and Markdown.
 

@@ -4,7 +4,7 @@ Use this for each new or refreshed service landing page. Start from the shared t
 
 ## Before writing
 
-Choose the buyer and the decision they must make. Record the query source in the change description, such as a Search Console query or a real buyer question. Identify one decision a competing page leaves unanswered. Give the buyer evidence or a working tool to answer it. Keep client results separate from research samples and illustrative scenarios.
+Choose the buyer and the decision they must make. Record the query source in the change description, such as a Search Console query or a real buyer question. Identify one decision a competing page leaves unanswered. Give the buyer credible visual evidence to answer it. Keep client results separate from research samples and illustrative scenarios.
 
 ## Opening research on services, buying guides and playbooks
 
@@ -22,7 +22,7 @@ Register each refreshed URL and its evidence in `src/_data/openingResearch.js` u
 | 4 | Dated CallTeam Research finding, practical explanation, matching report, DOI, dataset and structured citations | Verify the numbers, denominator and time period. Explain how to apply the finding to this service. Check Copy citation. |
 | 5 | Fee and scope or a basis for a custom quote | Confirm currency, term, inclusions and possible extras. |
 | 6 | At least two purchasing options with explanations | State when each option fits and what the buyer manages. |
-| 7 | Inputs, output, controller and shared tool wiring | Test realistic, empty, zero and extreme inputs and reset. Identify assumptions. |
+| 7 | Visual evidence | Verify the source and compare sample rows with Markdown and the CSV. Leave unsupported visuals out. |
 | 8 | Example, quoted language and supporting steps | Walk through the call or brief, next step and CRM handoff. |
 | 9 | Video controls, local media assets, captions and transcript link | Play the relevant clip and check the transcript against it. |
 | 10 | Multiple FAQ entries with structured answers matching visible copy | Use actual queries and answer the objection directly. |
@@ -30,13 +30,13 @@ Register each refreshed URL and its evidence in `src/_data/openingResearch.js` u
 | 12 | Service, provider, canonical, indexing directives, Markdown, research, author and directory checksum | Check the search preview and standalone Markdown answer. Retain the existing site-wide link and AI checks. |
 | 13 | Tracked Calendly placements or attributed quote, plus the booking script | Follow the link in preview and verify campaign, page and placement without booking. |
 
-Check at phone and desktop widths. Look at the hero gap, Archivo headings, black Inter text, links on dark backgrounds, keyboard focus, tool results and horizontal scrolling. The build checks shared style rules and common inline overrides. A browser review catches layout and cascade issues that source checks can miss.
+Check at phone and desktop widths. Look at the hero gap, Archivo headings, black Inter text, links on dark backgrounds, keyboard focus, sample records and horizontal scrolling. The build checks shared style rules and common inline overrides. A browser review catches layout and cascade issues that source checks can miss.
 
 ## Scope and operation
 
 Register each new permanent path in `config/commercial-pages.json` so accidental removal fails the build. All registered URLs stay covered. New pages under `/services/`, common service URLs and Service schema on eligible landing pages are detected automatically. Articles, utilities and other editorial sections have separate rules. Mark an unusual commercial layout with `data-commercial-page` on main. An older service page qualifies for a temporary exception only while its published Markdown matches the recorded fingerprint. Remove that entry and register the URL when upgrading. Never regenerate fingerprints to bypass a failure.
 
-A custom layout can identify sections with `data-ct-section` on hero, answer, proof, research, pricing, comparison, tool, example, video, faq and about. Put proof inside the hero. Use the shared CSS. For custom tools specify `data-tool-script="/assets/js/…"` on the tool and load that script. Extend the shared mode and field-count checks when adding a shared controller mode.
+A custom layout can identify sections with `data-ct-section` on hero, answer, proof, research, pricing, comparison, evidence, example, video, faq and about. Put proof inside the hero. Use the shared CSS. New pages must not include calculators, estimators, scorecards or links to them. Use buyerEvidence: true and register sample-report pages under both required and evidencePages. Keep the existing tool checks on historic pages. For a different kind of evidence, verify it against its source and add specific release tests. Never invent a result to fill space.
 
 Run `npm run build`. After the existing site and AI tests, `npm run check:commercial` reads the built output without modifying it. A BLOCK message gives the route and correction and stops publication. Duplicate titles and research findings also block. REVIEW flags potential issues such as repeated answers, rate discrepancies and selected research figures needing context. Investigate them before release. No automated check establishes factual accuracy, editorial quality or search placement.
 
