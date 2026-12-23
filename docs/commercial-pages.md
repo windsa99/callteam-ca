@@ -26,8 +26,8 @@ Register each refreshed URL and its evidence in `src/_data/openingResearch.js` u
 | 8 | Example, quoted language and supporting steps | Walk through the call or brief, next step and CRM handoff. |
 | 9 | Video controls, local media assets, captions and transcript link | Play the relevant clip and check the transcript against it. |
 | 10 | Multiple FAQ entries with structured answers matching visible copy | Use actual queries and answer the objection directly. |
-| 11 | Agency scope, markets, linked evidence and Harj Singh profile, experience and aligned dates | Explain the services and use a genuine review date. |
-| 12 | Service, provider, canonical, indexing directives, Markdown, research, author and directory checksum | Check the search preview and standalone Markdown answer. Retain the existing site-wide link and AI checks. |
+| 11 | Agency scope, markets, linked evidence, optional personal credit and aligned dates | Explain the services and use a genuine review date. |
+| 12 | Service, provider, canonical, indexing directives, Markdown, research, attribution and directory checksum | Check the search preview and standalone Markdown answer. Retain the existing site-wide link and AI checks. |
 | 13 | Tracked Calendly placements or attributed quote, plus the booking script | Follow the link in preview and verify campaign, page and placement without booking. |
 
 Check at phone and desktop widths. Look at the hero gap, Archivo headings, black Inter text, links on dark backgrounds, keyboard focus, sample records and horizontal scrolling. The build checks shared style rules and common inline overrides. A browser review catches layout and cascade issues that source checks can miss.
@@ -35,6 +35,8 @@ Check at phone and desktop widths. Look at the hero gap, Archivo headings, black
 ## Scope and operation
 
 Register each new permanent path in `config/commercial-pages.json` so accidental removal fails the build. All registered URLs stay covered. New pages under `/services/`, common service URLs and Service schema on eligible landing pages are detected automatically. Articles, utilities and other editorial sections have separate rules. Mark an unusual commercial layout with `data-commercial-page` on main. An older service page qualifies for a temporary exception only while its published Markdown matches the recorded fingerprint. Remove that entry and register the URL when upgrading. Never regenerate fingerprints to bypass a failure.
+
+On new service pages, lead with CallTeam and the work the team delivers. A personal bio, byline and years of experience are optional. Set `commercialByline: false` with the shared proof-service template to show the evidence and date without a bio. Existing shared pages retain their original credit when the field is omitted. For custom layouts use CallTeam as WebPage publisher and Service provider. Leave the WebPage author field out when there is no personal credit. When naming a writer, link the registered profile visibly, use the same author ID in WebPage data and verify the visible credit in the Markdown export. Article author checks are independent.
 
 A custom layout can identify sections with `data-ct-section` on hero, answer, proof, research, pricing, comparison, evidence, example, video, faq and about. Put proof inside the hero. Use the shared CSS. New pages must not include calculators, estimators, scorecards or links to them. Use buyerEvidence: true and register sample-report pages under both required and evidencePages. Keep the existing tool checks on historic pages. For a different kind of evidence, verify it against its source and add specific release tests. Never invent a result to fill space.
 

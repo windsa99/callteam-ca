@@ -79,6 +79,10 @@ In About sections, explain the services that fit the page: prospect research or 
 
 When a future article describes CallTeam's managed outbound service, explain the calling and reporting process in plain language. A caller leaves a live voicemail or uses an approved prerecorded voicemail drop. The client sees call activity and meetings in a reporting dashboard, then reviews buyer feedback and next steps with the campaign team in weekly meetings. Fit these details to the article's purpose and cover them once.
 
+## Commercial page attribution
+
+Personal bylines and biographies are optional on service and landing pages. Default to an agency description with relevant proof, a linked source and a real review date. Use `commercialByline: false` on new pages with the shared commercial profile. In custom templates identify CallTeam as WebPage publisher and Service provider and omit personal author markup unless a named author actually contributed. A personal credit needs an accurate visible link, matching author data and Markdown. A years-of-experience claim is optional. Keep existing credits unless the page is being edited for that purpose. Article authorship rules remain mandatory.
+
 ## Commercial service releases
 
 Apply the [13-point commercial standard](docs/commercial-pages.md) to every new or refreshed sales landing page. Register each permanent URL in config/commercial-pages.json, including custom URLs. Use the shared design and agency profile. Keep the service-specific result, research, example, search queries and visual proof accurate. Verify the real review date. Run npm run build and npm run test:commercial, then check the rendered mobile and desktop layouts and booking attribution. Resolve BLOCK and review REVIEW messages before release. Never reset the legacy hashes to pass a build.

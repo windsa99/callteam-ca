@@ -15,8 +15,8 @@
       {% endif %}
     </div>
     <aside class="ct-profile-source" aria-label="Experience and evidence">
-      <h3>About the author</h3>
-      <p><a href="{{ authors.harjSingh.url }}">{{ authors.harjSingh.name }}</a> brings 20 years of sales experience across banking, financial services and technology, including work with Fortune 100 and Fortune 500 companies.</p>
+      {% if commercialByline is sameas(false) %}<h3>Campaign evidence</h3>{% else %}<h3>About the author</h3>
+      <p><a href="{{ authors.harjSingh.url }}">{{ authors.harjSingh.name }}</a> brings 20 years of sales experience across banking, financial services and technology, including work with Fortune 100 and Fortune 500 companies.</p>{% endif %}
       <a class="ct-profile-proof" href="{{ profile.proofLink }}">{{ profile.proofLabel }} <span aria-hidden="true">→</span></a>
       <p class="ct-profile-date">Updated <time datetime="{{ modified | sitemapDate }}">{{ modified | readableDate }}</time> · <a href="/about/">Meet CallTeam</a></p>
     </aside>

@@ -5,7 +5,54 @@ const path = require('node:path');
 const {audit,inspect,classify,directory,duplicates,hash}=require('./check-commercial-pages');
 const cfg=require('../config/commercial-pages.json');
 
+// Exercise the same service with a named author and with agency attribution.
+function testAttribution(site) {
+  const route='/services/b2b-telephone-research/';
+  const render=require('./ai/markdown');
+  const canonical=site.records.get(route).canonical;
+  const original=site.read(route+'index.html');
+  const {parseDocument,DomUtils:dom}=require('htmlparser2');
+  const {harjSingh}=require('../src/_data/authors.json');
+  const {organizationId}=require('../src/_data/site.json');
+  function sample(visible,structured) {
+    const doc=parseDocument(original);
+    const about=dom.findOne(n=>n.attribs['data-ct-section']==='about',doc.children);
+    const byline=visible ? '<p>Written by <a href="'+harjSingh.url+'">'+harjSingh.name+'</a></p>' : '';
+    // Build both modes independently of the live page's editorial choice.
+    const section='<section data-ct-section="about"><h2>About CallTeam</h2>'+
+      '<p>CallTeam is a B2B lead generation agency serving Canada and the U.S.</p>'+byline+
+      '<a href="/resources/b2b-cold-calling-report/">Read our study</a>'+
+      '<time datetime="'+site.records.get(route).modified+'">Updated</time></section>';
+    dom.replaceElement(about,parseDocument(section).children[0]);
+    for (const script of dom.findAll(n=>n.attribs.type==='application/ld+json',doc.children)) {
+      const json=JSON.parse(dom.textContent(script));
+      for (const node of json['@graph']||[json]) if(node['@type']==='WebPage') {
+        node.publisher={'@id':organizationId};
+        if (structured) node.author={'@id':harjSingh.id};
+        else delete node.author;
+      }
+      if (json['@graph']) json['@graph']=json['@graph'].filter(n=>n['@type']!=='Person');
+      script.children[0].data=JSON.stringify(json);
+    }
+    return dom.getOuterHTML(doc);
+  }
+  function errors(html) {
+    const meta=site.records.get(route);
+    const markdown=render(html,canonical,meta.modified).text;
+    return inspect({...site,route,html,markdown,record:{...meta,sha256:hash(markdown)}}).errors;
+  }
+  const agency=sample(false,false);
+  assert.deepEqual(errors(agency),[]);
+  assert.deepEqual(errors(sample(true,true)),[]);
+  for (const invalid of [sample(true,false),sample(false,true),
+    agency.replaceAll('"publisher":{"@id":"'+organizationId+'"','"publisher":{"@id":"#wrong"'),
+    agency.replace('About CallTeam</h2>', 'Missing</h2>'),
+    agency.replace('href="/resources/b2b-cold-calling-report/">Read our study','href="/">Read our study')]) {
+    assert(errors(invalid).some(e=>e.startsWith('11 Authority')),'Attribution mismatch or missing evidence should fail');
+  }
+}
 function run(site) {
+  testAttribution(site);
   const report=audit(site);
   assert.deepEqual(report.errors,[]);
   for(const p of cfg.required) assert(report.checked.includes(p),p);
@@ -116,3 +163,4 @@ function run(site) {
 }
 if(require.main===module) run(directory(path.resolve(__dirname,'../_site')));
 module.exports=run;
+module.exports.testAttribution=testAttribution;

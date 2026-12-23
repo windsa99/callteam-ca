@@ -7,6 +7,7 @@ const path = require('node:path');
 const { createHash } = require('node:crypto');
 const { parseDocument, DomUtils: dom } = require('htmlparser2');
 const policy = require('../config/commercial-pages.json');
+const authors = Object.values(require('../src/_data/authors.json'));
 const { url: origin, organizationId } = require('../src/_data/site.json');
 const { isBookingUrl, bookingUrl, pageLabel } = require('../src/assets/js/booking-attribution.js');
 
@@ -211,13 +212,20 @@ function inspect({route,html,markdown,record,studies,asset,fee,read}) {
     pairs.some(([name,answer])=>name===norm(q.name) && answer===norm(q.acceptedAnswer.text))),
     '10 FAQs','Include buyer FAQs and make every structured question and answer match a visible pair.');
   const modified=attr(tags(about,'time')[0],'datetime');
+  // A service is sold by the agency. Only validate personal attribution where it is used.
+  const credits=anchors(main).filter(a=>/^\/authors\//.test(attr(a,'href')) &&
+    (anchors(about).includes(a) || has(a,'data-commercial-author')));
+  const writer=authors.find(a=>a.id===page?.author?.['@id']);
+  const agencyOnly=!page?.author && !credits.length;
+  const attributionOK=agencyOnly
+    ? page?.publisher?.['@id']===organizationId
+    : writer && credits.length>0 && credits.every(a=>attr(a,'href')===writer.url && text(a)===writer.name)
+      && (!page.author.name || page.author.name===writer.name);
   check(text(about).includes('About CallTeam') && /B2B lead generation agency/i.test(text(about)) &&
     /Canada/.test(text(about)) && /U\.S\.|United States/.test(text(about)) &&
-    anchors(about).some(n=>text(n)==='Harj Singh' && attr(n,'href')==='/authors/harj-singh/') &&
     anchors(about).some(n=>/^\/(?:articles|case-studies|resources)\//.test(attr(n,'href'))) &&
-    /\d+ years/.test(text(about)) && validDate(modified) && page?.dateModified===modified &&
-    page?.author?.['@id']===origin+'/authors/harj-singh/#person',
-    '11 Authority','Restore the agency profile, supporting evidence, linked Harj Singh bio and consistent date and author data.');
+    validDate(modified) && page?.dateModified===modified && attributionOK,
+    '11 Authority','Check the agency profile, linked evidence, date and publisher or named author credit.');
   const canon=tags(doc,'link').filter(n=>attr(n,'rel')==='canonical');
   check(!tags(doc,'meta').some(n=>/^(robots|googlebot|bingbot)$/i.test(attr(n,'name')) &&
     /\b(?:noindex|none|nosnippet)\b/i.test(attr(n,'content'))),
@@ -227,8 +235,8 @@ function inspect({route,html,markdown,record,studies,asset,fee,read}) {
     tags(doc,'link').some(n=>attr(n,'type')==='text/markdown' && attr(n,'href')===canonical+'index.md') &&
     record?.canonical===canonical && record.markdown===canonical+'index.md' && record.modified===modified &&
     record.sha256===hash(markdown) && markdown.includes(canonical) && norm(markdown).includes(norm(finding)) &&
-    markdown.includes('Harj Singh') && study && markdown.includes(study.doi),
-    '12 Discovery','Keep Service/provider, canonical, author, study, date, HTML, Markdown and manifest in sync.');
+    (agencyOnly ? markdown.includes('About CallTeam') : writer && markdown.includes(writer.name)) && study && markdown.includes(study.doi),
+    '12 Discovery','Keep Service/provider, canonical, attribution, study, date, HTML, Markdown and manifest in sync.');
   const bookings=anchors(main).filter(n=>isBookingUrl(attr(n,'href'),canonical));
   const placements=bookings.map(n=>clean(attr(n,'data-booking-placement')));
   const visit={entryPath:route,source:'review',medium:'test',campaign:'commercial'};
