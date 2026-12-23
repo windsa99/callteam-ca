@@ -30,6 +30,9 @@ module.exports = [
   ['Services and industries', [
     ['/services/', 'Services by business need and industry'],
     ['/90-day-revenue-engine/', 'B2B revenue consulting, sales process design and pipeline diagnostic'],
+    ['/services/trade-mission-b2b-matchmaking/', 'Trade mission B2B matchmaking services'],
+    ['/services/cloud-migration-lead-generation/', 'Cloud migration lead generation'],
+    ['/services/partner-marketing-lead-follow-up/', 'Partner marketing lead follow-up'],
     ['/services/b2b-cold-calling/', 'Human-led cold calling'],
     ['/services/b2b-calling-projects/', 'One-time B2B cold calling'],
     ['/services/b2b-telephone-research/', 'B2B phone surveys and interviews'],

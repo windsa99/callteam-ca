@@ -1,10 +1,16 @@
 {
   "evidencePages": [
+    "/services/trade-mission-b2b-matchmaking/",
+    "/services/cloud-migration-lead-generation/",
+    "/services/partner-marketing-lead-follow-up/",
     "/services/b2b-calling-projects/",
     "/services/b2b-telephone-research/",
     "/services/accounting-firm-lead-generation/"
   ],
   "required": [
+    "/services/trade-mission-b2b-matchmaking/",
+    "/services/cloud-migration-lead-generation/",
+    "/services/partner-marketing-lead-follow-up/",
     "/services/b2b-calling-projects/",
     "/services/b2b-telephone-research/",
     "/services/accounting-firm-lead-generation/",

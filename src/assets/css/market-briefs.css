@@ -1,0 +1,167 @@
+main.ct-buyer.market .ct-research-note{margin:16px 0 0;font-size:.92rem;line-height:1.48}
+main.market .intro .proof h2{font-size:clamp(1.62rem,2.52vw,2.15rem);margin-bottom:15px;color:white}
+main.market .intro .proof .row p{margin:0}
+main.market .proof .row{margin-bottom:18px}
+main.market .trackrow{display:grid;grid-template-columns:1fr auto;gap:3px 14px;margin-bottom:11px;align-items:center;font-size:.94rem}
+main.market .trackrow b{font-size:1.13rem}
+main.market .rail,main.market .trackrow i{display:block;height:8px;border-radius:8px;background:#43545e;grid-column:1/-1}
+main.market .rail span,main.market .trackrow i span{height:100%;display:block;background:var(--o);border-radius:8px}
+main.market .proof p.ref{margin:17px 0 11px;font-size:.9rem}
+main.market .actions{gap:12px}
+main.ct-buyer.market .starting{font-size:.945rem;line-height:1.45;border-left:3px solid var(--orange);padding-left:12px;margin:0 0 14px;max-width:56ch}
+main.ct-buyer.market .starting strong{font-weight:700}
+main.ct-buyer.market .starting + .actions{margin-top:0}
+main.ct-buyer.market .actions[id]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:10px;width:min(100%,320px);flex:0 1 320px}
+main.ct-buyer.market .actions[id] a{display:flex;justify-content:center;align-items:center;min-height:44px;line-height:1.22;font-size:.92rem;text-align:center;padding:8px 5px;border-radius:6px;border:1px solid transparent;text-decoration:none;width:100%;margin:0;overflow-wrap:normal}
+main.ct-buyer.market .actions[id] a.written{border-color:currentColor}
+main.ct-buyer.market .dark .actions[id]{justify-self:end}
+main.ct-buyer.market .strip .actions[id]{justify-self:start}
+@media(max-width:810px){
+main.ct-buyer.market .dark .actions[id]{justify-self:start}
+main.ct-buyer.market .intro .actions[id]{flex:none}
+main.ct-buyer.market .starting{font-size:.89rem;line-height:1.42}
+main.ct-buyer.market .actions[id] a{font-size:.875rem}
+main.ct-buyer.market .intro .label{text-wrap:balance}
+}
+@media(max-width:370px){
+main.ct-buyer.market .intro .starting{margin-bottom:10px}
+main.ct-buyer.market .actions[id]{gap:8px}
+}
+main.market .dark .actions .written:hover,main.market .actions .written:hover{color:var(--black);background:white;box-shadow:inset 0 0 0 2px var(--o)}
+main.market .intro .demolink{display:inline-block;padding:5px 0}
+main.market .file-view{margin-top:0}
+main.market .proof .numbers{grid-template-columns:1fr 1.2fr;line-height:1.4;font-size:.98rem}
+main.market .meter{border-top:1px solid #65747b;padding-top:12px;margin-block:12px}
+main.market .meter b{font:900 1.95rem Archivo;display:block}
+main.market .scale{display:flex;justify-content:space-between;font-size:.82rem;margin-top:4px}
+main.market .statistic .rail{margin-top:20px}
+main.market .strip{padding:26px 0}
+main.market .strip h2{font-size:1.6rem;margin:0}
+main.market .dark .actions{margin:0}
+main.market summary:after{color:var(--orange)}
+main.market details[open] summary{color:#244a62}
+main.market .abouttext aside{padding-left:22px;border-left:3px solid var(--o)}
+main.market .intro h1{font-size:clamp(2.1rem,4.12vw,3.9rem)}
+main.market .intro h1 span{color:var(--orange)}
+main.market .band h2{max-width:34ch}
+main.market .proof .big{letter-spacing:-.055em}
+main.market .choice h3{font-size:1.35rem}
+main.market .dark h2{color:white}
+main.market .band .label{color:var(--black)}
+main.market .jumps a{padding:9px 0}
+@media(max-width:810px){
+main.market .intro h1{font-size:clamp(1.85rem,8.55vw,3.1rem)}
+main.market .intro .proof{margin:10px 0 0}
+main.market .intro .ct-research-note{order:3}
+main.market .intro .demolink{align-self:flex-start}
+main.market .intro .actions{margin-bottom:3px;justify-content:start}
+main.market .intro .proof .row{gap:13px}
+main.market .intro .proof .micro{font-size:.72rem}
+main.market .intro .proof .row .micro{max-width:14ch}
+main.market .trackrow{margin-bottom:8px}
+main.market .jumps{gap:7px 20px}
+main.market .strip .row{gap:15px}
+main.market .strip h2{font-size:1.5rem}
+main.market .intro .proof p.ref{font-size:.85rem}
+main.market .intro .proof{padding:20px}
+main.market .intro .ct-research-note,main.market .intro .ct-research-note a{font-size:.88rem}
+}
+@media(max-width:550px){
+main.market .jumps{justify-content:space-between;gap:6px}
+main.market .jumps a{font-size:clamp(.78rem,3.5vw,.9rem)}
+main.market .trackrow{font-size:.87rem}
+main.market .customer p{font-size:.88rem}
+main.market .customer blockquote{font-size:.95rem}
+main.market .proof .numbers{font-size:.89rem;gap:16px}
+main.market .band{padding-block:35px}
+}
+
+@media(max-width:370px){
+main.market .crumb{padding-top:9px}
+main.market .intro .label{margin-bottom:10px;letter-spacing:.055em}
+main.market .intro .answer{line-height:1.43}
+main.market .intro .ct-research-note{margin-top:12px}
+main.market .intro{padding-bottom:15px}
+main.market .proof .row{margin-bottom:11px}
+main.market .intro .proof .row .micro{max-width:13ch}
+main.market .customer{padding:12px 0}
+main.market .customer img{height:36px}
+main.market .customer blockquote{line-height:1.44}
+}
+
+/* The itinerary is a working example. Each date stays with its buyer. */
+main.market .intro .schedule{padding:clamp(22px,2.35vw,34px)}
+main.market .schedule .micro{margin-bottom:10px}
+main.market .schedule h2{margin-bottom:9px}
+main.market .schedule .place{font-weight:700;color:#ff976c;margin-bottom:0;letter-spacing:.015em}
+main.market .schedule .delegate{font-size:.94rem;color:#e3ecf2;margin:2px 0 15px}
+main.market .schedule .slot{display:grid;grid-template-columns:5.7rem 1fr;align-items:baseline;gap:12px;border-top:1px solid #415768;padding:14px 0;font-size:1rem}
+main.market .schedule .slot:last-child{padding-bottom:0}
+main.market .slot b,main.market .slot span{display:block}
+main.market .slot span{color:#d5e2eb;font-size:.925rem;line-height:1.4;margin-top:3px}
+main.market .slot .when b{font-weight:700;color:#ff976c}
+main.market .slot .when span{white-space:nowrap;color:white;font-variant-numeric:tabular-nums}
+main.market .customer .source-context{margin:0 0 6px;font-weight:700;color:#385162;font-size:.9rem}
+main.market .reportframe{border:1px solid #becbd3;border-radius:16px;background:white;padding:clamp(16px,2.2vw,30px);box-shadow:0 6px 26px rgb(22 47 68 / 6%)}
+main.market .reporttitle,main.market .export{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap}
+main.market .reporttitle{font-size:1rem}
+main.market .reporttitle span{font-size:.82rem;color:var(--m)}
+main.market .reportfilters{display:grid;grid-auto-columns:1fr;grid-auto-flow:column;gap:10px;margin:19px 0 13px}
+main.ct-buyer.market .reportfilters button[data-show]{display:flex;gap:10px;align-items:center;padding:15px 16px;text-decoration:none;border-radius:8px;border:1px solid #c7d3da;background:#f5f8f9;color:#10212c;text-align:left;min-height:58px}
+main.market .reportfilters button span{font:900 2rem/1 Archivo,Arial,sans-serif}
+main.market .reportfilters button b{font-size:.95rem;line-height:1.32}
+main.ct-buyer.market .reportfilters button[aria-pressed=true]{background:var(--n);border-color:var(--n);color:#fff;box-shadow:inset 0 -4px var(--orange)}
+main.ct-buyer.market .reportfilters button[data-show]:hover{border-color:var(--n)}
+main.market .decision{font-size:1rem;margin:16px 0}
+main.market .reportframe table{margin:15px 0 18px}
+main.market .reportframe tr:last-child{border-bottom:none}
+main.market .month{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;padding:0;margin:24px 0 0;gap:0}
+main.market .month li{position:relative;padding:23px 28px 0 0;border-top:2px solid #adc0cb}
+main.market .month li:last-child{padding-right:0}
+main.market .month li:before{content:'';position:absolute;left:0;top:-8px;width:14px;height:14px;background:var(--orange);border-radius:50%;box-shadow:0 0 0 4px #fff}
+main.market .month li span{display:block;color:#3b5567;font-weight:700;font-size:.9rem;margin-bottom:7px}
+main.market .month h3{font-size:1.36rem;margin-bottom:10px}
+main.market .month p,main.market .related-proof p{font-size:1rem}
+main.market .related-proof{border-left:3px solid var(--orange);padding:0 0 0 18px;margin:34px 0 0;max-width:75ch}
+main.market .related-proof h3{font-size:1.25rem}
+main.market .related-proof p{margin-bottom:8px}
+main.market .published{margin-top:24px}
+main.market .published .micro{font-size:.77rem;margin-bottom:10px}
+main.market .published .row{margin:8px 0;padding-top:10px;border-top:1px solid var(--l);font-size:.92rem;gap:8px 20px}
+main.market .published .row span{font-variant-numeric:tabular-nums}
+main.market .published .ref{font-size:.86rem;margin-top:6px}
+@media(max-width:1000px){
+main.ct-buyer.market .reportfilters button[data-show]{flex-direction:column;align-items:start;gap:6px;padding:12px}
+}
+@media(max-width:810px){
+main.market .month{grid-template-columns:1fr;margin-left:7px}
+main.market .month li{border-top:0;border-left:2px solid #adc0cb;padding:0 0 24px 23px}
+main.market .month li:last-child{border-color:transparent;padding-bottom:0}
+main.market .month li:before{left:-8px;top:4px}
+main.market .month li span{margin-bottom:5px}
+main.market .month h3{margin-bottom:6px}
+main.market .reportframe .export{align-items:flex-start;flex-direction:column}
+main.market .reportframe td{grid-template-columns:minmax(0,32%) minmax(0,1fr);font-size:.93rem}
+main.market .reportframe .reporttitle{display:grid;gap:4px}
+main.market .reportframe .decision{font-size:.94rem}
+main.market .reportfilters{gap:8px}
+main.market .reportfilters button b{font-size:.88rem}
+main.market .intro .schedule{padding:20px}
+main.market .schedule .slot{font-size:.94rem;gap:9px;grid-template-columns:4.75rem 1fr;padding:12px 0;line-height:1.33}
+main.market .schedule .slot:last-child{padding-bottom:0}
+main.market .slot span,main.market .schedule .delegate{font-size:.86rem}
+main.market .schedule .place{font-size:.94rem}
+main.market .customer .source-context{font-size:.84rem}
+}
+@media(max-width:620px){
+main.market .reportfilters{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}
+main.market .reportfilters button:first-child:nth-last-child(3){grid-column:1/-1;align-items:center;flex-direction:row}
+main.market .reportfilters button span{font-size:1.6rem}
+main.market .reportframe{padding:13px 12px}
+main.market .reportframe tr{padding:10px 6px}
+main.market .reportframe td{font-size:.9rem;gap:7px}
+main.market .reportframe td:before{font-size:.77rem}
+main.market .schedule .slot{grid-template-columns:4.35rem 1fr}
+main.market .schedule .slot .when span{font-size:.82rem}
+main.market .schedule .micro{letter-spacing:.06em}
+}

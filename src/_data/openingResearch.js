@@ -126,4 +126,10 @@ add('/services/b2b-telephone-research/',us,
   "six callers logged 3,523 connects and 1,023 conversations in a U.S. sales study from October 23 to December 1, 2026. We count completed interviews separately.");
 add('/services/accounting-firm-lead-generation/',solo,
   "one U.S. campaign recorded 10 bookings and 8 meetings held by December 12, 2026. Track attendance alongside bookings.");
+add('/services/trade-mission-b2b-matchmaking/',solo,
+  "buyers attended 8 of 10 booked meetings in a U.S. sales campaign.");
+add('/services/cloud-migration-lead-generation/',us,
+  "the median U.S. booking call lasted 3 minutes and 16 seconds. Use the first call to find a deadline.");
+add('/services/partner-marketing-lead-follow-up/',us,
+  "42 of 201 U.S. booking calls followed an unanswered attempt. Give each callback one owner.");
 module.exports = facts;

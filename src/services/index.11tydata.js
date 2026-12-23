@@ -1,5 +1,9 @@
 'use strict';
 const groups = [
+ ['Calling projects, phone surveys and accounting firms',[
+  ['projects','One-time B2B cold calling','b2b-calling-projects'],
+  ['surveys','B2B phone surveys and interviews','b2b-telephone-research'],
+  ['accounting','Lead generation for accounting firms','accounting-firm-lead-generation']]],
  ['Outbound sales',[
   ['lead','B2B lead generation','b2b-lead-generation'],
   ['meet','Appointment setting','b2b-appointment-setting'],
@@ -11,12 +15,14 @@ const groups = [
   ['human','Human-led appointment setting','/human-led-appointment-setting/'],
   ['partner','Partner recruitment','partner-recruitment-outreach']]],
  ['Markets and expansion',[
+  ['tradebrief','Trade mission B2B matchmaking','trade-mission-b2b-matchmaking'],
   ['ca','Lead generation in Canada','/b2b-lead-generation-canada/'],
   ['us','U.S. lead generation','/b2b-lead-generation-usa/'],
   ['entryus','U.S. market entry','us-market-entry-sales'],
   ['entryca','Canadian market entry','canada-market-entry-sales'],
   ['smb','Small business lead generation','small-business-b2b-lead-generation']]],
  ['Events, CRM and research',[
+  ['partnerbrief','Partner marketing lead follow-up','partner-marketing-lead-follow-up'],
   ['event','Trade show follow-up','trade-show-lead-follow-up'],
   ['webinar','Webinar calling','webinar-lead-follow-up'],
   ['salesforce','Salesforce appointment setting','salesforce-appointment-setting'],
@@ -24,6 +30,7 @@ const groups = [
   ['ai','AI-assisted lead research','/ai-lead-generation-services/'],
   ['gtm','CallTeam AI GTM','ai-gtm']]],
  ['Software and IT',[
+  ['cloudbrief','Cloud migration lead generation','cloud-migration-lead-generation'],
   ['saas','SaaS appointment setting','saas-appointment-setting'],
   ['software','Software development and IT consulting','lead-generation-for-software-development-companies'],
   ['msp','Managed IT services','msp-lead-generation'],
