@@ -111,6 +111,12 @@ function inspect({route,html,markdown,record,studies,asset,fee,read}) {
     (!needsReview || review.includes('.cp.wave-card')) &&
     ![hero,tags(hero,'h1')[0],lead].some(n=>/(?:^|;)\s*(?:color|font(?:-family)?|padding-top|margin-top)\s*:/i.test(attr(n,'style'))),
     'Design','Check shared brand styles, Archivo headings, black Inter lead text, hero spacing and inline overrides.');
+  if (route==='/services/trade-mission-b2b-matchmaking/') {
+    // The site-wide .who section paints a light background behind white schedule text.
+    const schedule=byClass(hero,'schedule');
+    check(schedule && !byClass(schedule,'who') && !cls(schedule,'who'),
+      'Schedule contrast','Keep the shared .who background out of the dark delegate schedule.');
+  }
   if (route==='/services/sdr-training/') {
     check(/\.training-scorecard-section[^{}]*>a\{color:inherit;text-decoration:underline;text-decoration-color:var\(--orange\)/.test(review) &&
       review.includes('a:is(:hover,:focus-visible){color:var(--orange)'),
