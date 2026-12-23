@@ -13,8 +13,8 @@ main.ct-buyer .flex, main.ct-buyer .actions, main.ct-buyer .row, main.ct-buyer .
 main.ct-buyer .row, main.ct-buyer .logos{justify-content:space-between}
 main.ct-buyer .dark, main.ct-buyer .proof{background:var(--n);color:white}
 main.ct-buyer [id]{scroll-margin-top:100px}
-main.ct-buyer .crumb{padding-top:20px;color:var(--m);font-size:.83rem}
-main.ct-buyer .crumb a{font-size:inherit}
+main.ct-buyer .crumb{display:block;padding-top:20px;color:var(--m);font-size:.83rem}
+main.ct-buyer .crumb a{font-size:inherit;white-space:nowrap}
 main.ct-buyer .grid, main.ct-buyer .pair{display:grid;grid-template-columns:1.16fr 1fr;align-items:center;gap:clamp(30px,5vw,74px)}
 main.ct-buyer .pair{grid-template-columns:1fr 1fr;align-items:start}
 main.ct-buyer .band{padding-block:clamp(42px,4.6vw,70px)}
@@ -143,7 +143,7 @@ main.ct-buyer .intro .actions{gap:12px;margin:17px 0 12px}}
 main.ct-buyer .intro h1{font-size:9vw}
 main.ct-buyer .proof .big{font-size:3.15rem}
 main.ct-buyer .proof .row{gap:5px}}
-main.ct-buyer [id]{scroll-margin-top:14px}
+
 main.ct-buyer .numbers, main.ct-buyer .outcomes{display:grid;grid-template-columns:1fr 1.1fr;gap:18px;margin:20px 0;padding:0 0 20px;border-bottom:1px solid #455460}
 main.ct-buyer .numbers b{display:block;font-size:1rem}
 main.ct-buyer .outcomes{grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
