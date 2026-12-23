@@ -1,5 +1,13 @@
 {
+  "evidencePages": [
+    "/services/b2b-calling-projects/",
+    "/services/b2b-telephone-research/",
+    "/services/accounting-firm-lead-generation/"
+  ],
   "required": [
+    "/services/b2b-calling-projects/",
+    "/services/b2b-telephone-research/",
+    "/services/accounting-firm-lead-generation/",
     "/resources/telesales-outsourcing-companies/",
     "/services/b2b-lead-generation/",
     "/pricing/",

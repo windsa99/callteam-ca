@@ -162,18 +162,37 @@ function inspect({route,html,markdown,record,studies,asset,fee,read}) {
     warnings.push('05 Pricing — compare this service rate with the published base rate of '+fee+'.');
   check(tags(comparison,'h3').length>=2 && tags(comparison,'p').filter(n=>text(n)).length>=2,
     '06 Comparison','Explain at least two purchasing options with their trade-offs.');
-  const toolScript=attr(tool,'data-tool-script') || (has(main,'data-service')?
-    '/assets/js/commercial-proof.js':'/assets/js/service-review.js');
-  if (!has(tool,'data-tool-script')) {
-    const mode=attr(main,'data-service') || attr(find(main,n=>has(n,'data-review'))[0],'data-review');
-    const counts={ai:4,fin:3,small:3,us:3,gtm:5,recover:4,hire:6,meet:5,train:5,lab:2};
-    check(Object.hasOwn(counts,mode) && counts[mode]===find(tool,n=>['input','select'].includes(n.name)).length &&
-      find(tool,n=>has(n,'data-reset')).length && tags(tool,'output').length,
-      '07 Tool wiring','Check the shared tool mode, field count, output and reset control. For a custom tool declare data-tool-script.');
+  if (policy.evidencePages.includes(route)) {
+    const evidence=part('evidence');
+    const table=tags(evidence,'table')[0];
+    const download=anchors(evidence).find(a=>has(a,'download'));
+    const csv=localAsset(attr(download,'href'));
+    const rows=tags(table,'tr').map(row=>row.children.filter(c=>['td','th'].includes(c.name)).map(text));
+    const escapeCell=value=>/[",\r\n]/.test(value)?'"'+value.replaceAll('"','""')+'"':value;
+    const expected=rows.map(row=>row.map(escapeCell).join(',')).join('\n');
+    check(/sample|illustrative/i.test(text(evidence)) && rows.length>=2 &&
+      tags(table,'th').length>=2 && rows.every(row=>row.length===rows[0].length && row.every(Boolean)) &&
+      csv.endsWith('.csv') && asset(csv) && read(csv).trim().replace(/\r\n/g,'\n')===expected &&
+      markdown.includes(origin+csv) && rows.every(row=>row.every(cell=>markdown.includes(cell))),
+      '07 Evidence','Show a labelled work sample with the same records in HTML, Markdown and the downloadable CSV.');
+    check(!tool && !/<(?:input|select|textarea|output|form)\b/i.test(html.match(/<main\b[\s\S]*?<\/main>/i)?.[0] || '') &&
+      !/calculat(?:or|e\b)|data-tool-script|campaign-planner|meeting-quality-check|proposal-comparison|script-checker/i.test(html) &&
+      !/calculator/i.test(markdown),
+      '07 Evidence','Keep calculators, tool links and estimate controls off evidence pages, including navigation.');
+  } else {
+    const toolScript=attr(tool,'data-tool-script') || (has(main,'data-service')?
+      '/assets/js/commercial-proof.js':'/assets/js/service-review.js');
+    if (!has(tool,'data-tool-script')) {
+      const mode=attr(main,'data-service') || attr(find(main,n=>has(n,'data-review'))[0],'data-review');
+      const counts={ai:4,fin:3,small:3,us:3,gtm:5,recover:4,hire:6,meet:5,train:5,lab:2};
+      check(Object.hasOwn(counts,mode) && counts[mode]===find(tool,n=>['input','select'].includes(n.name)).length &&
+        find(tool,n=>has(n,'data-reset')).length && tags(tool,'output').length,
+        '07 Tool wiring','Check the shared tool mode, field count, output and reset control. For a custom tool declare data-tool-script.');
+    }
+    check(find(tool,n=>['input','select','textarea'].includes(n.name) && attr(n,'type')!=='hidden' && !has(n,'disabled')).length &&
+      (tags(tool,'output').length || find(tool,n=>has(n,'aria-live')).length) && scriptAvailable(toolScript),
+      '07 Tool','Include usable controls, a result area and the matching local calculator or scorecard script.');
   }
-  check(find(tool,n=>['input','select','textarea'].includes(n.name) && attr(n,'type')!=='hidden' && !has(n,'disabled')).length &&
-    (tags(tool,'output').length || find(tool,n=>has(n,'aria-live')).length) && scriptAvailable(toolScript),
-    '07 Tool','Include usable controls, a result area and the matching local calculator or scorecard script.');
   check(text(tags(example,'h2')[0]) && text(tags(example,'blockquote')[0]) &&
     tags(example,'p').filter(n=>text(n)).length>=2,
     '08 Example','Show a concrete example, words a rep could use and the follow-up or handoff.');

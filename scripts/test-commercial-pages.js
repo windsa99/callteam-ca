@@ -9,6 +9,16 @@ function run(site) {
   const report=audit(site);
   assert.deepEqual(report.errors,[]);
   for(const p of cfg.required) assert(report.checked.includes(p),p);
+  for (const route of cfg.evidencePages) {
+    assert(cfg.required.includes(route));
+    const source=site.read(route+'index.html');
+    for (const html of [source.replace('<main','<a href="/roi-calculator/">ROI</a><main'),
+      source.replace('</main>', '<input type="number"></main>'),
+      source.replace('data-ct-section="evidence"','data-ct-section="missing"')]) {
+      const changed=inspect({...site,route,html,record:site.records.get(route),markdown:site.read(route+'index.md')});
+      assert(changed.errors.some(e=>e.startsWith('07 Evidence')),route+' evidence regression');
+    }
+  }
   const route='/ai-lead-generation-services/';
   const base={...site,route,record:site.records.get(route),html:site.read(route+'index.html'),
     markdown:site.read(route+'index.md')};

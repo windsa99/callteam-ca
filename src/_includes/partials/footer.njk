@@ -33,17 +33,17 @@
       <strong>Outbound Library</strong>
       <a href="/resources/outbound-sales-library/">Outbound Sales Library</a>
       <a href="/videos/">Cold Calling &amp; Sales Videos</a>
-      <!-- ROI calculator link -->
+      {% if not buyerEvidence %}<!-- ROI calculator link -->
       <a href="/b2b-lead-generation-roi-calculator/">ROI Calculator</a>
       <!-- /ROI calculator link -->
       <!-- Campaign preview link -->
       <a href="/b2b-outbound-campaign-planner/">Campaign Preview</a>
       <!-- /Campaign preview link -->
-      <a href="/lead-generation-proposal-comparison/">Compare Agency Proposals</a>
+      <a href="/lead-generation-proposal-comparison/">Compare Agency Proposals</a>{% endif %}
       <a href="/resources/cold-call-scripts/">Cold-Call Scripts</a>
       <a href="/cold-call-script-chrome-extension/">Free Chrome Extension</a>
-      <a href="/cold-call-script-checker/">Check Your Cold Call Script</a>
-      <a href="/b2b-meeting-quality-check/">Meeting Quality Check</a>
+      {% if not buyerEvidence %}<a href="/cold-call-script-checker/">Check Your Cold Call Script</a>
+      <a href="/b2b-meeting-quality-check/">Meeting Quality Check</a>{% endif %}
       <a href="/resources/outbound-playbooks/industries/">Industry Playbooks</a>
       <a href="/resources/outbound-playbooks/buyers/">Buyer Playbooks</a>
       <a href="/articles/cold-call-objection-handling/">Objection Database</a>
