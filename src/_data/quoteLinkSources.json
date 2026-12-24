@@ -761,5 +761,35 @@
         "within": "#pricing"
       }
     ]
+  },
+  "/services/us-b2b-appointment-setting/": {
+    "name": "B2B appointment setting for U.S. sales teams",
+    "links": [
+      {
+        "id": "us-meetings-intro",
+        "placement": "Opening answer",
+        "within": ".ms-opening"
+      },
+      {
+        "id": "us-meetings",
+        "placement": "Campaign scope and price",
+        "within": "#pricing"
+      }
+    ]
+  },
+  "/compare/salesroads-vs-callbox/": {
+    "name": "SalesRoads vs. Callbox for U.S. appointment setting",
+    "links": [
+      {
+        "id": "us-salesroads-callbox-intro",
+        "placement": "Opening answer",
+        "within": ".nx-disclose"
+      },
+      {
+        "id": "us-salesroads-callbox",
+        "placement": "Campaign scope and price",
+        "within": "#pricing"
+      }
+    ]
   }
 }

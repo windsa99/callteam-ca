@@ -143,4 +143,8 @@ add('/services/msp-lead-generation/',us,
   'an IT disaster recovery provider booked 22 meetings in its first six months. The team reported 60–70% attendance.');
 add('/resources/best-msp-lead-generation-companies/',solo,
   'one U.S. campaign logged '+e.flags+' calls as booked. The team confirmed '+e.held+' meetings held by December 12, 2026.');
+add('/services/us-b2b-appointment-setting/',solo,
+  'one caller made 2,841 U.S. dials. The campaign team confirmed attendance and sales through December 12, 2026.');
+add('/compare/salesroads-vs-callbox/',solo,
+  '8 meetings led to 4 quotes or proposals in one U.S. campaign. Ask each team for both counts.');
 module.exports = facts;

@@ -18,6 +18,7 @@ const groups = [
   ['tradebrief','Trade mission B2B matchmaking','trade-mission-b2b-matchmaking'],
   ['ca','Lead generation in Canada','/b2b-lead-generation-canada/'],
   ['us','U.S. lead generation','/b2b-lead-generation-usa/'],
+  ['usmeet','U.S. B2B appointment setting','us-b2b-appointment-setting'],
   ['entryus','U.S. market entry','us-market-entry-sales'],
   ['entryca','Canadian market entry','canada-market-entry-sales'],
   ['smb','Small business lead generation','small-business-b2b-lead-generation']]],

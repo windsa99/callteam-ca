@@ -1,0 +1,107 @@
+{% from "us-refresh/common.njk" import actions,bar,faq with context %}
+{% set paper = '/resources/cold-call-to-signed-client-study/' %}
+{% set doi = 'https://doi.org/10.5281/zenodo.25132839' %}
+{% set sr = 'https://salesroads.com/pricing/' %}
+{% set cb = 'https://www.callboxinc.com/faqs/lead-pricing/' %}
+{% set term = 'https://www.callboxinc.com/faqs/minimum-contract-length/' %}
+{% set channels = 'https://www.callboxinc.com/faqs/which-channels-use/' %}
+{% set citations = [site.url + paper, doi, site.url + '/pricing/',site.url + bellwetherTestimonial.permalink] %}
+{% if isGuide %}{% set citations = citations.concat([sr,cb,term,channels]) %}{% endif %}
+{% include "us-next/schema.njk" %}
+<main class="ua-page ms-page nx-page{% if isGuide %} ua-guide{% endif %}" id="{{ prefix }}-content">
+<section data-ct-section="hero"><div class="ua-wrap ua-top ms-opening">
+<div class="ua-copy">
+<div class="ua-tag">{% if isGuide %}Buyer’s guide &nbsp; / &nbsp; December 2026{% else %}Live callers &nbsp; / &nbsp; U.S. and Canada{% endif %}</div>
+<h1>{{ title }}</h1>
+<p class="ua-lead" data-ct-section="answer">{{ quickAnswer }}</p>
+{% if isGuide %}<p class="ua-fee">Already have a list? CallTeam offers live calling <a href="#pricing">from US$4,000/month</a>.</p>
+<a class="ua-jump" href="#offers">Compare all three offers</a>
+<p class="nx-fine">Published by CallTeam. We include our own fees for comparison.</p>
+{% else %}<p class="ua-fee"><a href="#pricing">From US$4,000/month</a> with your list.</p>
+{{ actions(prefix + '-opening') }}
+<a class="ua-jump" href="#example">See what your sales rep gets</a>{% endif %}
+</div>
+<figure class="ua-proof" data-ct-section="proof">
+{% if isGuide %}
+<div class="ua-stamp">Starting fees &nbsp; / &nbsp; U.S. dollars</div>
+<h2>How often do you pay?</h2>
+<div class="nx-fees">
+<div><a href="{{ sr }}">SalesRoads</a><strong>$11,950</strong><span>One dedicated rep</span><b>Every 4 weeks</b></div>
+<div><a href="{{ cb }}">Callbox</a><strong>$7,667</strong><span>One outreach team</span><b>Monthly</b></div>
+</div>
+<figcaption><p class="nx-note">Four-week billing means 13 periods in 52 weeks. Monthly billing means 12 in a year.</p>
+<small>Fees checked December 24, 2026. Each package covers different work.</small></figcaption>
+{% else %}
+<div class="ua-stamp">One U.S. campaign &nbsp; / &nbsp; CallTeam Research</div>
+<h2>10 booked. 8 meetings held.</h2>
+{{ bar('Calls marked booked',10,100) }}{{ bar('Meetings held',8,80) }}{{ bar('Quotes or proposals',4,40) }}{{ bar('Client signed',1,10) }}
+<figcaption>{% include "components/opening-research.njk" %}<small>These results are from one campaign.</small></figcaption>
+{% endif %}
+</figure>
+</div>
+{% if isGuide %}
+<div class="ua-wrap nx-disclose"><div>{% include "components/opening-research.njk" %}</div>{{ actions(prefix + '-opening') }}</div>
+{% endif %}
+</section>
+{% include "us-next/quote.njk" %}
+<nav class="ua-wrap ua-links" aria-label="On this page"><a href="{{ '#offers' if isGuide else '#example' }}">{{ 'Compare fees' if isGuide else 'Sample notes' }}</a><a href="#included">Full package</a><a href="#research">Research</a><a href="#pricing">Pricing</a><a href="#questions">FAQs</a></nav>
+
+<section id="example" class="ua-dark" data-ct-section="example"><div class="ua-wrap ua-block">
+<div class="ua-tag">{% if isGuide %}One question for every provider{% else %}Sample call &nbsp; / &nbsp; Ohio manufacturer{% endif %}</div>
+{% if isGuide %}
+<h2>Who follows up after a missed meeting?</h2>
+<div class="ua-pair ua-sample">
+<div><p>You want meetings with U.S. plant managers. Ask each provider this question.</p><blockquote>“If a manager misses Tuesday’s meeting, who calls back?”</blockquote></div>
+<div><h3>Ask to see a weekly report</h3><p>How many buyers booked? How many attended? How many received a quote?</p><p>A buyer moves the meeting to Friday. Does the report count one booking or two?</p></div>
+</div>
+{% else %}
+<h2>What counts as a qualified appointment?</h2>
+<div class="ua-pair ua-sample">
+<div><p>The buyer fits your target list, has a reason to meet and agrees to a time. Here’s what an Ohio plant manager might say.</p><blockquote>“Our parts keep arriving late. Can you deliver in a week?”</blockquote></div>
+<div><h3>Tuesday, 10 a.m. ET</h3><p><strong>Meeting with the plant manager</strong></p><p>The plant needs a backup supplier. Bring your delivery times. Ask which parts run out first.</p></div>
+</div>
+{% endif %}
+<div data-ct-section="evidence" id="offers">
+<h3>{{ 'Compare the starting offers' if isGuide else 'Three possible answers' }}</h3>
+<p>{% if isGuide %}Compare what each fee covers. Select a provider to focus on one offer.{% else %}Choose a reply to see how we record the call. These are sample notes.{% endif %}</p>
+<div class="ua-tabs" data-us-filters hidden role="group" aria-label="Filter {{ 'providers' if isGuide else 'examples' }}"><button type="button" data-show="all" aria-pressed="true">All</button>{% for tag in tagsForFilter %}<button type="button" data-show="row{{ loop.index }}" aria-pressed="false">{{ tag }}</button>{% endfor %}</div>
+<table class="ua-table" aria-label="{{ 'Appointment setting offers' if isGuide else 'Sample call outcomes' }}"><thead><tr>{% for col in tableRows[0] %}<th scope="col">{{ col }}</th>{% endfor %}</tr></thead><tbody>
+{% for row in tableRows %}{% if not loop.first %}<tr data-group="row{{ loop.index0 }}"{% if isGuide %} id="{{ row[0] | lower }}"{% endif %}><th scope="row">{{ row[0] }}</th>{% for cell in row %}{% if not loop.first %}<td data-k="{{ tableRows[0][loop.index0] }}">{{ cell }}</td>{% endif %}{% endfor %}</tr>{% endif %}{% endfor %}
+</tbody></table>
+<div class="ua-sources"><a href="{{ exportPath }}" download>Download {{ 'comparison' if isGuide else 'sample notes' }} (CSV)</a>
+{% if isGuide %}<a href="{{ sr }}">SalesRoads fees</a><a href="{{ cb }}">Callbox fees</a><a href="{{ channels }}">Callbox channels</a><a href="/pricing/">CallTeam fees</a>
+{% else %}<a href="/articles/best-b2b-appointment-setting-companies/">Compare appointment setting companies</a>{% endif %}</div>
+</div></div></section>
+{% if isGuide %}
+<section class="ua-wrap ua-block" id="decision" data-ct-section="comparison">
+<div class="ua-tag">Scope and terms</div><h2>What does each team do?</h2>
+<div class="ua-pair ua-cards">
+<div><h3>SalesRoads</h3><p>One rep works on your account. A strategist, coach and research team support that rep. SalesRoads says outreach starts on business day 16.</p><a href="{{ sr }}">See staffing and launch dates</a></div>
+<div><h3>Callbox</h3><p>Callbox can reach one group of buyers by phone, email and LinkedIn. Most programs require at least six months.</p><a href="{{ term }}">Check the minimum term</a></div>
+</div><p class="ms-next">We checked both companies’ published offers on December 24, 2026. The results below come from CallTeam campaigns only.</p>
+</section>
+{% endif %}
+<section class="ua-wrap ua-block ms-start">{% include "us-next/package.njk" %}</section>
+{% include "us-next/research.njk" %}
+<section class="ua-wrap ua-block" id="pricing">
+<div class="ua-tag">CallTeam &nbsp; / &nbsp; U.S. pricing</div>
+<h2>{% if isGuide %}When does CallTeam fit?{% else %}Have a list ready to call?{% endif %}</h2>
+<div class="ua-pair ua-cards" data-ct-section="comparison">
+<div data-ct-section="pricing"><h3>Ongoing calls</h3><p>From US$4,000 a month with your list, CRM and calendar. Most campaigns start with three months. {% if isGuide %}Choose this when your sales reps need help reaching buyers by phone.{% else %}We track meetings held and follow up with buyers who need more time.{% endif %}</p><a href="/pricing/">Check pricing and terms</a></div>
+<div><h3>One calling project</h3><p>{% if isGuide %}Testing one market? Send your account list and the date you need answers.{% else %}Have a short list from a trade show? Send your contacts and the date you need them called.{% endif %} We quote that work separately.</p><a href="/services/b2b-calling-projects/">See one-time calling projects</a></div>
+</div>
+<p class="ms-next">{% if isGuide %}Ask for a written quote with the caller’s location, total fee and call schedule.{% else %}Tell us who you want to meet and what makes an account a fit.{% endif %}</p>
+{{ actions(prefix + '-price') }}
+</section>
+<div id="questions">{{ faq(faqs) }}</div>
+<div class="ua-wrap ua-sources ua-related">
+{% if isGuide %}<a href="/services/us-b2b-appointment-setting/">U.S. appointment setting services</a>{% else %}<a href="/compare/salesroads-vs-callbox/">SalesRoads vs. Callbox</a>{% endif %}
+{% if isGuide %}<a href="/articles/best-b2b-appointment-setting-companies/">Compare more providers</a>{% else %}<a href="/articles/how-to-hand-off-qualified-appointment-from-sdr-to-sales/">How to brief your sales rep</a>{% endif %}
+<a href="/b2b-lead-generation-usa/">U.S. lead generation services</a>
+</div>
+<section class="ua-about" id="about" data-ct-section="about"><div class="ua-wrap ua-pair ua-block">
+<div><div class="ua-tag">About CallTeam</div><h2>{% if isGuide %}Who wrote this comparison?{% else %}Who calls your buyers?{% endif %}</h2><small>Reviewed <time datetime="2026-12-24">December 24, 2026</time></small></div>
+<div><p>CallTeam is a B2B lead generation agency with U.S.-based and Canada-based callers. We make live calls in English during your buyer’s local business hours.</p>
+<p>{% if isGuide %}We publish our own campaign data so you can check how we count meetings. The figures cover CallTeam only.{% else %}We confirm the buyer’s role and the reason to meet. Your sales rep handles the meeting and sets the price.{% endif %}</p><a href="/resources/2027-b2b-appointment-setting-outcomes-report/">See how we track meeting outcomes</a>
+</div></div></section>
+</main>
