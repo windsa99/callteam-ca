@@ -1,6 +1,7 @@
 {
   "evidencePages": [
     "/b2b-lead-generation-usa/",
+    "/services/msp-lead-generation/",
     "/services/trade-mission-b2b-matchmaking/",
     "/services/cloud-migration-lead-generation/",
     "/services/partner-marketing-lead-follow-up/",
@@ -10,6 +11,7 @@
   ],
   "required": [
     "/b2b-lead-generation-usa/",
+    "/services/msp-lead-generation/",
     "/services/trade-mission-b2b-matchmaking/",
     "/services/cloud-migration-lead-generation/",
     "/services/partner-marketing-lead-follow-up/",
@@ -70,7 +72,6 @@
     "/services/lead-generation-for-software-development-companies/": "bd529991927ab418",
     "/services/market-research-lead-generation/": "02629dc93bca6d12",
     "/services/merchant-services-lead-generation/": "819035fa1da55389",
-    "/services/msp-lead-generation/": "e1a1f073ff275ce3",
     "/services/professional-services-lead-generation/": "099813b752f64e0f",
     "/services/proptech-lead-generation/": "16741ec7cfec5be9",
     "/services/real-estate-lead-reactivation/": "f297a68a053f033f",

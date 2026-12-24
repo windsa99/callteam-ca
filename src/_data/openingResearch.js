@@ -139,4 +139,8 @@ add('/articles/best-b2b-cold-calling-companies-usa/',us,
   '52 booking calls came on a later attempt. Ask who tracks callbacks.');
 add('/articles/best-b2b-lead-generation-companies-usa/',solo,
   'one caller logged '+e.flags+' calls marked booked from '+e.solo+' U.S. dials. Sales outcomes run through December 12, 2026.');
+add('/services/msp-lead-generation/',us,
+  'an IT disaster recovery provider booked 22 meetings in its first six months. The team reported 60–70% attendance.');
+add('/resources/best-msp-lead-generation-companies/',solo,
+  'one U.S. campaign logged '+e.flags+' calls as booked. The team confirmed '+e.held+' meetings held by December 12, 2026.');
 module.exports = facts;

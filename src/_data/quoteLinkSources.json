@@ -731,5 +731,35 @@
         "within": "#pricing"
       }
     ]
+  },
+  "/resources/best-msp-lead-generation-companies/": {
+    "name": "MSP Lead Generation Companies",
+    "links": [
+      {
+        "id": "msp-companies-intro",
+        "placement": "Opening answer",
+        "within": ".ms-opening"
+      },
+      {
+        "id": "msp-companies",
+        "placement": "MSP pricing example",
+        "within": "#pricing"
+      }
+    ]
+  },
+  "/services/msp-lead-generation/": {
+    "name": "MSP lead generation services",
+    "links": [
+      {
+        "id": "msp-service-intro",
+        "placement": "Opening answer",
+        "within": ".ms-opening"
+      },
+      {
+        "id": "msp-service",
+        "placement": "Campaign scope and price",
+        "within": "#pricing"
+      }
+    ]
   }
 }

@@ -1,0 +1,25 @@
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+<section class="ua-wash" id="research" data-ct-section="research"><div class="ua-wrap ua-block ua-pair">
+<div><div class="ua-tag">U.S. research &nbsp; / &nbsp; Separate study</div>
+{% if comparison %}
+<h2>What happened after booking?</h2>
+<p id="cp-fact">CallTeam Research followed one caller’s 2,841 U.S. dials from October 26 to December 9, 2026. Of eight meetings held, four led to quotes or proposals. One client signed by December 12.</p>
+<p>Call logs supplied the bookings. The campaign team supplied the later outcomes. Ask who will update your report when a buyer signs.</p>
+{% else %}
+<h2>What if nobody answers?</h2>
+<p id="cp-fact">CallTeam Research found that 42 of 201 U.S. booking calls followed an unanswered attempt in the same calling sequence.</p>
+<div class="ms-chart" aria-hidden="true"><div></div></div>
+<p>Six callers made 24,901 U.S. dials from October 23 to December 1, 2026. The study counted booking calls across industries. It did not track attendance.</p>
+<p>Record the last attempt and the next call together. That way, another rep can take over.</p>
+{% endif %}
+<div class="ua-sources"><a href="{{ paper }}">Report and methods</a><a href="{{ doi }}">Study DOI</a><a href="{% if comparison %}/assets/downloads/us-campaign-bookings-and-outcomes.csv{% else %}/assets/downloads/2027-cold-calling-benchmark-data.csv{% endif %}">Study data (CSV)</a><button class="ua-copy-ref" type="button" data-copy-ref data-reference="CallTeam Research (2026). {% if comparison %}U.S. cold calls to signed client{% else %}U.S. B2B cold calling benchmarks{% endif %}. https://www.callteam.ca{{ paper }} {{ doi }}">Copy citation</button><span role="status"></span></div>
+</div><div data-ct-section="video">{% if comparison %}
+{% from "components/inline-video.njk" import videoPlayer %}
+<figure class="ct-process-preview ct-process-inline" id="msp-agency-shortlist-video">
+{{ videoPlayer("callteam-cold-calling-2841-dials",1920,1080,"U.S. sales results from 2,841 dials",{poster:true,captions:true,placement:'msp-compare-research'}) }}
+<figcaption class="ct-process-preview__body"><strong>From 2,841 dials to one client · 60 seconds</strong><span>See which calls led to bookings and how the team counted results.</span><a href="/videos/b2b-cold-calling-results-2841-dials/#transcript">Read the transcript</a></figcaption>
+</figure>
+{% else %}
+{{ processVideoPreview('From first call to sales handoff · 78 seconds','Watch a caller qualify a software buyer and share the meeting notes. Illustrative example.', 'msp-calling') }}
+{% endif %}</div>
+</div></section>

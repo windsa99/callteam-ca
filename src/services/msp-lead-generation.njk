@@ -1,13 +1,92 @@
 ---
 layout: layouts/base.njk
 permalink: "/services/msp-lead-generation/"
-title: "MSP Lead Generation Services"
-seoTitle: "MSP Lead Generation Services | Managed IT Appointments | CallTeam"
-description: "Get managed IT sales appointments with CallTeam. Try the free MSP callback planner for buyers under contract, then see campaign scope, pricing and results."
 canonicalUrl: "https://www.callteam.ca/services/msp-lead-generation/"
-modified: "2026-12-04"
-pageStyles: ["/assets/css/commercial-services.css", "/assets/css/msp-callback.css"]
-pageScripts: ["/assets/js/msp-callback-planner.js"]
+title: "MSP lead generation services that reach buyers before renewal"
+seoTitle: "MSP Lead Generation & Appointment Setting for U.S. Buyers"
+description: "Live callers in the U.S. and Canada reach IT buyers in your territory, track contract reviews and book MSP sales meetings. From US$4,000/month with your list."
+contentLanguage: "en-US"
+modified: "2026-12-24"
+buyerEvidence: true
+plainServiceLinks: true
+usRefresh: true
+commercialByline: false
+pageStyles: ["/assets/css/commercial-proof.css", "/assets/css/process-video-preview.css", "/assets/css/us-refresh.css", "/assets/css/msp-us.css"]
+pageScripts: ["/assets/js/us-refresh.js", "/assets/js/msp-us.js"]
+quickAnswer: "CallTeam books sales meetings for managed service providers. Our live callers in the U.S. and Canada work in your buyers’ time zones. We follow up before IT contracts renew."
+faqs:
+  - question: "Can you call our own list of local businesses?"
+    answer: "Yes. Send us the companies, locations, contacts and accounts to exclude. We can also quote a new list by ZIP code, industry and company size."
+  - question: "Do your callers work in U.S. time zones?"
+    answer: "Yes. We schedule calls during business hours in Eastern, Central, Mountain and Pacific time. Need a U.S.-based caller? We confirm availability in your quote."
+  - question: "How do you verify an IT contract renewal date?"
+    answer: "We ask when the buyer reviews support and when the contract ends. We record confirmed dates. If the timing is unclear, we agree on a callback."
+  - question: "Can you book meetings for co-managed IT?"
+    answer: "Yes. We ask the IT lead where they need help. That might mean weekend coverage or backup testing. Your technical team confirms the scope."
+  - question: "What if a buyer misses the meeting?"
+    answer: "We log the missed meeting and follow up to find a new time. Your team can see the original booking and whether a conversation took place."
+  - question: "Do you guarantee new managed IT contracts?"
+    answer: "No. Our fee covers prospecting, follow-up and appointment setting. Your team runs discovery, sets the price and closes the agreement."
 ---
-{% set service = verticalServices.msp %}
-{% include "commercial/vertical-page.njk" %}
+{% set comparison = false %}
+{% set prefix = 'msp-service' %}
+{% from "us-refresh/common.njk" import actions, faq with context %}
+{% set paper = '/resources/cold-call-to-signed-client-study/' if comparison else '/resources/b2b-cold-calling-report/' %}
+{% set doi = 'https://doi.org/10.5281/zenodo.25132839' if comparison else 'https://doi.org/10.5281/zenodo.24895572' %}
+{% include "msp/schema.njk" %}
+<main class="ua-page ms-page" id="msp-services">
+{% include "msp/intro.njk" %}
+<nav class="ua-wrap ua-links" aria-label="On this page"><a href="#included">Full package</a><a href="#scope">Target accounts</a><a href="#qualification">Sales handoff</a><a href="#proof">IT results</a><a href="#pricing">Pricing</a><a href="#questions">FAQs</a></nav>
+
+<section class="ua-wrap ua-block ms-start">{% include "msp/package.njk" %}</section>
+<section class="ua-wrap ua-block" id="scope">
+<div class="ua-tag" id="conversations">MSP appointment setting</div>
+<h2>Which businesses should we call?</h2>
+<p>Start with companies your technicians can reach. A Chicago MSP might target manufacturers with 50 to 200 employees within an hour’s drive.</p>
+<div class="ua-steps">
+<div><span>01 &nbsp; Territory</span><h3>Can you cover the site?</h3><p>You set the ZIP codes, number of users and onsite limits. We check each location and remove current clients and open deals.</p></div>
+<div><span>02 &nbsp; IT support</span><h3>Who handles problems?</h3><p>For fully managed IT, we ask who chooses the provider. For co-managed IT, we ask the in-house lead where the team needs backup.</p></div>
+<div><span>03 &nbsp; Timing</span><h3>When do they choose?</h3><p>We ask when the buyer starts comparing providers. Then we agree on a date to call back.</p></div>
+</div>
+</section>
+
+<section class="ua-dark" id="qualification" data-ct-section="example"><div class="ua-wrap ua-block">
+<div class="ua-tag" id="msp-callback-planner">Example &nbsp; / &nbsp; 80-person Chicago plant</div>
+<h2 id="msp-callback-title">A callback or a meeting?</h2>
+<div class="ua-pair ua-sample">
+<div><p>The plant has IT support until 5 p.m. When a workstation fails at night, the second shift loses time.</p><blockquote>“If the line stops at 7 p.m., who can your shift lead reach?”</blockquote></div>
+<div id="follow-through"><h3>What sales sees in the CRM</h3>
+<p>Two sites in range. The current provider stops at 5 p.m. Operations and IT review coverage in June. Finance approves the contract.</p>
+<p><strong>CallTeam will call June 8 at 10 a.m. CT.</strong> Ask whether IT wants to compare evening response times. No meeting booked yet.</p></div>
+</div>
+<div data-ct-section="evidence" id="handoff"><h3>Sample call report</h3><p>Choose an outcome to see the next step. We send an invite once the right buyer agrees on a time and topic.</p>
+<div class="ua-tabs" data-us-filters hidden role="group" aria-label="Show call outcomes">{% for a in [['all','All calls'],['callback','Call back'],['meeting','Booked'],['exclude','Outside area']] %}<button type="button" data-show="{{ a[0] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ a[1] }}</button>{% endfor %}</div>
+<table class="ua-table" aria-label="Illustrative MSP call report"><thead><tr><th scope="col">Account</th><th scope="col">Buyer</th><th scope="col">Status</th><th scope="col">Next action</th></tr></thead><tbody>
+<tr data-group="callback"><th scope="row">Chicago plant</th><td data-k="Buyer">Operations director</td><td data-k="Status">Callback agreed</td><td data-k="Next action">Call June 8 at 10 a.m. CT about after-hours support.</td></tr>
+<tr data-group="meeting"><th scope="row">Denver clinic</th><td data-k="Buyer">IT manager</td><td data-k="Status">Meeting booked</td><td data-k="Next action">Meet May 4 at 2 p.m. MT to discuss backup testing.</td></tr>
+<tr data-group="exclude"><th scope="row">Boston retailer</th><td data-k="Buyer">Owner</td><td data-k="Status">Outside territory</td><td data-k="Next action">Exclude both sites from local support outreach.</td></tr>
+</tbody></table>
+<div class="ua-sources"><a href="/assets/downloads/msp-sales-handoff-sample.csv" download>Download all three examples (CSV)</a><a href="/resources/qualified-msp-sales-meeting/">What counts as a qualified MSP meeting?</a></div>
+</div></div></section>
+
+<section class="ua-wrap ua-block" id="proof"><div class="ua-tag">Two separate IT campaigns</div>
+<h2>What did the calls produce?</h2>
+<div class="ua-pair ua-cards ms-results">
+<div><h3>IT disaster recovery</h3><div class="ms-count"><b>22</b><span>meetings booked in six months</span></div>
+<p>Callers asked which systems had to come back first after an outage. The team reported a 60–70% show rate. Exact attendance and signed contracts are unknown.</p><a href="/case-studies/it-disaster-recovery-appointment-setting/">See the recovery campaign</a></div>
+<div><h3>Manufacturing cybersecurity</h3><div class="ms-count"><b>3 of 9</b><span>bookings became sales opportunities</span></div>
+<div class="ms-blocks" aria-hidden="true">{% for n in range(9) %}<span{% if n<3 %} class="filled"{% endif %}></span>{% endfor %}</div>
+<p>In 90 days, one buyer was considering a switch. Two others needed more follow-up.</p><a href="/case-studies/manufacturing-cybersecurity-appointment-setting/">See the cybersecurity campaign</a></div>
+</div></section>
+{% include "msp/research.njk" %}
+<section class="ua-wrap ua-block" id="pricing">
+<div class="ua-tag" id="investment">U.S. pricing &nbsp; / &nbsp; Managed IT</div>
+<h2>Monthly campaign or one project?</h2>
+<div class="ua-pair ua-cards" id="fit" data-ct-section="comparison">
+<div data-ct-section="pricing"><h3>Managed calling</h3><p>From US$4,000 a month with your list. We track review dates across your territory. You take the meetings and tell us which buyers moved forward.</p><a href="/pricing/">See pricing and terms</a></div>
+<div><h3>One territory, fixed project</h3><p>Already know which contracts are up for renewal? Get a quote for that list. We agree on call attempts, follow-up dates and who takes over afterward.</p><a href="/services/b2b-calling-projects/">See one-time calling projects</a></div>
+</div>
+<div id="launch"><p class="ms-next">Tell us your service area, ideal client size and the first problem you want to discuss.</p>{{ actions('msp-service-price') }}</div>
+</section>
+{% include "msp/close.njk" %}
+</main>

@@ -1,0 +1,35 @@
+<section class="ua-wrap ua-top ms-opening" data-ct-section="hero">
+<div class="ua-copy">
+<div class="ua-tag">{% if comparison %}U.S. buyer’s guide &nbsp; / &nbsp; 2027{% else %}Managed IT &nbsp; / &nbsp; U.S. sales{% endif %}</div>
+<h1>{{ title }}</h1>
+<p class="ua-lead" data-ct-section="answer">{{ quickAnswer }}</p>
+{% if comparison %}<p class="ua-fee">CallTeam <a href="#included">from US$4,000/month</a> with your list.</p>
+{% else %}<p class="ua-fee"><a href="#included">From US$4,000/month</a> with your list.</p>{% endif %}
+{{ actions(prefix + '-opening') }}
+{% if comparison %}<a class="ua-jump" id="msp-shortlist-choice" href="#compare">Compare prices and meeting rules</a>{% else %}<a class="ua-jump" href="#qualification">See a sample sales handoff</a>{% endif %}
+</div>
+{% if comparison %}
+<figure class="ua-proof" data-ct-section="proof">
+<div class="ua-stamp">One U.S. campaign &nbsp; / &nbsp; B2B sales</div>
+<h2>How many buyers showed up?</h2>
+{{ bar('Calls marked booked',10,100) }}{{ bar('Meetings held',8,80) }}{{ bar('Quotes or proposals',4,40) }}{{ bar('Client signed',1,10) }}
+<figcaption>{% include "components/opening-research.njk" %}<small>One caller · 2,841 U.S. dials · General B2B campaign</small></figcaption>
+</figure>
+{% else %}
+<figure class="ua-proof ms-calendar" data-ct-section="proof">
+<div class="ua-stamp">Sample callback &nbsp; / &nbsp; Chicago, IL</div>
+<h2>“We renew in September.”</h2>
+<ol class="ms-track">
+<li><strong>March</strong><span>The plant needs help after 5 p.m. Its IT provider covers business hours.</span></li>
+<li><strong>June 8</strong><span><b>Call at 10 a.m. CT.</b> The operations director wants IT on the call.</span></li>
+<li><strong>September</strong><span>Renewal month. The shortlist may already be closed.</span></li>
+</ol>
+<figcaption><div class="ms-caption">Related IT campaign &nbsp; / &nbsp; Actual results</div>{% include "components/opening-research.njk" %}<a class="ms-ref" href="/case-studies/it-disaster-recovery-appointment-setting/">Read the IT case study</a></figcaption>
+</figure>
+{% endif %}
+</section>
+<aside class="ua-case"><div class="ua-wrap ua-case-grid">
+<div class="ua-brand"><img src="/assets/images/experience/bellwether.jpg" width="153" alt="Bellwether Technologies"></div>
+<div class="ua-result"><span>Separate campaign · Communications</span><strong>27+ new clients</strong>in 12 months</div>
+<div><blockquote>“We could count on CallTeam to get us meetings while there was still time to win the work.”</blockquote><a href="{{ bellwetherTestimonial.permalink }}">Ferd Longo, VP, Bellwether Technologies</a></div>
+</div></aside>

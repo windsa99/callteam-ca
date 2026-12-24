@@ -44,13 +44,6 @@
     "copy": "Tell us who you want to reach and whether you have a prospect list. Compare the monthly calling fee, research costs and follow-up with the other quotes on your shortlist.",
     "paired": true
   },
-  "/resources/best-msp-lead-generation-companies/": {
-    "id": "msp-companies",
-    "name": "MSP Lead Generation Companies",
-    "placement": "MSP pricing example",
-    "heading": "What would it cost to reach local IT buyers?",
-    "copy": "Tell us your service area and ideal client size. We’ll price the outreach and define what qualifies an MSP meeting."
-  },
   "/b2b-lead-generation-canada/": {
     "id": "canada-budget",
     "name": "Canadian Lead Generation",
