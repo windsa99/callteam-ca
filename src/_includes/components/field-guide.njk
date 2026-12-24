@@ -1,0 +1,90 @@
+{% from "components/process-video-preview.njk" import processVideoWatch %}
+{% macro actions(place) %}
+<div class="fg-actions lp-actions" id="guide-{{ place }}">
+<a class="{% if place == 'end' %}btn-light{% else %}btn-primary{% endif %}" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener" data-booking-placement="guide-{{ fieldGuide }}-{{ place }}">{% if place == 'end' %}Book a Free Call{% else %}Book a call{% endif %}</a>
+<a href="/b2b-appointment-setting-quote/#quote-builder" aria-label="Get a written quote">Get a quote</a>
+</div>
+{% endmacro %}
+<main id="ct-guide">
+<article class="article-page">
+<div class="fg-hero fg-width">
+<div class="fg-intro">
+<p class="fg-label"><a href="{{ libraryParent.url }}">Guides</a> &nbsp; / &nbsp; {{ category }}</p>
+<h1>{{ title }}</h1>
+<p class="fg-answer">{{ quickAnswer }}</p>
+<div class="article-byline"><span>Written by <a href="{{ articleAuthor.url }}" rel="author">{{ articleAuthor.name }}</a></span> <span>Published by <a href="/">CallTeam</a></span></div>
+{{ actions('start') }}
+<aside class="fg-result" aria-label="Related CallTeam client result">
+{% if fieldGuide == 'bids' %}<img src="/assets/images/experience/csn-collision.png" alt="CSN Collision" width="86" height="42">
+<p>In collision repair, <a href="{{ relatedCaseStudy.url }}">CSN Fort Saskatchewan added two clients</a> who brought in four jobs in total.</p>
+{% elif fieldGuide == 'rfp' %}<img src="/assets/images/experience/bellwether.jpg" alt="Bellwether Technologies" width="98" height="42">
+<p><a href="{{ relatedCaseStudy.url }}">Bellwether won 27+ clients in 12 months</a> for phone town halls, texting and polling.</p>
+{% else %}<p>In a separate CallTeam campaign, <a href="{{ relatedCaseStudy.url }}">a payments platform closed 3 deals from 15 qualified demos</a> in 90 days.</p>
+{% endif %}
+</aside>
+</div>
+<figure class="fg-panel" id="evidence" data-ct-section="proof">
+{% if fieldGuide == 'bids' %}
+<p class="fg-label">Four contractors &nbsp; / &nbsp; Bid invitations</p>
+<h2>What gets you on the invite list?</h2>
+{% for name, fact in [['KBE Building','KBE considers prequalified firms for projects that fit their work.'],['Wolverine','Estimators look at what you can do and where you work.'],['ENG Contracting','Email invitations go to firms that match the trade and region.'],['XCEL','Applying alone guarantees neither an invitation nor a job.']] %}
+<div class="fg-gc"><span aria-hidden="true">0{{ loop.index }}</span><div><a href="{{ sources[loop.index0].url }}">{{ name }}</a><p>{{ fact }}</p></div></div>
+{% endfor %}
+<figcaption>Each contractor’s name links to its own instructions.</figcaption>
+{% elif fieldGuide == 'rfp' %}
+<p class="fg-label">CanadaBuys &nbsp; / &nbsp; Contract history</p>
+<h2>One contract.<br>Two end dates.</h2>
+<p class="fg-ref">QD003-197452/001/KIN · Bell Canada</p>
+{% for code,term,expiry in [['008','60','2024'],['009','72','2025']] %}
+<div class="fg-term"><div><a href="{{ sources[loop.index0].url }}">Amendment {{ code }}</a><strong>{{ term }} months</strong></div><div class="fg-track" aria-hidden="true"><i style="width:{% if loop.first %}83.333333{% else %}100{% endif %}%"></i></div><p>Listed expiry · March 31, {{ expiry }}</p></div>
+{% endfor %}
+<div class="fg-delta"><b>12</b> months apart</div>
+<figcaption>Both records start March 7, 2019. Bars show the published terms. These are historical records.</figcaption>
+{% else %}
+<p class="fg-label">Eggs Up Grill &nbsp; / &nbsp; POS selection</p>
+<h2>Who chose to switch?</h2>
+<p class="fg-big">22 <span>of 24</span></p>
+<p>original franchisees chose Toast when the switch was optional.</p>
+<div class="fg-dots" aria-hidden="true">{% for n in range(0,24) %}<i{% if n >= 22 %} class="fg-empty"{% endif %}></i>{% endfor %}</div>
+<div class="fg-pair"><div><b>6</b>franchise partners tested systems</div><div><b>2</b>POS providers compared</div></div>
+<figcaption>New restaurants had to use Toast. <a href="{{ sources[0].url }}">Source · Toast customer story</a></figcaption>
+{% endif %}
+</figure></div>
+<nav class="fg-index" aria-label="In this guide"><div class="fg-width"><a href="#article-body">Guide</a><a href="#next-step">Examples</a><a href="#client-results">Results</a><a href="#faq">FAQ</a><a href="#references">Sources</a></div></nav>
+<section class="fg-width fg-layout" id="article-body">
+<div class="article-content">{{ content | safe }}</div>
+<aside class="fg-aside"><div>
+<p class="fg-label">For your next call</p>
+<h3>{{ relatedService.title }}</h3>
+<p>{{ relatedService.text }}</p>
+<a href="{{ relatedService.url }}">Explore the service</a>
+<hr><a href="{{ readNext[0].url }}">{{ readNext[0].title }}</a>
+</div></aside>
+</section>
+<section class="fg-story" id="client-results" data-ct-section="proof"><div class="fg-width">
+<div><p class="fg-label">CallTeam case study</p><h2>{{ relatedCaseStudy.title }}</h2>
+<div class="fg-stats">
+{% if fieldGuide == 'bids' %}<div><b>2</b>new clients</div><div><b>4</b>repair jobs total</div>
+{% elif fieldGuide == 'rfp' %}<div><b>27+</b>new clients</div><div><b>12</b>months</div>
+{% else %}<div><b>15</b>qualified demos</div><div><b>3</b>closed deals</div><div><b>20%</b>demo to deal</div>{% endif %}
+</div><p>{{ relatedCaseStudy.text }}</p>
+<a href="{{ relatedCaseStudy.url }}">Read the case study</a></div>
+<figure class="fg-quote">
+{% if client.logo %}<img src="/assets/images/experience/{{ client.logo }}" alt="{{ client.company }}" width="135" height="56">{% endif %}
+<p class="fg-label">{{ client.sector }}</p>
+<blockquote>“{{ client.words }}”</blockquote>
+<figcaption>{{ client.person }}<br>{{ client.company }}</figcaption>
+<a href="{{ client.url }}">Read the client review</a>
+</figure></div></section>
+<div class="fg-width fg-final"><section id="faq"><h2>Common questions</h2>
+{% for f in faqs %}<details><summary>{{ f.question }}</summary><p>{{ f.answer }}</p></details>{% endfor %}
+</section>
+<section class="fg-about" id="about-callteam"><p class="fg-label">About CallTeam</p><h2>{{ callTeamTakeHeading }}</h2><p>{{ callTeamTakeA }}</p><p>{{ callTeamTakeB }}</p><p>{{ reportingNote }}</p>
+<div id="calling-demo">{{ processVideoWatch("Watch our calling process · 78 seconds", "guide-" + fieldGuide) }}</div>
+<a href="{{ relatedService.url }}">{{ relatedService.title }}</a>
+<a href="/about/">Meet CallTeam</a></section></div>
+<section class="cta-band"><div class="fg-width"><h2>{{ closing }}</h2>{{ actions('end') }}</div></section>
+<div class="fg-width fg-final fg-links"><section id="references"><h2>Sources</h2>
+{% for ref in sources %}<a href="{{ ref.url }}">{{ ref.name }}</a>{% endfor %}</section>
+<section><h2>Further reading</h2>{% for link in readNext %}<a href="{{ link.url }}">{{ link.title }}</a>{% endfor %}</section></div>
+</article></main>

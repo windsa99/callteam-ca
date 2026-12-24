@@ -37,6 +37,10 @@ const sections = {
 };
 
 const industrySlugs = [
+  "subcontractor-bid-list-no-invitations",
+  "find-expiring-call-centre-contracts",
+  "who-chooses-restaurant-franchise-pos",
+
   "erp-lead-generation-outbound-sales-playbook",
   "corporate-training-lead-generation-playbook",
   "facilities-services-lead-generation-playbook",
@@ -175,6 +179,10 @@ function hasTrack(slug, track) {
 }
 
 function industryGroupFor(slug) {
+  if (slug === "subcontractor-bid-list-no-invitations") return "operations-logistics";
+  if (slug === "find-expiring-call-centre-contracts") return "professional-services";
+  if (slug === "who-chooses-restaurant-franchise-pos") return "commerce-workforce";
+
   if (slug === "facilities-services-lead-generation-playbook") return "operations-logistics";
   if (slug === "bpo-lead-generation-outbound-sales-playbook") return "professional-services";
   if (/banking|fintech|credit|income|payment|private-credit|accounting|finance|lending/.test(slug)) return "financial-services";

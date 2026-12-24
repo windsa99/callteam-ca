@@ -61,6 +61,11 @@ module.exports = [
     ['/cold-call-script-checker/', 'Check a script'],
     ['/resources/trade-show-exhibitor-kit/', 'Free exhibitor calling card, lead tracker and 2027 follow-up calendars']
   ]],
+  ['Industry buying decisions', [
+    ["/articles/subcontractor-bid-list-no-invitations/", "Missing bid invitations after GC approval"],
+    ["/articles/find-expiring-call-centre-contracts/", "Finding call centre contracts before an RFP"],
+    ["/articles/who-chooses-restaurant-franchise-pos/", "Who chooses a restaurant franchise POS system?"]
+  ]],
   ['Scripts and educational resources', [
     ['/resources/cold-call-scripts/', 'Cold call script library'],
     ['/resources/cold-call-scripts/hotel-sales-cold-call-script-corporate-accounts/', 'Corporate hotel sales script, buyer replies and room-night calculation'],

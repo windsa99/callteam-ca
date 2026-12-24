@@ -1,0 +1,4 @@
+<section class="fg-choose" id="next-step" aria-label="Choose an example">
+<h3>{{ cardsHeading }}</h3>
+{% for card in cards %}<details{% if loop.first %} open{% endif %}><summary>{{ card.title }}</summary><p>{{ card.text }}</p></details>
+{% endfor %}</section>

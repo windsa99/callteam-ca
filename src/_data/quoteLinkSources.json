@@ -1,4 +1,49 @@
 {
+  "/articles/subcontractor-bid-list-no-invitations/": {
+    "name": "Why am I on a contractor’s bid list but getting no invitations?",
+    "links": [
+      {
+        "id": "guide-bids-start",
+        "placement": "Opening answer",
+        "within": "#guide-start"
+      },
+      {
+        "id": "guide-bids-end",
+        "placement": "Closing invitation",
+        "within": "#guide-end"
+      }
+    ]
+  },
+  "/articles/find-expiring-call-centre-contracts/": {
+    "name": "How can a BPO find expiring call centre contracts before an RFP?",
+    "links": [
+      {
+        "id": "guide-rfp-start",
+        "placement": "Opening answer",
+        "within": "#guide-start"
+      },
+      {
+        "id": "guide-rfp-end",
+        "placement": "Closing invitation",
+        "within": "#guide-end"
+      }
+    ]
+  },
+  "/articles/who-chooses-restaurant-franchise-pos/": {
+    "name": "Who chooses the POS system for a restaurant franchise?",
+    "links": [
+      {
+        "id": "guide-pos-start",
+        "placement": "Opening answer",
+        "within": "#guide-start"
+      },
+      {
+        "id": "guide-pos-end",
+        "placement": "Closing invitation",
+        "within": "#guide-end"
+      }
+    ]
+  },
   "/research/": {
     "name": "CallTeam Research",
     "links": [
