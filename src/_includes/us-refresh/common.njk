@@ -1,0 +1,75 @@
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% macro actions(place) %}
+<div class="ua-actions"><a href="https://calendly.com/hello-callteam/new-meeting" data-booking-placement="{{ place }}" target="_blank" rel="noopener">Book a call</a><a href="/b2b-appointment-setting-quote/#quote-builder">Get a written quote</a></div>
+{% endmacro %}
+{% macro bar(label,count,percent) %}
+<div class="ua-bar"><div><span>{{ label }}</span><strong>{{ count }}</strong></div><div class="ua-track" aria-hidden="true"><i style="width:{{ percent }}%"></i></div></div>
+{% endmacro %}
+{% macro opening(kind) %}
+<section class="ua-wrap ua-top usg-hero" data-ct-section="hero">
+ <div class="ua-copy">
+ <div class="ua-tag">{% if kind=='service' %}United States &nbsp; / &nbsp; Outbound sales{% else %}U.S. buyer’s guide &nbsp; / &nbsp; 2027{% endif %}</div>
+ <h1>{{ title }}</h1>
+ <p class="ua-lead" data-ct-section="answer">{{ quickAnswer }}</p>
+ {% if kind=='service' %}<div class="ua-fee"><strong>From US$4,000/month</strong> with a call-ready list.</div>
+ {% else %}<div class="ua-fee">CallTeam from <strong>US$4,000/month</strong> with your list.</div>{% endif %}
+ {{ actions(kind+'-us-intro') }}
+ {% if kind!='service' %}<a class="ua-jump" href="#{% if kind=='cold' %}us-calling-table{% else %}us-agency-quick-comparison-title{% endif %}">Compare all six providers</a>{% else %}<a class="ua-jump" href="#sales-handoff">See a sample meeting handoff</a>{% endif %}
+ </div>
+ <figure class="ua-proof" data-ct-section="proof">
+ {% if kind=='service' %}
+ <div class="ua-stamp">U.S. campaign &nbsp; / &nbsp; 1 client signed</div>
+ <h2 id="usg-proof-title">What happened after 2,841 calls?</h2>
+ {{ bar("Calls marked booked",10,100) }}{{ bar("Meetings held",8,80) }}{{ bar("Opportunities quoted",4,40) }}{{ bar("Client signed",1,10) }}
+ {% elif kind=='cold' %}
+ <div class="ua-stamp">U.S. study &nbsp; / &nbsp; Six callers</div>
+ <h2>What if nobody answers?</h2>
+ <div class="ua-big">42 <span>of 201</span></div>
+ <p>booking calls came after an earlier attempt went unanswered.</p>
+ <div class="ua-dots" aria-hidden="true">{% for i in range(201) %}<i{% if i<42 %} class="ua-hot"{% endif %}></i>{% endfor %}</div>
+ {% else %}
+ <div class="ua-stamp">U.S. campaign &nbsp; / &nbsp; 1 client signed</div>
+ <h2>Did the meetings turn into proposals?</h2>
+ <div class="ua-big">4 <span>out of 8</span></div>
+ <p>meetings led to a quote or proposal. One buyer signed.</p>
+ <div class="ua-seats" aria-hidden="true">{% for i in range(8) %}<i{% if i<4 %} class="ua-hot"{% endif %}></i>{% endfor %}</div>
+ {% endif %}
+ <figcaption>{% include "components/opening-research.njk" %}
+ <small>{% if kind=='cold' %}24,901 dials · Oct 23 to Dec 1, 2026{% else %}One caller · Oct 26 to Dec 9, 2026. The campaign team reported outcomes after booking.{% endif %}</small></figcaption>
+ </figure>
+</section>
+{% if kind!='service' %}
+<div class="ua-wrap ua-article-credit"><div class="article-byline">{% if showAuthorByline != false %}<span>Written by <a href="{{ articleAuthor.url }}" rel="author">{{ articleAuthor.name }}</a></span>{% endif %}<span>Published by <a href="/">CallTeam</a></span><span>Updated <time datetime="{{ modified }}">December 24, 2026</time></span></div><p>CallTeam sells one of the six services. The research covers our calls only.</p></div>
+{% endif %}
+<aside class="ua-case"><div class="ua-wrap ua-case-grid">
+ <div class="ua-brand"><img src="/assets/images/experience/mainstreet.png" width="185" alt="Mainstreet Research"></div>
+ <div class="ua-result"><span>Separate client campaign</span><strong>4+ research deals</strong>in 90 days</div>
+ <div><blockquote>“CallTeam helped us win new research projects. I was impressed with the quality of their work, and I’d recommend them.”</blockquote><a href="/case-studies/mainstreet-research-lead-generation/#client-testimonial">Quito Maggi, President &amp; CEO, Mainstreet Research</a></div>
+</div></aside>
+{% endmacro %}
+{% macro method(kind) %}
+{% set isCold = kind=='cold' %}
+{% set src = '/resources/b2b-cold-calling-report/' if isCold else '/resources/cold-call-to-signed-client-study/' %}
+{% set doi = 'https://doi.org/10.5281/zenodo.24895572' if isCold else 'https://doi.org/10.5281/zenodo.25132839' %}
+<section class="ua-wash" id="research" data-ct-section="research"><div class="ua-wrap ua-block ua-pair">
+<div><div class="ua-tag">Field notes</div><h2>{% if isCold %}Who owns the second call?{% elif kind=='service' %}Where the numbers came from{% else %}What did sales confirm?{% endif %}</h2>
+{% if isCold %}<p id="cp-fact">CallTeam Research counted 52 booking calls on a later observed attempt between October 23 and December 1, 2026. Of those, 42 followed an unanswered call in the same sequence.</p>
+<p>Ask to see the last attempt and the next agreed action on the same record. The study counted calls marked booked. It did not measure attendance.</p>
+{% else %}<p id="cp-fact">CallTeam Research tracked 2,841 U.S. dials by one caller from October 26 to December 9, 2026. The log showed 10 calls marked booked. The team reported 8 meetings held, 4 quoted opportunities and 1 signed client through December 12.</p>
+<p>The four qualified opportunities and the four quotes refer to the same buyers. Ask your rep to update each meeting record when the buyer takes the next step.</p>
+{% endif %}
+<div class="ua-sources"><a href="{{ src }}">Study and methods</a><a href="{{ doi }}">DOI</a><a href="{% if isCold %}/assets/downloads/2027-cold-calling-benchmark-data.csv{% else %}https://zenodo.org/records/25132839/files/callteam-dial-to-client-funnel-v1.0.0.csv?download=1{% endif %}">Source CSV</a><button class="ua-copy-ref" type="button" data-copy-ref data-reference="CallTeam Research (2026). https://www.callteam.ca{{ src }} {{ doi }}">Copy citation</button><span role="status"></span></div></div>
+<div data-ct-section="video">{{ processVideoPreview('How a call becomes a sales meeting','Watch the 78-second process and see what a rep receives.', 'us-'+kind) }}</div>
+</div></section>
+{% endmacro %}
+{% macro faq(items) %}
+<section class="ua-wrap ua-block ua-faq" id="faq" data-ct-section="faq"><div><div class="ua-tag">Buyer questions</div><h2>Before you hire</h2></div>
+<div>{% for pair in items %}<details><summary>{{ pair.question }}</summary><p>{{ pair.answer }}</p></details>{% endfor %}</div></section>
+{% endmacro %}
+{% macro profile(kind) %}
+<section class="ua-about" id="about" data-ct-section="about"><div class="ua-wrap ua-pair ua-block"><div><div class="ua-tag">About CallTeam</div><h2>{% if kind=='service' %}Meet your calling team{% elif kind=='lead' %}Who handles your leads?{% else %}Who makes the calls?{% endif %}</h2><small>Reviewed <time datetime="2026-12-24">December 24, 2026</time></small></div>
+<div><p>CallTeam is a B2B lead generation agency with U.S.-based and Canada-based callers. Our team makes live calls in English, qualifies prospects and books meetings with U.S. decision-makers.</p>
+<p>{% if kind=='service' %}We can start with your accounts or research new ones. If a plant manager asks us to call before the next bid, our caller records the date and follows up.{% elif kind=='cold' %}A caller works your list or researches accounts, checks who makes the decision and records each response. A buyer who asks for a call next quarter stays on the callback list.{% else %}We research prospects or use your list. If a buyer wants a pricing review, we confirm who signs off and send your sales rep the reason for the meeting.{% endif %}</p>
+<p>Our callers can leave a personal voicemail or use an approved prerecorded voicemail drop. Your dashboard shows call activity and meetings. Each week, we review buyer feedback and next steps with you.</p>
+<a href="/case-studies/professional-services-appointment-setting/">Read how six meetings led to a new client</a></div></div></section>
+{% endmacro %}

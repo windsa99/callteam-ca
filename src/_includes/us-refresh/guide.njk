@@ -1,0 +1,48 @@
+{% from "us-refresh/common.njk" import opening, actions, method, faq, profile with context %}
+{% set calls = usGuide=='cold' %}
+<article class="ua-page ua-guide article-page">
+{{ opening(usGuide) }}
+<section class="ua-wrap ua-block" id="{% if calls %}us-calling-table{% else %}us-agency-quick-comparison-title{% endif %}">
+<div class="ua-tag">Provider comparison &nbsp; / &nbsp; U.S. dollars</div>
+<h2>{% if calls %}Who calls, and what does it cost?{% else %}Which agency fits the work you need?{% endif %}</h2>
+<p class="ua-narrow">{% if calls %}Start with the work you need covered. A calling subscription and a dedicated sales rep can involve different hours, data and follow-up.{% else %}If your team can close deals, look for help finding buyers. If leads already come in, check who qualifies them and keeps in touch until the buyer is ready.{% endif %}</p>
+<div class="ua-tabs" aria-label="Filter the provider comparison" role="group" data-us-filters hidden>
+<button type="button" aria-pressed="true" data-show="all">All six</button>
+<button type="button" aria-pressed="false" data-show="phone">{% if calls %}Call-first plans{% else %}Call my list{% endif %}</button>
+<button type="button" aria-pressed="false" data-show="multi">{% if calls %}Staffing options{% else %}Follow up on leads{% endif %}</button>
+<button type="button" aria-pressed="false" data-show="{{ 'rep' if calls else 'enterprise' }}">{{ 'Assigned rep' if calls else 'Scale a team' }}</button>
+</div>
+<p class="ua-micro">These filters highlight a typical use for each provider. Some offer several services.</p>
+<table class="ua-table ua-compare"><thead><tr><th scope="col">Company</th><th scope="col">{{ 'Caller location' if calls else 'Best fit' }}</th><th scope="col">Published price</th><th scope="col">{{ 'Calling and follow-up' if calls else 'Sales handoff' }}</th></tr></thead>
+<tbody>{% for v in vendors %}<tr data-group="{{ v.group }}">
+<th scope="row"><a href="{{ v.href }}">{{ v.name }}</a></th>
+<td data-k="{{ 'Callers' if calls else 'Best fit' }}">{{ v.scope }}</td><td data-k="Price">{% if loop.first %}<a href="/pricing/">{{ v.fee }}</a>{% else %}{{ v.fee }}{% endif %}</td><td data-k="{{ 'Coverage' if calls else 'Handoff' }}">{{ v.handoff }}</td></tr>
+{% endfor %}</tbody></table>
+<p class="ua-micro">Checked December 24, 2026. Each company name links to its offer. <a href="#sources-heading">Review the sources</a>.</p>
+<div class="ua-next"><strong>{% if calls %}Have a list ready?{% else %}Want to see a U.S. campaign?{% endif %}</strong><a href="/b2b-lead-generation-usa/">{{ 'See how CallTeam works your accounts' if calls else 'Review pricing and a sample CRM handoff' }}</a>{% if calls %}<a href="/us-b2b-lead-generation-campaign-example/">See a U.S. campaign example</a>{% endif %}</div>
+</section>
+<section class="ua-dark"><div class="ua-wrap ua-block"><div class="ua-tag">Buying checklist</div><h2 id="takeaways-heading">{{ cardsHeading }}</h2>
+<div class="ua-steps">{% for card in cards %}<div><span>0{{ loop.index }}</span><h3>{{ card.title }}</h3><p>{{ card.text }}</p></div>{% endfor %}</div></div></section>
+<section class="ua-wrap ua-block ua-read"><div><div class="ua-tag">Field guide</div><h2>{{ 'Questions to ask a calling company' if calls else 'How to choose an agency' }}</h2>
+<p>Open any question for examples and contract details.</p>
+<a href="{{ '/articles/best-b2b-lead-generation-companies-usa/' if calls else '/articles/best-b2b-cold-calling-companies-usa/' }}">{{ 'Compare broader lead generation services' if calls else 'Compare six cold calling companies' }}</a></div>
+<div class="ua-prose">
+{% for section in content.split('<h2>') %}{% if '</h2>' in section %}
+{% set parts=section.split('</h2>') %}
+<details{% if loop.index==2 %} open{% endif %}{% if calls %}{% if loop.index==3 %} id="us-caller-review"{% elif loop.index==6 %} id="us-calling-proof"{% elif loop.index==8 %} id="us-held"{% elif loop.index==9 %} id="us-cost"{% endif %}{% endif %}>
+<summary>{{ parts[0] | safe }}</summary><div class="ua-answer">{{ parts[1] | safe }}</div></details>
+{% endif %}{% endfor %}
+</div></section>
+{{ method(usGuide) }}
+<section class="ua-wrap ua-block" id="pricing">
+<div class="ua-tag">Working with CallTeam</div>
+<h2>{% if calls %}What’s included in a calling campaign?{% else %}What would it cost to reach your buyers?{% endif %}</h2>
+<p class="ua-narrow">{% if calls %}From US$4,000 per month with a ready list. Your caller handles outreach, voicemail, agreed callbacks, qualification and booking. We can also quote a <a href="/services/b2b-calling-projects/">one-time calling project</a>.{% else %}Managed outreach starts at US$4,000 per month with a ready list. We can price new account research separately or <a href="/services/b2b-lead-qualification/">qualify leads you already have</a>.{% endif %} Most managed programs start with three months. Ask for coverage, data and terms in writing.</p>
+{{ actions(usGuide+'-us-terms') }}</section>
+{{ faq(faqs) }}
+<section class="ua-wrap ua-references"><details><summary id="sources-heading">Sources and related reading</summary>
+<div class="ua-pair"><div><h3>Provider sources</h3><ul>{% for s in sources %}<li><a href="{{ s.url }}">{{ s.name }}</a></li>{% endfor %}</ul></div>
+<div><h3>Next steps</h3><ul><li><a href="{{ relatedService.url }}">{{ relatedService.title }}</a></li><li><a href="{{ relatedCaseStudy.url }}">{{ relatedCaseStudy.title }}</a></li>{% for r in readNext %}<li><a href="{{ r.url }}">{{ r.title }}</a></li>{% endfor %}</ul></div></div>
+</details></section>
+{{ profile(usGuide) }}
+</article>

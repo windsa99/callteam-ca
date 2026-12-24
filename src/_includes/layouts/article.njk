@@ -33,7 +33,7 @@ ogType: article
       {% endif %}
       "publisher": { "@id": "{{ site.organizationId }}" },
       "isPartOf": { "@id": "{{ site.websiteId }}" },
-      {% if fieldNote or primaryResearch or practice or choiceFinalist or fieldGuide %}"abstract": {{ quickAnswer | json | safe }},
+      {% if fieldNote or primaryResearch or practice or choiceFinalist or fieldGuide or usGuide %}"abstract": {{ quickAnswer | json | safe }},
       "citation": [{% for source in sources %}{{ source.url | json | safe }}{% if not loop.last %}, {% endif %}{% endfor %}],
       {% endif %}"articleSection": {{ (cluster or category or "B2B Sales") | json | safe }},
       "inLanguage": {{ (contentLanguage or "en") | json | safe }}{% if socialImage %},
@@ -109,7 +109,7 @@ ogType: article
 }
 </script>
 
-{% if fieldGuide %}
+{% if usGuide %}{% include "us-refresh/guide.njk" %}{% elif fieldGuide %}
 {% include "components/field-guide.njk" %}
 {% else %}
 {% if awardAnnouncement %}<nav class="breadcrumb-trail" aria-label="Breadcrumb"><div class="container"><a href="/">Home</a> / <a href="/awards/">Awards & Recognition</a> / <span>{{ canadianChoiceAward2027.programme if choiceFinalist else awards[awardKey].programme }}</span></div></nav>{% else %}<nav class="breadcrumb-trail" aria-label="Breadcrumb">

@@ -132,4 +132,11 @@ add('/services/cloud-migration-lead-generation/',us,
   "the median U.S. booking call lasted 3 minutes and 16 seconds. Use the first call to find a deadline.");
 add('/services/partner-marketing-lead-follow-up/',us,
   "42 of 201 U.S. booking calls followed an unanswered attempt. Give each callback one owner.");
+
+add('/b2b-lead-generation-usa/',solo,
+  'all '+e.qualified+' qualified buyers received a quote or proposal. Sales outcomes run through December 12, 2026.');
+add('/articles/best-b2b-cold-calling-companies-usa/',us,
+  '52 booking calls came on a later attempt. Ask who tracks callbacks.');
+add('/articles/best-b2b-lead-generation-companies-usa/',solo,
+  'one caller logged '+e.flags+' calls marked booked from '+e.solo+' U.S. dials. Sales outcomes run through December 12, 2026.');
 module.exports = facts;

@@ -12,7 +12,7 @@
         <a class="ct-footer-extension-title" href="/cold-call-script-chrome-extension/">Our free Cold Call Script Picker</a>
         {{ storeBadge("footer") }}
       </div>
-      <a class="ct-footer-recognition" href="/awards/">Internationally recognised for B2B outbound calling & appointment setting.</a>
+      <a class="ct-footer-recognition" href="/awards/">Internationally {% if usRefresh %}recognized{% else %}recognised{% endif %} for B2B outbound calling & appointment setting.</a>
       <div class="ct-footer-awards ct-footer-awards--four" aria-label="CallTeam award winners">
         {% for key, award in awards %}
         <a class="ct-footer-award{% if award.imageKind == 'programme' %} ct-footer-award--programme{% endif %}" data-award-key="{{ key }}" data-award-placement="footer" href="{{ award.url }}" aria-label="{{ award.title }} · {{ award.programme }} · {{ award.edition }}" title="{{ award.title }}">

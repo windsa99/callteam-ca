@@ -1,5 +1,6 @@
 {
   "evidencePages": [
+    "/b2b-lead-generation-usa/",
     "/services/trade-mission-b2b-matchmaking/",
     "/services/cloud-migration-lead-generation/",
     "/services/partner-marketing-lead-follow-up/",
@@ -8,6 +9,7 @@
     "/services/accounting-firm-lead-generation/"
   ],
   "required": [
+    "/b2b-lead-generation-usa/",
     "/services/trade-mission-b2b-matchmaking/",
     "/services/cloud-migration-lead-generation/",
     "/services/partner-marketing-lead-follow-up/",

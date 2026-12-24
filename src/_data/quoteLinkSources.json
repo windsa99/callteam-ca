@@ -47,75 +47,177 @@
   "/research/": {
     "name": "CallTeam Research",
     "links": [
-      {"id":"research-calling-review","placement":"Campaign review","within":"#calling-help"}
+      {
+        "id": "research-calling-review",
+        "placement": "Campaign review",
+        "within": "#calling-help"
+      }
     ]
   },
   "/services/": {
     "name": "CallTeam services",
     "links": [
-      {"id":"services-match","placement":"Service finder","within":"#service-paths"},
-      {"id":"services-rates","placement":"Managed pricing","within":"#services-pricing"}
+      {
+        "id": "services-match",
+        "placement": "Service finder",
+        "within": "#service-paths"
+      },
+      {
+        "id": "services-rates",
+        "placement": "Managed pricing",
+        "within": "#services-pricing"
+      }
     ]
   },
   "/case-studies/mainstreet-research-lead-generation/": {
     "name": "Mainstreet Research case study",
-    "links": [{"id":"case-mainstreet","placement":"Case study closing","within":".cta-band"}]
+    "links": [
+      {
+        "id": "case-mainstreet",
+        "placement": "Case study closing",
+        "within": ".cta-band"
+      }
+    ]
   },
   "/case-studies/bellwether-technologies-outbound-client-acquisition/": {
     "name": "Bellwether Technologies case study",
-    "links": [{"id":"case-bellwether","placement":"Case study closing","within":".cta-band"}]
+    "links": [
+      {
+        "id": "case-bellwether",
+        "placement": "Case study closing",
+        "within": ".cta-band"
+      }
+    ]
   },
   "/case-studies/maxwell-realty-canada-appointment-setting/": {
     "name": "MaxWell Realty Canada case study",
-    "links": [{"id":"case-maxwell","placement":"Case study closing","within":".cta-band"}]
+    "links": [
+      {
+        "id": "case-maxwell",
+        "placement": "Case study closing",
+        "within": ".cta-band"
+      }
+    ]
   },
   "/case-studies/anytime-fitness-membership-reactivation/": {
     "name": "Anytime Fitness case study",
-    "links": [{"id":"case-anytime","placement":"Case study closing","within":".cta-band"}]
+    "links": [
+      {
+        "id": "case-anytime",
+        "placement": "Case study closing",
+        "within": ".cta-band"
+      }
+    ]
   },
   "/case-studies/maxsold-partnership-outreach/": {
     "name": "MaxSold case study",
-    "links": [{"id":"case-maxsold","placement":"Case study closing","within":".cta-band"}]
+    "links": [
+      {
+        "id": "case-maxsold",
+        "placement": "Case study closing",
+        "within": ".cta-band"
+      }
+    ]
   },
   "/case-studies/financial-services-appointment-setting/": {
     "name": "Financial services case study",
-    "links": [{"id":"case-analyst","placement":"Case study closing","within":"#case-enquiry"}]
+    "links": [
+      {
+        "id": "case-analyst",
+        "placement": "Case study closing",
+        "within": "#case-enquiry"
+      }
+    ]
   },
   "/case-studies/it-disaster-recovery-appointment-setting/": {
     "name": "IT disaster recovery case study",
-    "links": [{"id":"case-recovery","placement":"Case study closing","within":"#case-enquiry"}]
+    "links": [
+      {
+        "id": "case-recovery",
+        "placement": "Case study closing",
+        "within": "#case-enquiry"
+      }
+    ]
   },
   "/case-studies/hr-software-lead-generation/": {
     "name": "HR software case study",
-    "links": [{"id":"case-workforce","placement":"Case study closing","within":"#case-enquiry"}]
+    "links": [
+      {
+        "id": "case-workforce",
+        "placement": "Case study closing",
+        "within": "#case-enquiry"
+      }
+    ]
   },
   "/case-studies/credit-union-income-verification-appointment-setting/": {
     "name": "Credit union lending case study",
-    "links": [{"id":"case-credit-income","placement":"Case study closing","within":"#case-enquiry"}]
+    "links": [
+      {
+        "id": "case-credit-income",
+        "placement": "Case study closing",
+        "within": "#case-enquiry"
+      }
+    ]
   },
   "/case-studies/professional-services-appointment-setting/": {
     "name": "Professional services case study",
-    "links": [{"id":"case-professional-services","placement":"Case study closing","within":"#case-enquiry"}]
+    "links": [
+      {
+        "id": "case-professional-services",
+        "placement": "Case study closing",
+        "within": "#case-enquiry"
+      }
+    ]
   },
   "/case-studies/manufacturing-cybersecurity-appointment-setting/": {
     "name": "Manufacturing cybersecurity case study",
-    "links": [{"id":"case-cyber-manufacturing","placement":"Case study closing","within":"#case-enquiry"}]
+    "links": [
+      {
+        "id": "case-cyber-manufacturing",
+        "placement": "Case study closing",
+        "within": "#case-enquiry"
+      }
+    ]
   },
   "/case-studies/fintech-payment-platform-appointment-setting/": {
     "name": "FinTech payments case study",
-    "links": [{"id":"case-fintech-payments","placement":"Case study closing","within":"#case-enquiry"}]
+    "links": [
+      {
+        "id": "case-fintech-payments",
+        "placement": "Case study closing",
+        "within": "#case-enquiry"
+      }
+    ]
   },
   "/case-studies/saas-demo-appointment-setting/": {
     "name": "Location intelligence SaaS case study",
-    "links": [{"id":"case-saas-demos","placement":"Case study closing","within":"#case-enquiry"}]
+    "links": [
+      {
+        "id": "case-saas-demos",
+        "placement": "Case study closing",
+        "within": "#case-enquiry"
+      }
+    ]
   },
   "/services/b2b-cold-calling/": {
     "name": "B2B cold calling services",
-    "links": [{"id":"cold-calling-scope","placement":"Calling campaign pricing","within":"#calling-cost"}]
+    "links": [
+      {
+        "id": "cold-calling-scope",
+        "placement": "Calling campaign pricing",
+        "within": "#calling-cost"
+      }
+    ]
   },
   "/case-studies/csn-collision-repair-client-acquisition/": {
     "name": "CSN collision repair case study",
-    "links": [{"id":"csn-repair-quote","placement":"Case study closing","within":".cta-band"}]
+    "links": [
+      {
+        "id": "csn-repair-quote",
+        "placement": "Case study closing",
+        "within": ".cta-band"
+      }
+    ]
   },
   "/": {
     "name": "CallTeam homepage",
@@ -597,6 +699,36 @@
         "id": "brief-partner-close",
         "within": "#partner-close",
         "placement": "Closing invitation"
+      }
+    ]
+  },
+  "/articles/best-b2b-cold-calling-companies-usa/": {
+    "name": "U.S. cold calling comparison",
+    "links": [
+      {
+        "id": "us-calling-companies-intro",
+        "placement": "Opening comparison",
+        "within": ".usg-hero"
+      },
+      {
+        "id": "us-calling-companies",
+        "placement": "Campaign terms",
+        "within": "#pricing"
+      }
+    ]
+  },
+  "/articles/best-b2b-lead-generation-companies-usa/": {
+    "name": "U.S. lead generation comparison",
+    "links": [
+      {
+        "id": "us-agencies-intro",
+        "placement": "Opening comparison",
+        "within": ".usg-hero"
+      },
+      {
+        "id": "us-agencies",
+        "placement": "Campaign terms",
+        "within": "#pricing"
       }
     ]
   }

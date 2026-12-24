@@ -28,6 +28,7 @@ module.exports = [
     ['/b2b-appointment-setting-quote/', 'What to include in a written quote']
   ]],
   ['Services and industries', [
+    ['/b2b-lead-generation-usa/', 'U.S. lead generation, calling teams, pricing and sales handoff'],
     ['/services/', 'Services by business need and industry'],
     ['/90-day-revenue-engine/', 'B2B revenue consulting, sales process design and pipeline diagnostic'],
     ['/services/trade-mission-b2b-matchmaking/', 'Trade mission B2B matchmaking services'],
@@ -42,6 +43,8 @@ module.exports = [
     ['/services/lead-reactivation/', 'Lead reactivation']
   ]],
   ['Provider selection guides', [
+    ['/articles/best-b2b-cold-calling-companies-usa/', 'Six cold calling providers for U.S. campaigns'],
+    ['/articles/best-b2b-lead-generation-companies-usa/', 'Six U.S. market lead generation providers by service and cost'],
     ['/resources/telesales-outsourcing-companies/', '5 B2B telesales outsourcing companies compared for 2027'],
     ['/compare/callbox-alternatives/', '4 Callbox Alternatives for B2B Lead Generation'],
     ['/compare/belkins-alternatives/', '4 Belkins Alternatives for Appointment Setting'],

@@ -9,7 +9,7 @@
     {% for item in navigation %}
       {% if item.children %}
         <div class="nav-group">
-          <a href="{{ item.url }}" class="nav-group-link">{{ item.label }} <span aria-hidden="true">⌄</span></a>
+          <a href="{{ item.url }}" class="nav-group-link">{{ item.label }} {% if not usRefresh %}<span aria-hidden="true">⌄</span>{% endif %}</a>
           <div class="nav-dropdown" role="group" aria-label="{{ item.label }} menu">
             {% for child in item.children %}{% if not buyerEvidence or child.url not in ["/b2b-lead-generation-roi-calculator/","/b2b-outbound-campaign-planner/","/lead-generation-proposal-comparison/","/b2b-meeting-quality-check/","/cold-call-script-checker/"] %}
               <a href="{{ child.url }}"{% if child.featured %} class="nav-dropdown-featured"{% endif %}>
