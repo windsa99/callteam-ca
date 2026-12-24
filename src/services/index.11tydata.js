@@ -47,6 +47,7 @@ const groups = [
   ['industry','Industrial sales','industrial-appointment-setting'],
   ['trades','Commercial contractors','commercial-contractor-lead-generation'],
   ['commercial','Commercial services','commercial-services-lead-generation'],
+  ['walkthroughs','Commercial cleaning appointment setting','commercial-cleaning-appointment-setting'],
   ['freight','Freight and logistics','freight-broker-lead-generation'],
   ['fleet','Fleet and collision repair','fleet-lead-generation']]],
  ['Other industries',[

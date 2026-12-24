@@ -791,5 +791,20 @@
         "within": "#pricing"
       }
     ]
+  },
+  "/services/commercial-cleaning-appointment-setting/": {
+    "name": "Commercial cleaning appointment setting in the U.S.",
+    "links": [
+      {
+        "id": "us-walkthroughs-intro",
+        "placement": "Opening answer",
+        "within": ".ms-opening"
+      },
+      {
+        "id": "us-walkthroughs",
+        "placement": "Campaign scope and price",
+        "within": "#pricing"
+      }
+    ]
   }
 }

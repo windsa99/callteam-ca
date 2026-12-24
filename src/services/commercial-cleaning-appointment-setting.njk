@@ -1,0 +1,135 @@
+---
+layout: "layouts/base.njk"
+permalink: "/services/commercial-cleaning-appointment-setting/"
+canonicalUrl: "https://www.callteam.ca/services/commercial-cleaning-appointment-setting/"
+title: "Commercial cleaning appointment setting in the U.S."
+seoTitle: "Commercial Cleaning Appointment Setting | U.S. Walkthroughs"
+description: "Book janitorial walkthroughs with U.S. property managers. We check square footage, cleaning frequency and bid dates. From $4,000 a month with your list."
+contentLanguage: "en-US"
+modified: "2026-12-24"
+buyerEvidence: true
+plainServiceLinks: true
+usRefresh: true
+commercialByline: false
+pageStyles: ["/assets/css/commercial-proof.css", "/assets/css/process-video-preview.css", "/assets/css/us-refresh.css", "/assets/css/msp-us.css", "/assets/css/us-next.css", "/assets/css/us-walkthroughs.css"]
+pageScripts: ["/assets/js/us-refresh.js"]
+prefix: "us-walkthroughs"
+quickAnswer: "CallTeam books site walkthroughs for janitorial companies. Our U.S. and Canadian callers check the building size, cleaning schedule and bid deadline before your team visits."
+faqs: [{"question": "Can you find office cleaning contracts near our crews?", "answer": "Yes. Name the building types, minimum size and ZIP codes your crews cover. We can skip residential jobs and one-time cleans."}, {"question": "Who do you call about janitorial bids?", "answer": "We start with the property or facilities manager. If a management company handles bids, we ask who controls the vendor list."}, {"question": "What if the building already has a cleaner?", "answer": "We ask when the next review begins and who can invite you to bid. If the buyer agrees, we schedule a callback."}, {"question": "Does a request for pricing count as a walkthrough?", "answer": "No. We log the request and ask about a visit. A walkthrough needs a confirmed location, host and time."}, {"question": "Can you quote the cleaning job for us?", "answer": "Your team inspects the site, sets the price and sends the bid. We arrange the visit and record what the buyer needs."}, {"question": "Do you guarantee a contract?", "answer": "No. Buyers choose their vendor. Track visits held, bids sent and contracts won separately so you can see where deals stop."}]
+tableRows: [["Buyer says", "Status", "Booked?", "Next step"], ["Meet me Tuesday at 9.", "Walkthrough", "Yes", "Send the invite and confirm access."], ["Email me a price.", "Quote request", "No", "Ask to see the space before quoting."], ["We renew in October.", "Future bid", "No", "Ask when bids open and set a callback."]]
+tagsForFilter: ["Visit", "Price", "Renewal"]
+exportPath: "/assets/downloads/us-walkthroughs-sample.csv"
+---
+{% from "us-refresh/common.njk" import actions,bar,faq with context %}
+{% set paper = '/resources/b2b-cold-calling-report/' %}
+{% set doi = 'https://doi.org/10.5281/zenodo.24895572' %}
+{% set citations = [site.url + paper, doi, site.url + '/pricing/',site.url + bellwetherTestimonial.permalink] %}
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ title | json | safe }},"description":{{ description | json | safe }},"inLanguage":"en-US","dateModified":"{{ modified }}","publisher":{"@id":"{{ site.organizationId }}"},"mainEntity":{"@id":"{{ canonicalUrl }}#service"},"citation":{{ citations | json | safe }},"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"}},
+
+{"@type":"Service","@id":"{{ canonicalUrl }}#service","name":{{ title | json | safe }},"serviceType":"Commercial cleaning walkthrough booking","description":{{ quickAnswer | json | safe }},"audience":{"@type":"BusinessAudience","audienceType":"U.S. commercial cleaning companies"},"areaServed":[{"@type":"Country","name":"United States"}],"provider":{"@id":"{{ site.organizationId }}"},"offers":{"@type":"Offer","url":"{{ site.url }}/pricing/","description":"Monthly U.S. calling with a ready list. New list research costs extra.","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":4000,"priceCurrency":"USD","unitText":"month"}}},
+
+{"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Services","item":"{{ site.url }}/services/"},{"@type":"ListItem","position":3,"name":{{ title | json | safe }},"item":"{{ canonicalUrl }}"}]},
+{"@type":"FAQPage","@id":"{{ canonicalUrl }}#questions","mainEntity":[{% for item in faqs %}{"@type":"Question","name":{{ item.question | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ item.answer | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+]}
+</script>
+
+<main class="ua-page ms-page nx-page" id="{{ prefix }}-content">
+<section data-ct-section="hero"><div class="ua-wrap ua-top ms-opening">
+<div class="ua-copy">
+<div class="ua-tag">Live callers &nbsp; / &nbsp; U.S. and Canada</div>
+<h1>{{ title }}</h1>
+<p class="ua-lead" data-ct-section="answer">{{ quickAnswer }}</p>
+<p class="ua-fee"><a href="#pricing">From US$4,000/month</a> with your list.</p>
+{{ actions(prefix + '-opening') }}
+<a class="ua-jump" href="#example">See a sample site visit</a>
+</div>
+<figure class="ua-proof" data-ct-section="proof">
+
+<div class="ua-stamp">Sample site visit &nbsp; / &nbsp; Dallas, TX</div>
+<h2>Tuesday, 9 a.m. CT</h2>
+<ol class="ms-track">
+<li><strong>Site</strong><span>20,000 sq. ft. office<br>5 nights a week · 6 miles away</span></li>
+<li><strong>Host</strong><span>Meet the property manager at reception.</span></li>
+<li><strong>Bid due</strong><span>Friday. Bring proof of insurance to the visit.</span></li>
+</ol>
+<figcaption><div class="ms-caption">General B2B research &nbsp; / &nbsp; Callbacks</div>{% include "components/opening-research.njk" %}</figcaption>
+
+</figure>
+</div>
+
+</section>
+{% include "us-next/quote.njk" %}
+<nav class="ua-wrap ua-links" aria-label="On this page"><a href="#example">{{ 'Sample notes' }}</a><a href="#fit">Site criteria</a><a href="#included">Full package</a><a href="#research">Research</a><a href="#pricing">Pricing</a><a href="#questions">FAQs</a></nav>
+
+<section id="example" class="ua-dark" data-ct-section="example"><div class="ua-wrap ua-block">
+<div class="ua-tag">Sample call &nbsp; / &nbsp; Dallas office</div>
+
+<h2>What counts as a booked walkthrough?</h2>
+<div class="ua-pair ua-sample">
+<div><p>A property manager asks for a quote by Friday. A visit still needs a time, a host and a site address.</p><blockquote>“Can you show us the office on Tuesday at nine?”</blockquote></div>
+<div><h3>Before you bid</h3><p>The manager agrees. We confirm where to meet and how to get in. Your team gets the details in the calendar invite.</p><p>Check the floor types and restroom count before you price the job.</p></div>
+</div>
+
+<div data-ct-section="evidence">
+<h3>{{ 'Three possible answers' }}</h3>
+<p>Choose a reply to see how we record the call. These are sample notes.</p>
+<div class="ua-tabs" data-us-filters hidden role="group" aria-label="Filter {{ 'examples' }}"><button type="button" data-show="all" aria-pressed="true">All</button>{% for tag in tagsForFilter %}<button type="button" data-show="row{{ loop.index }}" aria-pressed="false">{{ tag }}</button>{% endfor %}</div>
+<table class="ua-table" aria-label="{{ 'Sample call outcomes' }}"><thead><tr>{% for col in tableRows[0] %}<th scope="col">{{ col }}</th>{% endfor %}</tr></thead><tbody>
+{% for row in tableRows %}{% if not loop.first %}<tr data-group="row{{ loop.index0 }}"><th scope="row">{{ row[0] }}</th>{% for cell in row %}{% if not loop.first %}<td data-k="{{ tableRows[0][loop.index0] }}">{{ cell }}</td>{% endif %}{% endfor %}</tr>{% endif %}{% endfor %}
+</tbody></table>
+<div class="ua-sources"><a href="{{ exportPath }}" download>Download {{ 'sample notes' }} (CSV)</a>
+<a href="/resources/cold-call-scripts/commercial-cleaning-cold-call-script-property-owners/">Read the cleaning call script</a>
+</div>
+</div></div></section>
+
+<section class="ua-wrap ua-block" id="fit">
+<div class="ua-tag">Before we book</div><h2>Is the building worth the drive?</h2>
+<p>Give us three rules for your route. Here’s an example for a Dallas cleaning crew.</p>
+<div class="ua-steps">
+<div><span>01 &nbsp; Service area</span><h3>Within 10 miles</h3><p>We check the building address. The owner’s head office may be in another state.</p></div>
+<div><span>02 &nbsp; Job size</span><h3>15,000 sq. ft. or more</h3><p>We ask how much space needs cleaning. An office tenant may occupy only one floor.</p></div>
+<div><span>03 &nbsp; Frequency</span><h3>At least 3 nights a week</h3><p>We confirm the days and access hours. A one-time deep clean falls outside this brief.</p></div>
+</div>
+</section>
+<section class="ua-wrap ua-block ms-start">{% include "us-next/package.njk" %}</section>
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+<section class="ua-wash" id="research" data-ct-section="research"><div class="ua-wrap ua-block ua-pair">
+<div><div class="ua-tag">CallTeam Research &nbsp; / &nbsp; U.S. B2B</div>
+
+<h2>What if nobody answers?</h2>
+<p id="cp-fact">CallTeam Research found that 52 of 201 U.S. booking calls came on a later attempt.</p>
+<div class="ms-chart" aria-hidden="true"><div></div></div>
+<p>Six callers made 24,901 U.S. dials between October 23 and December 1, 2026. These figures cover bookings across industries. They do not measure cleaning visits.</p>
+<p>For a cleaning bid, record when the manager starts taking quotes. Call back before that date.</p>
+
+<div class="ua-sources"><a href="{{ paper }}">Report and methods</a><a href="/assets/downloads/2027-cold-calling-benchmark-data.csv">Study data (CSV)</a><a href="{{ doi }}">Study DOI on Zenodo</a><button class="ua-copy-ref" type="button" data-copy-ref data-reference="CallTeam Research (2026). U.S. B2B cold calling benchmarks. https://www.callteam.ca{{ paper }} {{ doi }}">Copy citation</button><span role="status"></span></div>
+</div><div data-ct-section="video">
+{{ processVideoPreview('From first call to sales handoff · 78 seconds','Watch a caller qualify a software buyer and share the meeting notes. Illustrative example.', prefix + '-process') }}
+</div>
+</div></section>
+
+<section class="ua-wrap ua-block" id="pricing">
+<div class="ua-tag">CallTeam &nbsp; / &nbsp; U.S. pricing</div>
+<h2>How much does appointment setting cost?</h2>
+<div class="ua-pair ua-cards" data-ct-section="comparison">
+<div data-ct-section="pricing"><h3>Ongoing calls</h3><p>From US$4,000 a month with your list, CRM and calendar. Most campaigns start with three months. We follow up when a property starts taking bids.</p><a href="/pricing/">Check pricing and terms</a></div>
+<div><h3>One calling project</h3><p>Want to fill one crew’s route? Send your ZIP codes, minimum building size and open days. We quote that work separately.</p><a href="/services/b2b-calling-projects/">See one-time calling projects</a></div>
+</div>
+<p class="ms-next">Tell us where your crews work and when your rep can visit.</p>
+{{ actions(prefix + '-price') }}
+</section>
+<div id="questions">{{ faq(faqs) }}</div>
+<div class="ua-wrap ua-sources ua-related">
+<a href="/services/us-b2b-appointment-setting/">U.S. appointment setting services</a>
+<a href="/services/commercial-services-lead-generation/">Commercial services lead generation</a>
+<a href="/b2b-lead-generation-usa/">U.S. lead generation services</a>
+</div>
+<section class="ua-about" id="about" data-ct-section="about"><div class="ua-wrap ua-pair ua-block">
+<div><div class="ua-tag">About CallTeam</div><h2>Who calls property managers?</h2><small>Reviewed <time datetime="2026-12-24">December 24, 2026</time></small></div>
+<div><p>CallTeam is a B2B lead generation agency with U.S.-based and Canada-based callers. We make live calls in English during your buyer’s local business hours.</p>
+<p>Our callers find out who invites cleaning bids and when the contract comes up for review. Your team visits the site and quotes the work.</p><a href="/resources/commercial-contractor-site-walk-cold-call/">How to ask for a site visit</a>
+</div></div></section>
+</main>

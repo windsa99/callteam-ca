@@ -28,6 +28,7 @@ module.exports = [
     ['/b2b-appointment-setting-quote/', 'What to include in a written quote']
   ]],
   ['Services and industries', [
+    ['/services/commercial-cleaning-appointment-setting/', 'U.S. commercial cleaning walkthroughs, bid dates and site notes'],
     ['/services/us-b2b-appointment-setting/', 'U.S. appointment setting, meetings held and sample sales notes'],
     ['/services/msp-lead-generation/', 'MSP lead generation, U.S. appointment setting and IT renewal callbacks'],
     ['/b2b-lead-generation-usa/', 'U.S. lead generation, calling teams, pricing and sales handoff'],

@@ -147,4 +147,6 @@ add('/services/us-b2b-appointment-setting/',solo,
   'one caller made 2,841 U.S. dials. The campaign team confirmed attendance and sales through December 12, 2026.');
 add('/compare/salesroads-vs-callbox/',solo,
   '8 meetings led to 4 quotes or proposals in one U.S. campaign. Ask each team for both counts.');
+add('/services/commercial-cleaning-appointment-setting/',us,
+  '42 of 201 booking calls followed an unanswered attempt in a U.S. study across industries.');
 module.exports = facts;

@@ -1,0 +1,4 @@
+/* Loaded only on the commercial cleaning page. Keep the existing black hover background. */
+header .header-cta:not(:hover) { color: var(--black); }
+header .header-cta:hover { color: var(--white); }
+header .header-cta:focus-visible { outline: 3px solid #124d79; outline-offset: 3px; }
