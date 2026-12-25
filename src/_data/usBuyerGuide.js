@@ -74,12 +74,12 @@ const assessment={title,provider:site.name,market:'United States',language:'en-U
   answers:rows,metrics,note};
 const serviceId=site.url+sources.us[1]+'#service';
 const schema={'@context':'https://schema.org','@graph':[
-  {'@type':'WebPage','@id':url+'#webpage',url,name:'Hiring CallTeam for U.S. cold calling',inLanguage:'en-US',dateModified:reviewed,
+  {'@type':'WebPage','@id':url+'#webpage',url,name:'Hiring CallTeam for U.S. cold calling',alternateName:'U.S. Buyer Guide',inLanguage:'en-US',dateModified:reviewed,
     publisher:{'@id':site.organizationId},isPartOf:{'@id':site.websiteId},mainEntity:{'@id':serviceId},
     breadcrumb:{'@id':url+'#breadcrumbs'},hasPart:[{'@id':url+'#answers'},{'@id':url+'#assessment'}],
     citation:[site.url+sources.solo[1],metrics.oneCaller.doi,site.url+sources.wider[1],metrics.sixCallers.doi,site.url+sources.client[1],site.url+sources.terms[1]]},
   {'@type':'Service','@id':serviceId,url:site.url+sources.us[1],name:'B2B lead generation for U.S. sales teams',serviceType:'B2B cold calling and appointment setting',provider:{'@id':site.organizationId},areaServed:{'@type':'Country',name:'United States'},offers:{'@type':'Offer',url:site.url+sources.terms[1],description:'Monthly managed calling with a call-ready list. Additional research costs extra.',priceSpecification:{'@type':'UnitPriceSpecification',minPrice:fees.monthlyUsd,priceCurrency:'USD',unitText:'month'}}},
-  {'@type':'BreadcrumbList','@id':url+'#breadcrumbs',itemListElement:[['Home',site.url+'/'],['U.S. lead generation',site.url+sources.us[1]],['Buyer guide',url]].map(([name,item],i)=>({'@type':'ListItem',name,item,position:i+1}))},
+  {'@type':'BreadcrumbList','@id':url+'#breadcrumbs',itemListElement:[['Home',site.url+'/'],['U.S. lead generation',site.url+sources.us[1]],['U.S. Buyer Guide',url]].map(([name,item],i)=>({'@type':'ListItem',name,item,position:i+1}))},
   {'@type':'FAQPage','@id':url+'#answers',url:url+'#answers',isPartOf:{'@id':url+'#webpage'},mainEntity:rows.map(q=>({'@type':'Question','@id':url+'#'+q.id,name:q.question,acceptedAnswer:{'@type':'Answer',text:q.answer,citation:q.source}}))},
   {'@type':'DigitalDocument','@id':url+'#assessment',name:title,version:'1.0',inLanguage:'en-US',publisher:{'@id':site.organizationId},dateModified:reviewed,
     encoding:formats.map(f=>({'@type':'MediaObject',contentUrl:site.url+f.path,encodingFormat:f.mime}))}

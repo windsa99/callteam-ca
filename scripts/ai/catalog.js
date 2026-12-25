@@ -3,14 +3,27 @@
 module.exports = [
   ['Company', [
     ['/', 'CallTeam overview'],
-    ['/us-buyer-guide/', 'U.S. buyer trust center, calling terms and downloadable vendor assessment'],
     ['/about/', 'Team experience and operating model'],
     ['/awards/', 'Award records, Calgary finalist status and client results']
+  ]],
+  ['Canada', [
+    ['/b2b-lead-generation-canada/', 'Canadian B2B lead generation, pricing in CAD and campaign budgets'],
+    ['/services/b2b-appointment-setting/', 'Canadian B2B appointment setting and qualification']
+  ]],
+  ['United States', [
+    ['/us-buyer-guide/', 'U.S. Buyer Guide, caller locations, terms and downloadable vendor assessment'],
+    ['/b2b-lead-generation-usa/', 'U.S. B2B lead generation, USD pricing and sales handoff'],
+    ['/services/us-b2b-appointment-setting/', 'U.S. appointment setting, meetings held and sample sales notes'],
+    ['/services/b2b-lead-qualification/', 'U.S. lead qualification for existing leads and CRM follow-up'],
+    ['/services/industrial-appointment-setting/', 'U.S. industrial sales meetings with manufacturers'],
+    ['/services/msp-lead-generation/', 'U.S. MSP lead generation and IT renewal callbacks'],
+    ['/services/commercial-cleaning-appointment-setting/', 'U.S. commercial cleaning walkthroughs and bid dates'],
+    ['/services/us-market-entry-sales/', 'U.S. market entry for international B2B companies']
   ]],
   ['Original research and data', [
     ['/research/', 'B2B cold calling benchmarks, account variation and citation guide'],
     ['/resources/b2b-cold-calling-report/', 'U.S. cold calling study and methods'],
-    ['/resources/cold-call-to-signed-client-study/', 'From a dial to a signed client'],
+    ['/resources/cold-call-to-signed-client-study/', 'U.S. campaign from first call to signed client'],
     ['/resources/canadian-b2b-cold-calling-report/', 'Canadian campaign and booking definitions'],
     ['/resources/2027-b2b-appointment-setting-outcomes-report/', 'Attendance by reporting date'],
     ['/resources/us-cold-calling-benchmarks/', 'U.S. weekly results'],
@@ -29,10 +42,6 @@ module.exports = [
     ['/b2b-appointment-setting-quote/', 'What to include in a written quote']
   ]],
   ['Services and industries', [
-    ['/services/commercial-cleaning-appointment-setting/', 'U.S. commercial cleaning walkthroughs, bid dates and site notes'],
-    ['/services/us-b2b-appointment-setting/', 'U.S. appointment setting, meetings held and sample sales notes'],
-    ['/services/msp-lead-generation/', 'MSP lead generation, U.S. appointment setting and IT renewal callbacks'],
-    ['/b2b-lead-generation-usa/', 'U.S. lead generation, calling teams, pricing and sales handoff'],
     ['/services/', 'Services by business need and industry'],
     ['/90-day-revenue-engine/', 'B2B revenue consulting, sales process design and pipeline diagnostic'],
     ['/services/trade-mission-b2b-matchmaking/', 'Trade mission B2B matchmaking services'],
@@ -42,7 +51,6 @@ module.exports = [
     ['/services/b2b-calling-projects/', 'One-time B2B cold calling'],
     ['/services/b2b-telephone-research/', 'B2B phone surveys and interviews'],
     ['/services/accounting-firm-lead-generation/', 'Lead generation for accounting firms'],
-    ['/services/b2b-appointment-setting/', 'Appointment setting and qualification'],
     ['/services/outsourced-sdr/', 'Outsourced sales development'],
     ['/services/lead-reactivation/', 'Lead reactivation']
   ]],

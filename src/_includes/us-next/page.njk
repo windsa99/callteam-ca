@@ -90,7 +90,7 @@
 <div data-ct-section="pricing"><h3>Ongoing calls</h3><p>From US$4,000 a month with your list, CRM and calendar. Most campaigns start with three months. {% if isGuide %}Choose this when your sales reps need help reaching buyers by phone.{% else %}We track meetings held and follow up with buyers who need more time.{% endif %}</p><a href="/pricing/">Check pricing and terms</a></div>
 <div><h3>One calling project</h3><p>{% if isGuide %}Testing one market? Send your account list and the date you need answers.{% else %}Have a short list from a trade show? Send your contacts and the date you need them called.{% endif %} We quote that work separately.</p><a href="/services/b2b-calling-projects/">See one-time calling projects</a></div>
 </div>
-<p class="ms-next">{% if isGuide %}Ask for a written quote with the caller’s location, total fee and call schedule.{% else %}Tell us who you want to meet and what makes an account a fit.{% endif %}</p>
+<p class="ms-next">{% if isGuide %}Ask for a written quote with the caller’s location, total fee and call schedule.{% elif page.url=="/services/us-b2b-appointment-setting/" %}The <a href="/us-buyer-guide/#sample">U.S. Buyer Guide</a> shows the notes your rep gets after a booking.{% else %}Tell us who you want to meet and what makes an account a fit.{% endif %}</p>
 {{ actions(prefix + '-price') }}
 </section>
 <div id="questions">{{ faq(faqs) }}</div>
