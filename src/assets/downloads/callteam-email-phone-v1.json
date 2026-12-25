@@ -1,0 +1,148 @@
+{
+  "title": "Should you call after a cold email gets no reply?",
+  "version": "1.0.0",
+  "publisher": "CallTeam Research",
+  "study_url": "https://www.callteam.ca/resources/cold-email-vs-cold-calling-study/",
+  "scope": "CallTeam's own B2B sales campaign in the United States and Canada. Most companies were in the U.S. The exact split is unknown.",
+  "source": "CallTeam campaign team, self-reported aggregate figures. No independent audit of email or telephone logs.",
+  "start": "2026-11-18",
+  "cutoff": "2026-12-18",
+  "reviewed": "2026-12-25",
+  "method": "Observational. Email and calls were part of a single plan. The phone and email booking counts are mutually exclusive. The exact number of companies receiving both is unknown. No independent test of incremental effect.",
+  "exclusions": "The 2,841-call U.S. sample is separate and excluded. No row represents a person. Blank fields are unreported or inapplicable.",
+  "units": "Percent uses the denominator in the same row. The rows describe overlapping stages. Do not sum them.",
+  "results": [
+    {
+      "measure": "companies_targeted",
+      "unit": "companies",
+      "count": 400,
+      "approximate": "yes",
+      "denominator": null,
+      "percent": null,
+      "definition": "Estimated distinct companies across both channels. Do not add company counts by channel.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    },
+    {
+      "measure": "emails_sent",
+      "unit": "messages",
+      "count": 1500,
+      "approximate": "yes",
+      "denominator": null,
+      "percent": null,
+      "definition": "Approximate sends across the campaign. Delivery by company unknown.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    },
+    {
+      "measure": "phone_attempts",
+      "unit": "calls",
+      "count": 1200,
+      "approximate": "no",
+      "denominator": null,
+      "percent": null,
+      "definition": "Outbound calls including repeat attempts.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    },
+    {
+      "measure": "bookings",
+      "unit": "meetings",
+      "count": 12,
+      "approximate": "no",
+      "denominator": null,
+      "percent": null,
+      "definition": "Once per booking by the channel that secured it. This count is not a distinct-company total.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    },
+    {
+      "measure": "bookings_phone",
+      "unit": "meetings",
+      "count": 11,
+      "approximate": "no",
+      "denominator": 12,
+      "percent": 91.7,
+      "definition": "Phone bookings as a share of all bookings.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    },
+    {
+      "measure": "bookings_email",
+      "unit": "meetings",
+      "count": 1,
+      "approximate": "no",
+      "denominator": 12,
+      "percent": 8.3,
+      "definition": "Email booking from a separate company. No reported win at cutoff. Attendance unknown.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    },
+    {
+      "measure": "phone_bookings_without_prior_reply",
+      "unit": "meetings",
+      "count": 11,
+      "approximate": "no",
+      "denominator": 11,
+      "percent": 100,
+      "definition": "The companies were in the email campaign and had not replied before the call. Delivery was not verified for every contact.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    },
+    {
+      "measure": "held_phone",
+      "unit": "meetings",
+      "count": 6,
+      "approximate": "no",
+      "denominator": null,
+      "percent": null,
+      "definition": "Meetings booked by phone that took place by the cutoff.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    },
+    {
+      "measure": "scheduled_later_phone",
+      "unit": "meetings",
+      "count": 5,
+      "approximate": "no",
+      "denominator": null,
+      "percent": null,
+      "definition": "On the calendar for later in December or January. Excludes the six held.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    },
+    {
+      "measure": "proposals",
+      "unit": "proposals",
+      "count": 5,
+      "approximate": "no",
+      "denominator": 6,
+      "percent": 83.3,
+      "definition": "Proposals sent after completed phone meetings, as a share of those meetings.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    },
+    {
+      "measure": "signed_and_paid",
+      "unit": "client companies",
+      "count": 2,
+      "approximate": "no",
+      "denominator": 5,
+      "percent": 40,
+      "definition": "Signed and paid by cutoff, as a share of the five proposal recipients.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    },
+    {
+      "measure": "paid_with_no_prior_email_reply",
+      "unit": "client companies",
+      "count": 2,
+      "approximate": "no",
+      "denominator": 2,
+      "percent": 100,
+      "definition": "Both paying clients were emailed. Neither replied before the call. These are the same two clients counted above.",
+      "period_start": "2026-11-18",
+      "as_of": "2026-12-18"
+    }
+  ]
+}

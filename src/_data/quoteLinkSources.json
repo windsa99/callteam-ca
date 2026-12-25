@@ -826,5 +826,20 @@
         "within": "#buyer-contact"
       }
     ]
+  },
+  "/resources/cold-email-vs-cold-calling-study/": {
+    "name": "Cold email and phone follow-up study",
+    "links": [
+      {
+        "id": "study-followup-top",
+        "placement": "Study opening",
+        "within": "#ep-intro"
+      },
+      {
+        "id": "study-followup-end",
+        "placement": "U.S. calling offer",
+        "within": "#ep-team"
+      }
+    ]
   }
 }

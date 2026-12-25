@@ -121,6 +121,21 @@ function evidence(dir, pages) {
         route+' must use the same call count label as the homepage');
     }
   }
+  // Include the permanent record only once its authenticated DOI is on the study and the Research hub.
+  const mixed = require('../../src/_data/emailPhoneStudy.json');
+  const entry = pages.get(mixed.route);
+  assert(entry,'Missing mixed-market follow-up study');
+  for (const claim of ['11 of 12','91.7%','5 of 6','2 of 5','40%','1,200','1,500','Canada','U.S.']) assertHas(entry.text,claim,mixed.route);
+  if(mixed.archiveDoi) {
+    assert.match(mixed.archiveDoi,/^10\.5281\/zenodo\.\d+$/);
+    assert(!rows.some(r=>r.doi.endsWith('/'+mixed.archiveDoi)), 'Reuse of a separate study DOI');
+    add('email-phone-followup',mixed.route,[mixed.start,mixed.through],
+      'CallTeam booked 11 meetings by phone and one by email. Six of those 11 meetings took place. Five buyers got proposals and two signed and paid.',
+      'Self-reported U.S. and Canadian campaign. Channels overlapped. No country-level rates or incremental effect were measured.',
+      mixed.archiveDoi,['/assets/downloads/callteam-email-phone-v1.csv','/assets/downloads/callteam-email-phone-v1.json'],
+      [mixed.archiveDoi,'11 of 12','2 of 5']);
+    rows[rows.length-1].measures = {phoneBookings:mixed.phoneBookings,emailBookings:mixed.emailBookings,heldPhone:mixed.phoneHeld,proposals:mixed.proposalsFromHeld,paid:mixed.signedPaidFromProposals};
+  }
   return rows;
 }
 module.exports = evidence;

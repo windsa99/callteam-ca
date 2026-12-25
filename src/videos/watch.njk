@@ -13,6 +13,11 @@ ogType: video.other
 pageStyles: ["/assets/css/video-library.css"]
 pageScripts: ["/assets/js/video-library.js", "/assets/js/calling-lessons.js"]
 eleventyComputed:
+  modified: "{{ clip.reviewed or '2026-12-13' }}"
+  contentLanguage: "{{ 'en-US' if clip.key=='cold-email-phone-follow-up' else 'en-CA' }}"
+  buyerEvidence: "{{ 'yes' if clip.key=='cold-email-phone-follow-up' else '' }}"
+  hideLinkArrows: "{{ 'yes' if clip.key=='cold-email-phone-follow-up' else '' }}"
+  plainServiceLinks: "{{ 'yes' if clip.key=='cold-email-phone-follow-up' else '' }}"
   title: "{{ clip.title }} | CallTeam"
   description: "{{ clip.description }}"
   socialImage: "{{ site.url }}{{ clip.poster }}"
@@ -26,7 +31,7 @@ eleventyComputed:
 <script type="application/ld+json">{{ clip.schema | json | safe }}</script>
 <main class="vl vl-watch{% if clip.blocks %} vl-series{% endif %}" id="main-content" data-key="{{ clip.key }}">
   <div class="vl-wrap">
-    <nav aria-label="Breadcrumb" class="vl-crumb"><a href="/videos/">← Video library</a><span aria-hidden="true"> / </span>{{ clip.category }}</nav>
+    <nav aria-label="Breadcrumb" class="vl-crumb"><a href="/videos/">{% if clip.key!='cold-email-phone-follow-up' %}← {% endif %}Video library</a><span aria-hidden="true"> / </span>{{ clip.category }}</nav>
     <div class="vl-playing{% if clip.vertical %} vl-portrait{% endif %}">
       <figure class="vl-player" id="watch">
         {% if clip.src[0]=='/' %}
@@ -41,7 +46,7 @@ eleventyComputed:
             <button class="ct-inline-start" type="button" data-inline-start aria-label="Play {{ clip.title | escape }}" hidden><span class="vl-dot" aria-hidden="true"></span></button>
           </div>
         {% endif %}
-        <figcaption>{{ clip.kind }} · {{ clip.shortTime }} · English captions{% if clip.blocks %} · AI narration{% endif %}</figcaption>
+        <figcaption>{{ clip.kind }} · {{ clip.shortTime }} · English captions{% if clip.blocks and clip.key != 'cold-email-phone-follow-up' %} · AI narration{% endif %}</figcaption>
       </figure>
       <div class="vl-intro">
         <div class="vl-kicker">{{ clip.category }}</div><h1>{{ clip.title | escape }}</h1>

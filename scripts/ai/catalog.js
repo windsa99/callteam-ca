@@ -21,6 +21,7 @@ module.exports = [
     ['/services/us-market-entry-sales/', 'U.S. market entry for international B2B companies']
   ]],
   ['Original research and data', [
+    ['/resources/cold-email-vs-cold-calling-study/', 'Cold email and phone follow-up in the U.S. and Canada, 11 of 12 meetings booked by phone in one CallTeam campaign'],
     ['/research/', 'B2B cold calling benchmarks, account variation and citation guide'],
     ['/resources/b2b-cold-calling-report/', 'U.S. cold calling study and methods'],
     ['/resources/cold-call-to-signed-client-study/', 'U.S. campaign from first call to signed client'],
@@ -105,6 +106,7 @@ module.exports = [
     ['/resources/best-waterfall-enrichment-tools/', '2027 waterfall phone enrichment comparisons and usable-number cost calculator'],
     ['/resources/best-cold-email-software/', '2027 cold email platforms, costs and follow-up'],
     ['/articles/cold-call-objection-handling/', 'Objection handling'],
+    ['/videos/cold-email-vs-cold-calling-results/', 'Cold email and phone results, 30-second video with transcript'],
     ['/videos/', 'B2B sales videos, cold calling practice, scripts and transcripts']
   ]]
 ];

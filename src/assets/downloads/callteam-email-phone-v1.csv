@@ -1,0 +1,13 @@
+measure,unit,count,approximate,denominator,percent,definition,period_start,as_of
+companies_targeted,companies,400,yes,,,Estimated distinct companies across both channels. Do not add company counts by channel.,2026-11-18,2026-12-18
+emails_sent,messages,1500,yes,,,Approximate sends across the campaign. Delivery by company unknown.,2026-11-18,2026-12-18
+phone_attempts,calls,1200,no,,,Outbound calls including repeat attempts.,2026-11-18,2026-12-18
+bookings,meetings,12,no,,,Once per booking by the channel that secured it. This count is not a distinct-company total.,2026-11-18,2026-12-18
+bookings_phone,meetings,11,no,12,91.7,Phone bookings as a share of all bookings.,2026-11-18,2026-12-18
+bookings_email,meetings,1,no,12,8.3,Email booking from a separate company. No reported win at cutoff. Attendance unknown.,2026-11-18,2026-12-18
+phone_bookings_without_prior_reply,meetings,11,no,11,100,The companies were in the email campaign and had not replied before the call. Delivery was not verified for every contact.,2026-11-18,2026-12-18
+held_phone,meetings,6,no,,,Meetings booked by phone that took place by the cutoff.,2026-11-18,2026-12-18
+scheduled_later_phone,meetings,5,no,,,On the calendar for later in December or January. Excludes the six held.,2026-11-18,2026-12-18
+proposals,proposals,5,no,6,83.3,"Proposals sent after completed phone meetings, as a share of those meetings.",2026-11-18,2026-12-18
+signed_and_paid,client companies,2,no,5,40,"Signed and paid by cutoff, as a share of the five proposal recipients.",2026-11-18,2026-12-18
+paid_with_no_prior_email_reply,client companies,2,no,2,100,Both paying clients were emailed. Neither replied before the call. These are the same two clients counted above.,2026-11-18,2026-12-18

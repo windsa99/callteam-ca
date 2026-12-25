@@ -535,5 +535,78 @@
     ],
     "published": "2026-12-13T21:59:09-06:00",
     "about": "CallTeam is a B2B lead generation agency based in Calgary. We run cold calling and appointment setting campaigns in Canada and the U.S. We track calls and bookings in a dashboard and review buyer feedback with your sales team each week."
+  },
+  {
+    "key": "cold-email-phone-follow-up",
+    "slug": "cold-email-vs-cold-calling-results",
+    "category": "Campaign results",
+    "kind": "CallTeam Research",
+    "card": "11 meetings by phone, one by email",
+    "cover": "Email and phone",
+    "title": "How we booked 11 meetings by phone and one by email",
+    "description": "Watch the 30-second CallTeam study of cold emails and phone calls to U.S. and Canadian companies. See which buyers met, received proposals and paid.",
+    "summary": "Neither paying client had replied to our email before we called.",
+    "answer": "We called prospects who hadn’t replied to our emails. Two signed and paid. Here’s how we counted every booking once.",
+    "action": "What should you track?",
+    "example": "Record how the buyer agreed to meet. Track earlier emails and calls separately so one booking never appears under both channels.",
+    "related": "/resources/cold-email-vs-cold-calling-study/",
+    "label": "Read the full study",
+    "cta": "Book a call",
+    "heading": "What happened to the 11 phone bookings?",
+    "intro": "We sold our own services to companies in the U.S. and Canada. We tracked these results from November 18 through December 18, 2026.",
+    "blocks": [
+      [
+        "6 meetings held",
+        "Five other meetings were scheduled for later in December or January."
+      ],
+      [
+        "5 proposals sent",
+        "Five of the six buyers we met received proposals."
+      ],
+      [
+        "2 clients paid",
+        "Both had been emailed. Neither replied before we called."
+      ]
+    ],
+    "link": "/resources/cold-email-vs-cold-calling-study/#data",
+    "linklabel": "Download the campaign data",
+    "extra": "/services/us-b2b-appointment-setting/",
+    "extralabel": "See our U.S. appointment setting service",
+    "by": "We counted one more booking by email from a different company. Earlier emails may have helped the calls. We can’t tell by how much.",
+    "width": 1280,
+    "height": 720,
+    "seconds": 30,
+    "next": "b2b-cold-calling-results-2841-dials",
+    "chapters": [
+      {
+        "at": 0,
+        "clock": "0:00",
+        "name": "No reply to an email"
+      },
+      {
+        "at": 6,
+        "clock": "0:06",
+        "name": "Who we contacted"
+      },
+      {
+        "at": 12,
+        "clock": "0:12",
+        "name": "How buyers booked"
+      },
+      {
+        "at": 18,
+        "clock": "0:18",
+        "name": "Meetings and proposals"
+      },
+      {
+        "at": 24,
+        "clock": "0:24",
+        "name": "Two paying clients"
+      }
+    ],
+    "published": "2026-12-25T18:51:00Z",
+    "reviewed": "2026-12-25",
+    "language": "en-US",
+    "about": "CallTeam is a B2B lead generation agency serving the U.S. and Canada. Our callers follow up on unanswered emails, qualify buyers and book meetings on your calendar."
   }
 ]

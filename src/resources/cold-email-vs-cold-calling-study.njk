@@ -1,0 +1,225 @@
+---
+layout: layouts/base.njk
+permalink: "/resources/cold-email-vs-cold-calling-study/"
+canonicalUrl: "https://www.callteam.ca/resources/cold-email-vs-cold-calling-study/"
+title: "Should you call after a cold email gets no reply?"
+seoTitle: "Cold Email vs. Cold Calling | 12 Bookings, 2 Paying Clients"
+description: "Should you call after an unanswered email? CallTeam tracked 12 bookings from one U.S. and Canadian campaign. See which buyers met, got proposals and paid."
+contentLanguage: "en-US"
+date: "2026-12-25"
+modified: "2026-12-25"
+ogType: "article"
+socialImage: "https://www.callteam.ca/assets/images/callteam-cold-email-phone-follow-up-study.png"
+socialImageWidth: 1200
+socialImageHeight: 630
+socialImageAlt: "In one CallTeam campaign, 11 of 12 appointments were booked by phone. Two clients signed and paid."
+buyerEvidence: true
+usRefresh: true
+hideLinkArrows: true
+commercialByline: false
+plainServiceLinks: true
+pageStyles: ["/assets/css/process-video-preview.css","/assets/css/email-phone-study.css"]
+pageScripts: ["/assets/js/email-phone-study.js"]
+---
+{% from "components/inline-video.njk" import videoPlayer %}
+{% macro actions(spot) %}
+<div class="ep-actions report-actions" data-nosnippet="true"><a data-booking-placement="followup-{{ spot }}" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">Book a call</a>
+<a href="/b2b-appointment-setting-quote/#quote-builder">Get a written quote</a></div>
+{% endmacro %}
+<script type="application/ld+json">{{ ep.graph | json | safe }}</script>
+<main class="ep" id="study">
+ <div class="ep-wrap ep-hero" id="ep-intro">
+  <div class="ep-intro">
+   <div class="ep-meta"><a class="ep-tag" href="/research/">CallTeam Research</a><time datetime="2026-12-18">Nov 18 – Dec 18, 2026</time></div>
+   <h1>{{ ep.title }}</h1>
+   <p class="ep-deck">Yes, if the company fits your offer. We emailed <strong>both clients who signed and paid.</strong> Neither replied before we called.</p>
+   <p class="ep-credit">We ran this campaign for CallTeam itself. Most of the companies we contacted were in the U.S. The rest were in Canada.</p>
+   {{ actions('top') }}
+   <div class="ep-jumps" role="navigation" aria-label="Study shortcuts"><a href="#outcomes">See results</a><a href="#video">Play video</a><a href="#data">Get data</a></div>
+  </div>
+  <figure class="ep-plot" id="bookings">
+   <figcaption>How we booked <strong>12 meetings</strong></figcaption>
+   <div class="ep-wheel">
+    <svg aria-hidden="true" viewBox="0 0 256 256" fill="none">
+     {% for k in range(0,12) %}<circle cx="128" cy="128" r="109" pathLength="360" stroke-dasharray="27.8 332.2" stroke-width="28" transform="rotate({{ k*30 - 88.9 }} 128 128)" class="{{ 'ep-mail-arc' if k==11 else 'ep-call-arc' }}"/>{% endfor %}
+    </svg>
+    <div class="ep-center" aria-live="polite" aria-atomic="true"><b id="ep-share">{{ ep.share }}</b><span id="ep-channel">by phone</span></div>
+   </div>
+   <div class="ep-legend" role="group" aria-label="View booking share by channel">
+    <button type="button" aria-pressed="true" data-channel="phone" data-share="{{ ep.share }}"><i aria-hidden="true"></i>Phone <b>{{ ep.phoneBookings }}</b></button>
+    <button type="button" aria-pressed="false" data-channel="email" data-share="{{ ep.other }}"><i aria-hidden="true"></i>Email <b>{{ ep.emailBookings }}</b></button>
+   </div>
+   <p class="ep-note" id="ep-channel-note" data-nosnippet="true">Each segment is one booking. Select a channel to see its share.</p>
+  </figure>
+ </div>
+ <div class="ep-scope">
+  <dl class="ep-wrap ep-numbers">
+   <div><dt>Companies</dt><dd>~{{ ep.companiesApprox }}</dd></div>
+   <div><dt>Emails sent</dt><dd>~{{ ep.fmtEmails }}</dd></div>
+   <div><dt>Calls made</dt><dd>{{ ep.fmtCalls }}</dd></div>
+   <div><dt>Paying clients</dt><dd>{{ ep.signedPaidFromProposals }}</dd></div>
+  </dl>
+ </div>
+ <nav class="ep-wrap ep-nav" aria-label="In this study">
+  <a href="#outcomes">Meetings</a><a href="#follow-up">Follow-up</a><a href="#video">Video</a><a href="#method">Method</a><a href="#data">Cite &amp; download</a><a href="#questions">FAQs</a>
+ </nav>
+ <section id="outcomes" class="ep-wrap ep-split ep-results">
+  <div>
+   <p class="ep-tag">Phone bookings</p>
+   <h2>What happened after we booked the meeting?</h2>
+   <p>We booked <strong>11 meetings by phone</strong> and one by email. The buyer who booked by email asked a few questions first. They were still deciding on December 18.</p>
+   <p>Of the 11 booked by phone, six took place by December 18. Five were scheduled for later in December or January.</p>
+   <a class="ep-text" href="#method">How we counted bookings</a>
+  </div>
+  <figure class="ep-bars">
+   <figcaption>From phone booking to payment</figcaption>
+   <div class="ep-bydate">As of December 18, 2026</div>
+   <div class="ep-series" role="group" aria-label="Select a stage for details">
+   {% for row in ep.stats %}
+    <button type="button" data-stage="{{ loop.index0 }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" aria-controls="ep-fact-{{ loop.index0 }}">
+     <span class="ep-pair"><span>{{ row.name }}</span><b>{{ row.count }}</b></span>
+     <span class="ep-track" aria-hidden="true"><i style="width:{{ (row.count * 100 / ep.phoneBookings) | round(4) }}%"></i></span>
+    </button>
+   {% endfor %}
+   </div>
+   <div class="ep-reading" aria-live="polite">{% for row in ep.stats %}<p id="ep-fact-{{ loop.index0 }}">{{ row.copy }}</p>{% endfor %}</div>
+  </figure>
+ </section>
+ <section class="ep-ink" id="follow-up">
+  <div class="ep-wrap">
+   <p class="ep-tag">After an unanswered email</p>
+   <h2>What did the buyers have in common?</h2>
+   <div class="ep-contrast">
+    <div>
+     <div class="ep-tally" aria-hidden="true">{% for n in range(11) %}<i></i>{% endfor %}</div>
+     <h3>11 <span>of 11</span></h3>
+     <p>Every phone booking came from a company in the email campaign. None had replied before we called.</p>
+    </div>
+    <div>
+     <div class="ep-tally ep-duo" aria-hidden="true"><i></i><i></i></div>
+     <h3>2 <span>of 2</span></h3>
+     <p>We emailed both companies that eventually paid us. Each agreed to meet by phone, then received a proposal.</p>
+    </div>
+   </div>
+   <p class="ep-caveat">A buyer can read an email without replying. We know where the booking happened. We can’t tell how much the email helped.</p>
+  </div>
+ </section>
+ <section id="video" class="ep-wrap ep-split ep-film">
+  <div>
+   <p class="ep-tag">CallTeam Research video</p>
+   <h2>The campaign in 30 seconds</h2>
+   <p>Hear how we booked 12 meetings and what happened after the calls.</p>
+   <a class="ep-text ep-watch-link" href="{{ ep.film.watch }}">Watch with chapters and transcript</a>
+   <details class="ep-transcript">
+    <summary>Read the video transcript</summary>
+    {% for cue in ep.film.cues %}<p>{{ cue.words | escape }}</p>{% endfor %}
+   </details>
+  </div>
+  <figure class="ep-film-player">
+   <div class="ct-process-inline ep-movie">{{ videoPlayer(ep.film.asset,ep.film.width,ep.film.height,ep.film.title, {poster:true,captions:true,placement:"email-phone-study"}) }}</div>
+   <figcaption>30 seconds · English captions</figcaption>
+  </figure>
+ </section>
+ <section class="ep-pale"><div class="ep-wrap ep-split ep-example">
+  <div>
+   <p class="ep-tag">On the phone</p>
+   <h2>What do you say if they never replied?</h2>
+   <p>Give them a reason to talk even if they never saw your message. Ask who handles the work and what happens today.</p>
+   <a class="ep-text" href="/resources/cold-call-scripts/cold-call-script-after-unanswered-sales-email/">Read the full follow-up script</a>
+  </div>
+  <div class="ep-quote">
+   <span>Sample opener for a courier</span>
+   <blockquote>“Hi, I emailed about late pickups. If a rush order misses the last truck, how do you get it out that night?”</blockquote>
+   <p>This example comes from our script library. It illustrates the approach.</p>
+  </div>
+ </div></section>
+ <section class="ep-wrap ep-split ep-method" id="method">
+  <div>
+   <p class="ep-tag">Study method</p>
+   <h2>One list, two ways to book</h2>
+   <p>We used email and live calls to sell CallTeam’s B2B services from November 18 through December 18, 2026. The same company could hear from us both ways.</p>
+   <p>CallTeam supplied the totals. We used aggregate figures without reviewing individual call or email logs. No independent audit took place.</p>
+   <p>Our <a href="/resources/cold-call-to-signed-client-study/">2,841-call U.S. study</a> covered a separate campaign. Its results are excluded here.</p>
+  </div>
+  <div class="ep-rules">
+   <h3>How we counted</h3>
+   <dl>
+    <div><dt>Companies</dt><dd>We counted about 400 distinct companies across both channels. We don’t have an exact country split or counts for each contact method.</dd></div>
+    <div><dt>Bookings</dt><dd>Each meeting counts once, by the channel that secured it. The email booking came from a different company than any of the 11 phone bookings.</dd></div>
+    <div><dt>Payment</dt><dd>Both clients signed and paid by December 18. They’re included in the five proposals and the six meetings held.</dd></div>
+    <div><dt>Limits</dt><dd>There was no randomized comparison. We can’t say how many meetings would have happened with email alone.</dd></div>
+   </dl>
+  </div>
+ </section>
+ <section class="ep-pale" id="data">
+  <div class="ep-wrap">
+   <div class="ep-dhead"><div><p class="ep-tag">Source files</p><h2>Cite this study</h2></div><p>Version {{ ep.version }} · Reviewed December 25, 2026</p></div>
+   <div class="ep-download">
+    <div><p id="ep-reference">{{ ep.citation }}</p>
+     <div class="ep-copy"><button type="button" id="ep-cite">Copy citation</button><span role="status" id="ep-status"></span></div>
+     {% if ep.archiveDoi %}<a href="https://doi.org/{{ ep.archiveDoi }}">Dataset DOI</a>{% endif %}
+    </div>
+    <div class="ep-files">
+      <a href="{{ ep.film.src }}" download="callteam-cold-email-phone-follow-up.mp4">Narrated video <span>MP4</span></a>
+      <a href="{{ ep.data }}.csv" download>Campaign results <span>CSV</span></a>
+      <a href="{{ ep.data }}.json" download>Data and definitions <span>JSON</span></a>
+      <a href="{{ ep.route }}index.md" data-nosnippet="true" download="CallTeam-Email-Phone-Study.md">Study and methods <span>Markdown</span></a>
+    </div>
+   </div>
+   <div class="ep-art" aria-labelledby="ep-art-title">
+    <h3 id="ep-art-title">Download the study images</h3>
+    <div class="ep-gallery">
+    {% for graphic in ep.figures %}
+     <figure id="chart-{{ graphic.slug }}">
+      <a class="ep-full" href="/assets/images/{{ graphic.file }}" aria-label="Open {{ graphic.name }} at full size">
+       <img src="/assets/images/{{ graphic.file }}" loading="lazy" decoding="async" alt="{{ graphic.alt | escape }}" width="{{ graphic.width }}" height="{{ graphic.height }}">
+      </a>
+      <figcaption><a href="/assets/images/{{ graphic.file }}" download="{{ graphic.file }}" aria-label="Download {{ graphic.name }} as PNG">{{ graphic.name }} <span>PNG</span></a></figcaption>
+     </figure>
+    {% endfor %}
+     <figure id="chart-poster">
+      <a class="ep-full" href="{{ ep.film.poster }}" aria-label="Open the video thumbnail at full size">
+       <img src="{{ ep.film.poster }}" loading="lazy" decoding="async" alt="CallTeam booked 11 meetings by phone and one by email in one U.S. and Canadian campaign." width="1280" height="720">
+      </a>
+      <figcaption><a href="{{ ep.film.poster }}" download="callteam-cold-email-phone-follow-up-poster.jpg">Video thumbnail <span>JPG</span></a></figcaption>
+     </figure>
+    </div>
+   </div>
+   <details class="ep-table"><summary>View the figures behind the charts</summary>
+   <table><caption>CallTeam’s reported results through December 18, 2026</caption><thead><tr><th scope="col">Measure</th><th scope="col">Count</th><th scope="col">Share</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Phone bookings / all bookings</th><td>11 of 12</td><td>91.7%</td></tr>
+     <tr><th scope="row">Email bookings / all bookings</th><td>1 of 12</td><td>8.3%</td></tr>
+     <tr><th scope="row">Proposals / phone meetings held</th><td>5 of 6</td><td>83.3%</td></tr>
+     <tr><th scope="row">Paid clients / proposals</th><td>2 of 5</td><td>40%</td></tr>
+    </tbody></table>
+   </details>
+   <details class="ep-revisions"><summary>Reporting dates and planned updates</summary>
+    <p>Original results through December 18, 2026. This first release keeps five future appointments separate from the six meetings held.</p>
+    <p>Planned reviews on January 18, February 18 and March 18, 2027 will check attendance, proposals and payments for these same bookings. Each update will keep the original figures available.</p>
+   </details>
+  </div>
+ </section>
+ <section id="questions" class="ep-wrap ep-split ep-faq">
+  <div><p class="ep-tag">Common questions</p><h2>Cold email and phone follow-up</h2></div>
+  <div>{% for pair in ep.faqs %}<details><summary>{{ pair[0] }}</summary><p>{{ pair[1] }}</p></details>{% endfor %}</div>
+ </section>
+ <section class="ep-ink" id="ep-team">
+  <div class="ep-wrap ep-split">
+   <div>
+    <p class="ep-tag">About CallTeam</p>
+    <h2>Have a list of prospects who didn’t reply?</h2>
+    <p>CallTeam is a B2B lead generation agency serving the U.S. and Canada. Our U.S. and Canada-based callers work in your buyers’ time zones.</p>
+    <p>For U.S. campaigns, managed calling starts at <strong>US$4,000 a month</strong> with a list ready to call. We quote new prospect research separately.</p>
+    {{ actions('end') }}
+    <div class="ep-jumps"><a href="/us-buyer-guide/">U.S. Buyer Guide</a><a href="/pricing/">See pricing</a></div>
+   </div>
+   <div class="ep-includes">
+    <h3>What you get</h3>
+    <p><a href="/b2b-lead-generation-usa/">Live U.S. outreach</a>We call in English, check fit and follow up. A caller can leave a personal voicemail or use a prerecorded voicemail drop you approve.</p>
+    <p><a href="/services/us-b2b-appointment-setting/">Meetings and CRM notes</a>We book on your calendar and record who agreed to meet, why they’re interested and what happens next.</p>
+    <p><a href="/services/b2b-lead-qualification/">Qualification and weekly reporting</a>See calls and meetings in your dashboard. Your CallTeam campaign lead reviews buyer feedback and next steps with you each week.</p>
+   </div>
+  </div>
+ </section>
+</main>

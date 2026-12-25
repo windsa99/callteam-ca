@@ -1,5 +1,5 @@
 {% macro cover(c, feature=false) %}
-{% if c.practice %}<span class="ct-poster"><img src="{{ c.poster }}" width="1280" height="720" loading="lazy" alt=""><span>▶ {{ c.shortTime }}</span></span>{% elif c.chapters %}<span class="ct-poster"><img src="{{ c.poster }}" width="1920" height="1080" loading="lazy" alt="{{ c.title | escape }}"><span>{{ c.shortTime }}</span></span>{% else %}
+{% if c.practice %}<span class="ct-poster"><img src="{{ c.poster }}" width="1280" height="720" loading="lazy" alt=""><span>▶ {{ c.shortTime }}</span></span>{% elif c.chapters %}<span class="ct-poster"><img src="{{ c.poster }}" width="{{ c.width }}" height="{{ c.height }}" loading="lazy" alt="{{ c.title | escape }}"><span>{{ c.shortTime }}</span></span>{% else %}
 <span class="vl-sleeve vl-{{ c.theme }}{% if feature %} vl-feature{% endif %}">
   <span class="vl-small">{% if feature %}Featured video{% else %}{{ c.kind }}{% endif %}</span>
   <span class="vl-cover-name">{{ c.cover | escape }}</span>

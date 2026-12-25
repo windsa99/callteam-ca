@@ -1,0 +1,75 @@
+{
+  "version": "1.0.0",
+  "reviewed": "2026-12-25",
+  "start": "2026-11-18",
+  "through": "2026-12-18",
+  "route": "/resources/cold-email-vs-cold-calling-study/",
+  "title": "Should you call after a cold email gets no reply?",
+  "cohort": "CallTeam's own B2B sales campaign in the United States and Canada. Most companies were in the U.S. The exact split is unknown.",
+  "source": "CallTeam campaign team, self-reported aggregate figures. No independent audit of email or telephone logs.",
+  "companiesApprox": 400,
+  "emailAttemptsApprox": 1500,
+  "phoneAttempts": 1200,
+  "phoneBookings": 11,
+  "emailBookings": 1,
+  "phoneBookingsWithoutPriorReply": 11,
+  "phoneHeld": 6,
+  "phoneScheduledLater": 5,
+  "proposalsFromHeld": 5,
+  "signedPaidFromProposals": 2,
+  "paidEmailedNoReplyBeforeCall": 2,
+  "archiveDoi": null,
+  "faqs": [
+    [
+      "Should I call someone who hasn’t answered my email?",
+      "Try a call if the person fits your offer and is open to contact. Ask about their work. If they decline further contact, take them off your follow-up list."
+    ],
+    [
+      "Which channel booked more meetings?",
+      "Phone calls accounted for 11 of 12 bookings. One company booked by email after asking follow-up questions. It was separate from the companies that booked by phone."
+    ],
+    [
+      "Did every phone booking follow a delivered email?",
+      "All 11 phone bookings involved companies in the email campaign. We could confirm that we emailed both paying clients. We don’t have delivery records for every prospect."
+    ],
+    [
+      "Did 91.7% of cold calls lead to meetings?",
+      "No. The 91.7% is the phone share of the 12 bookings. We made 1,200 calls, including repeat attempts."
+    ],
+    [
+      "How many meetings turned into clients?",
+      "By December 18, two of the six completed phone-booked meetings had led to signed, paid work. Five other phone appointments were still ahead. The email prospect was still deciding."
+    ],
+    [
+      "Can I use these numbers to forecast U.S. sales?",
+      "Use them to decide what to track. This was one campaign across two countries. We don’t know the U.S. share of the meetings or sales."
+    ]
+  ],
+  "videoKey": "cold-email-phone-follow-up",
+  "figures": [
+    {
+      "slug": "bookings",
+      "name": "Bookings by channel",
+      "file": "callteam-cold-email-vs-phone-bookings.png",
+      "width": 1200,
+      "height": 830,
+      "alt": "Of 12 B2B meetings, 11 were booked by phone (91.7%) and one by email (8.3%)."
+    },
+    {
+      "slug": "sales",
+      "name": "Meetings to paid clients",
+      "file": "callteam-cold-calling-meetings-to-paid-clients.png",
+      "width": 1200,
+      "height": 830,
+      "alt": "Of 11 phone bookings, six meetings took place, five buyers received proposals and two signed and paid."
+    },
+    {
+      "slug": "share",
+      "name": "Study summary",
+      "file": "callteam-cold-email-phone-follow-up-study.png",
+      "width": 1200,
+      "height": 630,
+      "alt": "Both paying clients had been emailed. Neither had replied before CallTeam called."
+    }
+  ]
+}

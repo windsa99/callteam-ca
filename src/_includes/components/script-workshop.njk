@@ -41,7 +41,7 @@
   </section>
    <section id="alternatives"><span id="personalization"></span><h2>Voicemail &amp; follow-up</h2>
    {% for item in resource.alternatives %}<details><summary>{{ item.label }}</summary><pre id="alternative-{{ loop.index }}">{{ item.script | escape }}</pre>{{ copyTo('alternative-'+loop.index,'Copy this version') }}</details>{% endfor %}
-   <details><summary>Follow-up email</summary><pre id="sample-email">{{ w.mail }}</pre>{{ copyTo('sample-email','Copy email') }}</details>
+   <details><summary>Follow-up email</summary><pre id="sample-email">{{ w.mail }}</pre>{{ copyTo('sample-email','Copy email') }}</details>{% if resource.id == 'CT-R106' %}<p>For a real example from CallTeam’s own sales campaign, see <a href="/resources/cold-email-vs-cold-calling-study/#follow-up">what happened when we followed up by phone</a>.</p>{% endif %}
   </section>
   </div>
  </div>

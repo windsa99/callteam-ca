@@ -19,4 +19,16 @@ eleventyExcludeFromCollections: true
     <image:image><image:loc>{{ site.url }}{{ cover.images[0].path }}</image:loc></image:image>
   </url>
   {% endif %}{% endfor %}
+  <url>
+    <loc>{{ site.url }}{{ emailPhoneStudy.route }}</loc>
+    {% for graphic in emailPhoneStudy.figures %}
+    <image:image><image:loc>{{ site.url }}/assets/images/{{ graphic.file }}</image:loc></image:image>
+    {% endfor %}
+  </url>
+  {% for movie in videoLibrary.all %}{% if movie.key == emailPhoneStudy.videoKey %}
+  <url>
+    <loc>{{ movie.canonical }}</loc>
+    <image:image><image:loc>{{ site.url }}{{ movie.poster }}</image:loc></image:image>
+  </url>
+  {% endif %}{% endfor %}
 </urlset>

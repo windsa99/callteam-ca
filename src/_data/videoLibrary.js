@@ -45,13 +45,21 @@ const all=catalog.map((c,i)=>{
   const video={'@type':'VideoObject','@id':canonical+'#video',url:canonical,name:c.title,description:c.description,
     thumbnailUrl:[site.url+poster],contentUrl:new URL(src,site.url).href,uploadDate,duration,inLanguage:'en',transcript:full,
     mainEntityOfPage:ref(canonical+'#webpage'),publisher:ref(site.organizationId),creator:ref(site.organizationId)};
+  if (c.key==='cold-email-phone-follow-up') {
+    video.inLanguage = 'en-US';
+    video.encodingFormat = 'video/mp4';
+    video.isAccessibleForFree = true;
+    video.caption = {'@type':'MediaObject',encodingFormat:'text/vtt',inLanguage:'en',contentUrl:site.url+'/assets/video/'+asset+'-en.vtt'};
+    video.isBasedOn = site.url+c.related;
+    video.thumbnail = {'@type':'ImageObject',url:site.url+poster,contentUrl:site.url+poster,width:c.width,height:c.height,encodingFormat:'image/jpeg',name:'CallTeam video thumbnail',caption:'CallTeam booked 11 meetings by phone and one by email in one U.S. and Canadian campaign.'};
+  }
   if(c.chapters)video.hasPart=c.chapters.map((entry,j)=>({
     '@type':'Clip',name:entry.name,startOffset:entry.at,endOffset:c.chapters[j+1]?.at??Math.floor(c.seconds),
     url:canonical+'?t='+entry.at+'#watch'
   }));
   const schema={'@context':'https://schema.org','@graph':[
     {'@type':'WebPage','@id':canonical+'#webpage',name:c.title,url:canonical,description:c.description,
-      inLanguage:'en-CA',isPartOf:ref(site.websiteId),mainEntity:ref(video['@id'])},video,breadcrumb([...roots,[c.title,canonical]])]};
+      inLanguage:c.language || 'en-CA',isPartOf:ref(site.websiteId),mainEntity:ref(video['@id'])},video,breadcrumb([...roots,[c.title,canonical]])]};
   const bars=(c.wave||[]).map((h,j)=>'M'+(j*5+2)+' '+(28-h/2)+'v'+h).join('');
   return {...c,asset,src,poster,watch,canonical,cues,full,schema,video,bars,uploadDate,
     shortTime:clock(Math.round(c.seconds)),vertical:c.width<c.height,theme:['ink','slate','peach'][i%3]};
