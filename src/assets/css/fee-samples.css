@@ -48,3 +48,21 @@ main .fee-sample > a {
     padding: .7rem .45rem;
   }
 }
+/* The shared service stylesheet stacks wide comparison tables on phones.
+   Keep the two-column sample readable with its own visible header row. */
+main .fee-sample thead th { background: #f3f5f6; color: #111; }
+#service-tool .fee-sample table { display: table; margin: 0; }
+#service-tool .fee-sample thead {
+  display: table-header-group;
+  position: static;
+  clip-path: none;
+  width: auto;
+  height: auto;
+  overflow: visible;
+}
+#service-tool .fee-sample tbody { display: table-row-group; }
+#service-tool .fee-sample tr { display: table-row; padding: 0; border-top: 0; }
+#service-tool .fee-sample :is(th,td) { display: table-cell; vertical-align: middle; }
+#service-tool .fee-sample :is(th,td):last-child { width: 40%; }
+#service-tool .fee-sample tbody th { font: 400 .95rem/1.5 Inter, sans-serif; }
+#service-tool .fee-sample td::before { content: none; }
