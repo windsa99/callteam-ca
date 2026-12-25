@@ -40,9 +40,6 @@ const compare = [
   ['Freelance caller','Calling time for a list and message you provide.','Set the strategy, review calls, manage follow-up and track outcomes.'],
   ['Software only','Tools to find contacts, dial numbers or record activity.','Choose the audience, run the calls and manage every step through to a sale.']
 ];
-const stages = [
-  ['Bookings',20],['Meetings held',16],['Qualified meetings held',10]
-].map(([label,count])=>({label,count,cost:usd(price/count)}));
 const find = slug => caseBook.rows.find(r=>r.slug===slug);
 const clients=['bellwether-technologies-outbound-client-acquisition','maxwell-realty-canada-appointment-setting','mainstreet-research-lead-generation'].map(find);
 const examples=['fintech-payment-platform-appointment-setting','manufacturing-cybersecurity-appointment-setting','saas-demo-appointment-setting'].map(find);
@@ -51,9 +48,9 @@ const evidence = clientResults(url, 'client-results', 'What our clients achieved
   [...clients, find('csn-collision-repair-client-acquisition')]);
 const page = {
   perryReview,
-  price,fee,faqs,scope,compare,stages,clients,examples,video,study,
+  price,fee,faqs,scope,compare,clients,examples,video,study,
   count:caseBook.rows.length,canada:caseBook.canada,usa:caseBook.usa,
-  quote:'/b2b-appointment-setting-quote/',roi:'/b2b-lead-generation-roi-calculator/',
+  quote:'/b2b-appointment-setting-quote/',
   book:'https://calendly.com/hello-callteam/new-meeting',
   caption:'Most programs start with a three-month engagement.'
 };

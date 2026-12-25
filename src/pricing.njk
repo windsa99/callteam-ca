@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
-pageScripts: ["/assets/js/pricing-example.js"]
-pageStyles: ["/assets/css/commercial-proof.css", "/assets/css/pricing-plan.css", "/assets/css/csn-client-evidence.css"]
+buyerEvidence: true
+pageStyles: ["/assets/css/fee-samples.css", "/assets/css/commercial-proof.css", "/assets/css/pricing-plan.css", "/assets/css/csn-client-evidence.css"]
 permalink: "/pricing/"
 title: "B2B Outbound Calling and Appointment Setting Pricing"
 seoTitle: "B2B Appointment Setting Pricing | US$4,000 & C$4,500/mo"
@@ -10,7 +10,7 @@ canonicalUrl: "https://www.callteam.ca/pricing/"
 socialTitle: "CallTeam B2B Outbound Calling Pricing"
 socialDescription: "Compare monthly B2B cold calling and appointment setting rates in Canada and the U.S. See what’s included, what costs extra and how to budget for three months."
 date: 2026-08-15
-modified: "2026-12-19"
+modified: "2026-12-24"
 contentLanguage: "en-CA"
 awardPlacements: true
 ---
@@ -30,8 +30,7 @@ awardPlacements: true
         <p class="pp-first" data-ct-section="answer">With a ready list, managed calling starts from {{ plan.fee }} per month in the U.S. or {{ campaignRates.ca }} per month in Canada. The fee covers planning, live calls, follow-up, qualification and booking.</p>
         <div class="pp-actions">{{ quote(plan.quote) }}{{ call(plan.book,"pricing-intro") }}</div>
         {% include "components/opening-research.njk" %}
-        <aside id="cta-pricing-tools" data-context-tool-cta="cta-pricing-tools" class="pp-shortcuts" aria-label="Pricing tools">
-          <a class="pp-link" href="{{ plan.roi }}">Calculate Your ROI {{ arrow() }}</a>
+        <aside class="pp-shortcuts" aria-label="Pricing details">
           <a class="pp-link" href="#included">See what’s included <span aria-hidden="true">↓</span></a>
         </aside>
       </div>
@@ -109,7 +108,6 @@ awardPlacements: true
     <div class="pp-wrap">
       <div class="pp-head">
         <div><div class="pp-tag">What’s included</div><h2 id="pp-scope">What your monthly fee covers</h2></div>
-        <a class="pp-link" href="/b2b-outbound-campaign-planner/">Preview your campaign {{ arrow() }}</a>
       </div>
       <div class="pp-duo pp-how">
         <ol class="pp-scope">
@@ -139,26 +137,9 @@ awardPlacements: true
         <p>A booking, an attended meeting and a qualified conversation can have very different costs. Use figures from the same month and include list fees in your spend.</p>
         <blockquote>“Of the meetings we paid for last month, how many put us in front of a buyer with a project?”</blockquote>
         <p>Ask sales to check the CRM notes before counting a meeting as qualified. At US$2,000 in gross profit per customer, two wins cover a US$4,000 monthly fee.</p>
-        <aside id="cta-pricing-meeting-cost" class="pp-actions" aria-label="Estimate your return">
-          <a class="btn-primary" href="{{ plan.roi }}">Calculate Your ROI {{ arrow() }}</a>
-          <a class="pp-link" href="/b2b-meeting-quality-check/">Check meeting quality {{ arrow() }}</a>
-        </aside>
       </div>
-      <div class="pp-cost" data-ct-section="tool" data-tool-script="/assets/js/pricing-example.js">
-        <div class="pp-fields">
-          <label>Currency<select id="pc-market"><option value="US$">USD</option><option value="C$">CAD</option></select></label>
-          <label>Monthly spend<input type="number" id="pc-spend" value="{{ plan.price }}" min="0" max="100000000" step="0.01"></label>
-          {% for row in plan.stages %}<label>{{ row.label }}<input type="number" class="pc-count" value="{{ row.count }}" min="0" max="1000000" step="1"></label>{% endfor %}
-          <button type="button" id="pc-reset">Reset example</button>
-        </div>
-        <output aria-live="polite" id="pc-status"></output>
-        <table>
-          <caption>Monthly spend <strong id="pc-total">{{ plan.fee }}</strong></caption>
-          <thead><tr><th scope="col">Stage</th><th scope="col">Count</th><th scope="col">Cost per meeting</th></tr></thead>
-          <tbody>{% for stage in plan.stages %}<tr><th scope="row">{{ stage.label }}</th><td>{{ stage.count }}</td><td>{{ stage.cost }}</td></tr>{% endfor %}</tbody>
-        </table>
-        <p>Start with the example or enter your own figures. Changing the currency label does not convert your spend.</p>
-      </div>
+      {% set sample = feeSamples.pricing %}
+      {% include "commercial/fee-sample.njk" %}
     </div>
   </section>
   <section class="pp-block pp-tint" id="campaign-research" aria-labelledby="pp-research">
@@ -171,7 +152,7 @@ awardPlacements: true
           <h3>Fleet repair campaign</h3>
           <dl><div><dt>Calls</dt><dd>1,013</dd></div><div><dt>Bookings</dt><dd>30</dd></div><div><dt>Meetings held</dt><dd>14</dd></div></dl>
           <p id="cp-fact">CallTeam Research traced 26 bookings to outbound calls and four to inbound responses in November 2026.</p>
-          <p>Allow time for future appointments before you calculate final attendance costs.</p>
+          <p>Allow time for future appointments before you compare costs per meeting held.</p>
           <div class="pp-sources"><a class="pp-link" href="{{ plan.canada.path }}">Read the Canadian report {{ arrow() }}</a><a class="pp-link" href="{{ plan.canada.doi }}">Dataset DOI {{ arrow(true) }}</a><a class="pp-link" download href="{{ callEvidence.abFile }}">Download CSV ↓</a></div>
         </article>
         <article>
@@ -212,7 +193,7 @@ awardPlacements: true
           {% endfor %}</tbody>
         </table>
       </div>
-      <p class="pp-related" id="pricing-proposal-comparison"><a href="/lead-generation-proposal-comparison/">Compare written proposals</a> using the same time period, data costs and definition of a qualified meeting.</p>
+      <p class="pp-related" id="pricing-proposals">Compare written proposals using the same time period, data costs and definition of a qualified meeting.</p>
     </div>
   </section>
   <aside id="recognition-pricing" class="pp-recognition" data-ct-recognition aria-label="Awards and industry coverage">

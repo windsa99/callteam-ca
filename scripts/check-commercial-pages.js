@@ -182,7 +182,16 @@ function inspect({route,html,markdown,record,studies,asset,fee,read}) {
       csv.endsWith('.csv') && asset(csv) && read(csv).trim().replace(/\r\n/g,'\n')===expected &&
       markdown.includes(origin+csv) && rows.every(row=>row.every(cell=>markdown.includes(cell))),
       '07 Evidence','Show a labelled work sample with the same records in HTML, Markdown and the downloadable CSV.');
-    check(!tool && !/<(?:input|select|textarea|output|form)\b/i.test(html.match(/<main\b[\s\S]*?<\/main>/i)?.[0] || '') &&
+    const body = html.match(/<main\b[\s\S]*?<\/main>/i)?.[0] || '';
+    const inputs = body.match(/<input\b[^>]*>/gi) || [];
+    // Pricing has a CSS-only toggle between two explanations of list sourcing.
+    // Keep both original radio controls. No other inputs, including extra radios, are allowed.
+    const expectedInputs = route === '/pricing/' ? [
+      '<input type="radio" name="prospects" id="pp-have" value="ready" aria-controls="pp-ready" checked>',
+      '<input type="radio" name="prospects" id="pp-need" value="sourced" aria-controls="pp-source">'
+    ] : [];
+    check(!tool && inputs.length === expectedInputs.length && inputs.every((tag,i) => tag === expectedInputs[i]) &&
+      !/<(?:select|textarea|output|form)\b/i.test(body) &&
       !/calculat(?:or|e\b)|data-tool-script|campaign-planner|meeting-quality-check|proposal-comparison|script-checker/i.test(html) &&
       !/calculator/i.test(markdown),
       '07 Evidence','Keep calculators, tool links and estimate controls off evidence pages, including navigation.');

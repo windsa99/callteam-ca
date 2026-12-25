@@ -1,0 +1,50 @@
+main .fee-sample {
+  min-width: 0;
+  margin: 1.25rem 0;
+  border: 1px solid #d5dadd;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  color: #111;
+  font: 400 1rem/1.5 Inter, sans-serif;
+}
+main .fee-sample table { border-collapse: collapse; width: 100%; table-layout: fixed; }
+main .fee-sample caption {
+  background: #151719;
+  color: #fff;
+  text-align: left;
+  padding: 1rem 1.1rem;
+  font: 700 1.15rem/1.3 Archivo, sans-serif;
+}
+main .fee-sample thead { background: #f3f5f6; }
+main .fee-sample tr > :is(th,td) {
+  padding: .75rem 1rem;
+  text-align: right;
+  border-bottom: 1px solid #d5dadd;
+  color: #111;
+  font-size: .95rem;
+  line-height: 1.5;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+main .fee-sample tr > :first-child { text-align: left; width: 55%; }
+main .fee-sample tbody th[scope="row"] { font-weight: 400; }
+main .fee-sample td { white-space: nowrap; }
+#pp .fee-sample tr > :first-child { width: 41%; }
+#pp .fee-sample tr > :nth-child(2) { text-align: center; width: 23%; }
+#pp .fee-sample tr > :last-child { text-align: right; }
+main .fee-sample > a {
+  color: #111;
+  display: inline-block;
+  margin: 0 1rem;
+  padding: .82rem 0;
+  font: 600 .9rem/1.5 Inter, sans-serif;
+  text-decoration: underline 2px var(--orange);
+  text-underline-offset: 4px;
+}
+@media (max-width: 640px) {
+  main .fee-sample tr > :is(th,td), #pp .fee-sample tr > :is(th,td) {
+    font-size: .875rem;
+    padding: .7rem .45rem;
+  }
+}

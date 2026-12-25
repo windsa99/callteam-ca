@@ -9,7 +9,18 @@
 <div class="cp-cite" hidden>CallTeam (2026). {{ s[0] }}. {{ s[1] }}. {{ site.url }}{{ s[2] }} · https://doi.org/{{ s[3] }}</div><span class="cp-status" role="status"></span>
 </div></div></section>
 <div class="cp-wrap">
-{% if rev.key == "recover" %}
+{% if buyerEvidence and rev.key == "meet" %}
+<section class="cp-section cp-grid" id="service-tool">
+  <div>
+    <div class="cp-label">Illustrative example</div>
+    <h2>{{ rev.tool[1] }}</h2>
+    <p>Of 12 meetings booked, two are still ahead. Eight took place and five met the sales team’s criteria.</p>
+    <p class="cp-fine">At {{ campaignRates.ca }} for the month, that’s {{ feeSamples.meet.unit }} per qualified meeting held. This example assumes a ready list.</p>
+  </div>
+  {% set sample = feeSamples.meet %}
+  {% include "commercial/fee-sample.njk" %}
+</section>
+{% elif rev.key == "recover" %}
 {% include "commercial/lead-reactivation-calculator.njk" %}
 {% else %}<section class="cp-section cp-grid" id="service-tool">
 <div><div class="cp-label">{{ rev.tool[0] }}</div><h2>{{ rev.tool[1] }}</h2><p>{{ rev.tool[2] }}</p>
@@ -31,5 +42,5 @@
 </div>
 <section class="cp-tint" id="buying-options"><div class="cp-wrap"><div class="cp-label">Pricing &amp; options</div><h2>{{ rev.choices[0] }}</h2>
 <div class="cp-pair"><div><h3>{{ rev.choices[1] }}</h3><p>{{ rev.choices[2] }}</p></div><div><h3>{{ rev.choices[3] }}</h3><p>{{ rev.choices[4] }}</p></div></div>
-<p class="wave-quote">{{ rev.choices[5] }} <a href="{{ rev.choices[6] }}">{{ rev.choices[7] }} →</a></p></div></section>
+<p class="wave-quote">{{ rev.choices[5] }}{% if not (buyerEvidence and rev.key == "meet") %} <a href="{{ rev.choices[6] }}">{{ rev.choices[7] }} →</a>{% endif %}</p></div></section>
 </div>

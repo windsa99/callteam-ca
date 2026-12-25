@@ -61,6 +61,7 @@ function run(site) {
     const source=site.read(route+'index.html');
     for (const html of [source.replace('<main','<a href="/roi-calculator/">ROI</a><main'),
       source.replace('</main>', '<input type="number"></main>'),
+      source.replace('</main>', '<input type="radio" name="prospects" id="pp-extra"></main>'),
       source.replace('data-ct-section="evidence"','data-ct-section="missing"')]) {
       const changed=inspect({...site,route,html,record:site.records.get(route),markdown:site.read(route+'index.md')});
       assert(changed.errors.some(e=>e.startsWith('07 Evidence')),route+' evidence regression');

@@ -1,0 +1,10 @@
+<div data-ct-section="evidence" class="fee-sample">
+  <table>
+    <caption>{{ sample.caption }}</caption>
+    <thead><tr>{% for label in sample.headings %}<th scope="col">{{ label }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for row in sample.rows %}
+      <tr>{% for cell in row %}{% if loop.first %}<th scope="row">{{ cell }}</th>{% else %}<td>{{ cell }}</td>{% endif %}{% endfor %}</tr>
+    {% endfor %}</tbody>
+  </table>
+  <a href="{{ sample.path }}" download>Download the example (CSV)</a>
+</div>

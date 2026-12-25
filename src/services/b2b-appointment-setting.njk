@@ -1,14 +1,16 @@
 ---
 layout: layouts/base.njk
-pageScripts: ["/assets/js/service-review.js"]
+buyerEvidence: true
+pageScripts: ["/assets/js/meeting-citation.js"]
 permalink: "/services/b2b-appointment-setting/"
 title: "B2B Appointment Setting Services in Canada"
 seoTitle: "B2B Appointment Setting Services in Canada | CallTeam"
 description: "CallTeam books qualified B2B sales meetings for Canadian businesses. Use your prospect list or one we build. See client results, pricing and what sales receives."
 canonicalUrl: "https://www.callteam.ca/services/b2b-appointment-setting/"
 contentLanguage: "en-CA"
-modified: "2026-12-19"
+modified: "2026-12-24"
 pageStyles:
+  - "/assets/css/fee-samples.css"
   - /assets/css/buyer-evidence.css
   - "/assets/css/csn-review-logo.css"
   - "/assets/css/commercial-services.css"
@@ -130,7 +132,6 @@ appointmentFaqs:
             <a class="mp-button" href="{{ bookingUrl }}" target="_blank" rel="noopener" data-booking-placement="hero">Book a Free 30-Minute Strategy Call</a>
             <a class="mp-text-link" href="#appointment-setting-pricing">From {{ campaignRates.ca }} per month in Canada with a list ready to call</a>
           </div>
-      <a class="wave-jump" href="#service-tool">Calculate cost per qualified meeting ↓</a>
       {% include "components/opening-research.njk" %}
         </div>
 
@@ -185,8 +186,6 @@ appointmentFaqs:
           <li><strong>Specific reason.</strong> The buyer describes a problem, goal or change worth discussing. We record timing and who decides when those details matter.</li>
           <li><strong>Agreed next step.</strong> The buyer knows what the meeting is for and agrees to a time.</li>
         </ul>
-        {% set contextToolCta = { id: "cta-appointment-meeting-check", accessibleName: "Review your current appointment-setting results", copy: "Already booking meetings? Check how many take place and how many your sales team accepts.", href: "/b2b-meeting-quality-check/", label: "Check Your Meeting Results" } %}
-        {% include "components/contextual-tool-cta.njk" %}
         <p>See how booked meetings turned into quotes and a signed deal in <a href="/resources/cold-call-to-signed-client-study/">CallTeam’s dial-to-client study</a>.</p>
       </section>
 
@@ -254,15 +253,7 @@ appointmentFaqs:
           <p>We quote new list research, additional outreach and custom CRM work separately. For a campaign covering both Canada and the U.S., <a href="/b2b-appointment-setting-quote/">request a written quote</a> to confirm scope and currency.</p>
           <p><a href="/pricing/">See what the starting rate covers</a> or <a href="/articles/b2b-appointment-setting-cost/#appointment-setting-cost-example">compare monthly and pay-per-meeting costs</a>.</p>
         </div>
-        <!-- Contextual tools CTA: cta-appointment-service-tools -->
-        <aside class="context-tool-cta" id="cta-appointment-service-tools" data-context-tool-cta="cta-appointment-service-tools" aria-label="Plan your appointment-setting campaign">
-          <p>Estimate how many sales your campaign needs to break even, or sketch the accounts and buyer roles you want to reach.</p>
-          <div class="context-tool-actions">
-            <a class="btn-primary" href="/b2b-lead-generation-roi-calculator/">Calculate Your Campaign ROI</a>
-            <a class="btn-secondary" href="/b2b-outbound-campaign-planner/">See How We’d Run Your Campaign</a>
-          </div>
-        </aside>
-        <!-- /Contextual tools CTA: cta-appointment-service-tools -->
+
       </section>
 
       <section class="mp-section" id="faq">

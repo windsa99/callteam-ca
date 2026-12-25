@@ -1,50 +1,10 @@
 <section class="mp-section" id="canada-pricing" aria-labelledby="budget-title">
-  <div class="mp-wrap" id="canadian-budget-planner" data-ct-section="tool" data-tool-script="/assets/js/canadian-campaign-budget.js">
+  <div class="mp-wrap" id="canadian-budget-planner">
     <h2 id="budget-title">What does B2B lead generation cost in Canada?</h2>
     <p class="budget-intro" data-ct-section="pricing">CallTeam’s managed calling, follow-up and appointment setting start at <strong>{{ canadianBudget.monthlyLabel }} per month</strong>. The starting rate applies when you provide a prospect list that’s ready to call. Budget <strong>{{ canadianBudget.threeMonthLabel }} for three months</strong> before tax and extras.</p>
-    <div class="budget-sheet">
-      <div class="budget-inputs">
-        <h3>90-day campaign budget planner</h3>
-        <p>Enter your monthly fee once. Count only meetings you expect buyers to attend.</p>
-        <fieldset class="budget-controls" disabled aria-label="Canadian campaign budget assumptions">
-          <div class="budget-fields">
-            <div><label for="budget-monthly">Monthly calling fee (CAD)</label>
-              <input id="budget-monthly" name="monthly" type="number" inputmode="decimal" min="0" max="999999999" step="0.01" value="{{ canadianBudget.monthlyCad }}" required aria-describedby="budget-monthly-error">
-              <small hidden id="budget-monthly-error">Enter 0 to 999,999,999 with up to two decimal places.</small>
-            </div>
-            <div><label for="budget-held">Meetings you expect to hold</label>
-              <input id="budget-held" name="held" type="number" inputmode="numeric" min="0" max="999999999" step="1" value="{{ canadianBudget.held }}" required aria-describedby="budget-held-error">
-              <small hidden id="budget-held-error">Enter a whole number from 0 to 999,999,999.</small>
-            </div>
-            <div><label for="budget-extras">One-time fees</label>
-              <div class="budget-fee"><input id="budget-extras" name="extras" type="number" inputmode="decimal" min="0" max="999999999" step="0.01" value="0" required aria-describedby="budget-extras-error">
-                <select name="currency" aria-label="Currency for one-time fees"><option value="CAD">CAD</option><option value="USD">USD</option></select>
-              </div>
-              <small hidden id="budget-extras-error">Enter the total for setup and list research, or 0 for none.</small>
-            </div>
-            <div><label for="budget-rate">CAD per US$1</label>
-              <input id="budget-rate" name="rate" type="number" inputmode="decimal" min="0.0001" max="100" step="0.0001" value="{{ canadianBudget.rate }}" required aria-describedby="budget-rate-error">
-              <small hidden id="budget-rate-error">Enter a positive rate up to 100, with up to four decimal places.</small>
-            </div>
-          </div>
-          <button type="button" class="budget-reset">Reset to example</button>
-        </fieldset>
-        <noscript><p>The example below shows the calculation. Enable JavaScript to enter your own figures.</p></noscript>
-      </div>
-      <div class="budget-result" aria-live="polite" aria-atomic="true">
-        <dl>
-          <div><dt>90-day budget before tax</dt><dd data-total>{{ canadianBudget.exampleCad }}</dd><dd class="budget-support" data-equivalent>{{ canadianBudget.exampleUsd }} equivalent</dd></div>
-          <div><dt>Cost per held meeting</dt><dd data-unit-cost>{{ canadianBudget.examplePerMeeting }}</dd><dd class="budget-support" data-unit-note>Based on {{ canadianBudget.held }} held meetings.</dd></div>
-        </dl>
-      </div>
-    </div>
-    <p class="budget-source">On <time datetime="{{ canadianBudget.rateDate }}">{{ canadianBudget.rateLabel }}</time>, US$1 was worth C${{ canadianBudget.rate }}. The exchange rate applies to one-time fees in USD and the USD equivalent. <a href="{{ canadianBudget.rateSource }}">Bank of Canada rate record</a></p>
-    <details class="budget-example">
-      <summary>How the estimate works</summary>
-      <p>At {{ canadianBudget.monthlyLabel }} per month, three months cost {{ canadianBudget.threeMonthLabel }} before extras. Divide by {{ canadianBudget.held }} held meetings in this example to get {{ canadianBudget.examplePerMeeting }} per meeting.</p>
-      <p>Enter setup and list research under one-time fees. Add recurring charges to the monthly fee. <a href="/resources/canadian-b2b-cold-calling-report/">See how we tracked booked and held meetings in Alberta.</a></p>
-    </details>
+    {% set sample = feeSamples.budget %}
+    {% include "commercial/fee-sample.njk" %}
+    <p class="budget-source">New list research and one-time fees are extra. <a href="/resources/canadian-b2b-cold-calling-report/">See how we tracked booked and held meetings in Alberta.</a></p>
     {% include "components/written-quote.njk" %}
-    <p class="budget-roi">Have a revenue target? <a href="/b2b-lead-generation-roi-calculator/">Calculate how many clients would cover your costs.</a></p>
   </div>
 </section>
