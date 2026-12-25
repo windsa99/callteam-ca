@@ -6,13 +6,14 @@ modified: "2026-12-18"
 contentLanguage: "en-CA"
 date: 2026-08-15
 awardPlacements: true
+plainServiceLinks: true
+hideLinkArrows: true
 pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"]
 ---
 {% from "components/inline-video.njk" import videoPlayer %}
 {% set t = teamPage %}
 {% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
 {% set csn = cases["csn-collision-repair-client-acquisition"][0].data %}
-{% macro arrow(diagonal=false) %}<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{% if diagonal %}M5 19 19 5M6 5h13v13{% else %}M3 12h17m-7-7 7 7-7 7{% endif %}"/></svg>{% endmacro %}
 {% macro metric(type,number,meaning) %}
 <div><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
 {% if type == "call" %}<path d="m7 3 2.3 4.8-2.2 2.3a15.7 15.7 0 0 0 6.8 6.8l2.3-2.2L21 17v3c0 1-.8 1.6-1.8 1.5A19.7 19.7 0 0 1 2.5 4.8C2.4 3.8 3 3 4 3zM14 3a8 8 0 0 1 7 7m-7-3a4 4 0 0 1 3 3"/>
@@ -31,14 +32,14 @@ pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"
           <p>CallTeam helps companies in Canada, the United States and international markets generate qualified sales opportunities through human-led cold calling, appointment setting, lead reactivation and outsourced SDR services.</p>
           <p>We combine experienced callers, AI-assisted research and structured follow-up to help businesses reach decision-makers and win new customers.</p>
           <div class="ab-actions">
-            <a class="btn-primary" href="/case-studies/">Explore Our Case Studies {{ arrow() }}</a>
-            <a class="ab-link" href="/research/">Explore Our Research {{ arrow() }}</a>
+            <a class="btn-primary" href="/case-studies/">Explore Our Case Studies</a>
+            <a class="ab-link" href="/research/">Explore Our Research</a>
           </div>
         </div>
         <figure class="ab-player">
           {{ videoPlayer(t.video.asset,1920,1080,"How CallTeam works in 78 seconds",{poster:true,captions:true,placement:"about",id:"about-process-video"}) }}
           <figcaption><div><strong>How CallTeam works</strong><span>From prospect research to a meeting · 78 sec</span></div>
-            <a href="{{ t.video.watch }}#transcript">Read transcript {{ arrow() }}</a>
+            <a href="{{ t.video.watch }}#transcript">Read transcript</a>
           </figcaption>
         </figure>
       </div>
@@ -53,7 +54,7 @@ pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"
     <div class="ab-wrap">
       <div class="ab-head">
         <div><div class="ab-tag">Client results</div><h2 id="about-client-campaigns-heading">Results from {{ t.namedCount }} clients</h2></div>
-        <a class="ab-link" href="/case-studies/#named-case-studies">Compare all {{ t.count }} case studies {{ arrow() }}</a>
+        <a class="ab-link" href="/case-studies/#named-case-studies">Compare all {{ t.count }} case studies</a>
       </div>
       <div class="ab-proof" id="about-client-logos" aria-labelledby="about-experience-brands-heading">
         <h3 class="sr-only" id="about-experience-brands-heading">Named clients and their results</h3>
@@ -67,8 +68,8 @@ pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"
               <p class="ab-name"><strong>{{ csn.clientReview.name }}</strong>, {{ csn.clientReview.title }}, {{ csn.client.locationLabel }}</p>
               <p>Each week, Perry and CallTeam reviewed upcoming meetings and chose which companies to call next.</p>
               <div class="csn-evidence-links">
-                <a class="ab-link" id="clutch-review-proof" href="{{ t.perryReview }}" target="_blank" rel="noopener">Read Perry’s review on Clutch {{ arrow(true) }}</a>
-                <a class="ab-link" href="{{ row.path }}">Read the CSN case study {{ arrow() }}</a>
+                <a class="ab-link" id="clutch-review-proof" href="{{ t.perryReview }}" target="_blank" rel="noopener">Read Perry’s review on Clutch</a>
+                <a class="ab-link" href="{{ row.path }}">Read the CSN case study</a>
               </div>
             </div>
           </article>
@@ -87,7 +88,7 @@ pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"
               <blockquote cite="{{ source }}">“{{ quote }}”</blockquote>
               <p class="ab-name"><strong>{{ review.name }}</strong>{% if review.title %}, {{ review.title }}{% endif %}<br>{{ row.client }}</p>
             {% endif %}
-            <a class="ab-link" href="{{ row.path }}">{{ row.client }} case study {{ arrow() }}</a>
+            <a class="ab-link" href="{{ row.path }}">{{ row.client }} case study</a>
           </article>
           {% endif %}
         {% endfor %}
@@ -105,13 +106,13 @@ pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"
         <p>Our sales leaders have managed outbound teams and coached sellers in financial services and technology. Your campaign lead works with you to decide which companies to call, who makes the buying decision and what your team needs to know before accepting a meeting.</p>
         <p id="callteam-ai">We build a prospect list or start with yours. AI helps us prepare for each conversation. A caller speaks with the buyer and qualifies the opportunity. If a call goes to voicemail, the caller leaves a personal message or uses an approved prerecorded voicemail drop.</p>
         <p>When a buyer agrees to meet, you get a calendar invitation and CRM notes. You can track calls and meetings in your dashboard. At your weekly review, we discuss buyer feedback and decide where to focus next.</p>
-        <a class="ab-link" href="/b2b-outbound-campaign-planner/">See how we’d run your campaign {{ arrow() }}</a>
+        <a class="ab-link" href="/b2b-outbound-campaign-planner/">See how we’d run your campaign</a>
       </div>
       <aside class="ab-profile" aria-labelledby="ab-profile-heading">
         <div class="ab-identity"><span aria-hidden="true">HS</span><div><h3 id="ab-profile-heading">{{ t.author.name }}</h3><p>{{ t.author.role }}</p></div></div>
         <p>Harj draws on 20 years in banking, financial services, software sales and sales training, including work in Fortune 100 and Fortune 500 environments. He writes and edits CallTeam’s guides to calling and qualifying buyers.</p>
         <div class="ab-example"><strong>When a buyer already has a supplier</strong><blockquote cite="{{ t.author.url }}">“What would have to change for you to consider a second option?”</blockquote></div>
-        <a class="ab-link" href="{{ t.author.url }}">Read Harj’s background and guides {{ arrow() }}</a>
+        <a class="ab-link" href="{{ t.author.url }}">Read Harj’s background and guides</a>
       </aside>
     </div>
   </section>
@@ -139,10 +140,10 @@ pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"
   <section class="ab-space ab-offer" id="what-callteam-does" aria-labelledby="ab-services">
     <div class="ab-wrap">
       <div class="ab-head"><div><div class="ab-tag">What we do</div><h2 id="ab-services">How we help your sales team</h2></div>
-      <a class="ab-link" href="/services/">All services and training {{ arrow() }}</a></div>
+      <a class="ab-link" href="/services/">All services and training</a></div>
       <div class="ab-services">
         {% for name, path, explanation in t.services %}
-        <article><h3><a href="{{ path }}">{{ name }} {{ arrow() }}</a></h3><p>{{ explanation }}</p></article>
+        <article><h3><a href="{{ path }}">{{ name }}</a></h3><p>{{ explanation }}</p></article>
         {% endfor %}
       </div>
       <p class="ab-more">Already have a sales team? We coach callers through <a href="/services/sdr-training/">SDR training</a> and the <a href="/sales-execution-lab/">Sales Execution Lab</a>. Explore <a href="/services/ai-gtm/">CallTeam AI GTM</a> for account research or the <a href="/90-day-revenue-engine/">90-Day Revenue Engine</a> to improve your sales process.</p>
@@ -151,7 +152,7 @@ pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"
   <section class="ab-space ab-honours" id="recognition-about" data-ct-recognition aria-labelledby="ab-awards">
     <div class="ab-wrap">
       <div class="ab-head"><div><div class="ab-tag">Awards and recognition</div><h2 id="ab-awards">B2B sales awards</h2></div>
-      <a class="ab-link" href="/awards/">Explore our awards {{ arrow() }}</a></div>
+      <a class="ab-link" href="/awards/">Explore our awards</a></div>
       {% from "components/choice-feature.njk" import choiceFeature with context %}{{ choiceFeature("about") }}
 <div class="ab-marks">
         {% for award in t.honours %}
@@ -167,9 +168,9 @@ pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"
   <section class="ab-space ab-faq" id="faq" aria-labelledby="ab-faq-heading">
     <div class="ab-wrap ab-two">
       <div><div class="ab-tag">Before you hire us</div><h2 id="ab-faq-heading">Buyer questions</h2>
-        <a class="ab-link" href="/articles/">Read our sales guides {{ arrow() }}</a></div>
+        <a class="ab-link" href="/articles/">Read our sales guides</a></div>
       <div>{% for q in t.faqs %}
-        <details><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p><a class="ab-link" href="{{ q[3] }}">{{ q[2] }} {{ arrow() }}</a></details>
+        <details><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p><a class="ab-link" href="{{ q[3] }}">{{ q[2] }}</a></details>
       {% endfor %}</div>
     </div>
   </section>
@@ -177,8 +178,8 @@ pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"
     <div class="ab-wrap ab-head"><div><h2 id="ab-talk-title">Who would you like to reach?</h2>
       <p>Tell us what you sell and who usually buys it. We’ll talk through the list, the opening question and what would make a meeting worth taking.</p>
       <a class="ab-link" href="mailto:hello@callteam.ca">hello@callteam.ca</a></div>
-      <div class="ab-actions"><a href="{{ t.booking }}" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="about-campaign">Book a free call {{ arrow(true) }}</a>
-      <a class="ab-link" href="/pricing/">See pricing {{ arrow() }}</a></div>
+      <div class="ab-actions"><a href="{{ t.booking }}" class="btn-primary" target="_blank" rel="noopener" data-booking-placement="about-campaign">Book a free call</a>
+      <a class="ab-link" href="/pricing/">See pricing</a></div>
     </div>
   </section>
   {% include "partials/platform-partners.njk" %}
