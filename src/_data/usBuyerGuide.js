@@ -17,7 +17,7 @@ const sources = {
   crm: ['Lead reactivation','/services/lead-reactivation/'],
   solo: ['Study methods','/resources/cold-call-to-signed-client-study/'],
   wider: ['U.S. study','/resources/b2b-cold-calling-report/'],
-  client: ['Client review','/case-studies/mainstreet-research-lead-generation/#client-testimonial']
+  client: ['Client case study','/case-studies/mainstreet-research-lead-generation/']
 };
 const sections = [
   ['Coverage', [

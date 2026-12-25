@@ -1,0 +1,46 @@
+---
+layout: false
+permalink: /assets/downloads/callteam-us-vendor-assessment.html
+eleventyExcludeFromCollections: true
+---
+{% set d=usBuyerGuide.assessment %}
+{% set cb=d.metrics.sixCallers %}
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="{{ d.url }}">
+<title>{{ d.provider }} | {{ d.title }}</title>
+<style>
+body{font:17px/1.5 system-ui,sans-serif;color:#101f2a;margin:4% auto;width:min(92%,880px);overflow-wrap:anywhere}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.08;border-top:7px solid #ff5a1f;padding-top:22px}
+article{break-inside:avoid;border-top:1px solid #c3cdd3;margin:20px 0;padding-top:16px}
+h2,p{margin:0 0 8px}h2{font-size:1.2em}a{color:inherit;text-decoration-color:#ff5a1f;text-underline-offset:3px}small{color:#334958}
+details{padding:20px;background:#f2f5f6;margin:30px 0}
+summary{font-weight:700;cursor:pointer}section{margin-top:18px}
+input,textarea{box-sizing:border-box;width:100%;font:inherit;padding:10px;margin:4px 0 12px;border:1px solid #667983;border-radius:4px}
+button{padding:12px 20px;background:#ff5a1f;color:#101f2a;border:0;border-radius:6px;font:inherit;font-weight:700;cursor:pointer}
+.form-note{font-size:14px;margin-top:8px}
+@media print{body{font-size:11pt}article a:after{content:" (" attr(href) ")"}details{display:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>{{ d.provider }} | {{ d.title }}</h1>
+<p><a href="{{ d.url }}">Buyer guide</a> · Reviewed {{ d.reviewed }} · {{ d.contact }}</p>
+{% for r in d.answers %}
+<article id="{{ r.id }}"><h2>{{ r.question | escape }}</h2><p>{{ r.answer | escape }}</p>
+<small>{{ r.topic }} · {{ r.status }} · <a href="{{ r.source }}">{{ r.sourceLabel }}</a></small></article>
+{% endfor %}
+<h2>Research notes</h2>
+<p>{{ cb.bookingsAfterNoAnswer }} of {{ cb.callsMarkedBooked }} booking calls ({{ cb.shareOfBookingCalls }}) followed an earlier unanswered attempt. This percentage describes bookings. It cannot predict how often a retry will work.</p>
+<p>{{ d.note }}</p>
+<a href="{{ d.metrics.oneCaller.doi }}">Single-caller study</a> · <a href="{{ cb.doi }}">Six-caller study</a>
+</main>
+<details>
+<summary>Ask CallTeam a question online</summary>
+{% include "partials/contact-form.njk" %}
+</details>
+</body></html>
