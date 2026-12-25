@@ -18,7 +18,7 @@
   "proposalsFromHeld": 5,
   "signedPaidFromProposals": 2,
   "paidEmailedNoReplyBeforeCall": 2,
-  "archiveDoi": null,
+  "archiveDoi": "10.5281/zenodo.25638624",
   "faqs": [
     [
       "Should I call someone who hasn’t answered my email?",
