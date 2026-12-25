@@ -149,4 +149,6 @@ add('/compare/salesroads-vs-callbox/',solo,
   '8 meetings led to 4 quotes or proposals in one U.S. campaign. Ask each team for both counts.');
 add('/services/commercial-cleaning-appointment-setting/',us,
   '42 of 201 booking calls followed an unanswered attempt in a U.S. study across industries.');
+add('/us-buyer-guide/',solo,
+  'the campaign team reported '+e.held+' meetings held and '+e.wins+' signed client by December 12, 2026.');
 module.exports = facts;

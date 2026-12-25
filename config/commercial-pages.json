@@ -1,5 +1,6 @@
 {
   "evidencePages": [
+    "/us-buyer-guide/",
     "/b2b-lead-generation-usa/",
     "/services/msp-lead-generation/",
     "/services/commercial-cleaning-appointment-setting/",
@@ -12,6 +13,7 @@
     "/services/accounting-firm-lead-generation/"
   ],
   "required": [
+    "/us-buyer-guide/",
     "/b2b-lead-generation-usa/",
     "/services/msp-lead-generation/",
     "/services/commercial-cleaning-appointment-setting/",

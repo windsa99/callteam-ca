@@ -103,11 +103,11 @@
 #ab .ab-country{width:100%;display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;font-size:14px;font-weight:600;color:var(--ab-dim);margin-bottom:11px}
 #ab .ab-country span{font-size:13px;font-weight:400}
 #ab .ab-reports h3{font-size:28px}
-#ab .ab-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;margin:21px 0;background:var(--ab-ink);color:white;border-radius:8px;padding:22px 0}
-#ab .ab-steps div{display:flex;flex-direction:column-reverse;justify-content:end;gap:5px;text-align:center;padding:0 5px}
+#ab .ab-steps{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.91fr) minmax(0,.91fr);container-type:inline-size;width:100%;margin:21px 0;background:var(--ab-ink);color:white;border-radius:8px;padding:22px 0}
+#ab .ab-steps div{display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1fr);align-items:start;gap:6px;text-align:center;padding-inline:4px}
 #ab .ab-steps div+div{border-left:1px solid #ffffff38}
-#ab .ab-steps dd{font:900 32px/1 Archivo,sans-serif;letter-spacing:-.025em;color:var(--orange)}
-#ab .ab-steps dt{font-size:13px;color:#f6f6f6;line-height:1.3}
+#ab .ab-steps dd{grid-row:1;font:900 32px/1.06 Archivo,sans-serif;letter-spacing:-.025em;color:var(--orange);font-variant-numeric:tabular-nums;white-space:nowrap}
+#ab .ab-steps dt{grid-row:2;font-size:13px;color:#f6f6f6;line-height:1.3}
 #ab .ab-reports p{margin-bottom:16px}
 #ab .ab-reports strong{color:var(--ab-ink)}
 #ab .ab-sources{align-self:stretch;flex-wrap:wrap;gap:11px;margin-top:auto;padding-top:16px;border-top:1px solid var(--ab-line)}
@@ -226,7 +226,7 @@
   #ab .ab-two h2{margin-bottom:14px}
   #ab .ab-reports h3{font-size:24px}
   #ab .ab-country span{font-size:12px}
-  #ab .ab-steps dd{font-size:26px}
+  #ab .ab-steps dd{font-size:clamp(20px,6.5vw,26px)}
   #ab .ab-steps dt{font-size:12px}
   #ab .ab-steps{padding:16px 0;margin:17px 0}
   #ab .ab-sources .ab-link{font-size:13px}
@@ -252,3 +252,13 @@
 #ab .csn-ab .ab-result{margin-bottom:0}
 #ab .csn-ab .ct-clutch-proof{min-width:0}
 @media(max-width:990px){#ab .ab-card.csn-ab{grid-template-columns:1fr}}
+
+/* Keep both research panels aligned as labels wrap. Size to the panel, not the viewport. */
+@supports (font-size:1cqi) {
+  #ab .ab-steps dd{font-size:clamp(19px,9.4cqi,32px)}
+  #ab .ab-steps dt{font-size:clamp(12px,4.55cqi,14px)}
+}
+@container (max-width:225px) {
+  #ab .ab-steps div{padding-inline:2px}
+  #ab .ab-steps dt{font-size:11px}
+}

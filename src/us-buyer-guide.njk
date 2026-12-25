@@ -1,0 +1,190 @@
+---
+layout: layouts/base.njk
+permalink: "/us-buyer-guide/"
+canonicalUrl: "https://www.callteam.ca/us-buyer-guide/"
+title: "Hiring CallTeam for U.S. cold calling"
+seoTitle: "U.S. Cold Calling Buyer’s Guide | Pricing & Proof | CallTeam"
+description: "Compare CallTeam’s U.S. cold calling plans, caller locations, pricing and results. See what goes in your CRM and download the completed vendor assessment."
+contentLanguage: "en-US"
+date: "2026-12-24"
+modified: "2026-12-24"
+buyerEvidence: true
+usRefresh: true
+commercialByline: false
+plainServiceLinks: true
+hasInlineContact: true
+pageStyles: ["/assets/css/commercial-proof.css","/assets/css/process-video-preview.css","/assets/css/us-buyer-guide.css"]
+pageScripts: ["/assets/js/us-buyer-guide.js"]
+---
+{% from "components/process-video-preview.njk" import processVideoPreview %}
+{% set g=usBuyerGuide %}
+{% set e=callEvidence %}
+{% macro actions(spot) %}
+<div class="ub-actions"><a data-booking-placement="us-guide-{{ spot }}" href="https://calendly.com/hello-callteam/new-meeting" target="_blank" rel="noopener">Book a call</a><a href="/b2b-appointment-setting-quote/#quote-builder">Get a written quote</a></div>
+{% endmacro %}
+<script type="application/ld+json">{{ g.schema | json | safe }}</script>
+<main id="us-buyer" class="ub" data-commercial-page="true">
+<section id="guide-intro" class="ub-wrap ub-hero" data-ct-section="hero">
+  <div class="ub-intro">
+    <div class="ub-eyebrow ub-market"><svg class="ub-us-flag" width="28" height="16" viewBox="0 0 247 130" aria-hidden="true" focusable="false">
+      <rect width="247" height="130" fill="#fff"/>
+      <path stroke="#b31942" stroke-width="10" d="M0 5h247M0 25h247M0 45h247M0 65h247M0 85h247M0 105h247M0 125h247"/>
+      <path fill="#0a3161" d="M0 0h99v70H0z"/>
+      <defs><path id="ub-star" fill="#fff" d="M0,-5.1 1.2,-1.6 4.9,-1.6 1.9,0.6 3,4.1 0,2 -3,4.1 -1.9,0.6 -4.9,-1.6 -1.2,-1.6Z"/>
+      <g id="ub-five"><use href="#ub-star" x="16.5"/><use href="#ub-star" x="33.0"/><use href="#ub-star" x="49.5"/><use href="#ub-star" x="66.0"/><use href="#ub-star" x="82.5"/></g>
+      <g id="ub-six"><use href="#ub-five" x="-8.25"/><use href="#ub-star" x="90.75"/></g></defs>
+      <use href="#ub-six" y="7"/><use href="#ub-five" y="14"/><use href="#ub-six" y="21"/><use href="#ub-five" y="28"/><use href="#ub-six" y="35"/><use href="#ub-five" y="42"/><use href="#ub-six" y="49"/><use href="#ub-five" y="56"/><use href="#ub-six" y="63"/>
+    </svg>U.S. buyer trust center</div>
+    <h1>Hiring CallTeam for U.S. cold calling</h1>
+    <p class="ub-lead" data-ct-section="answer">Our callers in the U.S. and Canada reach buyers during local business hours. We book qualified meetings and log the reason for each one in your CRM.</p>
+    <p class="ub-price"><strong>From {{ g.fees.us }} a month</strong> with your list</p>
+    {{ actions("intro") }}
+    <a class="ub-skip" href="#assessment">Download the vendor assessment</a>
+  </div>
+  <figure class="ub-results" data-ct-section="proof">
+    <div class="ub-chart-top"><span class="ub-k">One U.S. campaign</span><span class="ub-tiny">1 caller</span></div>
+    <h2>{{ e.solo }} calls. <span>{{ e.wins }} client signed.</span></h2>
+    <dl class="ub-graph">
+    {% for label, count in g.funnel %}
+      <div><dt>{{ label }}</dt><dd>{{ count }}</dd><dd class="ub-track" aria-hidden="true">{% for n in range(0,e.flags) %}<i{% if n < count %} class="ub-on"{% endif %}></i>{% endfor %}</dd></div>
+    {% endfor %}
+    </dl>
+    <figcaption>{% include "components/opening-research.njk" %}<p>Calls made Oct 26 to Dec 9, 2026.</p></figcaption>
+  </figure>
+</section>
+
+<aside class="ub-trust" aria-label="Separate client result">
+ <div class="ub-wrap ub-client">
+  <img src="/assets/images/experience/mainstreet.png" width="172" alt="Mainstreet Research">
+  <div class="ub-client-num"><span class="ub-k">Separate campaign</span><strong>4+ research deals</strong> in the first 90 days</div>
+  <div><blockquote>“CallTeam helped us win new research projects. I was impressed with the quality of their work, and I’d recommend them.”</blockquote>
+  <a href="/case-studies/mainstreet-research-lead-generation/#client-testimonial">Quito Maggi, President &amp; CEO, Mainstreet Research</a></div>
+ </div>
+</aside>
+<nav class="ub-wrap ub-nav" aria-label="In this guide">
+ <a href="#answers">Buyer questions</a><a href="#terms">Pricing</a><a href="#sample">Sample report</a><a href="#results">Research</a><a href="#assessment">Downloads</a>
+</nav>
+
+<section id="answers" class="ub-wrap ub-sec" data-ct-section="faq">
+  <div class="ub-eyebrow">Vendor assessment</div>
+  <div class="ub-headline"><h2>What do you need to check?</h2><div class="ub-date">Reviewed December 24, 2026</div></div>
+  <div class="ub-tabs" role="group" aria-label="Filter buyer questions" hidden>
+  {% for t in g.topics %}<button data-topic="{{ t }}" type="button" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ t }}</button>{% endfor %}
+  <button type="button" data-topic="All" aria-pressed="false">All {{ g.rows.length }}</button>
+  </div>
+  <div class="ub-lines">
+  {% for q in g.rows %}
+   <article class="ub-line faq-item" data-topic-row="{{ q.topic }}" id="{{ q.id }}">
+    <h3>{{ q.question }}</h3>
+    <div><p>{{ q.answer }}</p>{% if q.status=='Confirm in quote' %}<span class="ub-confirm">{{ q.status }}</span>{% endif %}</div>
+    <a href="{{ q.source }}">{{ q.sourceLabel }}</a>
+   </article>
+  {% endfor %}
+  </div>
+  <div class="ub-under"><span role="status" id="ub-count">All {{ g.rows.length }} questions</span><a href="#assessment">Download all {{ g.rows.length }} answers</a></div>
+</section>
+
+<section id="terms" class="ub-tint ub-sec">
+ <div class="ub-wrap">
+  <div class="ub-eyebrow">Pricing in U.S. dollars</div>
+  <h2>One list or ongoing calls?</h2>
+  <div class="ub-split ub-options" data-ct-section="comparison">
+   <div data-ct-section="pricing"><h3>Managed campaign</h3><p class="ub-big">From {{ g.fees.us }}<span> / month</span></p>
+    <p>Bring a list ready to call. We run the outreach, handle callbacks and review results with you each week.</p>
+    <p>Most campaigns start with <strong>three months</strong>. That’s {{ g.fees.usTerm }} at the starting rate before tax and extras.</p>
+    <a href="/pricing/">Review pricing and terms</a>
+   </div>
+   <div><h3>One-time project</h3><p class="ub-big">Fixed quote</p>
+    <p>Have a trade show list and a deadline? Send the list size, target roles and date you need the calls finished.</p>
+    <p>Agree on a fee, call attempts, how long we’ll follow up and what you’ll get back for each contact.</p>
+    <a href="/services/b2b-calling-projects/">See a one-time calling project</a>
+   </div>
+  </div>
+  <div class="ub-terms-end"><p>Ask us to list any research, data cleanup or extra coverage charges separately in your quote.</p>{{ actions('terms') }}</div>
+ </div>
+</section>
+
+<section id="sample" class="ub-wrap ub-sec" data-ct-section="example">
+  <div class="ub-split ub-example">
+    <div>
+      <div class="ub-eyebrow">Sample call &nbsp;/&nbsp; U.S. distributor</div>
+      <h2>What lands in your CRM?</h2>
+      <p>Imagine you sell invoice software to distributors with several branches. Our caller asks the controller a question.</p>
+      <blockquote>“When an invoice gets stuck at a branch, who can approve it?”</blockquote>
+      <p>Only the branch manager can sign. When the manager travels, payments run late.</p>
+    </div>
+    <div data-ct-section="video">{{ processVideoPreview('From first call to sales handoff', 'Watch how we check fit and book a meeting in 78 seconds.', 'us-buyer') }}</div>
+  </div>
+  <div class="ub-sample" data-ct-section="evidence">
+    <div class="ub-headline"><h3>Three possible replies</h3><a href="/assets/downloads/us-guide-illustrative-handoff.csv" download>Download sample CSV</a></div>
+    <table><caption>Illustrative call notes for a Chicago sales team</caption>
+      <thead><tr>{% for c in g.samples[0] %}<th scope="col">{{ c }}</th>{% endfor %}</tr></thead>
+      <tbody>{% for r in g.samples %}{% if not loop.first %}<tr>{% for c in r %}<td data-label="{{ g.samples[0][loop.index0] }}">{{ c }}</td>{% endfor %}</tr>{% endif %}{% endfor %}</tbody>
+    </table>
+    <p><strong>What your rep sees for the booking</strong></p>
+    <p>Tuesday, 10 a.m. CT. The controller wants a backup approver when a manager is away. Bring an example of a late invoice and show how to reroute it.</p>
+  </div>
+</section>
+
+<section class="ub-dark ub-sec" id="results">
+ <div class="ub-wrap">
+ <div class="ub-eyebrow">U.S. research &nbsp;/&nbsp; Two separate studies</div>
+ <h2>What happened after the call?</h2>
+ <div class="ub-split ub-studies">
+  <div data-ct-section="research">
+    <h3>How many buyers got a quote?</h3>
+    <div class="ub-stat">{{ e.quotes }} <span>of {{ e.held }} meetings led to a quote</span></div>
+    <div class="ub-portion" aria-hidden="true"><span style="width:{{ (e.quotes / e.held) * 100 }}%"></span></div>
+    <p id="cp-fact">CallTeam Research tracked {{ e.solo }} U.S. dials from October 26 to December 9, 2026. By December 12, the campaign team reported {{ e.held }} meetings held, {{ e.quotes }} buyers quoted and {{ e.wins }} client signed.</p>
+    <p>The four opportunities and four quotes refer to the same buyers. Ask providers to show each step so you can follow a booking through to a sale.</p>
+    <div class="ub-sources"><a href="/resources/cold-call-to-signed-client-study/">Study</a><a href="/assets/downloads/us-campaign-bookings-and-outcomes.csv" download>Data CSV</a><a href="{{ g.study.archive.funnelUrl }}">Archived CSV</a><a href="{{ g.metrics.oneCaller.doi }}">DOI</a><button type="button" hidden data-copy-ref="CallTeam Research (2026). From 2,841 U.S. Cold Dials to One Signed Client. {{ g.source }} {{ g.metrics.oneCaller.doi }}">Copy citation</button></div>
+    <div class="ub-copy" role="status"></div>
+  </div>
+  <div>
+    <h3>Why follow up?</h3>
+    <div class="ub-stat">{{ e.follow }} <span>of bookings came after an unanswered call</span></div>
+    <div class="ub-portion" aria-hidden="true"><span style="width:{{ e.follow }}"></span></div>
+    <p>Six reps made {{ e.calls }} U.S. dials from October 23 to December 1, 2026. Of {{ e.books }} calls marked booked, {{ e.after }} followed an earlier unanswered call to the same number in the same sequence.</p>
+    <p>Ask who owns the next call. We tracked bookings in this study. We can’t tell how many people attended or how often a retry worked.</p>
+    <div class="ub-sources"><a href="/resources/b2b-cold-calling-report/">Study</a><a href="{{ e.usFile }}" download>Data CSV</a><a href="{{ g.metrics.sixCallers.doi }}">DOI</a><button type="button" hidden data-copy-ref="CallTeam Research (2026). CallTeam U.S. B2B cold calling benchmarks from 24,901 dials. https://www.callteam.ca/resources/b2b-cold-calling-report/ {{ g.metrics.sixCallers.doi }}">Copy citation</button></div>
+    <div class="ub-copy" role="status"></div>
+  </div>
+ </div>
+ <p class="ub-warning">The study dates overlap. Keep the two samples separate when comparing results.</p>
+ </div>
+</section>
+<section class="ub-wrap ub-sec ub-dl" id="assessment">
+ <div class="ub-split">
+  <div>
+   <div class="ub-eyebrow">Completed vendor assessment</div>
+   <h2>Take the answers to your team.</h2>
+   <p>Get all {{ g.rows.length }} questions, CallTeam’s answers and the source for each one. Use the spreadsheet to compare providers or share the document with purchasing.</p>
+   <p class="ub-date">Version 1.0 &nbsp; / &nbsp; December 24, 2026 &nbsp; / &nbsp; No signup</p>
+  </div>
+  <div class="ub-files">{% for f in g.formats %}<a href="{{ f.path }}" download type="{{ f.mime }}" aria-label="Download the {{ f.name }} vendor assessment"><strong>{{ f.name }}</strong><span>{{ f.action }}</span><span>Download</span></a>{% endfor %}</div>
+ </div>
+ <div class="ub-brief">
+  <div><h3>Ask every provider the same question</h3><p id="brief-text">Who will call our U.S. list, how many attempts are included, and who handles callbacks? Please show the full cost, the end date and a sample CRM note for a qualified meeting.</p></div>
+  <div><button type="button" data-brief hidden>Copy request</button><div class="ub-copy" role="status"></div></div>
+ </div>
+</section>
+
+<section class="ub-tint ub-sec" data-ct-section="about" id="about-callteam">
+ <div class="ub-wrap ub-split">
+  <div><div class="ub-eyebrow">About CallTeam</div><h2>Who runs your campaign?</h2>
+   <p>CallTeam is a B2B lead generation agency serving the U.S. and Canada. We research prospects or work from your list. Our callers qualify buyers, follow up and book meetings. They can leave a personal voicemail or use an approved prerecorded voicemail drop.</p>
+   <p><a href="/about/#campaign-leadership">Meet the team</a> &nbsp; · &nbsp; <a href="/case-studies/mainstreet-research-lead-generation/">Read a client case study</a></p>
+   <p class="ub-date">Reviewed <time datetime="{{ g.reviewed }}">December 24, 2026</time></p>
+  </div>
+  <div class="ub-resp">
+    <h3>Your CallTeam campaign lead</h3><p>Agrees on the target accounts and meeting rules with you. Reviews the dashboard and buyer feedback with you each week.</p>
+    <h3>Your caller</h3><p>Schedules callbacks and sends your rep the meeting details. If the controller asks for next month, the caller records a callback.</p>
+    <h3>Your sales team</h3><p>Takes the meeting, sends the proposal and tells us what happened so we can refine the next calls.</p>
+  </div>
+ </div>
+</section>
+<section id="buyer-contact" class="ub-wrap ub-sec ub-end">
+ <div><h2>Have a list ready?</h2><p>Tell us the list size, the buyer’s role and your deadline.</p><a href="mailto:hello@callteam.ca">hello@callteam.ca</a></div>
+ {{ actions('close') }}
+</section>
+</main>

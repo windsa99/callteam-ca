@@ -806,5 +806,25 @@
         "within": "#pricing"
       }
     ]
+  },
+  "/us-buyer-guide/": {
+    "name": "U.S. buyer trust center",
+    "links": [
+      {
+        "id": "us-guide-intro",
+        "placement": "Opening answer",
+        "within": "#guide-intro"
+      },
+      {
+        "id": "us-guide-terms",
+        "placement": "Scope and pricing",
+        "within": "#terms"
+      },
+      {
+        "id": "us-guide-close",
+        "placement": "Final invitation",
+        "within": "#buyer-contact"
+      }
+    ]
   }
 }

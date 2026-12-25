@@ -3,6 +3,7 @@
 module.exports = [
   ['Company', [
     ['/', 'CallTeam overview'],
+    ['/us-buyer-guide/', 'U.S. buyer trust center, calling terms and downloadable vendor assessment'],
     ['/about/', 'Team experience and operating model'],
     ['/awards/', 'Award records, Calgary finalist status and client results']
   ]],
