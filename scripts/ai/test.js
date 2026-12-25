@@ -52,4 +52,5 @@ assert(!read('robots.txt').includes('Disallow: /llms'));
 const headers=require('../../vercel.json').headers.find(h=>h.source==='/:path*/index.md').headers;
 assert(headers.some(h=>h.key==='Link'&&h.value.includes('<./>; rel="canonical"')));
 assert(headers.some(h=>h.key==='Content-Type'&&h.value.startsWith('text/markdown')));
+require('./check-markets')(read,origin);
 console.log('AI directory checks passed: coverage, canonical targets, hashes, citations, HTML discovery, exclusions, content types and selected full text.');

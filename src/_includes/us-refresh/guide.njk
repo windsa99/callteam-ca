@@ -37,7 +37,8 @@
 <section class="ua-wrap ua-block" id="pricing">
 <div class="ua-tag">Working with CallTeam</div>
 <h2>{% if calls %}What’s included in a calling campaign?{% else %}What would it cost to reach your buyers?{% endif %}</h2>
-<p class="ua-narrow">{% if calls %}From US$4,000 per month with a ready list. Your caller handles outreach, voicemail, agreed callbacks, qualification and booking. We can also quote a <a href="/services/b2b-calling-projects/">one-time calling project</a>.{% else %}Managed outreach starts at US$4,000 per month with a ready list. We can price new account research separately or <a href="/services/b2b-lead-qualification/">qualify leads you already have</a>.{% endif %} Most managed programs start with three months. Ask for coverage, data and terms in writing.</p>
+<p class="ua-narrow">{% if calls %}From US$4,000 per month with a ready list. Your caller handles outreach, voicemail, agreed callbacks, qualification and booking. We can also quote a <a href="/services/b2b-calling-projects/">one-time calling project</a>.{% else %}Managed outreach starts at US$4,000 per month with a ready list. We can price new account research separately or <a href="/services/b2b-lead-qualification/">qualify leads you already have</a>.{% endif %} Most managed programs start with three months.{% if page.url in ['/articles/best-b2b-cold-calling-companies-usa/','/articles/best-b2b-lead-generation-companies-usa/'] %}</p>
+<p class="ua-narrow">Use the vendor checklist in the <a href="/us-buyer-guide/#assessment">U.S. Buyer Guide</a> to compare written quotes.{% else %} Ask for coverage, data and terms in writing.{% endif %}</p>
 {{ actions(usGuide+'-us-terms') }}</section>
 {{ faq(faqs) }}
 <section class="ua-wrap ua-references"><details><summary id="sources-heading">Sources and related reading</summary>

@@ -94,7 +94,19 @@ function generate(dir,{pilot=false,verify=false}={}) {
     const name='/llms/'+bucket+'.txt';
     index+='- '+link(title+' ('+items.length+')',origin+name)+'\n';
     let body='# CallTeam · '+title+'\n\n> '+link('CallTeam directory',origin+'/llms.txt')+'\n\n## Pages\n\n';
+    const market = route => priority.get(route)?.section;
+    let group;
+    if (bucket==='services') {
+      const rank = route => ({Canada:0,'United States':1})[market(route)] ?? 2;
+      items.sort(([a],[b])=>rank(a)-rank(b));
+      body=body.replace('## Pages\n\n','');
+    }
     for(const [route,page] of items) {
+      if (bucket==='services') {
+        const next = ['Canada','United States'].includes(market(route)) ? market(route) : 'Other services and markets';
+        if (next!==group) body+=(group?'\n':'')+'## '+next+'\n\n';
+        group=next;
+      }
       const caption=cleanLabel(page.title.replace(/\s*[|–-]\s*CallTeam(?:\.ca)?$/i,''));
       body+='- '+link(caption,mdUrl(route))+'\n';
       manifest.push({title:caption,category:title,canonical:page.url,markdown:mdUrl(route),modified:page.modified||null,featured:priority.has(route),sha256:checksum(page.text)});
