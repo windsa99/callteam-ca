@@ -1,6 +1,3 @@
-.home-client-proof .client-case-links {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
 .experience-brands-section .client-case-links {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
@@ -38,7 +35,7 @@
   .client-case-links li img[src$="/maxwell.png"] { height: 54px; }
 }
 
-.home-client-proof .experience-brand-grid.client-case-links{grid-template-columns:repeat(5,minmax(0,1fr))}
+.home-client-proof .experience-brand-grid.client-case-links{grid-template-columns:repeat(4,minmax(0,1fr))}
 .experience-brands-section .experience-brand-grid.client-case-links{grid-template-columns:repeat(3,minmax(0,1fr))}
 .home-testimonial-grid .csn-home{display:flex;align-items:center;justify-content:space-between;gap:22px;grid-column:1/-1;background:#f6f6f4;padding:24px;max-width:none}
 .home-testimonial-grid .csn-home h3{font-size:17px;margin:0 0 10px}
