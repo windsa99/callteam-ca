@@ -6,6 +6,7 @@ const groups = [
   ['accounting','Lead generation for accounting firms','accounting-firm-lead-generation']]],
  ['Outbound sales',[
   ['lead','B2B lead generation','b2b-lead-generation'],
+  ['dfy','Done-for-you lead generation with list building','done-for-you-b2b-lead-generation'],
   ['meet','Appointment setting','b2b-appointment-setting'],
   ['call','B2B cold calling','b2b-cold-calling'],
   ['recover','Lead reactivation','lead-reactivation'],
