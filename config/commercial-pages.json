@@ -13,7 +13,9 @@
     "/services/partner-marketing-lead-follow-up/",
     "/services/b2b-calling-projects/",
     "/services/b2b-telephone-research/",
-    "/services/accounting-firm-lead-generation/"
+    "/services/accounting-firm-lead-generation/",
+    "/services/done-for-you-b2b-lead-generation/",
+    "/compare/salesroads-alternatives/"
   ],
   "required": [
     "/us-buyer-guide/",
@@ -50,7 +52,9 @@
     "/sales-execution-lab/",
     "/services/b2b-telemarketing/",
     "/services/partner-recruitment-outreach/",
-    "/b2b-lead-generation-canada/"
+    "/b2b-lead-generation-canada/",
+    "/services/done-for-you-b2b-lead-generation/",
+    "/compare/salesroads-alternatives/"
   ],
   "legacyMarkdownSHA256Prefix": {
     "/b2b-lead-generation-audit/": "1f247b862c3274d3",

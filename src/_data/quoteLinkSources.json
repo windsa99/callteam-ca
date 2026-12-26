@@ -841,5 +841,25 @@
         "within": "#ep-team"
       }
     ]
+  },
+  "/services/done-for-you-b2b-lead-generation/": {
+    "name": "Done-for-you B2B lead generation for U.S. teams",
+    "links": [
+      {
+        "id": "dfy-close",
+        "placement": "Final invitation",
+        "within": "#closing"
+      }
+    ]
+  },
+  "/compare/salesroads-alternatives/": {
+    "name": "5 SalesRoads alternatives for U.S. teams",
+    "links": [
+      {
+        "id": "sra-close",
+        "placement": "Final invitation",
+        "within": "#closing"
+      }
+    ]
   }
 }

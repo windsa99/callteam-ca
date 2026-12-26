@@ -43,6 +43,7 @@ module.exports = [
     ['/b2b-appointment-setting-quote/', 'What to include in a written quote']
   ]],
   ['Services and industries', [
+    ['/services/done-for-you-b2b-lead-generation/', 'Done-for-you U.S. B2B lead generation, prospect research and live calling'],
     ['/services/', 'Services by business need and industry'],
     ['/90-day-revenue-engine/', 'B2B revenue consulting, sales process design and pipeline diagnostic'],
     ['/services/trade-mission-b2b-matchmaking/', 'Trade mission B2B matchmaking services'],
@@ -56,6 +57,7 @@ module.exports = [
     ['/services/lead-reactivation/', 'Lead reactivation']
   ]],
   ['Provider selection guides', [
+    ['/compare/salesroads-alternatives/', '5 SalesRoads alternatives for U.S. teams, pricing and lead sourcing'],
     ['/compare/salesroads-vs-callbox/', 'SalesRoads vs. Callbox pricing, billing terms and appointment setting'],
     ['/resources/best-msp-lead-generation-companies/', 'Five MSP lead generation companies compared by cost and meeting rules'],
     ['/articles/best-b2b-cold-calling-companies-usa/', 'Six cold calling providers for U.S. campaigns'],

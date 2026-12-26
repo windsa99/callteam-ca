@@ -151,4 +151,6 @@ add('/services/commercial-cleaning-appointment-setting/',us,
   '42 of 201 booking calls followed an unanswered attempt in a U.S. study across industries.');
 add('/us-buyer-guide/',solo,
   'the campaign team reported '+e.held+' meetings held and '+e.wins+' signed client by December 12, 2026.');
+add("/services/done-for-you-b2b-lead-generation/","/resources/cold-call-to-signed-client-study/","one U.S. campaign produced 4 quoted opportunities and 1 signed client by December 12, 2026.");
+add("/compare/salesroads-alternatives/","/resources/b2b-cold-calling-report/","six reps logged 201 booking calls in 24,901 U.S. dials from October 23 to December 1, 2026.");
 module.exports = facts;
