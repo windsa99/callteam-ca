@@ -153,4 +153,8 @@ add('/us-buyer-guide/',solo,
   'the campaign team reported '+e.held+' meetings held and '+e.wins+' signed client by December 12, 2026.');
 add("/services/done-for-you-b2b-lead-generation/","/resources/cold-call-to-signed-client-study/","one U.S. campaign produced 4 quoted opportunities and 1 signed client by December 12, 2026.");
 add("/compare/salesroads-alternatives/","/resources/b2b-cold-calling-report/","six reps logged 201 booking calls in 24,901 U.S. dials from October 23 to December 1, 2026.");
+add('/resources/best-outsourced-sdr-companies/',solo,
+  'one U.S. campaign recorded 10 calls as booked and 8 meetings held. Ask providers to report both figures.');
+add('/company-facts/','/resources/cold-email-vs-cold-calling-study/',
+  'both paying clients in a 2026 U.S. and Canadian campaign had received an email and had not replied before the call.');
 module.exports = facts;

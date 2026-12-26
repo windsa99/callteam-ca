@@ -18,7 +18,8 @@
 <th scope="row"><a href="{{ v.href }}">{{ v.name }}</a></th>
 <td data-k="{{ 'Callers' if calls else 'Best fit' }}">{{ v.scope }}</td><td data-k="Price">{% if loop.first %}<a href="/pricing/">{{ v.fee }}</a>{% else %}{{ v.fee }}{% endif %}</td><td data-k="{{ 'Coverage' if calls else 'Handoff' }}">{{ v.handoff }}</td></tr>
 {% endfor %}</tbody></table>
-<p class="ua-micro">Checked December 24, 2026. Each company name links to its offer. <a href="#sources-heading">Review the sources</a>.</p>
+<p class="ua-micro">Checked {% if calls %}December 25{% else %}December 24{% endif %}, 2026. Each company name links to its offer. <a href="#sources-heading">Review the sources</a>.</p>
+{% if calls %}{% include "comparisons/cold-cost.njk" %}{% endif %}
 <div class="ua-next"><strong>{% if calls %}Have a list ready?{% else %}Want to see a U.S. campaign?{% endif %}</strong><a href="/b2b-lead-generation-usa/">{{ 'See how CallTeam works your accounts' if calls else 'Review pricing and a sample CRM handoff' }}</a>{% if calls %}<a href="/us-b2b-lead-generation-campaign-example/">See a U.S. campaign example</a>{% endif %}</div>
 </section>
 <section class="ua-dark"><div class="ua-wrap ua-block"><div class="ua-tag">Buying checklist</div><h2 id="takeaways-heading">{{ cardsHeading }}</h2>
@@ -33,6 +34,7 @@
 <summary>{{ parts[0] | safe }}</summary><div class="ua-answer">{{ parts[1] | safe }}</div></details>
 {% endif %}{% endfor %}
 </div></section>
+{% if calls %}<div class="ua-wrap">{% include "comparisons/cold-study.njk" %}</div>{% endif %}
 {{ method(usGuide) }}
 <section class="ua-wrap ua-block" id="pricing">
 <div class="ua-tag">Working with CallTeam</div>

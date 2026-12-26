@@ -14,7 +14,7 @@
  {% if kind=='service' %}<div class="ua-fee"><strong>From US$4,000/month</strong> with a call-ready list.</div>
  {% else %}<div class="ua-fee">CallTeam from <strong>US$4,000/month</strong> with your list.</div>{% endif %}
  {{ actions(kind+'-us-intro') }}
- {% if kind!='service' %}<a class="ua-jump" href="#{% if kind=='cold' %}us-calling-table{% else %}us-agency-quick-comparison-title{% endif %}">Compare all six providers</a>{% else %}<a class="ua-jump" href="#sales-handoff">See a sample meeting handoff</a>{% endif %}
+ {% if kind!='service' %}<a class="ua-jump" href="#{% if kind=='cold' %}us-calling-table{% else %}us-agency-quick-comparison-title{% endif %}">Compare all six providers</a>{% if kind=="cold" %} <a class="ua-jump" href="#annual-cost">Annual costs</a>{% endif %}{% else %}<a class="ua-jump" href="#sales-handoff">See a sample meeting handoff</a>{% endif %}
  </div>
  <figure class="ua-proof" data-ct-section="proof">
  {% if kind=='service' %}
@@ -39,7 +39,7 @@
  </figure>
 </section>
 {% if kind!='service' %}
-<div class="ua-wrap ua-article-credit"><div class="article-byline">{% if showAuthorByline != false %}<span>Written by <a href="{{ articleAuthor.url }}" rel="author">{{ articleAuthor.name }}</a></span>{% endif %}<span>Published by <a href="/">CallTeam</a></span><span>Updated <time datetime="{{ modified }}">December 24, 2026</time></span></div><p>CallTeam sells one of the six services. The research covers our calls only.</p></div>
+<div class="ua-wrap ua-article-credit"><div class="article-byline">{% if showAuthorByline != false %}<span>Written by <a href="{{ articleAuthor.url }}" rel="author">{{ articleAuthor.name }}</a></span>{% endif %}<span>Published by <a href="/">CallTeam</a></span><span>Updated <time datetime="{{ modified }}">{% if kind=="cold" %}December 25, 2026{% else %}December 24, 2026{% endif %}</time></span></div><p>CallTeam sells one of the six services. The research covers our calls only.</p></div>
 {% endif %}
 <aside class="ua-case"><div class="ua-wrap ua-case-grid">
  <div class="ua-brand"><img src="/assets/images/experience/mainstreet.png" width="185" alt="Mainstreet Research"></div>
@@ -67,7 +67,7 @@
 <div>{% for pair in items %}<details><summary>{{ pair.question }}</summary><p>{{ pair.answer }}</p></details>{% endfor %}</div></section>
 {% endmacro %}
 {% macro profile(kind) %}
-<section class="ua-about" id="about" data-ct-section="about"><div class="ua-wrap ua-pair ua-block"><div><div class="ua-tag">About CallTeam</div><h2>{% if kind=='service' %}Meet your calling team{% elif kind=='lead' %}Who handles your leads?{% else %}Who makes the calls?{% endif %}</h2><small>Reviewed <time datetime="2026-12-24">December 24, 2026</time></small></div>
+<section class="ua-about" id="about" data-ct-section="about"><div class="ua-wrap ua-pair ua-block"><div><div class="ua-tag">About CallTeam</div><h2>{% if kind=='service' %}Meet your calling team{% elif kind=='lead' %}Who handles your leads?{% else %}Who makes the calls?{% endif %}</h2><small>Reviewed {% if kind=="cold" %}<time datetime="2026-12-25">December 25, 2026</time>{% else %}<time datetime="2026-12-24">December 24, 2026</time>{% endif %}</small></div>
 <div><p>CallTeam is a B2B lead generation agency with U.S.-based and Canada-based callers. Our team makes live calls in English, qualifies prospects and books meetings with U.S. decision-makers.</p>
 <p>{% if kind=='service' %}We can start with your accounts or research new ones. If a plant manager asks us to call before the next bid, our caller records the date and follows up.{% elif kind=='cold' %}A caller works your list or researches accounts, checks who makes the decision and records each response. A buyer who asks for a call next quarter stays on the callback list.{% else %}We research prospects or use your list. If a buyer wants a pricing review, we confirm who signs off and send your sales rep the reason for the meeting.{% endif %}</p>
 <p>Our callers can leave a personal voicemail or use an approved prerecorded voicemail drop. Your dashboard shows call activity and meetings. Each week, we review buyer feedback and next steps with you.</p>

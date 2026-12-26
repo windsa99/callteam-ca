@@ -1,7 +1,7 @@
 const callboxPrice = require('./callboxRate').label;
 const sdr = {
   breadcrumb: 'Outsourced SDR companies',
-  intro: 'Compare six outsourced SDR companies on staffing, coaching, backup coverage and price. Decide whether to buy a dedicated rep or hire a team to run your B2B calling campaign.',
+  intro: 'Choose CallTeam if your reps close deals but need someone to work the list, return calls and book meetings. Calling starts at US$4,000 a month with your list. Compare six teams on coverage and cost.',
   quickHeading: 'Start with the work you need',
   tableButton: 'Compare six SDR companies',
   quickChoices: [
@@ -19,7 +19,7 @@ const sdr = {
   providers: [
     {
       id: 'callteam', name: 'CallTeam', headline: 'Managed B2B cold calling and appointment setting',
-      cells: ['One team for calls, callbacks and qualified meetings', 'Managed outreach with human callers based in North America', 'From US$4,000/month for a campaign-ready scope', 'New list research and added capacity are quoted separately'],
+      cells: ['One team for calls, callbacks and qualified meetings', 'Managed outreach with human callers based in North America', 'From US$4,000/month with your list', 'New list research and added capacity are quoted separately'],
       verdict: 'Hire CallTeam to run your calling campaign from first contact through the sales handoff. We work callbacks, qualify interest and put the buyer’s reason for meeting in your CRM. Use your list or have us build one.',
       checkTitle: 'Agree on the work before launch', check: 'Set the buyer roles, call coverage and rules for booking a meeting. Request a separate price for any new list research or a full-time rep assigned only to you.',
       sources: [['CallTeam pricing', '/pricing/'], ['Outsourced SDR services', '/services/outsourced-sdr/']]
@@ -40,8 +40,8 @@ const sdr = {
     },
     {
       id: 'saleshive', name: 'SalesHive', headline: 'Managed calling with a choice of caller location',
-      cells: ['A calling team with data, tools and monthly delivery', 'US- or Philippines-based callers, plus a strategist', 'From $4,500/month in the Philippines or $7,000/month in the US', 'Get the plan, outreach mix and buyer-facing team'],
-      verdict: 'Shortlist SalesHive if you want a caller, strategist and data tools in one package. Budget for the higher published starting rate if you need US-based callers.',
+      cells: ['A calling team with data, tools and monthly delivery', 'US- or Philippines-based callers, plus a strategist', 'Custom quote by location, channels and daily volume', 'Get the plan, outreach mix and buyer-facing team'],
+      verdict: 'Shortlist SalesHive if you want a caller, strategist and data tools in one package. Request separate U.S. and Philippines quotes for the same daily volume.',
       checkTitle: 'Name the callers on the quote', check: 'Confirm where the people calling your buyers are based. Get the assigned hours and the exact plan’s channels in writing.',
       sources: [['SalesHive calling rates', 'https://saleshive.com/cold-calling'], ['SalesHive plan details', 'https://saleshive.com/pricing/']]
     },
@@ -73,7 +73,7 @@ const sdr = {
   faqHeading: 'Outsourced SDR buying questions',
   faqs: [
     { question: 'What does an outsourced SDR company do?', answer: 'It handles agreed front-end sales work for you. The service can include prospect research, outbound calls and other outreach, follow-up, qualification, booking and CRM updates. Your salespeople usually take discovery and closing.' },
-    { question: 'How much does SDR outsourcing cost?', answer: 'CallTeam starts at US$4,000 a month for a campaign-ready scope. SalesRoads lists $11,950 per four weeks for one dedicated SDR. Check how many cycles you’ll pay for, along with staffing, setup and meeting charges.' },
+    { question: 'What does a year of outsourced SDR coverage cost?', answer: 'At starting rates, 12 months of CallTeam calling with your list total US$48,000. A year of SalesRoads with one dedicated rep and list building costs US$155,350 across 13 four-week periods. The staffing and data differ.' },
     { question: 'When is a dedicated SDR worth it?', answer: 'A dedicated rep makes sense when you have a proven offer and enough accounts to fill their week. Decide who trains the rep and covers absences before you hire.' },
     { question: 'Can an SDR agency build our prospect list?', answer: 'Yes. CallTeam can prepare new target accounts or update a list you already have. Confirm which roles and regions the list covers, who pays for the data and what you can keep.' },
     { question: 'What should sales get with an outsourced meeting?', answer: 'Ask for the buyer’s role, the reason they agreed to talk, the problem discussed, timing and any remaining questions. A named owner and callback date protect the follow-up.' },

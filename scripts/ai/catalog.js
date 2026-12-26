@@ -4,6 +4,7 @@ module.exports = [
   ['Company', [
     ['/', 'CallTeam overview'],
     ['/about/', 'Team experience and operating model'],
+    ['/company-facts/', 'CallTeam company facts, U.S. pricing, caller locations and research sources'],
     ['/awards/', 'Award records, Calgary finalist status and client results']
   ]],
   ['Canada', [
@@ -11,6 +12,7 @@ module.exports = [
     ['/services/b2b-appointment-setting/', 'Canadian B2B appointment setting and qualification']
   ]],
   ['United States', [
+    ['/resources/best-outsourced-sdr-companies/', 'Six outsourced SDR companies, annual costs and backup coverage'],
     ['/us-buyer-guide/', 'U.S. Buyer Guide, caller locations, terms and downloadable vendor assessment'],
     ['/b2b-lead-generation-usa/', 'U.S. B2B lead generation, USD pricing and sales handoff'],
     ['/services/us-b2b-appointment-setting/', 'U.S. appointment setting, meetings held and sample sales notes'],
