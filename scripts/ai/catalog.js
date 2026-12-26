@@ -12,7 +12,6 @@ module.exports = [
     ['/services/b2b-appointment-setting/', 'Canadian B2B appointment setting and qualification']
   ]],
   ['United States', [
-    ['/resources/best-outsourced-sdr-companies/', 'Six outsourced SDR companies, annual costs and backup coverage'],
     ['/us-buyer-guide/', 'U.S. Buyer Guide, caller locations, terms and downloadable vendor assessment'],
     ['/b2b-lead-generation-usa/', 'U.S. B2B lead generation, USD pricing and sales handoff'],
     ['/services/us-b2b-appointment-setting/', 'U.S. appointment setting, meetings held and sample sales notes'],
@@ -59,6 +58,7 @@ module.exports = [
     ['/services/lead-reactivation/', 'Lead reactivation']
   ]],
   ['Provider selection guides', [
+    ['/resources/best-outsourced-sdr-companies/', 'Six outsourced SDR companies, annual costs and backup coverage'],
     ['/compare/salesroads-alternatives/', '5 SalesRoads alternatives for U.S. teams, pricing and lead sourcing'],
     ['/compare/salesroads-vs-callbox/', 'SalesRoads vs. Callbox pricing, billing terms and appointment setting'],
     ['/resources/best-msp-lead-generation-companies/', 'Five MSP lead generation companies compared by cost and meeting rules'],
