@@ -14,7 +14,7 @@
     '/awards/global-excellence-2027/': 'globalexcellence',
     '/awards/corporate-livewire-global-awards-2026-27/': 'corporatelivewire'
   };
-  var keys = ['clutch-lead','clutch-meet','clutch-out','clutch-training','clutch-city','clutch-province','canadianchoice2027', 'ie100', 'global100', 'globalexcellence', 'corporatelivewire'];
+  var keys = ['clutch-localOut','clutch-lead','clutch-meet','clutch-out','clutch-training','clutch-city','clutch-province','canadianchoice2027', 'ie100', 'global100', 'globalexcellence', 'corporatelivewire'];
   var home = 'https://www.callteam.ca';
   function pathOf(value) {
     try { return new URL(value, home).pathname.slice(0, 250); } catch (_) { return '/'; }

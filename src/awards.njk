@@ -28,7 +28,7 @@ pageScripts: ["/assets/js/award-evidence.js"]
 {% endmacro %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"CollectionPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ seoTitle | json | safe }},"description":{{ description | json | safe }},"dateModified":"{{ modified }}","inLanguage":"en-CA","isPartOf":{"@id":"{{ site.websiteId }}"},"about":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"image":"{{ socialImage }}","mainEntity":{"@id":"{{ canonicalUrl }}#wins"},"hasPart":{"@id":"{{ canonicalUrl }}#award-questions"},"mentions":{"@type":"Article","name":"2027 Canadian Choice Award finalist in Calgary","url":"{{ site.url }}{{ c.url }}"},"citation":[{% for rank in clutch.cards %}{% if rank.rank and rank.id != "city" %}"{{ rank.url }}",{% endif %}{% endfor %}"{{ clutch.review }}","{{ site.url }}{{ clutch.study }}","{{ g.source }}","{{ c.sourceUrl }}","{{ site.url }}/resources/b2b-cold-calling-report/"{% for item in awardsHub.cases %}{% if loop.index != 3 %},"{{ site.url }}{{ item.url }}"{% endif %}{% endfor %}]},
+{"@type":"CollectionPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ seoTitle | json | safe }},"description":{{ description | json | safe }},"dateModified":"{{ modified }}","inLanguage":"en-CA","isPartOf":{"@id":"{{ site.websiteId }}"},"about":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"image":"{{ socialImage }}","mainEntity":{"@id":"{{ canonicalUrl }}#wins"},"hasPart":{"@id":"{{ canonicalUrl }}#award-questions"},"mentions":{"@type":"Article","name":"2027 Canadian Choice Award finalist in Calgary","url":"{{ site.url }}{{ c.url }}"},"citation":[{% for rank in clutch.cards %}{% if loop.index <= 4 %}"{{ rank.url }}",{% endif %}{% endfor %}{% for row in clutch.local %}"{{ row.url }}",{% endfor %}{% for row in clutch.manifest %}"{{ row.url }}",{% endfor %}"{{ clutch.review }}","{{ site.url }}{{ clutch.study }}","{{ g.source }}","{{ c.sourceUrl }}","{{ site.url }}/resources/b2b-cold-calling-report/"{% for item in awardsHub.cases %}{% if loop.index != 3 %},"{{ site.url }}{{ item.url }}"{% endif %}{% endfor %}]},
 {{ awardsHub.list | json | safe }},
 {% for rank in clutch.canada %}{"@type":"Service","@id":"{{ site.url }}{{ rank.service }}#service","serviceType":"{{ rank.label }}","url":"{{ site.url }}{{ rank.service }}","provider":{"@id":"{{ site.organizationId }}"},"areaServed":["Canada","United States"]},{% endfor %}
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Awards and recognition","item":"{{ canonicalUrl }}"}]},
@@ -43,6 +43,7 @@ pageScripts: ["/assets/js/award-evidence.js"]
 <div class="ar-tag">Clutch Leaders Matrix · {{ clutch.date }}</div>
 <h1 id="ar-h1">CallTeam ranks among the <span>top 10 in Canada</span> for B2B lead generation and appointment setting</h1>
 <p class="ar-lead">{{ clutch.summary }}</p>
+<p><a href="#local-rankings">#1 in Calgary for outbound call centres and #2 in Alberta for call centres</a> in the Clutch Leaders Matrix.</p>
 <div class="ar-actions"><a class="ar-primary" data-booking-placement="awards-hero" href="{{ book }}" target="_blank" rel="noopener">Book a Free Call <span aria-hidden="true">↗</span></a><a class="ar-secondary" href="/b2b-appointment-setting-quote/">Get a Written Quote <span aria-hidden="true">→</span></a></div>
 </div>
 <aside id="clutch-rankings" class="ct-rank-board" aria-label="Clutch rankings in Canada">
@@ -67,6 +68,18 @@ pageScripts: ["/assets/js/award-evidence.js"]
 <p>Clutch considers client reviews, experience, market presence and the work a provider focuses on. In the Canadian appointment setting matrix, CallTeam scored 28.4 out of 40 for ability to deliver. Reviews accounted for 16.8 points, experience for 8.6 and market presence for 3.</p>
 <p>Clutch also ranked CallTeam #8 worldwide for <a href="/services/sdr-training/">business development training</a> on {{ clutch.date }}. This ranking covers training. The three Canadian rankings above cover outsourced services.</p>
 <p>Top Company badges reflect directory rankings. Positions can change. <a href="{{ clutch.method }}">How Clutch calculates rankings ↗</a> · <a href="{{ clutch.profile }}">Read client reviews ↗</a></p></div>
+</section>
+<section class="ct-local" id="local-rankings">
+<div class="ar-tag">Local rankings · Checked {{ clutch.date }}</div>
+<h2>Where CallTeam ranks first or second</h2>
+<p>Clutch ranked CallTeam first among six Calgary outbound call centre providers and first among two Calgary sales consulting firms in its Leaders Matrix. The Manifest publishes a separate list for each service and location.</p>
+<div class="ct-local-cols">
+{% for group in [clutch.local,clutch.manifest] %}<div>
+<h3>{{ "Clutch Leaders Matrix" if loop.first else "The Manifest" }}</h3>
+<ul>{% for row in group %}<li><a href="{{ row.url }}" target="_blank" rel="noopener"><b>#{{ row.rank }}</b><span>{{ row.label }} · {{ row.market }}</span><span aria-hidden="true">↗</span></a></li>{% endfor %}</ul>
+</div>{% endfor %}
+</div>
+<div class="ct-local-case">{{ mark(clutch.entries.city,"awards-calgary") }}<p>In Calgary, our callers helped an Anytime Fitness location bring back 27 former members in six months. <a href="/b2b-lead-generation-calgary/">Explore our Calgary calling service →</a></p></div>
 </section>
 <div class="ar-stats" id="recognition-experience-heading" aria-label="CallTeam in numbers">
 <a href="#recognition"><strong>{{ awardsHub.entries.length }}</strong> international award wins</a>

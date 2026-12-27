@@ -4,7 +4,7 @@ Harj approved phases 1–10. Keep the Canadian opening and U.S. outcome on Clutc
 
 ## Weekly review
 
-Verify the Clutch Leaders Matrix rather than sponsored order. Inspect each market, category and official artwork entitlement, especially at year-end. Check the U.S. and CSN study links and preserve the distinction between bookings and attendance. Review src/_data/clutch.js, src/_data/awardsHub.js, src/awards.njk, src/about.njk, the shared component and the live profile. Keep ranking dates and snapshot scores accurate. If ranks change, revise every dependent claim, title, summary, FAQ and applicable badge. Preserve dated historical facts where appropriate. Build, review HTML, Markdown, image sitemap, structured data and booking attribution, then test narrow and wide screens before publishing.
+Verify the Clutch Leaders Matrix rather than sponsored order. Check the local #1 and #2 rows in both the Clutch Leaders Matrix and The Manifest lists independently. Inspect each market, category and official artwork entitlement, especially at year-end. Check the U.S. and CSN study links and preserve the distinction between bookings and attendance. Review src/_data/clutch.js, src/_data/awardsHub.js, src/awards.njk, src/about.njk, the shared component and the live profile. Keep ranking dates and snapshot scores accurate. If ranks change, revise every dependent claim, title, summary, FAQ and applicable badge. Preserve dated historical facts where appropriate. Build, review HTML, Markdown, image sitemap, structured data and booking attribution, then test narrow and wide screens before publishing.
 
 ## Next · Phase 11 · deferred until requested
 

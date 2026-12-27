@@ -14,7 +14,7 @@ const entries = Object.entries(proof).map(([key,[issuer,source,sourceLabel]])=>{
 });
 const cl=require('./clutch');
 const faq=[
- ['Is CallTeam one of the top lead generation companies in Canada?', 'Yes. CallTeam ranked fifth for B2B lead generation in Canada in the Clutch Leaders Matrix on '+cl.date+'.',cl.entries.lead.url,'Check the Canadian top five'],
+ ['Is CallTeam one of the top lead generation companies in Canada?', 'Yes. CallTeam placed in the top five for B2B lead generation in Canada, ranking #5 in the Clutch Leaders Matrix on '+cl.date+'.',cl.entries.lead.url,'Check the Canadian top five'],
  ['How does CallTeam rank on Clutch?', 'On '+cl.date+', CallTeam ranked #5 for lead generation, #6 for appointment setting and #8 for outbound call centres in Canada. The global #8 ranking covers business development training.', '#clutch-rankings','Check the three Canadian rankings'],
  ['Is CallTeam a legitimate appointment setting company?', 'Yes. Perry Brooks of Douglas Repair Group described the work for CSN Fort Saskatchewan in a verified Clutch review. He reported two new clients and four repair jobs in total.',cl.profile,'Read the Clutch profile'],
  ['What international recognition has CallTeam received?', 'Global 100 recognised CallTeam for B2B lead generation and appointment setting in Canada in its 2027 edition. The other three awards came from International Elite 100, Acquisition International and Corporate LiveWire.',proof.global100[1],'Check the Global 100 winner listing'],

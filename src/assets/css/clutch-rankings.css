@@ -1,7 +1,7 @@
 /* Scoped to the dated Clutch evidence. Use static badges, never a scrolling widget. */
 .ct-rank-strip,.ct-rank-trio,.ct-rank-mark,.ct-rank-world,.ct-rank-board,.ct-rank-foot,.ct-rank-short,.ct-rank-context,.ct-rank-evidence,.ct-rank-book,.ct-rank-finalist{box-sizing:border-box;min-width:0;font:400 16px/1.5 Inter,Arial,sans-serif;text-align:left;scroll-margin-top:100px}
 .ct-rank-strip{display:grid;grid-template-columns:minmax(0,1fr) minmax(400px,1.4fr);gap:30px;align-items:center;width:min(1152px,calc(100% - 80px));margin:0 auto;padding:22px 0;border-block:1px solid #dededb;color:var(--black)}
-.home-outbound-page .home-hero.hero{row-gap:28px;padding-bottom:24px}
+.home-outbound-page .home-hero.hero{row-gap:20px;padding-top:48px;padding-bottom:24px}
 .home-outbound-page .home-hero .ct-rank-strip{order:3;width:100%;grid-column:1/-1}
 .ct-rank-copy>strong,#ab .ct-rank-copy>strong{display:block;max-width:360px;font:900 clamp(22px,2vw,29px)/1.08 Archivo,sans-serif;letter-spacing:-.025em;color:#161616}
 .ct-rank-copy small,.ct-rank-short small,.ct-rank-context small{display:block;color:#585858;font:500 13px/1.5 Inter,sans-serif;margin:7px 0}
@@ -51,3 +51,18 @@ aside.ct-rank-context[data-ct-ranking] p{font:400 15px/1.5 Inter,sans-serif;colo
 @media(max-width:960px){.ct-rank-strip{grid-template-columns:1fr;gap:16px}.ct-rank-copy{text-align:center}.ct-rank-copy>strong,#ab .ct-rank-copy>strong{margin:auto;max-width:100%}.ct-rank-strip .ct-rank-trio{max-width:520px;margin:auto;width:100%}.ct-rank-strip .ct-rank-mark img{width:78px}}
 @media(max-width:850px){.home-outbound-page .home-hero .ct-rank-strip{order:0}.home-outbound-page .home-hero.hero{grid-template-columns:minmax(0,1fr)}.ct-rank-strip{width:calc(100% - 40px)}.ct-rank-evidence{grid-template-columns:1fr;gap:26px}.ct-rank-world,#ab .ct-rank-world{gap:18px;grid-template-columns:112px minmax(0,1fr)}}
 @media(max-width:600px){.ct-rank-strip{padding:17px 0}.ct-rank-strip .ct-rank-trio{gap:5px}.ct-rank-strip .ct-rank-mark span,#ab .ct-rank-strip .ct-rank-mark span{font-size:12px;overflow-wrap:anywhere}.ct-rank-strip .ct-rank-mark b,#ab .ct-rank-strip .ct-rank-mark b{font-size:14px;margin:0 0 3px}.ct-rank-copy>strong,#ab .ct-rank-copy>strong{font-size:21px}.ct-rank-strip .ct-rank-mark img,#ab .ct-rank-strip .ct-rank-mark img{width:69px}.ct-rank-world,#ab .ct-rank-world{grid-template-columns:1fr}aside.ct-rank-context[data-ct-ranking]{gap:12px;padding:14px;width:calc(100% - 32px);flex-wrap:wrap}aside.ct-rank-context[data-ct-ranking] .ct-rank-symbol{flex-basis:60px}aside.ct-rank-context[data-ct-ranking] div{flex:1 1 140px}aside.ct-rank-context[data-ct-ranking] strong{font-size:17px}aside.ct-rank-context[data-ct-ranking] small a+a{margin-left:0;display:block}.ct-rank-finalist{align-items:start;gap:14px}.ct-rank-finalist>a{flex-basis:72px}.ar .ct-rank-board{padding:18px}.ar .ct-rank-board .ct-rank-mark{grid-template-columns:66px 1fr;gap:14px}.ar .ct-rank-board .ct-rank-mark b{font-size:22px}.ar #ar-h1{font-size:clamp(31px,8.4vw,39px)}}
+
+.ct-rank-copy a.ct-rank-local,#ab .ct-rank-copy a.ct-rank-local{display:block;font-weight:700;text-decoration:none;margin:4px 0}
+.ct-rank-copy a.ct-rank-local:hover,#ab .ct-rank-copy a.ct-rank-local:hover{text-decoration:underline}
+.ar .ct-local{border-top:1px solid #dededb;padding-block:32px}
+.ar .ct-local h2{font-size:clamp(27px,3vw,39px)}
+.ct-local-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:28px}
+.ar .ct-local-cols h3{font-size:22px}
+.ar .ct-local-cols ul{list-style:none;margin:14px 0;padding:0}
+.ar .ct-local-cols li{margin:0;padding:0;border-top:1px solid #dededb}
+.ar .ct-local-cols a{display:grid;align-items:center;gap:14px;grid-template-columns:38px 1fr 20px;padding:12px 0;line-height:1.45;font-size:15px;text-decoration:none}
+.ar .ct-local-cols a:hover span{text-decoration:underline var(--orange)}
+.ar .ct-local-cols b{font:900 22px Archivo,sans-serif}
+.ct-local-case{display:grid;grid-template-columns:112px 1fr;gap:22px;align-items:center;border-top:1px solid #dededb;padding:20px 0 0}
+.ar .ct-local-case p{margin:0}
+@media(max-width:760px){.ct-local-cols{grid-template-columns:1fr;gap:16px}.ct-local-case{grid-template-columns:86px 1fr;gap:16px}.home-outbound-page .home-hero.hero{padding-top:27px;row-gap:15px}.home-outbound-page .home-hero .home-hero-lead{margin-top:13px;font-size:16px;line-height:1.5}.home-outbound-page .home-hero-note{margin-top:12px}.home-outbound-page .home-hero h1{font-size:clamp(33px,9.5vw,45px);line-height:1.05}}
