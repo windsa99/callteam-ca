@@ -118,3 +118,20 @@
     padding-bottom: 54px;
   }
 }
+
+/* Homepage only. Keep the gap after the mobile rankings unchanged. */
+.home-outbound-page .home-hero-copy > .home-hero-lead { margin-bottom: 20px; }
+.home-outbound-page .home-hero > #recognition-home {
+  margin-top: 12px;
+  padding-block: 28px;
+}
+main.home-outbound-page > .home-hero.hero { padding-bottom: 40px; }
+
+@media (max-width: 760px) {
+  .home-outbound-page .home-hero-copy > .home-hero-lead { margin-bottom: 18px; }
+  .home-outbound-page .home-hero > #recognition-home { margin-top: 8px; }
+  main.home-outbound-page > .home-hero.hero { padding-bottom: 34px; }
+}
+@media (max-width: 600px) {
+  .home-outbound-page .home-hero > #recognition-home { padding-block: 21px; }
+}
