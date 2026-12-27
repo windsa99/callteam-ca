@@ -10,7 +10,6 @@ eleventyExcludeFromCollections: true
   <url>
     <loc>https://www.callteam.ca{{ page.url }}</loc>
     {%- set lastModified = page.data.modified or page.data.date %}
-    {%- if clutch.placements[page.url] and (not lastModified or (lastModified | sitemapDate) < clutch.checked) %}{% set lastModified = clutch.checked %}{% endif %}
     {%- if lastModified %}
     <lastmod>{{ lastModified | sitemapDate }}</lastmod>
     {%- endif %}

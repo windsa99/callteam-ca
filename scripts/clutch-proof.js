@@ -17,7 +17,8 @@ function proof(html,route){
  const old=nodes.find(n=>n.name==='aside'&&cls(n).includes('ct-recognition'));
  const title=c.rank?'#'+c.rank+' for '+c.label.replace(/^./,v=>v.toLowerCase()).replace('b2B','B2B'):'Top Company for call centres';
  const note=us?'<a href="'+data.study+'">U.S. campaign</a> · Eight meetings held, four quoted opportunities and one signed client. ':key==='city'?'<a href="/articles/callteam-canadian-choice-award-finalist-2027/">Canadian Choice Award · Calgary finalist</a> · ':'';
- const panel='<aside class="ct-recognition ct-rank-context" data-ct-ranking="'+key+'" aria-label="CallTeam recognition" data-ct-recognition'+(old?.attribs.id?' id="'+old.attribs.id+'"':'')+'>'+
+ const historic=['/b2b-lead-generation-calgary/','/b2b-lead-generation-edmonton/','/services/staffing-agency-lead-generation/','/services/professional-services-lead-generation/'];
+ const panel='<aside class="'+(historic.includes(route)?'ct-recognition ':'')+'ct-rank-context" data-ct-ranking="'+key+'" aria-label="CallTeam recognition" data-ct-recognition'+(old?.attribs.id?' id="'+old.attribs.id+'"':'')+'>'+
  '<a class="ct-rank-symbol" href="'+c.url+'" target="_blank" rel="noopener" data-award-placement="page" data-award-key="clutch-'+c.id+'"><img loading="lazy" decoding="async" src="'+image(c)+'" width="139" height="150" alt="'+c.alt+'"></a>'+
  '<div>'+(note?'<p>'+note.trim().replace(/ ·$/,'')+'</p>':'')+
  '<strong>CallTeam · '+title+' '+(c.market==='Global'?'worldwide':'in '+c.market)+'</strong>'+
