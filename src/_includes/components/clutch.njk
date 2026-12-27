@@ -10,7 +10,7 @@
 {% macro trio(position) %}<div class="ct-rank-trio">{% for c in clutch.canada %}{{ mark(c,position,position != 'footer') }}{% endfor %}</div>{% endmacro %}
 {% macro strip(position) %}
 <aside class="ct-rank-strip" id="recognition-{{ position }}" aria-label="Canadian Clutch rankings" data-ct-recognition>
-<div class="ct-rank-copy"><strong>{{ clutch.headline }}</strong>
+<div class="ct-rank-copy"><strong>{% if position == "home" %}{{ clutch.headline | replace("top 10", '<span class="ct-top-ten">top 10</span>') | safe }}{% else %}{{ clutch.headline }}{% endif %}</strong>
 <small>{% if position == "home" %}{{ wordmark() }}{% else %}Clutch{% endif %} Leaders Matrix · <time datetime="{{ clutch.checked }}">{{ clutch.date }}</time></small>
 <a href="/awards/#local-rankings" class="ct-rank-local">#1 for outbound call centres in Calgary</a>
 <a href="/awards/#clutch-rankings">See our rankings and client reviews →</a></div>

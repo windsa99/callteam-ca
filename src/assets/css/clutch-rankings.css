@@ -75,3 +75,5 @@ aside.ct-rank-context[data-ct-ranking] p{font:400 15px/1.5 Inter,sans-serif;colo
 #clutch-rankings .ct-clutch-wordmark img{width:85px}
 .ct-clutch-wordmark:is(:hover,:focus-visible){outline:2px solid var(--orange);outline-offset:3px;border-radius:5px}
 @media(max-width:380px){#clutch-rankings .ct-rank-board-title span{font-size:12px}#clutch-rankings .ct-clutch-wordmark img{width:68px}#recognition-home .ct-clutch-wordmark img{width:62px}}
+#recognition-home .ct-rank-copy>strong{max-width:14em;text-wrap:balance}
+#recognition-home .ct-top-ten{color:var(--orange);font:inherit;letter-spacing:inherit;white-space:nowrap}
