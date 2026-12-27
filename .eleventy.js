@@ -1,6 +1,10 @@
 const outboundLibrary = require("./src/_data/outboundLibrary");
 
 module.exports = function (eleventyConfig) {
+  const clutch=require("./scripts/clutch-proof");
+  eleventyConfig.on("eleventy.before",require("./scripts/clutch-artwork"));
+  eleventyConfig.addFilter("clutchImage",clutch.image);
+  eleventyConfig.addFilter("clutchProof",clutch.proof);
   eleventyConfig.addTransform("insightCovers", require("./scripts/insight-covers"));
   eleventyConfig.addFilter("tagQuoteLinks", require("./scripts/tag-quote-links"));
 

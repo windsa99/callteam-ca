@@ -5,7 +5,7 @@ module.exports = [
     ['/', 'CallTeam overview'],
     ['/about/', 'Team experience and operating model'],
     ['/company-facts/', 'CallTeam company facts, U.S. pricing, caller locations and research sources'],
-    ['/awards/', 'Award records, Calgary finalist status and client results']
+    ['/awards/', 'Clutch rankings in Canada, global training ranking, client reviews and four award records']
   ]],
   ['Canada', [
     ['/b2b-lead-generation-canada/', 'Canadian B2B lead generation, pricing in CAD and campaign budgets'],

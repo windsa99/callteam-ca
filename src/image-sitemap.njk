@@ -5,6 +5,18 @@ eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  {% for card in clutch.cards %}
+  {% if (card | clutchImage) == card.image and card.id in ['city','province'] %}
+  <url><loc>{{ site.url }}{{ card.service }}</loc><image:image><image:loc>{{ site.url }}{{ card.image }}</image:loc></image:image></url>
+  {% endif %}
+  {% endfor %}
+  <url>
+    <loc>{{ site.url }}/awards/</loc>
+    <image:image><image:loc>{{ socialImage or "https://www.callteam.ca/assets/images/awards/callteam-awards-social.png" }}</image:loc></image:image>
+    {% for card in clutch.cards %}{% if (card | clutchImage) == card.image and card.id not in ['city','province'] %}
+    <image:image><image:loc>{{ site.url }}{{ card.image }}</image:loc></image:image>
+    {% endif %}{% endfor %}
+  </url>
   <url>
     <loc>{{ site.url }}/research/</loc>
     {% for c in researchFigures %}

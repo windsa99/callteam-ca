@@ -6,7 +6,7 @@ title: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
 seoTitle: "B2B Outbound Calling & Appointment Setting Services | CallTeam"
 description: "Done-for-you B2B outbound calling, prospect list building, lead follow-up, qualification, and appointment setting that creates better sales conversations."
 canonicalUrl: "https://www.callteam.ca/"
-modified: "2026-12-18"
+modified: "2026-12-27"
 socialTitle: "B2B Outbound Calling & Appointment Setting | CallTeam"
 socialDescription: "We can build the list or use the leads you already have, make the calls, follow up, qualify the opportunity, and book the conversation."
 eleventyComputed:
@@ -147,9 +147,9 @@ eleventyComputed:
     }
 awardPlacements: true
 ---
+{% from "components/clutch.njk" import strip, trio, mark, short with context %}
 {% from "components/chrome-extension.njk" import productCard with context %}
 
-{% from "components/award-recognition.njk" import awardPanel, bookingRecognition with context %}
 
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% from "partials/client-campaign-results.njk" import campaignCard with context %}
@@ -175,6 +175,7 @@ awardPlacements: true
       <div class="home-hero-note" id="home-strategy-call-note"><span aria-hidden="true"></span>Want a live demo? Add your buyer and toughest objection when you book. You play the buyer. We’ll pitch your offer.</div>
     </div>
 
+    {{ strip("home") }}
     <aside class="home-hero-system home-featured-case" aria-labelledby="home-featured-client">
       <h2 id="home-featured-client" class="home-featured-wordmark"><img src="/assets/images/experience/bellwether.jpg" width="1238" height="295" alt="{{ bellwether.data.client.name | escape }}" decoding="async" style="display:block;box-sizing:border-box;width:232px;max-width:100%;height:auto;padding:8px 12px;background:#fff;border-radius:6px"></h2>
       <div class="home-featured-result">
@@ -276,10 +277,6 @@ awardPlacements: true
       </div>
     </div>
   </section>
-
-{% from "components/choice-feature.njk" import choiceFeature with context %}{{ choiceFeature("home") }}
-{{ awardPanel("recognition-home", "strip", "Four awards for B2B sales execution.", "See why the Global 100 judges highlighted our calling campaigns and the notes we give sales teams before meetings.") }}
-
 
   <section id="home-campaign-results" class="home-campaign-results" aria-labelledby="home-campaign-results-heading">
     <div class="container-wide">
@@ -517,7 +514,7 @@ awardPlacements: true
     <div class="section-label">Ready to put the list to work?</div>
     <h2>We can build the list, make the calls, and book the right conversations.</h2>
     <p>Tell us what you sell, who you want to reach, and what is sitting untouched. We will help identify the right starting point.</p>
-    {{ bookingRecognition("recognition-home-booking") }}
+    <p class="ct-booking-recognition" id="recognition-home-booking"><a href="/awards/">Check our Clutch rankings and client results →</a></p>
     <a href="https://calendly.com/hello-callteam/new-meeting" class="btn-light" target="_blank" rel="noopener">Book a Free B2B Strategy Call</a>
   </section>
 

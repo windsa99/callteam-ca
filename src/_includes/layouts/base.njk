@@ -88,12 +88,13 @@
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "y3d6ipt5bw");
 </script>{% endif %}
+<link rel="stylesheet" href="/assets/css/clutch-rankings.css">
 </head>
 <body{% if awardPlacements %} class="has-award-placements"{% endif %}>
 
 {% include "partials/header.njk" %}
 
-{{ content | tagQuoteLinks(page.url, quoteLinkSources[page.url]) | safe }}
+{{ content | clutchProof(page.url) | tagQuoteLinks(page.url, quoteLinkSources[page.url]) | safe }}
 
 {% if not hasInlineContact %}
 {% include "partials/contact-form.njk" %}

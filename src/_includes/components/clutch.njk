@@ -1,0 +1,18 @@
+{% macro mark(c,position,eager=false) %}
+<a class="ct-rank-mark" data-award-key="clutch-{{ c.id }}" data-award-placement="{{ position }}" href="{{ c.url }}" target="_blank" rel="noopener" aria-label="Check {{ c.label }} · {{ c.market }}{% if c.rank %} #{{ c.rank }}{% endif %} on Clutch, {{ clutch.date }}">
+<img src="{{ c | clutchImage }}" alt="{{ c.alt }}" width="139" height="150" loading="{{ 'eager' if eager else 'lazy' }}" decoding="async">
+{% if position != 'footer' %}<span><b>{% if c.rank %}#{{ c.rank }} {% endif %}{{ c.market }}</b>{{ c.label }}</span>{% endif %}
+</a>
+{% endmacro %}
+{% macro trio(position) %}<div class="ct-rank-trio">{% for c in clutch.canada %}{{ mark(c,position,position != 'footer') }}{% endfor %}</div>{% endmacro %}
+{% macro strip(position) %}
+<aside class="ct-rank-strip" id="recognition-{{ position }}" aria-label="Canadian Clutch rankings" data-ct-recognition>
+<div class="ct-rank-copy"><strong>{{ clutch.headline }}</strong>
+<small>Clutch Leaders Matrix · <time datetime="{{ clutch.checked }}">{{ clutch.date }}</time></small>
+<a href="/awards/#clutch-rankings">See our rankings and client reviews →</a></div>
+{{ trio(position) }}
+</aside>
+{% endmacro %}
+{% macro short(position) %}
+<div class="ct-rank-short"><a href="/awards/#clutch-rankings" data-award-placement="{{ position }}">Top 10 in Canada for B2B lead generation and appointment setting</a><small>Clutch Leaders Matrix · {{ clutch.date }}</small></div>
+{% endmacro %}

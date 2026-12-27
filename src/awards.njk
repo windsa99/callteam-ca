@@ -1,20 +1,22 @@
 ---
 layout: "layouts/base.njk"
 title: "CallTeam awards and recognition"
-seoTitle: "CallTeam Awards | B2B Lead Generation & Appointment Setting"
-description: "Explore four CallTeam award wins, the 2027 Canadian Choice Award finalist announcement, B2B cold calling research and client results from Calgary and beyond."
+seoTitle: "CallTeam Clutch Rankings, Awards & Client Reviews"
+description: "See why CallTeam ranked #5 for B2B lead generation and #6 for appointment setting in Canada on Clutch in December 2026. Check the rankings, reviews and awards."
 permalink: "/awards/"
 canonicalUrl: "https://www.callteam.ca/awards/"
-modified: "2026-12-16"
+modified: "2026-12-27"
 contentLanguage: "en-CA"
 socialImage: "https://www.callteam.ca/assets/images/awards/callteam-awards-social.png"
 socialImageWidth: 1200
 socialImageHeight: 630
 socialImageAlt: "CallTeam awards for B2B lead generation and appointment setting. Four wins and one Calgary finalist selection."
 awardPlacements: true
+buyerEvidence: true
 pageStyles: ["/assets/css/process-video-preview.css","/assets/css/award-evidence.css"]
 pageScripts: ["/assets/js/award-evidence.js"]
 ---
+{% from "components/clutch.njk" import strip, trio, mark, short with context %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set c = canadianChoiceAward2027 %}
 {% set us = usCallingStudy %}
@@ -26,8 +28,9 @@ pageScripts: ["/assets/js/award-evidence.js"]
 {% endmacro %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"CollectionPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ seoTitle | json | safe }},"description":{{ description | json | safe }},"dateModified":"{{ modified }}","inLanguage":"en-CA","isPartOf":{"@id":"{{ site.websiteId }}"},"about":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"image":"{{ socialImage }}","mainEntity":{"@id":"{{ canonicalUrl }}#wins"},"hasPart":{"@id":"{{ canonicalUrl }}#award-questions"},"mentions":{"@type":"Article","name":"2027 Canadian Choice Award finalist in Calgary","url":"{{ site.url }}{{ c.url }}"},"citation":["{{ g.source }}","{{ c.sourceUrl }}","{{ site.url }}/resources/b2b-cold-calling-report/"{% for item in awardsHub.cases %}{% if loop.index != 3 %},"{{ site.url }}{{ item.url }}"{% endif %}{% endfor %}]},
+{"@type":"CollectionPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ seoTitle | json | safe }},"description":{{ description | json | safe }},"dateModified":"{{ modified }}","inLanguage":"en-CA","isPartOf":{"@id":"{{ site.websiteId }}"},"about":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"image":"{{ socialImage }}","mainEntity":{"@id":"{{ canonicalUrl }}#wins"},"hasPart":{"@id":"{{ canonicalUrl }}#award-questions"},"mentions":{"@type":"Article","name":"2027 Canadian Choice Award finalist in Calgary","url":"{{ site.url }}{{ c.url }}"},"citation":[{% for rank in clutch.cards %}{% if rank.rank and rank.id != "city" %}"{{ rank.url }}",{% endif %}{% endfor %}"{{ clutch.review }}","{{ site.url }}{{ clutch.study }}","{{ g.source }}","{{ c.sourceUrl }}","{{ site.url }}/resources/b2b-cold-calling-report/"{% for item in awardsHub.cases %}{% if loop.index != 3 %},"{{ site.url }}{{ item.url }}"{% endif %}{% endfor %}]},
 {{ awardsHub.list | json | safe }},
+{% for rank in clutch.canada %}{"@type":"Service","@id":"{{ site.url }}{{ rank.service }}#service","serviceType":"{{ rank.label }}","url":"{{ site.url }}{{ rank.service }}","provider":{"@id":"{{ site.organizationId }}"},"areaServed":["Canada","United States"]},{% endfor %}
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Awards and recognition","item":"{{ canonicalUrl }}"}]},
 {"@type":"FAQPage","@id":"{{ canonicalUrl }}#award-questions","mainEntity":[{% for item in awardsHub.faq %}{"@type":"Question","name":{{ item.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
 ]}
@@ -37,20 +40,33 @@ pageScripts: ["/assets/js/award-evidence.js"]
 <nav class="ar-crumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> Awards &amp; recognition</nav>
 <section class="ar-hero" aria-labelledby="ar-h1">
 <div>
-<div class="ar-tag">CallTeam awards &amp; recognition</div>
-<h1 id="ar-h1">Award-winning <span>B2B lead generation</span> and appointment setting</h1>
-<p class="ar-lead">CallTeam is a Calgary-based B2B lead generation agency. We call prospects, qualify buyers and book meetings for sales teams in Canada and the United States.</p>
-<p>Our team has won four international awards. <a href="{{ g.source }}" data-verify="global100">Global 100 named CallTeam a 2027 winner</a> for B2B lead generation and appointment setting in Canada.</p>
+<div class="ar-tag">Clutch Leaders Matrix · {{ clutch.date }}</div>
+<h1 id="ar-h1">CallTeam ranks among the <span>top 10 in Canada</span> for B2B lead generation and appointment setting</h1>
+<p class="ar-lead">{{ clutch.summary }}</p>
 <div class="ar-actions"><a class="ar-primary" data-booking-placement="awards-hero" href="{{ book }}" target="_blank" rel="noopener">Book a Free Call <span aria-hidden="true">↗</span></a><a class="ar-secondary" href="/b2b-appointment-setting-quote/">Get a Written Quote <span aria-hidden="true">→</span></a></div>
 </div>
-<aside class="ar-final" id="finalist" aria-label="Latest recognition">
-<div class="ar-top"><span>Latest recognition</span><span>2027</span></div>
-<a class="ar-seal" href="{{ c.url }}" data-award-placement="awards-hub-finalist" data-award-key="canadianchoice2027"><img src="{{ c.image }}" width="1080" height="1350" fetchpriority="high" alt="{{ c.imageAlt }}"></a>
-<div class="ar-gold">Top 3 finalist</div>
-<h2>Canadian Choice Award</h2>
-<p>Marketing Agencies · Calgary, Alberta</p>
-<div class="ar-row"><a href="{{ c.url }}" data-award-placement="awards-hub-finalist" data-award-key="canadianchoice2027">Read the announcement <span aria-hidden="true">→</span></a>{{ cite('choice',awardsHub.choiceRef,'Canadian Choice Award finalist') }}</div>
+<aside id="clutch-rankings" class="ct-rank-board" aria-label="Clutch rankings in Canada">
+<div class="ct-rank-board-title">Canada <span>{{ clutch.date }}</span></div>
+{{ trio("awards") }}
+<p>Select a badge to check the Clutch Leaders Matrix.</p>
 </aside>
+</section>
+<section class="ct-rank-evidence" id="client-reviews">
+<div><div class="ar-tag">Verified Clutch review · Alberta</div>
+<h2>Two new clients and four repair jobs</h2>
+<p>CSN Fort Saskatchewan wanted more fleet repair work. Our callers asked fleet managers who chooses the repair shop. Perry Brooks reported two new clients and four jobs in total.</p>
+<a href="{{ clutch.review }}" rel="noopener" target="_blank">Read the verified review ↗</a> · <a href="{{ clutch.csn }}">CSN case study</a></div>
+<div><div class="ar-tag">U.S. campaign · One caller</div>
+<h2>Eight meetings held and one signed client</h2>
+<p>One caller made 2,841 dials. The team logged 10 bookings and reported eight meetings held, four quoted opportunities and one signed client.</p>
+<a href="{{ clutch.study }}">Check the campaign results →</a></div>
+</section>
+<section class="ct-rank-world" id="global-training">
+{{ mark(clutch.entries.training,"awards-training") }}
+<div><h2>How Clutch ranked CallTeam</h2>
+<p>Clutch considers client reviews, experience, market presence and the work a provider focuses on. In the Canadian appointment setting matrix, CallTeam scored 28.4 out of 40 for ability to deliver. Reviews accounted for 16.8 points, experience for 8.6 and market presence for 3.</p>
+<p>Clutch also ranked CallTeam #8 worldwide for <a href="/services/sdr-training/">business development training</a> on {{ clutch.date }}. This ranking covers training. The three Canadian rankings above cover outsourced services.</p>
+<p>Top Company badges reflect directory rankings. Positions can change. <a href="{{ clutch.method }}">How Clutch calculates rankings ↗</a> · <a href="{{ clutch.profile }}">Read client reviews ↗</a></p></div>
 </section>
 <div class="ar-stats" id="recognition-experience-heading" aria-label="CallTeam in numbers">
 <a href="#recognition"><strong>{{ awardsHub.entries.length }}</strong> international award wins</a>
@@ -77,7 +93,7 @@ pageScripts: ["/assets/js/award-evidence.js"]
 </article>
 {% endfor %}
 </div>
-<p class="ar-note">On December 16, 2026, CallTeam also advanced to the <a href="{{ c.sourceUrl }}" data-verify="canadianchoice2027">Top 3 finalist stage</a> for Marketing Agencies in Calgary. See the <a href="/awards/canadian-choice-award-2027/">nomination and finalist timeline</a>.</p>
+<div id="finalist" class="ct-rank-finalist"><a href="{{ c.url }}"><img src="{{ c.image }}" alt="{{ c.imageAlt }}" width="1080" height="1350" loading="lazy"></a><div><p class="ar-note">On December 16, 2026, CallTeam also advanced to the <a href="{{ c.sourceUrl }}" data-verify="canadianchoice2027">Top 3 finalist stage</a> for Marketing Agencies in Calgary. See the <a href="/awards/canadian-choice-award-2027/">nomination and finalist timeline</a>.</p>{{ cite("choice",awardsHub.choiceRef,"Canadian Choice Award finalist") }}</div></div>
 </div></section>
 <section class="ar-band ar-ink" id="judges-feedback"><div class="ar-wrap ar-split">
 <div><div class="ar-tag">02 / Global 100</div><h2>What the judges highlighted</h2><p>GPMG recognized how our team connects live calling with practical sales education. The panel highlighted how our callers record buyer objections and next steps. It cited our SaaS and manufacturing cybersecurity campaigns.</p><a href="{{ g.url }}">Read the full judging feedback →</a></div>
@@ -93,6 +109,7 @@ pageScripts: ["/assets/js/award-evidence.js"]
 {% endfor %}
 </div>
 <a class="ar-all" href="/case-studies/">Browse all case studies and client reviews →</a>
+<div class="ct-rank-book"><strong>Which buyers do you want to reach?</strong> <a class="ar-primary" href="{{ book }}" data-booking-placement="awards-client-results" target="_blank" rel="noopener">Book a free call ↗</a></div>
 </div></section>
 <section class="ar-band ar-paper" id="calling"><div class="ar-wrap">
 <div class="ar-tag">04 / Managed calling</div>
@@ -113,12 +130,12 @@ pageScripts: ["/assets/js/award-evidence.js"]
 <div class="ar-services"><a href="/services/b2b-appointment-setting/">B2B appointment setting →</a><a href="/services/b2b-lead-generation/">B2B lead generation →</a><a href="/services/outsourced-sdr/">Outsourced SDR services →</a></div>
 </div></section>
 <section class="ar-band" id="award-questions"><div class="ar-wrap ar-split ar-faq">
-<div><div class="ar-tag">05 / Questions</div><h2>CallTeam awards explained</h2><p>Find the award categories, selection details and sources for the results shown here.</p></div>
+<div><div class="ar-tag">05 / Questions</div><h2>Clutch rankings, awards and reviews</h2><p>Check the sources for each ranking and see what clients reported.</p></div>
 <div>{% for item in awardsHub.faq %}<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p><a href="{{ item.url }}">{{ item.label }} ↗</a></details>{% endfor %}</div>
 </div></section>
 <section class="ar-band ar-paper" id="about-callteam"><div class="ar-wrap ar-split">
 <div><div class="ar-tag">06 / Our team</div><h2>About CallTeam</h2><p>Based in <a href="/b2b-lead-generation-calgary/">Calgary, Alberta</a>, CallTeam helps B2B sales teams across Canada and the United States find and qualify potential customers. Our team brings experience from Fortune 100 and Fortune 500 sales environments.</p><p>Our team shares campaign data, sample calls and qualification questions so you can review our approach before hiring us.</p><a href="/about/">Meet the team →</a></div>
-<div class="ar-library"><h3>Explore our work</h3><a href="/resources/cold-call-scripts/">{{ callScripts.length }} cold calling scripts <span>→</span></a><a href="/articles/">{{ collections.articles.length }} outbound sales guides <span>→</span></a><a href="/research/">Original research and datasets <span>→</span></a><a href="/b2b-outbound-campaign-planner/">Plan a calling campaign <span>→</span></a><a href="/resources/outbound-sales-library/">Full sales library <span>→</span></a></div>
+<div class="ar-library"><h3>Explore our work</h3><a href="/resources/cold-call-scripts/">{{ callScripts.length }} cold calling scripts <span>→</span></a><a href="/articles/">{{ collections.articles.length }} outbound sales guides <span>→</span></a><a href="/research/">Original research and datasets <span>→</span></a><a href="/services/b2b-cold-calling/">B2B cold calling <span>→</span></a><a href="/resources/outbound-sales-library/">Full sales library <span>→</span></a></div>
 </div></section>
 <section class="ar-band ar-ink ar-close"><div class="ar-wrap"><div><h2>Who do you want to reach?</h2><p>Tell us what you sell and which buyers you want to meet. We will outline the calling plan, monthly cost and next steps.</p></div><div class="ar-actions"><a class="ar-primary" href="/b2b-appointment-setting-quote/">Get a Written Quote <span aria-hidden="true">→</span></a><a class="ar-secondary" data-booking-placement="awards-close" href="{{ book }}" target="_blank" rel="noopener">Book a Free Call <span aria-hidden="true">↗</span></a></div></div></section>
 <div class="sr-only" role="status" aria-live="polite" id="ar-status"></div>

@@ -14,7 +14,7 @@
     '/awards/global-excellence-2027/': 'globalexcellence',
     '/awards/corporate-livewire-global-awards-2026-27/': 'corporatelivewire'
   };
-  var keys = ['canadianchoice2027', 'ie100', 'global100', 'globalexcellence', 'corporatelivewire'];
+  var keys = ['clutch-lead','clutch-meet','clutch-out','clutch-training','clutch-city','clutch-province','canadianchoice2027', 'ie100', 'global100', 'globalexcellence', 'corporatelivewire'];
   var home = 'https://www.callteam.ca';
   function pathOf(value) {
     try { return new URL(value, home).pathname.slice(0, 250); } catch (_) { return '/'; }
@@ -69,7 +69,10 @@
       var a = event.target && event.target.closest ? event.target.closest('a[href]') : null;
       if (!a) return;
       var state = get();
-      var next = action(a.href, win.location.href, state);
+      var badge = a.getAttribute('data-award-key');
+      var next = badge && badge.indexOf('clutch-') === 0 && keys.indexOf(badge) >= 0
+        ? {event:'ct_award_badge_click',award:badge}
+        : action(a.href, win.location.href, state);
       if (!next) return;
       if (next.event === 'ct_award_badge_click') {
         var placement = a.getAttribute('data-award-placement') || (a.closest('footer') ? 'footer' : 'context');
