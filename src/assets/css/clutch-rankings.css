@@ -66,3 +66,12 @@ aside.ct-rank-context[data-ct-ranking] p{font:400 15px/1.5 Inter,sans-serif;colo
 .ct-local-case{display:grid;grid-template-columns:112px 1fr;gap:22px;align-items:center;border-top:1px solid #dededb;padding:20px 0 0}
 .ar .ct-local-case p{margin:0}
 @media(max-width:760px){.ct-local-cols{grid-template-columns:1fr;gap:16px}.ct-local-case{grid-template-columns:86px 1fr;gap:16px}.home-outbound-page .home-hero.hero{padding-top:27px;row-gap:15px}.home-outbound-page .home-hero .home-hero-lead{margin-top:13px;font-size:16px;line-height:1.5}.home-outbound-page .home-hero-note{margin-top:12px}.home-outbound-page .home-hero h1{font-size:clamp(33px,9.5vw,45px);line-height:1.05}}
+
+.ct-clutch-wordmark{display:inline-flex;vertical-align:middle;align-items:center;justify-content:center;min-height:30px}
+.ct-clutch-wordmark img{display:block;width:74px;height:auto;margin:0}
+#recognition-home .ct-clutch-wordmark{margin:-2px 5px 0 0}
+#recognition-home small time{white-space:nowrap}
+#clutch-rankings .ct-clutch-wordmark{background:#fff;border-radius:6px;padding:6px 10px}
+#clutch-rankings .ct-clutch-wordmark img{width:85px}
+.ct-clutch-wordmark:is(:hover,:focus-visible){outline:2px solid var(--orange);outline-offset:3px;border-radius:5px}
+@media(max-width:380px){#clutch-rankings .ct-rank-board-title span{font-size:12px}#clutch-rankings .ct-clutch-wordmark img{width:68px}#recognition-home .ct-clutch-wordmark img{width:62px}}

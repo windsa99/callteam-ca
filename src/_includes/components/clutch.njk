@@ -1,3 +1,6 @@
+{% macro wordmark() -%}
+<a class="ct-clutch-wordmark" href="{{ clutch.profile }}" target="_blank" rel="noopener" aria-label="Read CallTeam reviews on Clutch (opens in a new tab)"><img src="/assets/images/clutch/clutch-wordmark.svg" alt="Clutch" width="85" height="24" decoding="async"></a>
+{%- endmacro %}
 {% macro mark(c,position,eager=false) %}
 <a class="ct-rank-mark" data-award-key="clutch-{{ c.id }}" data-award-placement="{{ position }}" href="{{ c.url }}" target="_blank" rel="noopener" aria-label="Check {{ c.label }} · {{ c.market }}{% if c.rank %} #{{ c.rank }}{% endif %} on Clutch, {{ clutch.date }}">
 <img src="{{ c | clutchImage }}" alt="{{ c.alt }}" width="139" height="150" loading="{{ 'eager' if eager else 'lazy' }}" decoding="async">
@@ -8,7 +11,7 @@
 {% macro strip(position) %}
 <aside class="ct-rank-strip" id="recognition-{{ position }}" aria-label="Canadian Clutch rankings" data-ct-recognition>
 <div class="ct-rank-copy"><strong>{{ clutch.headline }}</strong>
-<small>Clutch Leaders Matrix · <time datetime="{{ clutch.checked }}">{{ clutch.date }}</time></small>
+<small>{% if position == "home" %}{{ wordmark() }}{% else %}Clutch{% endif %} Leaders Matrix · <time datetime="{{ clutch.checked }}">{{ clutch.date }}</time></small>
 <a href="/awards/#local-rankings" class="ct-rank-local">#1 for outbound call centres in Calgary</a>
 <a href="/awards/#clutch-rankings">See our rankings and client reviews →</a></div>
 {{ trio(position) }}

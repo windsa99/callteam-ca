@@ -16,7 +16,7 @@ buyerEvidence: true
 pageStyles: ["/assets/css/process-video-preview.css","/assets/css/award-evidence.css"]
 pageScripts: ["/assets/js/award-evidence.js"]
 ---
-{% from "components/clutch.njk" import strip, trio, mark, short with context %}
+{% from "components/clutch.njk" import strip, trio, mark, short, wordmark with context %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set c = canadianChoiceAward2027 %}
 {% set us = usCallingStudy %}
@@ -47,7 +47,7 @@ pageScripts: ["/assets/js/award-evidence.js"]
 <div class="ar-actions"><a class="ar-primary" data-booking-placement="awards-hero" href="{{ book }}" target="_blank" rel="noopener">Book a Free Call <span aria-hidden="true">↗</span></a><a class="ar-secondary" href="/b2b-appointment-setting-quote/">Get a Written Quote <span aria-hidden="true">→</span></a></div>
 </div>
 <aside id="clutch-rankings" class="ct-rank-board" aria-label="Clutch rankings in Canada">
-<div class="ct-rank-board-title">Canada <span>{{ clutch.date }}</span></div>
+<div class="ct-rank-board-title">{{ wordmark() }}<span>Canada · {{ clutch.date }}</span></div>
 {{ trio("awards") }}
 <p>Select a badge to check the Clutch Leaders Matrix.</p>
 </aside>
