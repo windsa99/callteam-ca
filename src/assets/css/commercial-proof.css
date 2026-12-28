@@ -27,7 +27,10 @@
 .cp-case p{color:#e1e1df;margin:17px 0;font-size:16px}
 .cp-result,.cp-stat{display:flex;align-items:center;gap:18px;font:900 24px/1.1 Archivo,Arial,sans-serif;letter-spacing:-.025em}
 .cp-result strong,.cp-stat strong{font:900 clamp(66px,6.3vw,88px)/.98 Archivo,Arial,sans-serif;letter-spacing:-.07em}
-.cp-result b{max-width:225px}
+/* Keep the proof number intact; wrap the caption when the card is narrow. */
+.cp .cp-result{flex-wrap:wrap}
+.cp .cp-result>strong{flex:0 0 auto;white-space:nowrap}
+.cp .cp-result>b{flex:1 1 140px;max-width:225px;overflow-wrap:anywhere}
 .cp-second{display:block;border-top:1px solid #464646;padding-top:16px;margin-top:19px;font-size:14px;color:#f6f6f6}
 .cp-tint{background:var(--soft);padding:56px 0}
 .cp-grid{grid-template-columns:.86fr 1.14fr;padding:0;position:relative}
