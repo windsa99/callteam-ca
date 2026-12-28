@@ -122,6 +122,8 @@ ctaText: "Bring your offer, target provinces and one type of buyer you want to r
 
 ## Which agency fits the work you need?
 
+[Compare three Canadian Clutch rankings side by side](/research/canadian-b2b-lead-generation-rankings/#rankings)
+
 ### Atlantic Growth Solutions
 
 Choose AGS when your sales team needs a repeatable way to choose accounts and qualify leads. Its published lead generation service sets up the process. Plan to staff the calls and callbacks yourself if you buy that scope.

@@ -24,6 +24,7 @@ module.exports = [
   ['Original research and data', [
     ['/resources/cold-email-vs-cold-calling-study/', 'Cold email and phone follow-up in the U.S. and Canada, 11 of 12 meetings booked by phone in one CallTeam campaign'],
     ['/research/', 'B2B cold calling benchmarks, account variation and citation guide'],
+    ['/research/canadian-b2b-lead-generation-rankings/', 'Canadian B2B lead generation rankings and CallTeam client results'],
     ['/resources/b2b-cold-calling-report/', 'U.S. cold calling study and methods'],
     ['/resources/cold-call-to-signed-client-study/', 'U.S. campaign from first call to signed client'],
     ['/resources/canadian-b2b-cold-calling-report/', 'Canadian campaign and booking definitions'],

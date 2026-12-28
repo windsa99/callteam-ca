@@ -162,6 +162,8 @@ contextualTools:
 
 We selected Canadian companies that describe how they handle outbound sales, lead follow-up or customer support. CallTeam publishes this guide and appears first. We checked each provider’s website on December 12, 2026.
 
+[Check how the Canadian and Alberta call centre rankings differ](/research/canadian-b2b-lead-generation-rankings/#alberta)
+
 <aside class="toronto-pricing-note" aria-label="Public pricing comparison">
   <p><strong>Two of seven show a starting price on the pages we reviewed.</strong> CallTeam lists its monthly outbound sales fee alongside public campaign results. Telelink lists an entry price for inbound answering. For the other five, you’ll need a quote.</p>
 </aside>
