@@ -103,7 +103,7 @@ document.addEventListener('DOMContentLoaded', () => {
         card.classList.add('active');brief.hidden=true;
         // The third event question asks about the offer and buyer. Keep answers out of tracking tags.
         if(info.length>1)url.searchParams.set('a3',info.join(' — '));
-        window.Calendly.initInlineWidget({url:url.href,parentElement:slot});
+        window.Calendly.initInlineWidget({url:url.href.replace(/\+/g,'%20'),parentElement:slot});
         card.scrollIntoView({block:'start'});
       } catch {card.classList.remove('active');brief.hidden=false;fail()}
     };
