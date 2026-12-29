@@ -4,7 +4,7 @@
       <div class="section-label">Get in touch</div>
       <h2>Need more leads, calls or booked appointments?</h2>
       <p>{% if choiceFinalist %}Tell us about your business so we can discuss how to help.{% else %}Tell us about your business and we’ll discuss how we can help.{% endif %}</p>
-    {% if page.url == "/" %}{% from "components/clutch.njk" import strip, trio, mark, short with context %}{{ short("contact") }}{% endif %}
+    {% if page.url == "/" %}<div class="ct-rank-short"><a href="{{ canadianRanks.links.lead }}" data-award-key="clutch-lead" data-award-placement="contact" target="_blank" rel="noopener">#3 in Canada for B2B lead generation</a> · <a href="{{ canadianRanks.links.meet }}" data-award-key="clutch-meet" data-award-placement="contact" target="_blank" rel="noopener">#5 in Canada for appointment setting</a><small>Clutch Leaders Matrix · {{ canadianRanks.current.date }}</small></div>{% endif %}
     </div>
     <form class="contact-form" action="https://formspree.io/f/xbdvejea" method="POST">
       {# Formspree discards submissions containing a non-empty _gotcha value.
