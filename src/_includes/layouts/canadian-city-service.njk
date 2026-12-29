@@ -17,6 +17,7 @@ layout: layouts/base.njk
     <div class="tlg-hero">
       <div class="tlg-lead">
         <h1>{{ heroHeading }} <span>{{ heroFinish }}</span></h1>
+        {% if canadianRanks.routes[page.url] %}{% include "components/canadian-ranking.njk" %}{% endif %}
         <p>{{ heroLead }}</p>
         <div class="tlg-actions"><a class="tlg-btn" href="{{ booking }}" data-booking-placement="{{ citySlug }}-hero">Book a free strategy call</a><a href="{{ quote }}">Get a {{ city }} campaign quote</a></div>
       </div>

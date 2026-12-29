@@ -89,7 +89,9 @@
     })(window, document, "clarity", "script", "y3d6ipt5bw");
 </script>{% endif %}
 <link rel="stylesheet" href="/assets/css/clutch-rankings.css">
-</head>
+{% if canadianRanks.routes[page.url] %}{% set clutch = canadianRanks.current %}
+<link rel="stylesheet" href="/assets/css/canadian-rankings-proof.css">
+{% endif %}</head>
 <body{% if awardPlacements %} class="has-award-placements"{% endif %}>
 
 {% include "partials/header.njk" %}

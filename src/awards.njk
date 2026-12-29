@@ -2,10 +2,10 @@
 layout: "layouts/base.njk"
 title: "CallTeam awards and recognition"
 seoTitle: "CallTeam Clutch Rankings, Awards & Client Reviews"
-description: "See why CallTeam ranked #5 for B2B lead generation and #6 for appointment setting in Canada on Clutch in December 2026. Check the rankings, reviews and awards."
+description: "See why CallTeam ranked #3 for B2B lead generation and #5 for appointment setting in Canada on Clutch in December 2026. Check the rankings, reviews and awards."
 permalink: "/awards/"
 canonicalUrl: "https://www.callteam.ca/awards/"
-modified: "2026-12-27"
+modified: "2026-12-29"
 contentLanguage: "en-CA"
 socialImage: "https://www.callteam.ca/assets/images/awards/callteam-awards-social.png"
 socialImageWidth: 1200
@@ -16,6 +16,7 @@ buyerEvidence: true
 pageStyles: ["/assets/css/process-video-preview.css","/assets/css/award-evidence.css"]
 pageScripts: ["/assets/js/award-evidence.js"]
 ---
+{% set clutch = canadianRanks.current %}
 {% from "components/clutch.njk" import strip, trio, mark, short, wordmark with context %}
 {% from "components/process-video-preview.njk" import processVideoPreview %}
 {% set c = canadianChoiceAward2027 %}
@@ -28,7 +29,7 @@ pageScripts: ["/assets/js/award-evidence.js"]
 {% endmacro %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"CollectionPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ seoTitle | json | safe }},"description":{{ description | json | safe }},"dateModified":"{{ modified }}","inLanguage":"en-CA","isPartOf":{"@id":"{{ site.websiteId }}"},"about":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"image":"{{ socialImage }}","mainEntity":{"@id":"{{ canonicalUrl }}#wins"},"hasPart":{"@id":"{{ canonicalUrl }}#award-questions"},"mentions":{"@type":"Article","name":"2027 Canadian Choice Award finalist in Calgary","url":"{{ site.url }}{{ c.url }}"},"citation":[{% for rank in clutch.cards %}{% if loop.index <= 4 %}"{{ rank.url }}",{% endif %}{% endfor %}{% for row in clutch.local %}"{{ row.url }}",{% endfor %}{% for row in clutch.manifest %}"{{ row.url }}",{% endfor %}"{{ clutch.review }}","{{ site.url }}{{ clutch.study }}","{{ g.source }}","{{ c.sourceUrl }}","{{ site.url }}/resources/b2b-cold-calling-report/"{% for item in awardsHub.cases %}{% if loop.index != 3 %},"{{ site.url }}{{ item.url }}"{% endif %}{% endfor %}]},
+{"@type":"CollectionPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ seoTitle | json | safe }},"description":{{ description | json | safe }},"dateModified":"{{ modified }}","inLanguage":"en-CA","isPartOf":{"@id":"{{ site.websiteId }}"},"about":{"@id":"{{ site.organizationId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"image":"{{ socialImage }}","mainEntity":{"@id":"{{ canonicalUrl }}#wins"},"hasPart":{"@id":"{{ canonicalUrl }}#award-questions"},"mentions":{"@type":"Article","name":"2027 Canadian Choice Award finalist in Calgary","url":"{{ site.url }}{{ c.url }}"},"citation":[{% for key, link in canadianRanks.links %}"{{ link }}",{% endfor %}"{{ clutch.review }}","{{ site.url }}{{ clutch.study }}","{{ g.source }}","{{ c.sourceUrl }}","{{ site.url }}/resources/b2b-cold-calling-report/"{% for item in awardsHub.cases %}{% if loop.index != 3 %},"{{ site.url }}{{ item.url }}"{% endif %}{% endfor %}]},
 {{ awardsHub.list | json | safe }},
 {% for rank in clutch.canada %}{"@type":"Service","@id":"{{ site.url }}{{ rank.service }}#service","serviceType":"{{ rank.label }}","url":"{{ site.url }}{{ rank.service }}","provider":{"@id":"{{ site.organizationId }}"},"areaServed":["Canada","United States"]},{% endfor %}
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Awards and recognition","item":"{{ canonicalUrl }}"}]},
@@ -38,25 +39,13 @@ pageScripts: ["/assets/js/award-evidence.js"]
 <main class="ar">
 <div class="ar-wrap">
 <nav class="ar-crumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> Awards &amp; recognition</nav>
-<section class="ar-hero" aria-labelledby="ar-h1">
-<div>
-<div class="ar-tag">Clutch Leaders Matrix · {{ clutch.date }}</div>
-<h1 id="ar-h1">CallTeam ranks among the <span>top 10 in Canada</span> for B2B lead generation and appointment setting</h1>
-<p class="ar-lead">{{ clutch.summary }}</p>
-<p><a href="#local-rankings">#1 in Calgary for outbound call centres and #2 in Alberta for call centres</a> in the Clutch Leaders Matrix.</p>
-<div class="ar-actions"><a class="ar-primary" data-booking-placement="awards-hero" href="{{ book }}" target="_blank" rel="noopener">Book a Free Call <span aria-hidden="true">↗</span></a><a class="ar-secondary" href="/b2b-appointment-setting-quote/">Get a Written Quote <span aria-hidden="true">→</span></a></div>
-</div>
-<aside id="clutch-rankings" class="ct-rank-board" aria-label="Clutch rankings in Canada">
-<div class="ct-rank-board-title">{{ wordmark() }}<span>Canada · {{ clutch.date }}</span></div>
-{{ trio("awards") }}
-<p>Select a badge to check the Clutch Leaders Matrix.</p>
-</aside>
-</section>
-<section class="ct-rank-evidence" id="client-reviews">
-<div><div class="ar-tag">Verified Clutch review · Alberta</div>
-<h2>Two new clients and four repair jobs</h2>
-<p>CSN Fort Saskatchewan wanted more fleet repair work. Our callers asked fleet managers who chooses the repair shop. Perry Brooks reported two new clients and four jobs in total.</p>
-<a href="{{ clutch.review }}" rel="noopener" target="_blank">Read the verified review ↗</a> · <a href="{{ clutch.csn }}">CSN case study</a></div>
+<section class="ar-hero" aria-labelledby="ar-h1"><div><div class="ar-tag">Clutch Leaders Matrix · December 29, 2026</div>
+ <h1 id="ar-h1">Four <span style="display:inline">#1 rankings</span> in Calgary and Alberta</h1>
+ <p class="ar-lead"><a href="{{ canadianRanks.links.lead }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-lead">#3 in Canada for B2B lead generation</a></p><div class="ar-actions"><a class="ar-primary" data-booking-placement="awards-hero" target="_blank" rel="noopener" href="https://calendly.com/hello-callteam/new-meeting">Book a Free Call</a></div></div>
+ <aside class="rk-aw" id="clutch-rankings"><div class="rk-first"><span class="rk-medal">{% include "components/rank-laurel.njk" %}<b>#1</b></span><div><a class="rk-row" href="{{ canadianRanks.links.localOut }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-localOut"><b>#1</b> <span>Outbound call centres · Calgary</span></a><a class="rk-row" href="{{ canadianRanks.links.coachAlberta }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-coachAlberta"><b>#1</b> <span>Corporate coaching · Alberta</span></a><a class="rk-row" href="{{ canadianRanks.links.coachCalgary }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-coachCalgary"><b>#1</b> <span>Corporate coaching · Calgary</span></a><a class="rk-row" href="{{ canadianRanks.links.salesCalgary }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-salesCalgary"><b>#1</b> <span>Sales consultants · Calgary</span></a></div></div></aside></section>
+ <div id="client-reviews" class="ct-rank-evidence"><div><div class="ar-tag">Verified Clutch review · Alberta</div><h2>Two new clients and four repair jobs</h2><p>Perry Brooks reported these results for CSN Fort Saskatchewan after CallTeam contacted fleet managers.</p><a href="https://clutch.co/profile/callteam#review-515756" target="_blank" rel="noopener">Read the client review</a> · <a href="/case-studies/csn-collision-repair-client-acquisition/" target="_blank" rel="noopener">CSN case study</a></div>{% include "components/rank-trio.njk" %}</div>
+ <div class="rk-groups" id="local-rankings"><div><h3>Canada</h3><a class="rk-row" href="{{ canadianRanks.links.lead }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-lead"><b>#3</b> <span>B2B lead generation · Canada</span></a><a class="rk-row" href="{{ canadianRanks.links.salesCanada }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-salesCanada"><b>#3</b> <span>Sales consultants · Canada</span></a><a class="rk-row" href="{{ canadianRanks.links.meet }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-meet"><b>#5</b> <span>Appointment setting · Canada</span></a><a class="rk-row" href="{{ canadianRanks.links.out }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-out"><b>#6</b> <span>Outbound call centres · Canada</span></a><a class="rk-row" href="{{ canadianRanks.links.outsourcing }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-outsourcing"><b>#7</b> <span>Sales outsourcing · Canada</span></a><a class="rk-row" href="{{ canadianRanks.links.qualification }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-qualification"><b>#7</b> <span>Lead qualification · Canada</span></a><a class="rk-row" href="{{ canadianRanks.links.centres }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-centres"><b>#7</b> <span>Call centres · Canada</span></a><a class="rk-row" href="{{ canadianRanks.links.bpo }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-bpo"><b>#7</b> <span>BPO · Canada</span></a><a class="rk-row" href="{{ canadianRanks.links.smallBpo }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-smallBpo"><b>#7</b> <span>Small-business BPO · Canada</span></a><a class="rk-row" href="{{ canadianRanks.links.coaching }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-coaching"><b>#11</b> <span>Corporate coaching · Canada</span></a><a class="rk-row" href="{{ canadianRanks.links.consulting }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-consulting"><b>#27</b> <span>Consulting · Canada</span></a></div><div><div><h3>Calgary and Alberta</h3><a class="rk-row" href="{{ canadianRanks.links.city }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-city"><b>#2</b> <span>Call centres · Calgary</span></a><a class="rk-row" href="{{ canadianRanks.links.province }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-province"><b>#2</b> <span>Call centres · Alberta</span></a><a class="rk-row" href="{{ canadianRanks.links.strategy }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-strategy"><b>#2</b> <span>Business strategy · Calgary</span></a><a class="rk-row" href="{{ canadianRanks.links.smallConsulting }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-smallConsulting"><b>#4</b> <span>Small-business consulting · Calgary</span></a><a class="rk-row" href="{{ canadianRanks.links.calgaryConsulting }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-calgaryConsulting"><b>#5</b> <span>Consulting · Calgary</span></a></div><div><h3>Worldwide</h3><a class="rk-row" href="{{ canadianRanks.links.training }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-training"><b>#5</b> <span>Business development training · Worldwide</span></a></div><div><h3>The Manifest</h3><a class="rk-row" href="{{ canadianRanks.links.manifestLead }}" target="_blank" rel="noopener" data-award-placement="canadian-rank" data-award-key="clutch-manifestLead"><b>#1</b> <span>Lead generation · Calgary</span></a></div></div></div><p>Clutch Leaders Matrix rankings checked December 29, 2026. The Manifest lists Calgary lead generation separately. Select any result to see its source.</p><a target="_blank" rel="noopener" href="#recognition">International awards and client reviews</a>
+<section class="ct-rank-evidence"><div class="ct-local-case">{{ mark(clutch.entries.city,"awards-calgary") }}<p>In Calgary, our callers helped an Anytime Fitness location bring back 27 former members in six months. <a href="/b2b-lead-generation-calgary/">Explore our Calgary calling service →</a></p></div>
 <div><div class="ar-tag">U.S. campaign · One caller</div>
 <h2>Eight meetings held and one signed client</h2>
 <p>One caller made 2,841 dials. The team logged 10 bookings and reported eight meetings held, four quoted opportunities and one signed client.</p>
@@ -66,21 +55,9 @@ pageScripts: ["/assets/js/award-evidence.js"]
 {{ mark(clutch.entries.training,"awards-training") }}
 <div><h2>How Clutch ranked CallTeam</h2>
 <p>Clutch considers client reviews, experience, market presence and the work a provider focuses on. In the Canadian appointment setting matrix, CallTeam scored 28.4 out of 40 for ability to deliver. Reviews accounted for 16.8 points, experience for 8.6 and market presence for 3.</p>
-<p><a href="/research/canadian-b2b-outbound-rankings/#rankings">Compare CallTeam with the other seven companies on all three lists</a></p>
-<p>Clutch also ranked CallTeam #8 worldwide for <a href="/services/sdr-training/">business development training</a> on {{ clutch.date }}. This ranking covers training. The three Canadian rankings above cover outsourced services.</p>
+<p><a href="/research/canadian-b2b-outbound-rankings/#rankings">Compare the three lists in the December 27 research snapshot</a></p>
+<p>Clutch also ranked CallTeam <a href="{{ canadianRanks.links.training }}" target="_blank" rel="noopener">#5 worldwide for business development training</a> on {{ clutch.date }}. This ranking covers training. The three Canadian rankings above cover outsourced services.</p>
 <p>Top Company badges reflect directory rankings. Positions can change. <a href="{{ clutch.method }}">How Clutch calculates rankings ↗</a> · <a href="{{ clutch.profile }}">Read client reviews ↗</a></p></div>
-</section>
-<section class="ct-local" id="local-rankings">
-<div class="ar-tag">Local rankings · Checked {{ clutch.date }}</div>
-<h2>Where CallTeam ranks first or second</h2>
-<p>Clutch ranked CallTeam first among six Calgary outbound call centre providers and first among two Calgary sales consulting firms in its Leaders Matrix. The Manifest publishes a separate list for each service and location.</p>
-<div class="ct-local-cols">
-{% for group in [clutch.local,clutch.manifest] %}<div>
-<h3>{{ "Clutch Leaders Matrix" if loop.first else "The Manifest" }}</h3>
-<ul>{% for row in group %}<li><a href="{{ row.url }}" target="_blank" rel="noopener"><b>#{{ row.rank }}</b><span>{{ row.label }} · {{ row.market }}</span><span aria-hidden="true">↗</span></a></li>{% endfor %}</ul>
-</div>{% endfor %}
-</div>
-<div class="ct-local-case">{{ mark(clutch.entries.city,"awards-calgary") }}<p>In Calgary, our callers helped an Anytime Fitness location bring back 27 former members in six months. <a href="/b2b-lead-generation-calgary/">Explore our Calgary calling service →</a></p></div>
 </section>
 <div class="ar-stats" id="recognition-experience-heading" aria-label="CallTeam in numbers">
 <a href="#recognition"><strong>{{ awardsHub.entries.length }}</strong> international award wins</a>

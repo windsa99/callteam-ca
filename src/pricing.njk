@@ -30,7 +30,7 @@ awardPlacements: true
         <h1>B2B Appointment Setting <span>Pricing</span></h1>
         <p class="pp-first" data-ct-section="answer">With a ready list, managed calling starts from {{ plan.fee }} per month in the U.S. or {{ campaignRates.ca }} per month in Canada. The fee covers planning, live calls, follow-up, qualification and booking.</p>
         <div class="pp-actions">{{ quote(plan.quote) }}{{ call(plan.book,"pricing-intro") }}</div>
-        {{ short("pricing") }}
+        {% include "components/canadian-ranking.njk" %}
         {% include "components/opening-research.njk" %}
         <aside class="pp-shortcuts" aria-label="Pricing details">
           <a class="pp-link" href="#included">See what’s included <span aria-hidden="true">↓</span></a>
