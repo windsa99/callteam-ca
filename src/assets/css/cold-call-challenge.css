@@ -189,3 +189,7 @@ html{scroll-padding-top:85px;scroll-behavior:auto}
 #demo .objections label{font-family:Inter,sans-serif}
 #demo h2.sample-title{color:#fff}
 #demo .objections label:has(input:checked){color:#fff}
+
+@media(min-width:1041px){#demo .results{grid-template-columns:1fr 1.6fr 1.4fr}}
+@media(min-width:801px) and (max-width:1040px){#demo .results{grid-template-columns:repeat(2,1fr)}#demo .introProof{grid-column:1/-1}}
+@media(max-width:800px){#demo .results{padding-block:18px 6px}#demo .results .outcome{padding-block:12px}#demo .story{gap:19px;padding-block:26px}#demo .story h2{font-size:27px;margin:14px 0;max-width:315px}#demo .story h2 em{font-size:1.25em;display:inline;line-height:1.12}#demo .story blockquote{font-size:21px}#demo .story p{margin-top:13px}}
