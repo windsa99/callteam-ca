@@ -26,7 +26,7 @@
   </nav>
 
   <div class="header-right">
-    <a href="https://calendly.com/hello-callteam/new-meeting" class="header-cta" target="_blank" rel="noopener">{{ site.ctaText }}</a>
+    {% if coldCallChallenge %}<a class="header-cta" href="#book" data-cta="header">Book a Live Demo</a>{% else %}<a href="https://calendly.com/hello-callteam/new-meeting" class="header-cta" target="_blank" rel="noopener">{{ site.ctaText }}</a>{% endif %}
     <label for="menu-toggle" class="burger-icon" aria-label="Open menu">
       <span></span><span></span><span></span>
     </label>
