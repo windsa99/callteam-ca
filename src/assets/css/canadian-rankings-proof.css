@@ -126,3 +126,4 @@ body .outcomes-col .rk-mark img:not(.fallback){width:60px;height:66px}
 .ar .rk-first,.ar .rk-groups>*{min-width:0}
 .ar .rk-first .rk-row b,.ar .rk-groups .rk-row b{color:var(--orange)}
 .ar .ct-rank-evidence + .rk-groups{scroll-margin-top:100px}
+body main .rk.rk-9 + .lg-answer,body main .rk.rk-12 + .ct-research-note{margin-top:20px!important}
