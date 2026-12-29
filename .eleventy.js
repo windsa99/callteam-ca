@@ -5,6 +5,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.on("eleventy.before",require("./scripts/clutch-artwork"));
   eleventyConfig.addFilter("clutchImage",clutch.image);
   eleventyConfig.addFilter("clutchProof",clutch.proof);
+  eleventyConfig.addTransform("canadianRankingSources", require("./scripts/canadian-ranking-sources"));
   eleventyConfig.addTransform("insightCovers", require("./scripts/insight-covers"));
   eleventyConfig.addFilter("tagQuoteLinks", require("./scripts/tag-quote-links"));
 
