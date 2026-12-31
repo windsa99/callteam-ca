@@ -1,10 +1,12 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path');
 const {parseDocument,DomUtils:dom}=require('htmlparser2');
-const data=require('../src/_data/clutch');
+const defaultData=require('../src/_data/clutch');
+const {verifiedByRoute}=require('../src/_data/canadianRanks');
 const image=c=>fs.existsSync(path.join('_site',c.image))?c.image:c.original;
 const cls=e=>(e.attribs?.class||'').split(/\s+/);
 function proof(html,route){
+ const data=verifiedByRoute[route] || defaultData;
  const key=data.placements[route];
  if(!key || html.includes('data-ct-ranking='))return html;
  const us=key==='us', c=data.entries[us?'lead':key==='city'?'localOut':key];

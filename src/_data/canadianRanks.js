@@ -45,4 +45,14 @@ const ranks = {lead:3, meet:5, out:6, training:5};
 const cards = source.cards.map(card => ({...card, rank:ranks[card.id] ?? card.rank}));
 const current = {...source, checked:'2026-12-29',date:'December 29, 2026',cards,
   entries:Object.fromEntries(cards.map(card=>[card.id,card])), canada:cards.slice(0,3)};
-module.exports={routes,links,current};
+// The six December 31 updates retain the existing badge, placement and links.
+const verified = {...current, checked:'2026-12-31', date:'December 31, 2026'};
+const verifiedByRoute = Object.fromEntries([
+  '/services/msp-lead-generation/',
+  '/services/professional-services-lead-generation/',
+  '/services/staffing-agency-lead-generation/',
+  '/services/done-for-you-b2b-lead-generation/',
+  '/compare/salesroads-alternatives/',
+  '/b2b-appointment-setting-quote/'
+].map(route=>[route,verified]));
+module.exports={routes,links,current,verifiedByRoute};
