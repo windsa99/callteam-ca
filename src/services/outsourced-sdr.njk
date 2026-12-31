@@ -265,8 +265,9 @@ faqSchema: |
     ]
   }
 awardPlacements: true
+useCurrentClutch: true
 ---
-{% from "components/award-recognition.njk" import awardPanel, bookingRecognition with context %}
+{% from "components/award-recognition.njk" import bookingRecognition with context %}
 
 
 <main class="sdr-page sdr-service-upgrade">
@@ -299,6 +300,14 @@ awardPlacements: true
       <a href="#sdr-results">See how many became customers ↓</a></div>
     </aside>
   </section>
+  {% set badge = canadianRanks.current.entries.lead %}
+  <aside class="ct-rank-context" data-ct-ranking="lead" aria-label="CallTeam recognition" data-ct-recognition id="recognition-outsourced-sdr">
+    <a class="ct-rank-symbol" href="{{ badge.url }}" target="_blank" rel="noopener" data-award-placement="page" data-award-key="clutch-lead"><img loading="lazy" decoding="async" src="{{ badge | clutchImage }}" width="139" height="150" alt="{{ badge.alt }}"></a>
+    <div>
+      <strong>CallTeam · #{{ badge.rank }} for B2B lead generation in Canada</strong>
+      <small><a href="{{ badge.url }}" target="_blank" rel="noopener">Clutch Leaders Matrix</a> · December 31, 2026 <a href="/awards/#clutch-rankings">Rankings and reviews →</a></small>
+    </div>
+  </aside>
   {% set rev = serviceReviews.hire %}
   {% include "commercial/service-review.njk" %}
 
@@ -315,7 +324,6 @@ awardPlacements: true
     </div>
   </section>
 
-{{ awardPanel("recognition-outsourced-sdr", "compact", "Internationally recognised B2B sales expertise.", "CallTeam’s international recognition reflects the calling, follow-up and appointment setting expertise behind its managed sales development services.") }}
 
   <section id="sdr-results" class="sdr-results-section">
     <div class="container-wide">

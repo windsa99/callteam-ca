@@ -91,7 +91,7 @@
 <link rel="stylesheet" href="/assets/css/clutch-rankings.css">
 {% if canadianRanks.routes[page.url] %}{% set clutch = canadianRanks.current %}
 <link rel="stylesheet" href="/assets/css/canadian-rankings-proof.css">
-{% endif %}</head>
+{% elif useCurrentClutch %}{% set clutch = canadianRanks.current %}{% endif %}</head>
 <body{% if awardPlacements %} class="has-award-placements"{% endif %}>
 
 {% include "partials/header.njk" %}

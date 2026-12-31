@@ -10,14 +10,23 @@ modified: "2026-12-14"
 decisionKey: tele
 pageStyles: ["/assets/css/commercial-services.css", "/assets/css/market-services.css", "/assets/css/commercial-proof.css", "/assets/css/buyer-decision.css", "/assets/css/buyer-next.css"]
 awardPlacements: true
+useCurrentClutch: true
 pageScripts: ["/assets/js/buyer-next.js"]
 ---
-{% from "components/award-recognition.njk" import awardPanel, bookingRecognition with context %}
+{% from "components/award-recognition.njk" import bookingRecognition with context %}
 {% set service = marketServices.telemarketing %}
 {% include "commercial/market-schema.njk" %}
 <main data-commercial-page class="mp-page mp-market-page" id="telemarketing-service">
   {% include "components/buyer-next.njk" %}
-  {{ awardPanel("recognition-telemarketing", "compact", "Recognised expertise behind the conversation.", "International Elite 100 and Global 100 recognise CallTeam for B2B outbound calling, lead generation and appointment setting.") }}
+  {% set badge = canadianRanks.current.entries.localOut %}
+  <aside class="ct-rank-context" data-ct-ranking="localOut" aria-label="CallTeam recognition" data-ct-recognition id="recognition-telemarketing">
+    <a class="ct-rank-symbol" href="{{ badge.url }}" target="_blank" rel="noopener" data-award-placement="page" data-award-key="clutch-localOut"><img loading="lazy" decoding="async" src="{{ badge | clutchImage }}" width="139" height="150" alt="{{ badge.alt }}"></a>
+    <div>
+      <strong>CallTeam · #{{ badge.rank }} for outbound call centres in Calgary</strong>
+      <p><a href="{{ canadianRanks.links.lead }}" target="_blank" rel="noopener" data-award-placement="page" data-award-key="clutch-lead">#{{ canadianRanks.current.entries.lead.rank }} in Canada for B2B lead generation</a></p>
+      <small><a href="{{ badge.url }}" target="_blank" rel="noopener">Clutch Leaders Matrix</a> · December 31, 2026 <a href="/awards/#clutch-rankings">Rankings and reviews →</a></small>
+    </div>
+  </aside>
   <nav class="mp-jump" aria-label="On this page"><div class="mp-wrap"><a href="#campaign-types">Campaign types</a><a href="#programme-scope">Deliverables</a><a href="#contact-controls">Contact controls</a><a href="#telemarketing-proof">Campaign proof</a><a href="#telemarketing-pricing">Pricing</a><a href="#questions">FAQs</a></div></nav>
 
   <section class="mp-section" id="campaign-types"><div class="mp-wrap"><div class="mp-heading"><p class="mp-kicker">01 / Start with the account relationship</p><h2>Who should we call first?</h2><p>A new prospect and someone who asked for information need different preparation. Build separate account groups and talk tracks.</p></div><div class="mp-scope-grid">

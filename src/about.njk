@@ -6,11 +6,13 @@ modified: "2026-12-27"
 contentLanguage: "en-CA"
 date: 2026-08-15
 awardPlacements: true
+useCurrentClutch: true
 plainServiceLinks: true
 hideLinkArrows: true
 pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"]
 ---
-{% from "components/clutch.njk" import strip, trio, mark, short with context %}
+{% set clutch = { entries: canadianRanks.current.entries, date: "December 31, 2026" } %}
+{% from "components/clutch.njk" import mark with context %}
 {% from "components/inline-video.njk" import videoPlayer %}
 {% set t = teamPage %}
 {% set cases = collections.namedCaseStudies | groupby("fileSlug") %}
@@ -51,7 +53,17 @@ pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"
       </dl>
     </div>
   </header>
-  {{ strip("about") }}
+  <aside class="ct-rank-strip" id="recognition-about" aria-label="Canadian Clutch rankings" data-ct-recognition>
+    <div class="ct-rank-copy">
+      <strong>CallTeam’s Clutch rankings</strong>
+      <small>Clutch Leaders Matrix · <time datetime="2026-12-31">{{ clutch.date }}</time></small>
+      <a href="/awards/#clutch-rankings">See our rankings and client reviews →</a>
+    </div>
+    <div class="ct-rank-trio" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+      {{ mark(clutch.entries.localOut,"about",true) }}
+      {{ mark(clutch.entries.lead,"about",true) }}
+    </div>
+  </aside>
   <section class="ab-space ab-results" id="about-client-campaigns" aria-labelledby="about-client-campaigns-heading">
     <div class="ab-wrap">
       <div class="ab-head">
@@ -155,7 +167,7 @@ pageStyles: ["/assets/css/about-team.css", "/assets/css/csn-client-evidence.css"
     <div class="ab-wrap ct-rank-world">
       {{ mark(clutch.entries.training,"about-training") }}
       <div><h2 id="ab-awards">International recognition</h2>
-      <p>Clutch ranked CallTeam #8 worldwide for <a href="/services/sdr-training/">business development training</a> on {{ clutch.date }}. This category covers how we teach sales teams to develop new business.</p>
+      <p>Clutch ranked CallTeam #{{ clutch.entries.training.rank }} worldwide for <a href="/services/sdr-training/">business development training</a> on {{ clutch.date }}. This category covers how we teach sales teams to develop new business.</p>
       <p><a href="https://www.gpmg.uk/awarded-companies/callteam">Global 100 named CallTeam a 2027 winner</a> for B2B lead generation and appointment setting in Canada.</p>
       <a href="/awards/#recognition">See all four awards and the Calgary finalist announcement →</a></div>
     </div>
