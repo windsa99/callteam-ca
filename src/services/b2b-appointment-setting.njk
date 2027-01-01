@@ -8,7 +8,7 @@ seoTitle: "B2B Appointment Setting Services in Canada | CallTeam"
 description: "CallTeam books qualified B2B sales meetings for Canadian businesses. Use your prospect list or one we build. See client results, pricing and what sales receives."
 canonicalUrl: "https://www.callteam.ca/services/b2b-appointment-setting/"
 contentLanguage: "en-CA"
-modified: "2026-12-29"
+modified: "2027-01-01"
 pageStyles:
   - /assets/css/challenge-entry.css
   - "/assets/css/fee-samples.css"
@@ -49,7 +49,7 @@ appointmentFaqs:
     {
       "@type": "WebPage",
         "author": {"@type": "Person", "@id": "https://www.callteam.ca/authors/harj-singh/#person", "name": "Harj Singh", "url": "https://www.callteam.ca/authors/harj-singh/"},
-        "citation": ["https://www.callteam.ca/resources/2027-b2b-appointment-setting-outcomes-report/", "https://doi.org/10.5281/zenodo.24898461"],
+        "citation": ["https://www.callteam.ca/resources/2027-b2b-appointment-setting-outcomes-report/", "https://doi.org/10.5281/zenodo.24898461", "https://www.callteam.ca/case-studies/homelife-realty-lead-reactivation/"],
 
       "@id": "{{ canonicalUrl }}#webpage",
       "url": "{{ canonicalUrl }}",
@@ -135,6 +135,18 @@ appointmentFaqs:
             <a class="mp-text-link" href="#appointment-setting-pricing">From {{ campaignRates.ca }} per month in Canada with a list ready to call</a>
           </div>
       {% include "components/opening-research.njk" %}
+        {% set csn = (collections.namedCaseStudies | groupby("fileSlug"))["csn-collision-repair-client-acquisition"][0].data %}
+        <div class="csn-service" id="csn-appointment-review"><div class="csn-review-head">{% include "components/csn-review-logo.njk" %}<h3>What the seller knew before the meeting</h3></div>
+        <p>One buyer cared about estimate speed. The booking note told Perry Brooks to cover quote timing and repair turnaround on the call.</p>
+        <blockquote cite="{{ csn.reviewSource }}">“{{ csn.clientReview.quote }}”</blockquote>
+        <p class="csn-attribution"><strong>{{ csn.clientReview.name }}</strong>, {{ csn.clientReview.title }}, {{ csn.client.locationLabel }}</p>
+        <div class="csn-review-actions">
+          <a id="clutch-review-proof" href="{{ csn.reviewSource }}" target="_blank" rel="noopener">Read Perry’s review on Clutch <span aria-hidden="true">↗</span></a>
+          <a href="{{ csn.permalink }}#handoff">See the CSN appointment handoff <span aria-hidden="true">→</span></a>
+        </div></div>
+        {% set csnEvidence = csn %}
+        {% set fullQuote = false %}
+        {% include "components/csn-quotation.njk" %}
         </div>
 
         <aside class="appointment-proof" id="appointment-proof" aria-labelledby="appointment-proof-title">
@@ -243,6 +255,11 @@ appointmentFaqs:
             <p><a href="/services/b2b-cold-calling/">See how our B2B cold calling service works</a></p>
           </div>
         </div>
+        <aside class="appointment-choice" style="margin-top:22px" id="homelife-reactivation" aria-labelledby="homelife-example">
+          <h3 id="homelife-example">Lead reactivation at HomeLife Realty</h3>
+          <p>We called past residential and commercial real estate leads over six months. The team recorded <strong>36 webinar registrations</strong> and <strong>18 follow-up appointments booked</strong>.</p>
+          <a href="/case-studies/homelife-realty-lead-reactivation/">Read the HomeLife case study</a>
+        </aside>
         <p class="appointment-canada">We’re based in Calgary, Alberta. For campaigns from British Columbia and the Prairies to Ontario, Québec and Atlantic Canada, we plan around the buyers, local calling hours and language you need. See our <a href="/b2b-lead-generation-canada/">Canadian lead generation services</a> for regional coverage and more Canadian case studies.</p>
       </section>
 
@@ -277,18 +294,6 @@ appointmentFaqs:
         <div class="mp-heading">
           <h2 id="appointment-resources-title">More ways to plan your campaign</h2>
         </div>
-        {% set csn = (collections.namedCaseStudies | groupby("fileSlug"))["csn-collision-repair-client-acquisition"][0].data %}
-        <div class="csn-service" id="csn-appointment-review"><div class="csn-review-head">{% include "components/csn-review-logo.njk" %}<h3>What the seller knew before the meeting</h3></div>
-        <p>One buyer cared about estimate speed. The booking note told Perry Brooks to cover quote timing and repair turnaround on the call.</p>
-        <blockquote cite="{{ csn.reviewSource }}">“{{ csn.clientReview.quote }}”</blockquote>
-        <p class="csn-attribution"><strong>{{ csn.clientReview.name }}</strong>, {{ csn.clientReview.title }}, {{ csn.client.locationLabel }}</p>
-        <div class="csn-review-actions">
-          <a id="clutch-review-proof" href="{{ csn.reviewSource }}" target="_blank" rel="noopener">Read Perry’s review on Clutch <span aria-hidden="true">↗</span></a>
-          <a href="{{ csn.permalink }}#handoff">See the CSN appointment handoff <span aria-hidden="true">→</span></a>
-        </div></div>
-        {% set csnEvidence = csn %}
-        {% set fullQuote = false %}
-        {% include "components/csn-quotation.njk" %}
         <ul>
           <li><a href="/articles/best-b2b-appointment-setting-companies/">Compare appointment setting providers</a></li>
           <li><a href="/resources/best-b2b-appointment-setting-companies-canada/">Check Canadian pricing and cost per held meeting</a></li>

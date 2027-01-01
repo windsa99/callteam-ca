@@ -1,0 +1,16 @@
+#cold-calling-service .us-call-outcomes h2{font:800 clamp(24px,2.1vw,32px)/1.12 Archivo,sans-serif;letter-spacing:-.03em;color:#fff;margin:0}
+.us-call-outcomes dl{margin:18px 0}
+.us-call-outcomes dl div{display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid #494949;padding:8px 0}
+.us-call-outcomes dt{font:600 16px/1.4 Inter,sans-serif}
+.us-call-outcomes dd{margin:0;font:800 28px/1.15 Archivo,sans-serif;color:var(--orange);font-variant-numeric:tabular-nums}
+.us-call-outcomes p:not(.mp-label){font:400 14px/1.5 Inter,sans-serif;color:#eee}
+.us-call-outcomes .ct-sources{margin-top:12px;gap:12px 24px}
+#cold-calling-service .software-result{padding-block:28px}
+#cold-calling-service .software-result h3{margin:0 0 6px}
+#cold-calling-service .software-result p{margin-bottom:8px}
+@media(max-width:760px){
+ .us-call-outcomes dl{margin:10px 0}
+ .us-call-outcomes dl div{padding-block:5px}
+ .us-call-outcomes dt{font-size:14px}
+ .us-call-outcomes dd{font-size:23px}
+}

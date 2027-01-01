@@ -5,8 +5,8 @@ title: "B2B Cold Calling Services"
 seoTitle: "B2B Cold Calling Services | Results & Pricing | CallTeam"
 description: "Outsource B2B cold calling to a live team that follows up, qualifies buyers and books meetings. See client results, watch a sample call and plan your budget."
 canonicalUrl: "https://www.callteam.ca/services/b2b-cold-calling/"
-modified: "2026-12-31"
-pageStyles: ["/assets/css/commercial-proof.css", "/assets/css/commercial-services.css", "/assets/css/process-video-preview.css", "/assets/css/client-results.css", "/assets/css/challenge-entry.css"]
+modified: "2027-01-01"
+pageStyles: ["/assets/css/commercial-proof.css", "/assets/css/commercial-services.css", "/assets/css/process-video-preview.css", "/assets/css/client-results.css", "/assets/css/us-call-outcomes.css", "/assets/css/challenge-entry.css"]
 pageScripts: ["/assets/js/challenge-events.js", "/assets/js/calling-capacity.js"]
 awardPlacements: true
 ---
@@ -29,15 +29,25 @@ awardPlacements: true
           <a class="mp-text-link" href="#calling-cost">See pricing and options ↓</a>
         </div>
       </div>
-      <aside class="ct-saas" data-ct-section="proof">
-        <p class="mp-label">B2B software campaign</p>
-        <p><strong>11 qualified demos</strong> in 90 days</p>
-        <p>Four sales opportunities led to two new customers in six months.</p>
-        <a href="{{ commercialServices.cases[0].href }}">Read the software case study →</a>
+      <aside class="ct-saas us-call-outcomes" data-ct-section="proof" aria-labelledby="us-call-title">
+        <p class="mp-label">One U.S. campaign · One caller</p>
+        <h2 id="us-call-title">What came from {{ dialToClientStudy.dialsDisplay }} cold calls?</h2>
+        <dl>
+          {% for step in [{label:"Calls marked booked",i:0},{label:"Meetings held",i:1},{label:"Opportunities quoted",i:3},{label:"Client signed",i:4}] %}
+          <div><dt>{{ step.label }}</dt><dd>{{ dialToClientStudy.funnel[step.i].count }}</dd></div>
+          {% endfor %}
+        </dl>
+        <p>Calls ran Oct. 26 to Dec. 9, 2026. The team reported attendance, quotes and signed business through Dec.&nbsp;12.</p>
+        <div class="ct-sources"><a href="/resources/cold-call-to-signed-client-study/">Read the U.S. study</a><a href="{{ dialToClientStudy.archive.doiUrl }}" target="_blank" rel="noopener">View the data</a></div>
       </aside>
     </div>
   </div></div>
   {% include "components/customer-results.njk" %}
+  <div class="mp-wrap software-result">
+    <h3>B2B software campaign</h3>
+    <p>11 qualified demos in 90 days. Four sales opportunities led to two new customers in six months.</p>
+    <a class="mp-text-link" href="{{ commercialServices.cases[0].href }}">Read the software case study →</a>
+  </div>
   <nav class="mp-jump" aria-label="On this page"><div class="mp-wrap">
     <a href="#calling-process">How it works</a><a href="#conversation">Watch a call</a><a href="#reporting">Meeting quality</a><a href="#campaign-research">Research</a><a href="#calling-capacity">Plan call volume</a><a href="#calling-cost">Pricing</a><a href="#questions">FAQs</a>
   </div></nav>
