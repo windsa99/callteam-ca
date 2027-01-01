@@ -6,9 +6,11 @@ title: "B2B lead qualification services for U.S. sales teams"
 seoTitle: "B2B Lead Qualification Services for U.S. Teams | CallTeam"
 description: "CallTeam calls and qualifies your existing B2B leads. Get qualified appointments, tracked callbacks, and clear CRM handoffs for your U.S. sales team."
 date: "2026-12-09"
-modified: "2026-12-09"
+modified: "2027-01-01"
 contentLanguage: "en-US"
+buyerEvidence: true
 pageStyles:
+  - "/assets/css/commercial-proof.css"
   - "/assets/css/commercial-services.css"
   - "/assets/css/process-video-preview.css"
   - "/assets/css/us-regional-lead-generation.css"
@@ -19,6 +21,8 @@ pageStyles:
 {% set homeLifeCase = "/case-studies/homelife-realty-lead-reactivation/" %}
 {% set financeCase = "/case-studies/financial-services-appointment-setting/" %}
 {% set booking = "https://calendly.com/hello-callteam/new-meeting" %}
+{% set assignment = "We assign a caller in the U.S. or Canada based on your calling hours and the time zones you need to cover." %}
+{% set availability = "For a U.S.-only or Canada-only team, ask us to confirm availability in your written quote before you sign." %}
 {% set startingPrice = leadGenerationPricingReport.costs.callTeamMonthly | replace("/month", "") %}
 
 <script type="application/ld+json">
@@ -38,17 +42,71 @@ pageStyles:
       "isPartOf": { "@id": "{{ site.websiteId }}" },
       "mainEntity": { "@id": "{{ canonicalUrl }}#service" },
       "breadcrumb": { "@id": "{{ canonicalUrl }}#breadcrumb" },
-      "citation": ["{{ site.url }}{{ homeLifeCase }}", "{{ site.url }}{{ financeCase }}"]
+      "citation": ["{{ site.url }}/resources/cold-call-to-signed-client-study/", "{{ dialToClientStudy.archive.doiUrl }}", "{{ site.url }}{{ homeLifeCase }}", "{{ site.url }}{{ financeCase }}"]
     },
     {
       "@type": "Service",
       "@id": "{{ canonicalUrl }}#service",
       "url": "{{ canonicalUrl }}",
       "name": {{ title | json | safe }},
-      "description": {{ description | json | safe }},
+      "description": {{ (description + " " + assignment + " " + availability) | json | safe }},
       "serviceType": ["B2B lead qualification", "Sales qualification calls", "Inbound lead qualification", "B2B appointment setting", "CRM handoff"],
       "provider": { "@id": "{{ site.organizationId }}" },
       "areaServed": { "@type": "Country", "name": "United States" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "{{ canonicalUrl }}#qualification-questions",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is lead qualification different from lead generation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "B2B lead generation finds and reaches potential buyers. Lead qualification checks whether the leads you already have fit your offer and have a reason to take the next step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What counts as a sales-qualified lead?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use your criteria for account fit, buyer role, business need, and timing. A sales-qualified lead (SQL) meets that standard and has an agreed next step with sales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you handle inbound lead qualification for demo and quote requests?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We agree on coverage hours and when to attempt the first call, then qualify each request using the context the buyer supplied. See our inbound lead follow-up guide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does outsourced lead qualification include B2B appointment setting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when it’s part of the agreed scope. Once a prospect meets your criteria and agrees to talk, we schedule the meeting and brief the person taking it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you use our existing CRM and sales calendar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. At kickoff we agree on the fields, lead statuses, calendar access, and handoff rules you want us to use. We can also start from a shared list."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you call older leads we already tried to reach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our lead reactivation service gives past inquiries and dormant opportunities a reason to reconnect."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -75,12 +133,14 @@ pageStyles:
         <div>
           <h1>B2B lead qualification services <span>for U.S. sales teams</span></h1>
           <p class="mp-lead">CallTeam calls the B2B leads you already have, checks fit and timing, and logs the next step in your CRM. We book qualified buyers on your sales calendar.</p>
+          <p class="lq-staffing">{{ assignment }}</p>
           <div class="region-actions">
             <a class="mp-button" href="{{ booking }}" target="_blank" rel="noopener" data-booking-placement="lead-qualification-hero">Book a free lead review</a>
             <a href="#crm-handoff">See a sample CRM handoff</a>
           </div>
+          {% include "components/opening-research.njk" %}
         </div>
-        <aside class="region-proof" aria-labelledby="lq-homelife-proof">
+        <aside class="region-proof" data-ct-section="proof" aria-labelledby="lq-homelife-proof">
           <h2 id="lq-homelife-proof">HomeLife Realty</h2>
           <p class="lq-proof-result"><strong>18</strong><span>follow-up appointments booked</span></p>
           <p>We called HomeLife’s past real estate leads over six months and booked calls for people who wanted to talk through their property plans.</p>
@@ -120,6 +180,10 @@ pageStyles:
         </article>
       </div>
       <aside class="region-example lq-intake" aria-labelledby="lq-intake-title">
+        <div class="lq-coverage" data-ct-section="comparison">
+          <div><h3>Flexible caller location</h3><p>Give us your preferred hours in each state so we can match the caller to your buyers.</p></div>
+          <div><h3>Country-specific staffing</h3><p>{{ availability }}</p></div>
+        </div>
         <h3 id="lq-intake-title">What to send before the first call</h3>
         <ul>
           <li><strong>Your lead list.</strong> Share a CRM view or spreadsheet with contact details, lead sources, and the notes behind demo requests, quote inquiries, or event conversations.</li>
@@ -130,25 +194,32 @@ pageStyles:
     </div>
   </section>
 
-  <section class="mp-section mp-paper" id="crm-handoff" aria-labelledby="lq-handoff-title">
+  <section class="mp-section mp-paper" id="crm-handoff" data-ct-section="example" aria-labelledby="lq-handoff-title">
     <div class="mp-wrap">
       <div class="mp-heading">
         <h2 id="lq-handoff-title">What does a qualified lead look like in your CRM?</h2>
         <p>Your rep sees the lead source, what the buyer said, and who owns the next step. Here’s what an account executive would see for a commercial refrigeration maintenance quote.</p>
       </div>
       <div class="region-split lq-handoff">
-        <article class="mp-note lq-record" aria-labelledby="lq-record-title">
+        <article class="mp-note lq-record" data-ct-section="evidence" aria-labelledby="lq-record-title">
           <h3 id="lq-record-title">Sample CRM handoff</h3>
-          <p class="lq-record-status">Status <strong>Qualified · meeting booked</strong></p>
-          <dl>
-            <div><dt>Lead source</dt><dd>Website quote request from a regional grocery chain.</dd></div>
-            <div><dt>Business need</dt><dd>The facilities director wants preventive refrigeration maintenance at two stores to reduce emergency calls.</dd></div>
-            <div><dt>Timing</dt><dd>The current service contract ends in 60 days. The director wants to review coverage this month.</dd></div>
-            <div><dt>Decision path</dt><dd>The director recommends the vendor. The operations VP signs. Budget is unconfirmed.</dd></div>
-            <div><dt>Owner and next step</dt><dd>The account executive meets the director Tuesday at 2 p.m. ET. Bring the service area, emergency response options, and a two-store maintenance plan.</dd></div>
-          </dl>
+          <table class="lq-outcomes">
+            <thead><tr><th scope="col">CRM field</th><th scope="col">Sample entry</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Status</th><td>Qualified · meeting booked</td></tr>
+              <tr><th scope="row">Lead source</th><td>Website quote request from a regional grocery chain.</td></tr>
+              <tr><th scope="row">Business need</th><td>The facilities director wants preventive refrigeration maintenance at two stores to reduce emergency calls.</td></tr>
+              <tr><th scope="row">Timing</th><td>The current service contract ends in 60 days. The director wants to review coverage this month.</td></tr>
+              <tr><th scope="row">Decision path</th><td>The facilities director recommends the vendor. Budget is unconfirmed.</td></tr>
+              <tr><th scope="row">Signing authority</th><td>The director identified the VP of operations as the signer. Direct confirmation from the VP is pending.</td></tr>
+              <tr><th scope="row">Wrong contact</th><td>No. The facilities director evaluates vendors.</td></tr>
+              <tr><th scope="row">Owner and next step</th><td>The account executive meets the director Tuesday at 2 p.m. ET. Bring the service area, emergency response options, and a two-store maintenance plan.</td></tr>
+            </tbody>
+          </table>
+          <p class="lq-crm-link"><a href="/assets/downloads/lead-qualification-crm-example.csv" download>Download the sample CRM handoff (CSV)</a></p>
         </article>
         <div>
+          <blockquote>“Who reviews the maintenance quote, and who signs the agreement?”</blockquote>
           {{ processVideoPreview("See what goes into a sales handoff", "Watch how CallTeam turns a live call into meeting notes your rep can use.", "lead-qualification-service") }}
           <p class="lq-crm-link"><a href="/articles/appointment-setting-crm-integration/">See how we record lead outcomes in your CRM</a>.</p>
         </div>
@@ -168,6 +239,7 @@ pageStyles:
           <tr><th scope="row">Qualified and ready</th><td>Book the agreed time, assign the lead to the right rep, and add the buyer’s reason for meeting.</td></tr>
           <tr><th scope="row">Interested, timing later</th><td>Log what’s holding up the decision and give the callback an owner and a date.</td></tr>
           <tr><th scope="row">Outside your criteria</th><td>Close the lead with a reason, such as service area or company fit, or route it to the right team.</td></tr>
+          <tr><th scope="row">Wrong contact</th><td>Record the referral, who confirmed the new contact and who will follow up.</td></tr>
           <tr><th scope="row">Unreached</th><td>Record the call attempt and the next approved follow-up.</td></tr>
         </tbody>
       </table>
@@ -182,12 +254,16 @@ pageStyles:
           <div><dt>Sales acceptance rate</dt><dd>Meetings accepted by sales divided by meetings held.</dd></div>
         </dl>
         <p><strong>Illustrative example.</strong> If 20 of 100 leads qualify, the qualification rate is 20%. If 12 of 16 appointments due that week take place, the show rate is 75%. If sales accepts 10 of those 12 meetings, the acceptance rate is 83.3%.</p>
-        <a href="/b2b-meeting-quality-check/">Check your own meeting results</a>
+        <div class="lq-research" data-ct-section="research">
+          <p>CallTeam Research tracked 2,841 U.S. dials by one caller. The campaign team reported 4 qualified opportunities from 8 meetings held by December 12, 2026.</p>
+          <p>Record who confirmed the buying authority so sales can check the qualification decision after the meeting.</p>
+          <a href="/resources/cold-call-to-signed-client-study/">Read the U.S. study</a> · <a href="{{ dialToClientStudy.archive.doiUrl }}" target="_blank" rel="noopener">Research DOI</a> · <a href="{{ dialToClientStudy.archive.funnelUrl }}">Campaign data (CSV)</a>
+        </div>
       </section>
     </div>
   </section>
 
-  <section class="mp-section mp-paper" id="qualification-pricing" aria-labelledby="lq-pricing-title">
+  <section class="mp-section mp-paper" id="qualification-pricing" data-ct-section="pricing" aria-labelledby="lq-pricing-title">
     <div class="mp-wrap region-split">
       <div>
         <div class="mp-heading">
@@ -204,7 +280,7 @@ pageStyles:
     </div>
   </section>
 
-  <section class="mp-section" id="qualification-questions" aria-labelledby="lq-faq-title">
+  <section class="mp-section" id="qualification-questions" data-ct-section="faq" aria-labelledby="lq-faq-title">
     <div class="mp-wrap">
       <div class="mp-heading"><h2 id="lq-faq-title">B2B lead qualification FAQs</h2></div>
       <div class="mp-faqs">
@@ -218,12 +294,13 @@ pageStyles:
     </div>
   </section>
 
-  <section class="mp-section region-about mp-paper" aria-labelledby="lq-about-title">
+  <section class="mp-section region-about mp-paper" data-ct-section="about" aria-labelledby="lq-about-title">
     <div class="mp-wrap">
       <h2 id="lq-about-title">About CallTeam</h2>
-      <p>CallTeam helps U.S. sales teams qualify buyers and book appointments through managed B2B outbound calling. With our <a href="/services/outsourced-sdr/">outsourced SDR services</a>, you can give us a list or have us research the accounts. Our reps make live calls, leave personal voicemails or use approved voicemail drops, and handle callbacks.</p>
+      <p>CallTeam is a B2B lead generation agency with callers in the U.S. and Canada. We help U.S. sales teams qualify buyers and book appointments through managed B2B outbound calling. With our <a href="/services/outsourced-sdr/">outsourced SDR services</a>, you can give us a list or have us research the accounts. Our reps make live calls, leave personal voicemails or use approved voicemail drops, and handle callbacks.</p>
       <p>For a financial research provider, we asked buyers which deal tasks needed extra analyst support. That gave its sales team a specific problem to discuss when a buyer agreed to meet. <a href="{{ financeCase }}">Read the financial services case study</a>.</p>
       <p>650,000+ calls made · 150+ clients served.</p>
+      <p>Updated <time datetime="{{ modified }}">{{ modified | readableDate }}</time></p>
       <a href="/about/">Meet the team behind the calls</a>
     </div>
   </section>

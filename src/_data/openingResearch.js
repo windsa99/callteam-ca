@@ -158,4 +158,6 @@ add('/resources/best-outsourced-sdr-companies/',solo,
 add('/company-facts/','/resources/cold-email-vs-cold-calling-study/',
   'both paying clients in a 2026 U.S. and Canadian campaign had received an email and had not replied before the call.');
 add('/live-cold-call-demo/','/research/','58 of 404 positive sales handoffs in a historical sample followed an objection.');
+add('/services/b2b-lead-qualification/',solo,
+  'one U.S. campaign logged 10 bookings. The team reported 8 meetings held and 4 buyers who received quotes.');
 module.exports = facts;
