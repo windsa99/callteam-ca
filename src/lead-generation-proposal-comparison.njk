@@ -13,14 +13,14 @@ pageScripts:
   - "/assets/js/proposal-model.js"
   - "/assets/js/proposal-comparison.js"
 date: "2026-10-15"
-modified: "2026-10-15"
+modified: "2027-01-02"
 ---
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {"@type":"WebPage","@id":"{{ canonicalUrl }}#webpage","url":"{{ canonicalUrl }}","name":{{ seoTitle | json | safe }},"description":{{ description | json | safe }},"isPartOf":{"@id":"{{ site.websiteId }}"},"publisher":{"@id":"{{ site.organizationId }}"},"breadcrumb":{"@id":"{{ canonicalUrl }}#breadcrumb"},"mainEntity":{"@id":"{{ canonicalUrl }}#tool"},"inLanguage":"en"},
-    {"@type":"WebApplication","@id":"{{ canonicalUrl }}#tool","name":"CallTeam Agency Proposal Comparator","url":"{{ canonicalUrl }}","applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript enabled for interactive comparison","isAccessibleForFree":true,"description":"Compare two or three B2B outbound proposals using entered costs, billing periods, meeting definitions and scope. Produces a comparison and questions to ask each agency.","provider":{"@id":"{{ site.organizationId }}"}},
+    {"@type":"WebApplication","@id":"{{ canonicalUrl }}#tool","name":"CallTeam Agency Proposal Comparator","url":"{{ canonicalUrl }}","applicationCategory":"BusinessApplication","subjectOf":{"@type":"WebPage","url":"https://www.webdevawards.org/sites/callteam-lead-generation-proposal-comparison","name":"Web Dev Awards 2027 Nominee – CallTeam Lead Generation Proposal Comparison"},"operatingSystem":"Any","browserRequirements":"JavaScript enabled for interactive comparison","isAccessibleForFree":true,"description":"Compare two or three B2B outbound proposals using entered costs, billing periods, meeting definitions and scope. Produces a comparison and questions to ask each agency.","provider":{"@id":"{{ site.organizationId }}"}},
     {"@type":"BreadcrumbList","@id":"{{ canonicalUrl }}#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.callteam.ca/"},{"@type":"ListItem","position":2,"name":"Agency Proposal Comparison","item":"{{ canonicalUrl }}"}]}
   ]
 }
@@ -35,7 +35,11 @@ modified: "2026-10-15"
   <div class="pc-hero-shell">
     <nav class="pc-wrap pc-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Compare agency proposals</span></nav>
     <section class="pc-wrap pc-hero" aria-labelledby="pc-title">
-      <div><p class="pc-eyebrow">Free tool / A clearer buying decision</p><h1 id="pc-title">Compare lead generation<br class="pc-wide-break"> agency proposals.<br><span>Know what you’re buying.</span></h1><p class="pc-lead">Put two or three proposals side by side. See the cost, what counts as a meeting and what still needs an answer.</p><div class="pc-actions"><a class="pc-button pc-button-orange" href="#pc-builder">Compare my proposals <span aria-hidden="true">↘</span></a><button class="pc-text-button" data-pc-example type="button" disabled>Try an example <span aria-hidden="true">→</span></button></div><p class="pc-hero-note">Free. No email required. Use the details you have.</p></div>
+      <div><p class="pc-eyebrow">Free tool / A clearer buying decision</p><h1 id="pc-title">Compare lead generation<br class="pc-wide-break"> agency proposals.<br><span>Know what you’re buying.</span></h1><p class="pc-lead">Put two or three proposals side by side. See the cost, what counts as a meeting and what still needs an answer.</p><div class="pc-actions"><a class="pc-button pc-button-orange" href="#pc-builder">Compare my proposals <span aria-hidden="true">↘</span></a><button class="pc-text-button" data-pc-example type="button" disabled>Try an example <span aria-hidden="true">→</span></button></div><p class="pc-hero-note">Free. No email required. Use the details you have.</p>
+      <aside id="web-dev-awards-nominee" aria-label="Web Dev Awards recognition" style="border-top:1px solid var(--pc-line);margin-top:22px;padding-top:16px;display:flex;align-items:center;gap:14px;background:#fff">
+        <a href="https://www.webdevawards.org/sites/callteam-lead-generation-proposal-comparison" target="_blank" rel="noopener" style="display:block;flex:none"><img src="https://media.webawardsnetwork.com/web-dev-awards/web-dev-awards-badge-black-nominee.svg" alt="CallTeam Lead Generation Proposal Comparison Nominee badge" width="88" height="88" decoding="async" style="display:block;width:88px;height:88px;object-fit:contain"></a>
+        <div style="min-width:0"><strong style="display:block;font:700 17px/1.25 Archivo,Arial,sans-serif">Web Dev Awards</strong><span style="display:block;margin:3px 0 4px;font:500 14px/1.5 Inter,Arial,sans-serif">2027 Nominee · Technology</span><a href="https://www.webdevawards.org/sites/callteam-lead-generation-proposal-comparison" target="_blank" rel="noopener" style="font:600 14px/1.6 Inter,Arial,sans-serif;text-decoration:underline;text-decoration-color:var(--pc-orange)">View official nomination</a></div>
+      </aside></div>
       <aside class="pc-hero-sheet" aria-label="What the comparison helps you check"><div class="pc-sheet-top"><span>BEFORE YOU SIGN</span><span aria-hidden="true">↗</span></div><p class="pc-sheet-title">The details<br>make the deal.</p><dl><div><dt>01 / COST</dt><dd>Monthly or every four weeks?</dd></div><div><dt>02 / RESULT</dt><dd>A booking or a meeting that happens?</dd></div><div><dt>03 / OWNERSHIP</dt><dd>What does your team keep?</dd></div></dl><div class="pc-sheet-foot">Compare the commitment behind the quote.</div></aside>
     </section>
   </div>
