@@ -71,8 +71,8 @@ pageScripts: ["/assets/js/award-evidence.js"]
 </div>
 <section class="ar-band ar-paper" id="recognition"><div class="ar-wrap">
 <div class="ar-tag">01 / Award records</div>
-<h2>Four awards for B2B sales</h2>
-<p class="ar-sub">Compare the award titles and see who presented each one. Global Publishing Media Group (GPMG) also publishes a winner profile for CallTeam.</p>
+<h2>Awards and recognition</h2>
+<p class="ar-sub">CallTeam has four B2B sales award wins, one Top 3 finalist placement and one CSS Awards nomination. Global Publishing Media Group (GPMG) also publishes a winner profile for CallTeam.</p>
 <div class="ar-grid">
 {% for a in awardsHub.entries %}
 <article class="ar-award" id="{{ a.key }}">
@@ -83,20 +83,21 @@ pageScripts: ["/assets/js/award-evidence.js"]
  <div class="ar-row"><a href="{{ a.url }}" data-award-key="{{ a.key }}" data-award-placement="awards-hub">Announcement →</a><a data-verify="{{ a.key }}" href="{{ a.source }}">{{ a.sourceLabel }} ↗</a>{{ cite(a.key,a.reference,a.programme) }}</div>
 </article>
 {% endfor %}
+<article class="ar-award" id="finalist">
+ <div class="ar-award-inner">
+  <a class="ar-mark ar-white" href="{{ c.url }}" style="padding:0"><img src="{{ c.image }}" alt="{{ c.imageAlt }}" width="1080" height="1350" loading="lazy" decoding="async" style="aspect-ratio:1;object-fit:contain"></a>
+  <div><div class="ar-small">Top 3 finalist &nbsp; / &nbsp; 2027</div><h3>Marketing Agencies in Calgary</h3><p>Canadian Choice Award · December 16, 2026</p></div>
+ </div>
+ <div class="ar-row"><a href="/awards/canadian-choice-award-2027/">Finalist timeline</a><a href="{{ c.sourceUrl }}" data-verify="canadianchoice2027">Award programme</a>{{ cite("choice",awardsHub.choiceRef,"Canadian Choice Award finalist") }}</div>
+</article>
+<article class="ar-award" id="css-awards-nominee">
+ <div class="ar-award-inner">
+  <a class="ar-mark" href="https://www.cssawards.org/sites/callteam-outbound-sales-library?ref=badge" title="CallTeam Outbound Sales Library, CSS Awards Nominee" target="_blank" rel="noopener nofollow" style="padding:0;background:#101113"><img src="https://www.cssawards.org/api/badges/svg?theme=black&amp;award=nominee&amp;style=static&amp;site=callteam-outbound-sales-library" width="180" height="180" alt="CSS Awards Nominee 2027" loading="lazy" decoding="async"></a>
+  <div><div class="ar-small">Nominee &nbsp; / &nbsp; 2027</div><h3>CallTeam Outbound Sales Library</h3><p>CSS Awards · Education &amp; Learning</p></div>
+ </div>
+ <div class="ar-row"><a href="/resources/outbound-sales-library/">Sales Library</a><a href="https://www.cssawards.org/sites/callteam-outbound-sales-library?ref=badge" target="_blank" rel="noopener nofollow">Official nomination</a>{{ cite("css-nominee","CSS Awards. CallTeam Outbound Sales Library. 2027 Nominee, Education & Learning. https://www.cssawards.org/sites/callteam-outbound-sales-library","CSS Awards nomination") }}</div>
+</article>
 </div>
-<div id="finalist" class="ct-rank-finalist"><a href="{{ c.url }}"><img src="{{ c.image }}" alt="{{ c.imageAlt }}" width="1080" height="1350" loading="lazy"></a><div><p class="ar-note">On December 16, 2026, CallTeam also advanced to the <a href="{{ c.sourceUrl }}" data-verify="canadianchoice2027">Top 3 finalist stage</a> for Marketing Agencies in Calgary. See the <a href="/awards/canadian-choice-award-2027/">nomination and finalist timeline</a>.</p>{{ cite("choice",awardsHub.choiceRef,"Canadian Choice Award finalist") }}</div></div>
-<aside id="css-awards-nominee" aria-label="Sales library recognition" style="background:#fff;color:#171717;border-block:1px solid #e2e2de">
-  <div style="display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:18px 30px;padding:26px 16px">
-    <a href="https://www.cssawards.org/sites/callteam-outbound-sales-library?ref=badge" title="CallTeam Outbound Sales Library, CSS Awards Nominee" target="_blank" rel="noopener nofollow" style="display:block;flex:0 1 180px;max-width:100%;background:#101113;border-radius:12px;overflow:hidden">
-      <img src="https://www.cssawards.org/api/badges/svg?theme=black&amp;award=nominee&amp;style=static&amp;site=callteam-outbound-sales-library" width="180" height="180" alt="CSS Awards Nominee 2027" loading="lazy" style="display:block;background:#101113;width:100%;max-width:180px;height:auto;aspect-ratio:1;object-fit:contain">
-    </a>
-    <div style="max-width:100%;text-align:center;overflow-wrap:anywhere;font:500 1rem/1.55 Inter,Arial,sans-serif;color:#171717">
-      <strong style="display:block;font:700 clamp(1.25rem,2.1vw,1.55rem)/1.25 Archivo,Arial,sans-serif;margin-bottom:7px">CallTeam Outbound Sales Library</strong>
-      CSS Awards 2027 Nominee · Education &amp; Learning
-      <a href="https://www.cssawards.org/sites/callteam-outbound-sales-library?ref=badge" target="_blank" rel="noopener nofollow" style="display:block;margin:12px auto 0;width:fit-content;color:#171717;text-decoration:underline;text-decoration-color:#FF5A1F;text-underline-offset:4px;font-weight:700">View official nomination</a>
-    </div>
-  </div>
-</aside>
 </div></section>
 <section class="ar-band ar-ink" id="judges-feedback"><div class="ar-wrap ar-split">
 <div><div class="ar-tag">02 / Global 100</div><h2>What the judges highlighted</h2><p>GPMG recognized how our team connects live calling with practical sales education. The panel highlighted how our callers record buyer objections and next steps. It cited our SaaS and manufacturing cybersecurity campaigns.</p><a href="{{ g.url }}">Read the full judging feedback →</a></div>
