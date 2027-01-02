@@ -150,6 +150,8 @@ Use the [SaaS appointment-setting guide](/articles/b2b-appointment-setting-saas-
 
 ## Where each provider fits
 
+For a Canadian shortlist, [check which firms appeared across three Clutch categories and on TechBehemoths](/research/canadian-b2b-outbound-rankings/#rankings).
+
 ### Belkins for multichannel appointment setting
 
 Calling coverage varies by [Belkins package](https://belkins.io/pricing), and partner agencies deliver its small-business option. Ask who will run your campaign and which channels the quote includes.

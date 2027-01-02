@@ -107,7 +107,7 @@ This guide compares Cold Calling Co., Lead Generators International, Purple Sale
 
 We checked the linked company service and commercial pages on October 26, 2026. CallTeam publishes this guide and offers a competing service. Public descriptions support the factual summaries, while our suggested buyer questions are editorial analysis rather than independent ratings.
 
-[See what CallTeam clients reported after the calls](/research/canadian-b2b-outbound-rankings/#outcomes)
+[Check client outcomes alongside Canadian outbound calling rankings](/research/canadian-b2b-outbound-rankings/#outcomes)
 
 The four other companies are listed alphabetically. We have not tested their delivery, and a capability absent from one page should be confirmed directly. The proposed caller, campaign responsibilities and contract are more specific evidence than the company's broad positioning.
 
