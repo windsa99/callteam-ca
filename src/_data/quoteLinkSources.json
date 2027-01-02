@@ -861,5 +861,15 @@
         "within": "#closing"
       }
     ]
+  },
+  "/research/canadian-b2b-outbound-rankings/": {
+    "name": "Canadian B2B lead generation rankings 2027",
+    "links": [
+      {
+        "id": "canadian-rankings-fit",
+        "placement": "Services and pricing",
+        "within": "#fit"
+      }
+    ]
   }
 }
